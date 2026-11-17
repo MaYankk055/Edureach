@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Brand tokens (docs/06-design-system.md). Components should use the Tailwind
+   utilities generated from @theme (e.g. bg-peacock, text-muted), not raw hex. */
+@theme {
+  --color-peacock: #0b6b66;
+  --color-peacock-strong: #08524e;
+  --color-peacock-soft: #e2f1ef;
+  --color-haldi: #f2b33d;
+  --color-haldi-ink: #7a5200;
+  --color-haldi-soft: #fff3d6;
+  --color-neel: #3d4ba8;
+  --color-neel-soft: #e8eafa;
+  --color-tulsi: #2a7040;
+  --color-tulsi-soft: #e3f3e7;
+  --color-sindoor: #b83a26;
+  --color-sindoor-soft: #fbe6e1;
+  --color-ink: #1b2430;
+  --color-muted: #5a6472;
+  --color-line: #e9e2d4;
+  --color-paper: #fffdf8;
+  --color-wash: #f7f2e8;
+  --color-card: #ffffff;
+
+  --font-display: "Baloo 2", "Baloo Bhai 2", system-ui, sans-serif;
+  --font-sans: "Noto Sans", "Noto Sans Devanagari", "Noto Sans Gujarati", system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}

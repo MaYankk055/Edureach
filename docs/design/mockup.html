@@ -1,0 +1,1088 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EduReach AI — brand and layout mockup (Phase 0)</title>
+<style>
+@font-face{font-family:"Baloo 2";font-weight:600;src:url(../../node_modules/@fontsource/baloo-2/files/baloo-2-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Baloo 2";font-weight:700;src:url(../../node_modules/@fontsource/baloo-2/files/baloo-2-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Baloo 2";font-weight:700;src:url(../../node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-700-normal.woff2) format("woff2");unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:"Baloo Bhai 2";font-weight:700;src:url(../../node_modules/@fontsource/baloo-bhai-2/files/baloo-bhai-2-gujarati-700-normal.woff2) format("woff2");unicode-range:U+0A80-0AFF,U+200C-200D}
+@font-face{font-family:"Noto Sans";font-weight:400;src:url(../../node_modules/@fontsource/noto-sans/files/noto-sans-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:"Noto Sans";font-weight:600;src:url(../../node_modules/@fontsource/noto-sans/files/noto-sans-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:"Noto Sans";font-weight:700;src:url(../../node_modules/@fontsource/noto-sans/files/noto-sans-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:"Noto Sans Devanagari";font-weight:400;src:url(../../node_modules/@fontsource/noto-sans-devanagari/files/noto-sans-devanagari-devanagari-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Noto Sans Devanagari";font-weight:600;src:url(../../node_modules/@fontsource/noto-sans-devanagari/files/noto-sans-devanagari-devanagari-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Noto Sans Gujarati";font-weight:400;src:url(../../node_modules/@fontsource/noto-sans-gujarati/files/noto-sans-gujarati-gujarati-400-normal.woff2) format("woff2")}
+
+:root{
+  --peacock:#0B6B66; --peacock-strong:#08524E; --peacock-soft:#E2F1EF;
+  --haldi:#F2B33D; --haldi-soft:#FFF3D6; --haldi-ink:#7A5200;
+  --neel:#3D4BA8; --neel-soft:#E8EAFA;
+  --tulsi:#2A7040; --tulsi-soft:#E3F3E7;
+  --sindoor:#B83A26; --sindoor-soft:#FBE6E1;
+  --ink:#1B2430; --muted:#5A6472; --line:#E9E2D4; --paper:#FFFDF8; --card:#FFFFFF; --wash:#F7F2E8;
+  --display:"Baloo 2","Baloo Bhai 2",system-ui,sans-serif;
+  --body:"Noto Sans","Noto Sans Devanagari","Noto Sans Gujarati",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--body);color:var(--ink);background:#d9d4c9;padding:40px;display:flex;flex-direction:column;gap:48px;align-items:center}
+.label{font:600 14px var(--body);color:#3a3a3a;letter-spacing:.06em;text-transform:uppercase;align-self:flex-start;margin-bottom:-36px}
+svg.i{width:22px;height:22px;flex:none}
+.frame{background:var(--paper);border-radius:14px;overflow:hidden;box-shadow:0 20px 60px rgba(40,30,10,.18)}
+.desk{width:1440px;height:900px}
+.phone{width:390px;height:844px;border-radius:36px;border:10px solid #1b1b1b}
+.disp{font-family:var(--display)}
+
+/* ---------- brand board ---------- */
+.board{width:1440px;padding:48px;display:grid;grid-template-columns:420px 1fr;gap:48px}
+.board h1{font:700 44px/1 var(--display);color:var(--peacock-strong)}
+.board h1 b{color:#A86F00;font-weight:700}
+.board p{color:var(--muted);line-height:1.6}
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sw{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.sw div{height:84px}
+.sw span{display:block;padding:10px 12px;font-size:13px}
+.sw strong{display:block;font-size:15px}
+.type{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.type > div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.type .big{font:700 36px/1.2 var(--display)}
+.type small{color:var(--muted);font-size:12px}
+
+/* ---------- login ---------- */
+.login{display:grid;place-items:center;height:100%;background:
+  radial-gradient(circle at 12% 18%,var(--haldi-soft) 0 120px,transparent 121px),
+  radial-gradient(circle at 90% 85%,var(--peacock-soft) 0 180px,transparent 181px),var(--paper);position:relative}
+.dots{position:absolute;inset:0;background-image:radial-gradient(var(--line) 1.4px,transparent 1.5px);background-size:26px 26px;opacity:.7;mask-image:linear-gradient(90deg,#000 0 18%,transparent 30% 70%,#000 82%)}
+.lang-top{position:absolute;top:24px;right:28px;display:flex;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;font-weight:600;font-size:15px}
+.chip.on{border-color:var(--peacock);color:var(--peacock-strong);background:var(--peacock-soft)}
+.lcol{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{width:44px;height:44px}
+.brand b{font:700 28px var(--display);color:var(--peacock-strong)}
+.brand b em{font-style:normal;color:var(--haldi-ink);background:var(--haldi-soft);border-radius:8px;padding:0 6px;margin-left:4px;font-size:20px;vertical-align:4px}
+.sub{color:var(--muted);font-size:15px}
+.card{width:460px;background:var(--card);border-radius:24px;border:1.5px solid var(--line);box-shadow:0 2px 0 var(--line),0 24px 48px -24px rgba(11,107,102,.35);overflow:hidden}
+.card .head{background:var(--peacock);color:#fff;padding:26px 28px 22px;position:relative;overflow:hidden}
+.card .head:after{content:"";position:absolute;right:-44px;top:-58px;width:132px;height:132px;border-radius:50%;background:var(--haldi);opacity:.95}
+.card .head:before{content:"";position:absolute;right:44px;top:62px;width:46px;height:46px;border-radius:50%;border:3px dashed rgba(255,255,255,.45)}
+.card h2{font:700 30px/1.1 var(--display);position:relative;padding-right:80px}
+.card .head p{opacity:.9;margin-top:6px;position:relative}
+.tabs{display:flex;padding:6px;gap:6px;margin:18px 22px 0;background:var(--wash);border-radius:14px}
+.tab{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:11px 0;border-radius:10px;font-weight:600;color:var(--muted)}
+.tab.on{background:var(--card);color:var(--peacock-strong);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.tab small{font-size:11px;background:var(--line);border-radius:6px;padding:1px 6px;color:var(--muted)}
+.body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:14px}
+.fld label{display:block;font-weight:600;margin-bottom:6px}
+.fld label span{color:var(--muted);font-weight:400}
+.inp{height:52px;border:1.5px solid var(--line);border-radius:12px;display:flex;align-items:center;gap:10px;padding:0 14px;color:#9AA1AB;font-size:16px;letter-spacing:.04em;background:var(--paper)}
+.btn{height:54px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:17px}
+.btn.pri{background:var(--peacock);color:#fff;box-shadow:0 3px 0 var(--peacock-strong)}
+.btn.ghost{border:1.5px dashed var(--peacock);color:var(--peacock-strong);background:var(--peacock-soft)}
+.or{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px}.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}
+.fine{color:var(--muted);font-size:13px;text-align:center;line-height:1.5}
+.ticks{display:flex;gap:18px;color:var(--muted);font-size:14px}
+.ticks span{display:flex;align-items:center;gap:6px}
+.ticks svg{width:18px;height:18px;color:var(--tulsi)}
+
+/* ---------- app shell (desktop) ---------- */
+.app{display:grid;grid-template-columns:272px 300px 1fr;grid-template-rows:68px 1fr;height:100%}
+.top{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:0 20px;border-bottom:1.5px solid var(--line);background:var(--card)}
+.top .brand img{width:36px;height:36px}.top .brand b{font-size:22px}.top .brand b em{font-size:15px}
+.grow{flex:1}
+.pill{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:7px 13px;font-weight:700;font-size:14px}
+.pill.on{background:var(--tulsi-soft);color:var(--tulsi)}
+.pill.on i{width:8px;height:8px;border-radius:50%;background:var(--tulsi)}
+.pill.streak{background:var(--haldi-soft);color:var(--haldi-ink)}
+.pill.xp{background:var(--neel-soft);color:var(--neel)}
+.pill svg{width:18px;height:18px}
+.ava{width:42px;height:42px;border-radius:12px;background:var(--haldi);color:var(--ink);display:grid;place-items:center;font:700 20px var(--display);border:2px solid var(--card);box-shadow:0 0 0 2px var(--haldi)}
+.side{background:var(--card);border-right:1.5px solid var(--line);padding:18px 14px;display:flex;flex-direction:column;gap:4px;overflow:hidden}
+.side h4{font-size:12px;letter-spacing:.09em;color:var(--muted);margin:14px 10px 6px}
+.nav{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:12px;font-weight:600;font-size:15.5px;color:#2b3440}
+.nav svg{color:var(--muted)}
+.nav.on{background:var(--peacock-soft);color:var(--peacock-strong)}
+.nav.on svg{color:var(--peacock)}
+.nav .tag{margin-left:auto;font-size:11px;font-weight:700;background:var(--wash);border-radius:6px;padding:2px 7px;color:var(--muted)}
+.meter{margin-top:auto;border:1.5px solid var(--line);border-radius:16px;padding:14px;background:var(--paper)}
+.meter .row{display:flex;justify-content:space-between;font-size:14px;font-weight:700}
+.meter .row span{color:var(--muted);font-weight:600}
+.bar{height:8px;border-radius:9px;background:var(--wash);margin:10px 0 8px;overflow:hidden}
+.bar i{display:block;height:100%;width:40%;background:var(--peacock);border-radius:9px}
+.meter p{font-size:12.5px;color:var(--muted);line-height:1.45}
+.links{display:flex;gap:14px;font-size:13px;color:var(--muted);padding:10px 10px 0}
+.hist{background:var(--wash);border-right:1.5px solid var(--line);padding:18px 16px;display:flex;flex-direction:column;gap:10px}
+.hist .btn{height:48px;font-size:16px}
+.hist h4{font-size:12px;letter-spacing:.09em;color:var(--muted);margin:10px 4px 0}
+.item{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px}
+.item b{display:block;font-size:15px}
+.item span{font-size:13px;color:var(--muted)}
+.item.on{border-color:var(--peacock)}
+.item .src{display:inline-flex;align-items:center;gap:5px;margin-top:6px;font-size:12px;color:var(--peacock-strong);background:var(--peacock-soft);border-radius:6px;padding:2px 7px}
+.main{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:32px;position:relative}
+.main .big-ava{width:96px;height:96px;border-radius:28px;background:var(--haldi-soft);display:grid;place-items:center;font:700 44px var(--display);color:var(--haldi-ink);border:3px solid var(--haldi)}
+.main h1{font:700 40px/1 var(--display)}
+.main .tag{color:var(--muted);font-size:17px}
+.sel{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:620px}
+.sel div{height:54px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);display:flex;align-items:center;gap:10px;padding:0 16px;font-size:15px;color:var(--muted)}
+.sel div b{color:var(--ink);font-size:17px}
+.sel div svg:last-child{margin-left:auto;width:18px}
+.sel .wide{grid-column:1/-1}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;width:820px;margin-top:6px}
+.q{border-radius:20px;padding:18px;height:150px;display:flex;flex-direction:column;justify-content:space-between;border:2px solid transparent}
+.q .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center}
+.q .ic svg{width:26px;height:26px}
+.q b{font:700 21px/1.1 var(--display);display:block}
+.q span{font-size:13px;opacity:.85}
+.q.t{background:var(--peacock);color:#fff}.q.t .ic{background:rgba(255,255,255,.16)}
+.q.n{background:var(--neel-soft);color:var(--neel);border-color:#cfd3f3}.q.n .ic{background:#fff}
+.q.h{background:var(--haldi-soft);color:var(--haldi-ink);border-color:#f3dfa8}.q.h .ic{background:#fff}
+.q.g{background:var(--tulsi-soft);color:var(--tulsi);border-color:#c6e4cf}.q.g .ic{background:#fff}
+.cont{width:820px;display:flex;align-items:center;gap:16px;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:14px 18px}
+.cont .prog{width:56px;height:56px;border-radius:50%;background:conic-gradient(var(--peacock) 0 62%,var(--wash) 0);display:grid;place-items:center}
+.cont .prog i{width:42px;height:42px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-style:normal;font-weight:700;font-size:13px}
+.cont b{font-size:16px}.cont span{display:block;color:var(--muted);font-size:13.5px}
+.cont .go{margin-left:auto;width:auto;padding:0 20px;height:46px;font-size:15px}
+
+/* ---------- phone ---------- */
+.ph{display:flex;flex-direction:column;height:100%;font-family:"Noto Sans Devanagari","Noto Sans",sans-serif;background:var(--paper)}
+.ph .sb{height:28px;display:flex;justify-content:space-between;padding:6px 22px 0;font-size:12px;font-weight:600}
+.ph .tb{display:flex;align-items:center;gap:8px;padding:8px 14px 10px;border-bottom:1.5px solid var(--line);background:var(--card)}
+.ph .tb .menu{width:44px;height:44px;border-radius:12px;background:var(--peacock-soft);display:grid;place-items:center;color:var(--peacock-strong)}
+.ph .tb img{width:32px}
+.ph .pill{padding:6px 10px;font-size:13px}
+.ph .ava{width:38px;height:38px;font-size:17px}
+.offline{margin:12px 14px 0;display:flex;align-items:center;gap:10px;background:var(--haldi-soft);color:var(--haldi-ink);border-radius:14px;padding:10px 12px;font-size:14px;font-weight:600}
+.ph .content{flex:1;padding:16px 14px;display:flex;flex-direction:column;gap:14px;overflow:hidden}
+.ph h1{font:700 28px/1.2 var(--display)}
+.ph .lead{color:var(--muted);font-size:15px;margin-top:-6px}
+.ph .cont{width:auto;padding:12px}
+.ph .cont .prog{width:52px;height:52px}
+.ph .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ph .q{height:124px;padding:14px;border-radius:18px}
+.ph .q b{font-size:19px}
+.ph .speak{display:flex;align-items:center;gap:10px;border:1.5px dashed var(--peacock);border-radius:16px;padding:12px;color:var(--peacock-strong);font-weight:600;background:var(--card)}
+.ph .speak .mic{width:44px;height:44px;border-radius:50%;background:var(--peacock);color:#fff;display:grid;place-items:center}
+.bn{display:grid;grid-template-columns:repeat(5,1fr);border-top:1.5px solid var(--line);background:var(--card);padding:6px 4px 14px}
+.bn div{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px;font-weight:600;color:var(--muted);padding:6px 0;border-radius:12px}
+.bn div.on{color:var(--peacock-strong)}
+.bn div.on svg{background:var(--peacock-soft);border-radius:12px;padding:3px 14px;width:52px;height:30px}
+.bn svg{width:24px;height:24px}
+.row2{display:flex;gap:48px;align-items:flex-start}
+.notes{width:440px;font-size:15px;line-height:1.6;color:#2b2b2b}
+.notes h3{font:700 22px var(--display);margin-bottom:8px}
+.notes li{margin:6px 0 6px 18px}
+</style>
+</head>
+<body>
+
+<!-- 1. Brand board -->
+<p class="label">1 · Brand board</p>
+<section class="frame board">
+  <div>
+    <div class="brand" style="margin-bottom:22px"><img src="../../public/brand/logo-mark.svg" alt=""><b style="font-size:40px">EduReach<em style="font-size:26px">AI</em></b></div>
+    <h1>Learn anywhere.<br><b>Even offline.</b></h1>
+    <p style="margin-top:16px">The mark is an open book whose dotted path rises to a turmeric sun: steady steps that reach further. Colours come from everyday Indian materials — peacock teal, haldi, neel and tulsi — on warm, paper-like surfaces that are easy on cheap screens in sunlight.</p>
+    <p style="margin-top:12px">Voice: warm, short sentences, never "topper" pressure. Every screen works for a Grade 1 child holding a shared phone.</p>
+  </div>
+  <div>
+    <div class="swatches">
+      <div class="sw"><div style="background:var(--peacock)"></div><span><strong>Peacock</strong>#0B6B66 · primary</span></div>
+      <div class="sw"><div style="background:var(--haldi)"></div><span><strong>Haldi</strong>#F2B33D · accent</span></div>
+      <div class="sw"><div style="background:var(--neel)"></div><span><strong>Neel</strong>#3D4BA8 · quiz / XP</span></div>
+      <div class="sw"><div style="background:var(--tulsi)"></div><span><strong>Tulsi</strong>#2A7040 · success / online</span></div>
+      <div class="sw"><div style="background:var(--sindoor)"></div><span><strong>Sindoor</strong>#B83A26 · errors</span></div>
+      <div class="sw"><div style="background:var(--ink)"></div><span><strong>Ink</strong>#1B2430 · text</span></div>
+      <div class="sw"><div style="background:var(--wash)"></div><span><strong>Wash</strong>#F7F2E8 · panels</span></div>
+      <div class="sw"><div style="background:var(--paper)"></div><span><strong>Paper</strong>#FFFDF8 · background</span></div>
+    </div>
+    <div class="type">
+      <div><div class="big disp">Namaste!</div><small>Baloo 2 · headings</small></div>
+      <div><div class="big disp">नमस्ते!</div><small>Baloo 2 Devanagari · headings</small></div>
+      <div><div class="big" style="font-family:'Baloo Bhai 2'">નમસ્તે!</div><small>Baloo Bhai 2 · Gujarati headings</small></div>
+    </div>
+    <p style="margin-top:14px;font-size:14px">Body text: Noto Sans (Latin, Devanagari, Gujarati) · Easy-read option: Atkinson Hyperlegible · all self-hosted, open licence (OFL), no Google Fonts requests.</p>
+  </div>
+</section>
+
+<!-- 2. Login -->
+<p class="label">2 · Sign in (desktop)</p>
+<section class="frame desk">
+  <div class="login">
+    <div class="dots"></div>
+    <div class="lang-top">
+      <span class="chip on"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" />
+  <path d="M16 9a5 5 0 0 1 0 6" />
+  <path d="M19.364 18.364a9 9 0 0 0 0-12.728" />
+</svg> English</span><span class="chip">हिन्दी</span><span class="chip">ગુજરાતી</span>
+    </div>
+    <div class="lcol">
+      <div class="brand"><img src="../../public/brand/logo-mark.svg" alt=""><b>EduReach<em>AI</em></b></div>
+      <p class="sub">Grades 1–12 · English, हिन्दी, ગુજરાતી · Works offline · Always free</p>
+      <div class="card">
+        <div class="head"><h2>Namaste! Ready to learn?</h2><p>No password to remember.</p></div>
+        <div class="tabs">
+          <div class="tab on"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M17.925 20.056a6 6 0 0 0-11.851.001" />
+  <circle cx="12" cy="11" r="4" />
+  <circle cx="12" cy="12" r="10" />
+</svg> Google</div>
+          <div class="tab"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" />
+</svg> Email code</div>
+          <div class="tab"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+  <path d="M12 18h.01" />
+</svg> Phone <small>soon</small></div>
+        </div>
+        <div class="body">
+          <div class="fld"><label>Class code <span>(optional, from your teacher)</span></label><div class="inp"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+  <path d="M18 4.933V21" />
+  <path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6" />
+  <path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11" />
+  <path d="M6 4.933V21" />
+  <circle cx="12" cy="9" r="2" />
+</svg> EDU123</div></div>
+          <div class="btn pri"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m10 17 5-5-5-5" />
+  <path d="M15 12H3" />
+  <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
+</svg> Continue with Google</div>
+          <div class="or">or</div>
+          <div class="btn ghost"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg> Start without an account</div>
+          <p class="fine">Without an account, progress stays on this phone. You can save it later.<br>A parent or guardian approves accounts for children.</p>
+        </div>
+      </div>
+      <div class="ticks"><span><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 20h.01" />
+  <path d="M8.5 16.429a5 5 0 0 1 7 0" />
+  <path d="M5 12.859a10 10 0 0 1 5.17-2.69" />
+  <path d="M19 12.859a10 10 0 0 0-2.007-1.523" />
+  <path d="M2 8.82a15 15 0 0 1 4.177-2.643" />
+  <path d="M22 8.82a15 15 0 0 0-11.288-3.764" />
+  <path d="m2 2 20 20" />
+</svg> Works offline</span><span><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" />
+</svg> Many learners, one phone</span><span><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+</svg> No ads, ever</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Chat Tutor / home shell -->
+<p class="label">3 · App shell with Chat Tutor selected (desktop)</p>
+<section class="frame desk">
+  <div class="app">
+    <header class="top">
+      <div class="brand"><img src="../../public/brand/logo-mark.svg" alt=""><b>EduReach<em>AI</em></b></div>
+      <div class="grow"></div>
+      <span class="pill on"><i></i>Online</span>
+      <span class="pill streak"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" />
+</svg> 4 days</span>
+      <span class="pill xp"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg> 120 XP</span>
+      <span class="chip"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg> English</span>
+      <div class="ava">A</div>
+    </header>
+    <nav class="side">
+      <h4>LEARN</h4>
+      <div class="nav"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+  <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+</svg> Home</div>
+      <div class="nav"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
+</svg> Courses</div>
+      <h4>STUDY TOOLS</h4>
+      <div class="nav on"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+  <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" />
+  <path d="M12 17h.01" />
+</svg> Ask Tutor</div>
+      <div class="nav"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" />
+  <path d="M2 6h4" />
+  <path d="M2 10h4" />
+  <path d="M2 14h4" />
+  <path d="M2 18h4" />
+  <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" />
+</svg> Homework Help</div>
+      <div class="nav"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13 5h8" />
+  <path d="M13 12h8" />
+  <path d="M13 19h8" />
+  <path d="m3 17 2 2 4-4" />
+  <path d="m3 7 2 2 4-4" />
+</svg> Quiz Maker</div>
+      <div class="nav"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" />
+  <circle cx="12" cy="13" r="3" />
+</svg> Photo Solve <span class="tag">online</span></div>
+      <div class="nav"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 12h-5" />
+  <path d="M15 8h-5" />
+  <path d="M19 17V5a2 2 0 0 0-2-2H4" />
+  <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3" />
+</svg> Chapter Notes</div>
+      <div class="nav"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 15V3" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <path d="m7 10 5 5 5-5" />
+</svg> Downloads</div>
+      <h4>MY PROGRESS</h4>
+      <div class="nav"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+  <circle cx="12" cy="8" r="6" />
+</svg> My Badges</div>
+      <div class="nav"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M18 21a8 8 0 0 0-16 0" />
+  <circle cx="10" cy="8" r="5" />
+  <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3" />
+</svg> Class Board</div>
+      <div class="meter">
+        <div class="row">AI helper today <span>12 / 30</span></div>
+        <div class="bar"><i></i></div>
+        <p>18 AI questions left. Lessons and practice are unlimited, even offline.</p>
+      </div>
+      <div class="links"><span>Help</span><span>Privacy</span><span>Terms</span></div>
+    </nav>
+    <aside class="hist">
+      <div class="btn pri"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M5 12h14" />
+  <path d="M12 5v14" />
+</svg> New question</div>
+      <h4>TODAY</h4>
+      <div class="item on"><b>Why do leaves change colour?</b><span>Class 7 · Science · English</span><br><span class="src"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 2v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834A.25.25 0 0016 9.751V2" />
+  <path d="M4 19.5v-15A2.5 2.5 0 016.5 2H19a1 1 0 011 1v18a1 1 0 01-1 1H6.5a1 1 0 010-5H20" />
+</svg> Lesson: Nutrition in plants</span></div>
+      <div class="item"><b>Adding fractions with different…</b><span>Class 7 · Maths · हिन्दी</span></div>
+      <h4>YESTERDAY</h4>
+      <div class="item"><b>Difference between mass and weight</b><span>Class 7 · Science · English</span></div>
+      <div class="item"><b>ગુણાકાર કેવી રીતે…</b><span>Class 7 · Maths · ગુજરાતી</span></div>
+    </aside>
+    <main class="main">
+      <div class="big-ava">A</div>
+      <h1 class="disp">Namaste, Asha!</h1>
+      <p class="tag">Ask me anything from your lessons. I'll give hints first, so you can solve it yourself.</p>
+      <div class="sel">
+        <div><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+  <path d="M22 10v6" />
+  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+</svg> Class <b>7</b> <svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></div>
+        <div><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M10 18v-7" />
+  <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" />
+  <path d="M14 18v-7" />
+  <path d="M18 18v-7" />
+  <path d="M3 22h18" />
+  <path d="M6 18v-7" />
+</svg> Board <b>CBSE / NCERT</b> <svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></div>
+        <div class="wide"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg> Language <b>English</b> <svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m6 9 6 6 6-6" />
+</svg></div>
+      </div>
+      <div class="quick">
+        <div class="q t"><div class="ic"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
+</svg></div><div><b>Continue learning</b><span>Fractions · 62%</span></div></div>
+        <div class="q n"><div class="ic"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13 5h8" />
+  <path d="M13 12h8" />
+  <path d="M13 19h8" />
+  <path d="m3 17 2 2 4-4" />
+  <path d="m3 7 2 2 4-4" />
+</svg></div><div><b>Quick quiz</b><span>5 questions</span></div></div>
+        <div class="q h"><div class="ic"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" />
+  <circle cx="12" cy="13" r="3" />
+</svg></div><div><b>Photo solve</b><span>Snap a question</span></div></div>
+        <div class="q g"><div class="ic"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 19v3" />
+  <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+  <rect x="9" y="2" width="6" height="13" rx="3" />
+</svg></div><div><b>Ask by voice</b><span>Speak your doubt</span></div></div>
+      </div>
+    </main>
+  </div>
+</section>
+
+<!-- 4. Mobile -->
+<p class="label">4 · Home on a phone, Hindi, offline</p>
+<div class="row2">
+  <section class="frame phone">
+    <div class="ph">
+      <div class="sb"><span>9:41</span><span>✈︎ 62%</span></div>
+      <div class="tb">
+        <div class="menu"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" />
+</svg></div>
+        <img src="../../public/brand/logo-mark.svg" alt="">
+        <div class="grow"></div>
+        <span class="pill streak"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" />
+</svg> 4</span>
+        <span class="pill xp"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg> 120</span>
+        <div class="ava">आ</div>
+      </div>
+      <div class="offline"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 20h.01" />
+  <path d="M8.5 16.429a5 5 0 0 1 7 0" />
+  <path d="M5 12.859a10 10 0 0 1 5.17-2.69" />
+  <path d="M19 12.859a10 10 0 0 0-2.007-1.523" />
+  <path d="M2 8.82a15 15 0 0 1 4.177-2.643" />
+  <path d="M22 8.82a15 15 0 0 0-11.288-3.764" />
+  <path d="m2 2 20 20" />
+</svg> ऑफ़लाइन हैं — पाठ और अभ्यास चालू हैं</div>
+      <div class="content">
+        <h1>नमस्ते, आशा!</h1>
+        <p class="lead">आज क्या सीखें?</p>
+        <div class="cont">
+          <div class="prog"><i>62%</i></div>
+          <div><b>पढ़ाई जारी रखें</b><span>कक्षा 4 · गणित · भिन्न</span></div>
+        </div>
+        <div class="grid">
+          <div class="q t"><div class="ic"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+  <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" />
+  <path d="M12 17h.01" />
+</svg></div><b>सवाल पूछें</b></div>
+          <div class="q n"><div class="ic"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13 5h8" />
+  <path d="M13 12h8" />
+  <path d="M13 19h8" />
+  <path d="m3 17 2 2 4-4" />
+  <path d="m3 7 2 2 4-4" />
+</svg></div><b>क्विज़ खेलें</b></div>
+          <div class="q h"><div class="ic"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" />
+  <circle cx="12" cy="13" r="3" />
+</svg></div><b>फ़ोटो से हल</b></div>
+          <div class="q g"><div class="ic"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 15V3" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <path d="m7 10 5 5 5-5" />
+</svg></div><b>डाउनलोड</b></div>
+        </div>
+        <div class="speak"><div class="mic"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 19v3" />
+  <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+  <rect x="9" y="2" width="6" height="13" rx="3" />
+</svg></div>बोलकर पूछें</div>
+      </div>
+      <nav class="bn">
+        <div class="on"><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+  <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+</svg>होम</div><div><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
+</svg>पढ़ें</div><div><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+  <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" />
+  <path d="M12 17h.01" />
+</svg>पूछें</div><div><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+  <circle cx="12" cy="8" r="6" />
+</svg>बैज</div><div><svg
+  class="i" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="8" r="5" />
+  <path d="M20 21a8 8 0 0 0-16 0" />
+</svg>मैं</div>
+      </nav>
+    </div>
+  </section>
+  <div class="notes">
+    <h3>What changes from the reference</h3>
+    <ul>
+      <li>Own name, mark, palette (teal / turmeric, not orange / purple) and wording.</li>
+      <li>Phone layout gets a bottom tab bar with icon + word, because young and low-literacy learners find a drawer hard to discover. The drawer still holds every tool.</li>
+      <li>Online / offline status is always visible, and offline says what still works instead of showing an error.</li>
+      <li>Usage meter explains the fair-use AI limit; there is no paid plan or "Upgrade" button.</li>
+      <li>Chat history shows the lesson each answer came from (citation).</li>
+      <li>Fourth quick action is voice, for Grades 1–3 and readers who struggle.</li>
+      <li>Leaderboard becomes "Class Board": class-only and opt-in.</li>
+    </ul>
+  </div>
+</div>
+
+</body>
+</html>

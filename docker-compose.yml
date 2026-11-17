@@ -1,0 +1,30 @@
+# Local development services.
+# Supabase itself (Postgres + Auth + Storage + Studio) runs through the Supabase CLI
+# (`pnpm dlx supabase start`), which manages its own containers. This file adds the
+# extras the CLI doesn't provide.
+services:
+  # Redis + an Upstash-compatible REST shim, so @upstash/ratelimit works offline.
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+  redis-http:
+    image: hiett/serverless-redis-http:latest
+    depends_on: [redis]
+    ports: ["8079:80"]
+    environment:
+      SRH_MODE: env
+      SRH_TOKEN: local-dev-token
+      SRH_CONNECTION_STRING: redis://redis:6379
+
+  # Plain Postgres 16 with pgvector, for running migrations and RLS tests without the full
+  # Supabase stack (used in CI-like local runs from Phase 1 on).
+  postgres:
+    image: pgvector/pgvector:pg16
+    ports: ["5432:5432"]
+    environment:
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
