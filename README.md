@@ -2,7 +2,7 @@
 
 A free, AI-powered, offline-first learning PWA for Grades 1–12 in Indian languages, built for shared low-cost Android phones with intermittent internet.
 
-> **Status: Phase 0 complete (planning, restarted 2026-11-18).** Docs, diagrams, design system, repo tooling and CI are in place; the app is a branded placeholder page. See the [Phase 0 report](docs/reports/phase-0.md). The first build (notebook theme, Phases 0–1) is archived at tag `archive/2026-11-17-notebook`.
+> **Status: Phase 1 complete (foundation).** Installable PWA shell in the new design, English/Hindi/Gujarati, sign-in (Google, email code, guest), onboarding with guardian consent, sibling profiles with PINs, and the Supabase schema with RLS (applied to the cloud project). No lessons or AI tools yet. Reports: [Phase 0](docs/reports/phase-0.md) · [Phase 1](docs/reports/phase-1.md).
 
 ## Docs
 
@@ -20,7 +20,7 @@ A free, AI-powered, offline-first learning PWA for Grades 1–12 in Indian langu
 
 Next.js 16 (App Router, Turbopack) · TypeScript · Tailwind CSS 4 · shadcn/ui · Serwist (PWA) · Dexie · Zustand · next-intl · Supabase (Postgres, RLS, Auth, Storage, pgvector) · Drizzle · LLM provider adapter (Gemini free tier by default, Claude optional) · Upstash Redis · Vitest · Playwright · Lighthouse CI · GitHub Actions · Vercel · Sentry
 
-Phase 0 installs only what the placeholder and CI need; the rest arrives with the phase that uses it.
+Dependencies arrive with the phase that uses them (no Drizzle, Upstash or Sentry yet).
 
 ## Local setup
 
@@ -28,10 +28,14 @@ Prerequisites: Node 22 (`.nvmrc`), pnpm 10, Docker (optional, for Redis/Postgres
 
 ```bash
 pnpm install
-cp .env.example .env.local      # nothing to fill in yet: AI_PROVIDER=mock, guest-only
-pnpm dev                        # http://localhost:3000
+cp .env.example .env.local      # add NEXT_PUBLIC_SUPABASE_URL + publishable key for sign-in
+pnpm dev                        # http://localhost:3000 (service worker is off in dev)
+pnpm build && pnpm start        # production build: PWA + offline
 docker compose up -d            # optional: Redis (+ Upstash REST shim) and Postgres with pgvector
 ```
+
+Without Supabase keys the app runs guest-only (everything stays on the device). Database setup
+and the Supabase dashboard steps for Google and email sign-in are in [supabase/README.md](supabase/README.md).
 
 ## Scripts
 
@@ -43,7 +47,7 @@ docker compose up -d            # optional: Redis (+ Upstash REST shim) and Post
 | `pnpm format` / `pnpm format:check` | Prettier (with Tailwind class sorting) |
 | `scripts/render-diagrams.sh`        | Re-render Mermaid diagrams in `docs/`  |
 
-CI (`.github/workflows/ci.yml`) runs format check, lint, typecheck, unit tests with coverage, build, production dependency audit, E2E with axe, and commitlint on pull requests.
+CI (`.github/workflows/ci.yml`) runs format check, lint, typecheck, unit tests with coverage, build, production dependency audit, E2E with axe (phone + desktop, incl. offline), migrations + RLS tests on Postgres 16, and commitlint on pull requests.
 
 ## Contributing
 

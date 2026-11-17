@@ -293,7 +293,7 @@ erDiagram
     timestamptz updated_at
   }
   audit_log {
-    uuid id PK
+    bigint id PK
     uuid actor_id FK
     text action "review.approve, flag.update, user.delete ..."
     text entity_type

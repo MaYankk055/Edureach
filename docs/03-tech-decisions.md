@@ -38,6 +38,7 @@ pnpm (fast, strict), Node 22 LTS (`.nvmrc`), TypeScript `strict`, ESLint (next c
 
 **Decision.** Schema and RLS policies live in `supabase/migrations/*.sql`, the canonical source since RLS is SQL anyway. Drizzle mirrors the schema for typed server-side queries; the browser uses `supabase-js` with generated types, so RLS applies.
 **Why not Prisma.** It has a heavier runtime and cold start on serverless, and its RLS story is weaker. Drizzle is closer to SQL.
+**Function exposure (2026-11-18).** RLS helper functions live in a `private` schema that PostgREST does not expose; only the intended RPCs (`create_profile_with_consent`, `grant_consent`, `revoke_consent`, `join_class`, `class_roster`) are callable through `/rest/v1/rpc`, and each checks ownership itself. pgvector lives in the `extensions` schema. This follows the Supabase security advisor.
 **Note.** The Supabase Free tier pauses projects after about a week of inactivity, so the demo needs a keep-alive cron or a manual resume before presentations.
 
 ## ADR-0004 — Offline stack

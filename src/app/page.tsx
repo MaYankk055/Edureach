@@ -1,30 +1,28 @@
-import Image from "next/image";
+"use client";
 
-/**
- * Phase 0 placeholder. Replaced by the real welcome / sign-in flow in Phase 1.
- */
-export default function Home() {
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+import { useLiveQuery } from "dexie-react-hooks";
+import { useActiveProfile, useHydrated } from "@/components/providers";
+import { LogoMark } from "@/components/ui/logo";
+import { db } from "@/lib/db";
+
+/** Entry point: home for the active learner, the learner picker, or sign-in on first run. */
+export default function Root() {
+  const router = useRouter();
+  const hydrated = useHydrated();
+  const profile = useActiveProfile();
+  const count = useLiveQuery(() => db().profiles.count(), []);
+
+  useEffect(() => {
+    if (!hydrated || profile === undefined || count === undefined) return;
+    if (profile) router.replace("/home");
+    else router.replace(count > 0 ? "/profiles" : "/login");
+  }, [hydrated, profile, count, router]);
+
   return (
-    <main className="mx-auto flex w-full max-w-xl flex-1 flex-col items-center justify-center gap-6 px-6 py-16 text-center">
-      <div className="flex items-center gap-3">
-        <Image src="/brand/logo-mark.svg" alt="" width={56} height={56} priority />
-        <span className="font-display text-peacock-strong text-4xl font-bold">
-          EduReach{" "}
-          <span className="bg-haldi-soft text-haldi-ink rounded-lg px-1.5 align-middle text-2xl">
-            AI
-          </span>
-        </span>
-      </div>
-      <h1 className="font-display text-3xl leading-tight font-bold">
-        Learn anywhere. Even offline.
-      </h1>
-      <p className="text-muted text-lg leading-relaxed">
-        Free lessons, practice and an AI study helper for Grades 1–12, in English, हिन्दी and ગુજરાતી.
-        We are building it now.
-      </p>
-      <p className="border-line bg-card text-muted rounded-2xl border px-4 py-2 text-sm">
-        Phase 0 · planning complete
-      </p>
+    <main className="bg-bg grid flex-1 place-items-center" aria-busy="true">
+      <LogoMark className="size-16" title="EduReach AI" />
     </main>
   );
 }

@@ -56,3 +56,6 @@ __pycache__/
 # serwist build output
 public/sw.js
 public/sw.js.map
+
+# local-only Playwright config (uses the system Chrome)
+pw.local.config.ts

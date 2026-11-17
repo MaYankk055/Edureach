@@ -15,8 +15,12 @@ export default defineConfig({
     trace: "on-first-retry",
   },
   projects: [
-    // Low-end Android phone is the primary target.
+    // Low-end Android phone is the primary target; desktop checks the sidebar layout.
     { name: "android", use: { ...devices["Pixel 5"] } },
+    {
+      name: "desktop",
+      use: { ...devices["Desktop Chrome"], viewport: { width: 1440, height: 900 } },
+    },
   ],
   webServer: {
     command: "pnpm start -p 3100",

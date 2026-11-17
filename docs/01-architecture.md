@@ -155,6 +155,6 @@ edureach-ai/
 ## 5. Security boundaries
 
 - **No provider keys on the client.** All AI calls go through `/api/ai/*`, and `src/lib/ai` is marked `server-only`.
-- **RLS everywhere.** The browser uses the Supabase anon key and RLS limits each user to their own rows. The service-role key is used only in server code for sync and the pipeline.
+- **RLS everywhere.** Policy helpers are in a non-exposed `private` schema. The browser uses the Supabase anon key and RLS limits each user to their own rows. The service-role key is used only in server code for sync and the pipeline.
 - **Minors.** No personal data leaves the device until consent is recorded (`profiles.consent_status = 'granted'`). Guest mode never syncs.
 - **Logging.** Prompts and responses are stored only after PII redaction, with 90-day retention.
