@@ -1,6 +1,6 @@
-# EduReach AI — Design system (v1, Phase 0 proposal)
+# EduReach AI — Design system (v1.1)
 
-Status: **Proposed**, awaiting owner approval of the mockup (ADR-0015).
+Status: **Accepted** (owner, 2026-11-18: professional palette requested; v1.0 teal/turmeric palette replaced).
 Mockup: [`design/mockup.html`](design/mockup.html) (open from the repo root after `pnpm install` so fonts load) and the PNGs in [`design/`](design/).
 
 ## 1. Principles
@@ -14,33 +14,34 @@ Mockup: [`design/mockup.html`](design/mockup.html) (open from the repo root afte
 ## 2. Brand
 
 - **Name:** EduReach AI (wordmark "EduReach" + a small "AI" tag).
-- **Mark:** `public/brand/logo-mark.svg` — an open book whose dotted path rises to a turmeric sun. Minimum size 24 px; keep one mark-width of clear space.
+- **Mark:** `public/brand/logo-mark.svg` — an open book whose dotted path rises to an amber sun, on a primary-blue tile. Minimum size 24 px; keep one mark-width of clear space.
 - **Tagline:** "Learn anywhere. Even offline."
 - **Voice:** warm, short sentences, second person, Namaste greeting. Praise effort ("You tried 3 ways!"), never rank children publicly.
 
 ## 3. Colour tokens
 
-| Token                      | Hex                   | Use                                                             |
-| -------------------------- | --------------------- | --------------------------------------------------------------- |
-| `peacock`                  | `#0B6B66`             | Primary actions, active nav, brand                              |
-| `peacock-strong`           | `#08524E`             | Pressed state, text on `peacock-soft`                           |
-| `peacock-soft`             | `#E2F1EF`             | Selected nav, secondary buttons                                 |
-| `haldi`                    | `#F2B33D`             | Accent, avatar, highlights, streak                              |
-| `haldi-ink`                | `#7A5200`             | Text on `haldi-soft`                                            |
-| `haldi-soft`               | `#FFF3D6`             | Offline banner, streak pill, photo card                         |
-| `neel` / `neel-soft`       | `#3D4BA8` / `#E8EAFA` | Quiz, XP                                                        |
-| `tulsi` / `tulsi-soft`     | `#2A7040` / `#E3F3E7` | Success, online, voice                                          |
-| `sindoor` / `sindoor-soft` | `#B83A26` / `#FBE6E1` | Errors, wrong answers (always with an icon, never colour alone) |
-| `ink`                      | `#1B2430`             | Body text                                                       |
-| `muted`                    | `#5A6472`             | Secondary text                                                  |
-| `line`                     | `#E9E2D4`             | Borders                                                         |
-| `paper`                    | `#FFFDF8`             | App background                                                  |
-| `wash`                     | `#F7F2E8`             | Side panels, tab tracks                                         |
-| `card`                     | `#FFFFFF`             | Cards, inputs                                                   |
+A calm, professional palette: one confident blue for actions, slate neutrals, and teal / amber / green used only where they carry meaning.
 
-Measured contrast (WCAG 2.1): white on peacock 6.4:1 · peacock-strong on peacock-soft 7.8:1 · ink on haldi 8.4:1 · haldi-ink on haldi-soft 6.3:1 · neel on neel-soft 6.4:1 · tulsi on tulsi-soft 5.2:1 · ink on paper 15.4:1 · muted on paper 5.9:1 · muted on wash 5.4:1 · white on sindoor 5.7:1. All pass AA for body text. `haldi` itself is never used for text on light backgrounds.
+| Token (Tailwind)             | Hex                   | Use                                                           |
+| ---------------------------- | --------------------- | ------------------------------------------------------------- |
+| `primary`                    | `#2251CC`             | Primary actions, active nav, brand tile                       |
+| `primary-strong`             | `#1A3E9E`             | Pressed state, text on `primary-soft`                         |
+| `primary-soft`               | `#EBF0FD`             | Selected nav, secondary buttons                               |
+| `teal` / `teal-soft`         | `#0F766E` / `#E6F4F2` | Quiz, secondary emphasis                                      |
+| `accent`                     | `#F5A524`             | Logo sun, avatar fill, small highlights (never text on light) |
+| `accent-ink` / `accent-soft` | `#B45309` / `#FEF3E2` | Streak pill, offline banner, photo card                       |
+| `success` / `success-soft`   | `#15703A` / `#E8F5EC` | Correct answers, online, voice                                |
+| `danger` / `danger-soft`     | `#B42318` / `#FDECEA` | Errors, wrong answers (always with an icon)                   |
+| `ink`                        | `#0F172A`             | Body text (slate 900)                                         |
+| `muted`                      | `#475569`             | Secondary text (slate 600)                                    |
+| `line`                       | `#E2E8F0`             | Borders (slate 200)                                           |
+| `bg`                         | `#F8FAFC`             | App background (slate 50)                                     |
+| `wash`                       | `#F1F5F9`             | Side panels, tab tracks (slate 100)                           |
+| `card`                       | `#FFFFFF`             | Cards, inputs                                                 |
 
-**High-contrast mode** swaps soft fills for white, borders for black and `muted` for `ink` (spec in Phase 1).
+Measured contrast (WCAG 2.1): white on primary 6.7:1 · primary-strong on primary-soft 8.3:1 · primary on primary-soft 5.9:1 · teal on teal-soft 4.8:1 · accent-ink on accent-soft 4.6:1 · success on success-soft 5.5:1 · danger on danger-soft 5.8:1 · white on danger 6.6:1 · ink on bg 17.1:1 · muted on bg 7.2:1 · muted on wash 6.9:1 · ink on accent 8.8:1. All pass AA for normal text.
+
+**High-contrast mode** swaps soft fills for white, borders for black and `muted` for `ink` (Phase 1).
 
 ## 4. Typography
 
@@ -63,7 +64,7 @@ All fonts are SIL OFL 1.1, self-hosted via `@fontsource/*`, loaded per script wi
 
 ## 6. Core components (built in Phase 1)
 
-Button (primary / soft / ghost / danger), Tabs, Field + Input, Select, Chip, StatusPill (online/offline/syncing), Stat pill (streak, XP), Avatar (letter on haldi), NavItem, UsageMeter, QuickActionCard, HistoryItem (with lesson citation badge), BottomTabBar, Drawer, Sheet, PinPad, Toast, EmptyState, OfflineBanner.
+Button (primary / soft / ghost / danger), Tabs, Field + Input, Select, Chip, StatusPill (online/offline/syncing), Stat pill (streak, XP), Avatar (letter on accent), NavItem, UsageMeter, QuickActionCard, HistoryItem (with lesson citation badge), BottomTabBar, Drawer, Sheet, PinPad, Toast, EmptyState, OfflineBanner.
 
 ## 7. Iconography
 

@@ -13,7 +13,16 @@
 | Q7  | Scope vs deadline | Core slice = Gr 1–5 Maths/EVS + Gr 6–8 Maths/Science. Gr 9–10 only after Phase 5 exit criteria pass |
 | Q8  | Board priority    | CBSE/NCERT first, GSEB mapping second                                                               |
 
-## Open (Phase 0 restart)
+## Resolved (2026-11-18)
+
+| #     | Question                | Decision                                                                                                                                                    |
+| ----- | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Q9    | Brand and layout mockup | Approved with a change: professional colours (blue / slate) instead of teal / turmeric                                                                      |
+| Q10   | Supabase project        | Reuse the existing project `lkslumhmisunukwcybsf`; Phase 1 migrations replace its old schema                                                                |
+| Q11   | Supabase keys           | Provided (publishable + secret); stored only in `.env.local`, never committed. The secret key was shared in chat, so rotate it in the dashboard after setup |
+| Q1–Q8 | Carried-over decisions  | Confirmed                                                                                                                                                   |
+
+## Open
 
 | #   | Question                                                                                                                                                                                  | Needed by                      | Default if no answer                                        |
 | --- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ | ----------------------------------------------------------- |

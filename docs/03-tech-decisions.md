@@ -111,12 +111,12 @@ Client-generated UUIDv7 ids. Attempts, xp_events and feedback are append-only (`
 - **Consent.** Profiles are local-only until a signed-in account holder ticks "I am the parent or guardian, 18 or older" and agrees. `create_profile_with_consent()` then writes the profile and the consent record atomically. RLS (`can_write_learner_data`) blocks any learner-data write for a profile without granted consent.
 - **Known gap.** Self-declaration by a verified-email account is weaker than the "verifiable consent" the DPDP Rules describe (verifying that the guardian is an identifiable adult). For a real school pilot, add teacher-witnessed consent (`method = in_person_teacher`, already in the schema) or a DigiLocker-based age check.
 
-## ADR-0015 — Brand and layout (Proposed)
+## ADR-0015 — Brand and layout (Accepted)
 
 **Context.** The owner chose a new brand with a layout similar to the reference screenshots (PadhoAI), without copying its logo, name, colours, illustrations or wording.
 **Decision.**
 
-- **Identity.** Name "EduReach AI"; original mark (open book with a dotted path rising to a sun) in `public/brand/logo-mark.svg`. Palette: Peacock teal `#0B6B66` (primary), Haldi `#F2B33D` (accent), Neel `#3D4BA8`, Tulsi `#2A7040`, Sindoor `#B83A26`, on warm paper surfaces. The reference uses orange and purple; we use neither as a brand colour.
+- **Identity.** Name "EduReach AI"; original mark (open book with a dotted path rising to a sun) in `public/brand/logo-mark.svg`. Professional palette (owner request, 2026-11-18): primary blue `#2251CC` on slate neutrals, with teal `#0F766E`, amber `#F5A524`, green `#15703A` and red `#B42318` only for meaning. The reference uses orange and purple; we use neither.
 - **Layout.** Desktop: sidebar + history column + centred landing with selectors and quick-action cards (as in the reference). Phone: drawer + bottom tab bar (our addition for low-literacy users). Always-visible online/offline pill. Usage meter without upgrade prompts.
 - **Type.** Baloo 2 (Latin + Devanagari) and Baloo Bhai 2 (Gujarati) for headings; Noto Sans family for body; Atkinson Hyperlegible as the easy-read option. All SIL OFL, self-hosted via `@fontsource`, so no requests to Google Fonts (privacy and offline).
 - **Wording.** Our own copy ("Namaste! Ready to learn?", "Start without an account"); no "topper" or competitive language.
