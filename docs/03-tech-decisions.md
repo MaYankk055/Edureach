@@ -2,7 +2,7 @@
 
 Status key: **Accepted** = within the brief, no cost or licensing impact. **Proposed** = needs the owner's approval under the working rule "ask before major decisions on cost, licensing or technology".
 
-Restart note (2026-11-18): these decisions carry over from the first build (archived at tag `archive/2026-11-17-notebook`), where 0013 and 0014 were validated in practice. ADR-0015 is new.
+Restart note (2026-11-18): these decisions carry over from the first build (archived on branch `archive/notebook-v1`), where 0013 and 0014 were validated in practice. ADR-0015 is new.
 
 | #    | Decision                                                                                                                  | Status                              |
 | ---- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |

@@ -42,14 +42,13 @@ Bugs found and fixed by the tests: quick-card hint text failed colour contrast a
 ## What is missing / known limitations
 
 - **Sign-in not tested end to end against the live project.** This workspace's network blocks `*.supabase.co`, so I applied the schema through the Supabase connector but could not click through Google or email sign-in. You need to finish the dashboard setup (below) and try it once from your machine.
-- **Supabase dashboard steps (yours, ~5 min):** Authentication → Providers: enable Email and Google (Google needs a free OAuth client from Google Cloud Console); Email Templates → Magic Link: paste `supabase/templates/otp.html` so emails contain the 6-digit code; URL Configuration: add `http://localhost:3000/auth/callback` (and the Vercel URL in Phase 8).
-- **Rotate the secret key** you pasted in chat (Dashboard → Project Settings → API keys). The app doesn't use it yet; it lives only in the git-ignored `.env.local`.
+- **Supabase dashboard steps (owner confirmed done 2026-11-18):** Authentication → Providers: enable Email and Google (Google needs a free OAuth client from Google Cloud Console); Email Templates → Magic Link: paste `supabase/templates/otp.html` so emails contain the 6-digit code; URL Configuration: add `http://localhost:3000/auth/callback` (and the Vercel URL in Phase 8).
 - Migrations were applied by the connector, so the cloud project's migration history uses connector timestamps rather than the file names. If you later run `supabase db push`, mark the three files as applied first with `supabase migration repair`.
 - Hindi and Gujarati UI text is AI-written and needs a native-speaker review.
 - Consent is account-holder self-declaration (ADR-0014 describes the gap).
 - Speech for language names depends on the phone having Hindi/Gujarati voices.
 - Data export / account deletion and the Content-Security-Policy header are Phase 6–7.
-- **Still not pushed to GitHub** (same credential problem as Phase 0).
+- Pushed to `MaYankk055/Edureach` on 2026-11-18. The secret key was rotated by the owner; the new one is only in the git-ignored `.env.local`.
 
 ## How to test
 

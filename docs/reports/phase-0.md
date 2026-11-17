@@ -2,7 +2,7 @@
 
 Date: 2026-11-18
 
-The project was restarted from scratch at the owner's request, with a new brand and a layout modelled on the reference screenshots. The first build (Phases 0–1, "notebook" theme) is preserved at tag `archive/2026-11-17-notebook` and branch `archive/notebook-v1`. Nothing from its code was carried over; its documented decisions were re-reviewed and reused where still valid.
+The project was restarted from scratch at the owner's request, with a new brand and a layout modelled on the reference screenshots. The first build (Phases 0–1, "notebook" theme) is preserved as a snapshot on branch `archive/notebook-v1`. Nothing from its code was carried over; its documented decisions were re-reviewed and reused where still valid.
 
 ## What was built
 
@@ -35,7 +35,7 @@ The project was restarted from scratch at the owner's request, with a new brand 
 
 ## What is missing / known limitations
 
-- **Not pushed to GitHub yet.** The session's GitHub credentials stopped working after the initial clone (`repository not found` on push/ls-remote, `GH_TOKEN` invalid), so the restart commit and the archive tag/branch exist only in this workspace. Reconnecting GitHub for Claude (claude.ai → Settings → Connectors) and asking me to push will publish them; CI then runs on the push.
+- GitHub: pushed on 2026-11-18 to the new repo `MaYankk055/Edureach` (the original `edureach-ai` repo was no longer reachable); CI runs on each push.
 - Dev-only advisory: `picomatch` (via ESLint plugins) has a high-severity ReDoS advisory with no patched version. It never ships to users; CI audits production dependencies only and Dependabot watches the rest.
 - Free-tier limits (Gemini, Supabase, Vercel, Upstash) are as of the first build's check; re-verified in Phase 8.
 - Brand and layout (ADR-0015) need your approval before Phase 1 builds them.

@@ -2,7 +2,7 @@
 
 Status: **v1.0 (restart)** · Owner: Ved Mungra · Last updated: 2026-11-18
 
-> Restarted on 2026-11-18 with a new brand and a layout modelled on the reference screenshots. The earlier build is archived at tag `archive/2026-11-17-notebook`. Owner decisions from 2026-11-17 (free tiers, auth methods, content licensing) still apply.
+> Restarted on 2026-11-18 with a new brand and a layout modelled on the reference screenshots. The earlier build is archived on branch `archive/notebook-v1`. Owner decisions from 2026-11-17 (free tiers, auth methods, content licensing) still apply.
 
 ## 1. Problem and goal
 
