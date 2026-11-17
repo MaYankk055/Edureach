@@ -1,3 +1,11 @@
 ignoredBuiltDependencies:
   - sharp
   - unrs-resolver
+
+# Audit exceptions. Each one needs a reason and is re-checked when Dependabot runs.
+auditConfig:
+  ignoreGhsas:
+    # picomatch ReDoS (no patched version yet). Reached only through @parcel/watcher, the
+    # build-time file watcher used by next-intl's tooling; never shipped to browsers and
+    # never fed user input. Remove once a fixed picomatch is released.
+    - GHSA-fc5q-39xc-vjpf

@@ -47,6 +47,7 @@ Bugs found and fixed by the tests: quick-card hint text failed colour contrast a
 - Hindi and Gujarati UI text is AI-written and needs a native-speaker review.
 - Consent is account-holder self-declaration (ADR-0014 describes the gap).
 - Speech for language names depends on the phone having Hindi/Gujarati voices.
+- Audit exception: `picomatch` ReDoS advisory (GHSA-fc5q-39xc-vjpf, no fix released) now also arrives through next-intl's build-time file watcher. It is ignored in `pnpm-workspace.yaml` with the reason written next to it; it never ships to browsers. Remove the exception when a fix is out.
 - Data export / account deletion and the Content-Security-Policy header are Phase 6–7.
 - Pushed to `MaYankk055/Edureach` on 2026-11-18. The secret key was rotated by the owner; the new one is only in the git-ignored `.env.local`.
 
