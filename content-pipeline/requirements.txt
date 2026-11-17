@@ -1,0 +1,2 @@
+# Phase 0: CLI skeleton only. Parsing/embedding deps are added in Phase 2.
+pydantic>=2.8

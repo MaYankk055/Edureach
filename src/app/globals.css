@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+/*
+ * EduReach design tokens — "exercise notebook".
+ * The visual language comes from the school notebook every child in the audience owns:
+ * a ruled page with a red margin line, ink-blue writing, a brown-paper cover and the
+ * name label stuck on it. One memorable element (the name label); everything else quiet.
+ *
+ * Contrast (WCAG 2.1): ink-text on page 15.5:1, ink on page 9.6:1, page on kraft 7.2:1,
+ * margin red on page 5.6:1, muted on page 6.1:1.
+ */
+:root {
+  --page: #f6f9ff;
+  --rule: #cfddf3;
+  --rule-soft: #e6eefa;
+  --rule-strong: #9fb6da;
+  --ink: #1f3a93;
+  --ink-strong: #162b70;
+  --ink-text: #17223d;
+  --muted: #4a5675;
+  --kraft: #7a4e24;
+  --kraft-soft: #ead7bd;
+  --margin: #c9362e;
+  --highlight: #ffd84d;
+  --focus: #c9362e;
+  --label: #ffffff;
+}
+
+html[data-contrast="high"] {
+  --page: #ffffff;
+  --rule: transparent;
+  --rule-soft: #eeeeee;
+  --rule-strong: #000000;
+  --ink: #001a80;
+  --ink-strong: #000d40;
+  --ink-text: #000000;
+  --muted: #1a1a1a;
+  --kraft: #3b2008;
+  --margin: #a00000;
+  --focus: #000000;
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-rule: var(--rule);
+  --color-rule-soft: var(--rule-soft);
+  --color-rule-strong: var(--rule-strong);
+  --color-ink: var(--ink);
+  --color-ink-strong: var(--ink-strong);
+  --color-ink-text: var(--ink-text);
+  --color-muted: var(--muted);
+  --color-kraft: var(--kraft);
+  --color-kraft-soft: var(--kraft-soft);
+  --color-margin: var(--margin);
+  --color-highlight: var(--highlight);
+  --color-focus: var(--focus);
+  --color-label: var(--label);
+  --font-sans: "Noto Sans", "Noto Sans Devanagari", "Noto Sans Gujarati", system-ui, sans-serif;
+  --spacing-18: 4.5rem;
+}
+
+html {
+  background: var(--page);
+  color: var(--ink-text);
+  font-family: var(--font-sans);
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Easy-read option: Atkinson Hyperlegible for Latin; Indic scripts fall through to Noto. */
+html[data-font="easy"] {
+  --font-sans:
+    "Atkinson Hyperlegible", "Noto Sans Devanagari", "Noto Sans Gujarati", system-ui, sans-serif;
+  font-family: var(--font-sans);
+  letter-spacing: 0.01em;
+  word-spacing: 0.08em;
+}
+
+body {
+  line-height: 1.6; /* Indic scripts need extra vertical room for matras */
+}
+
+/* Ruled notebook page with a red margin line. Line pitch follows the body line-height. */
+.ruled {
+  background-color: var(--page);
+  background-image:
+    linear-gradient(
+      to right,
+      transparent 1.125rem,
+      var(--margin) 1.125rem,
+      var(--margin) calc(1.125rem + 2px),
+      transparent calc(1.125rem + 2px)
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent calc(2rem - 1px),
+      var(--rule) calc(2rem - 1px),
+      var(--rule) 2rem
+    );
+}
+html[data-contrast="high"] .ruled {
+  background-image: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

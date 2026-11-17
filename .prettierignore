@@ -1,0 +1,6 @@
+pnpm-lock.yaml
+.next
+coverage
+content-pipeline
+docs/**/*.md
+AGENTS.md
