@@ -8,7 +8,7 @@
 | Q2  | Embeddings        | Gemini embedding model (free tier) + full-text search hybrid (ADR-0007)                             |
 | Q3  | Licensing         | Original lessons aligned to NCERT outcomes, cite + link-out (ADR-0009)                              |
 | Q4  | Phone OTP         | Deferred; Google + Email OTP + guest only; Phone tab shown as "soon" (ADR-0012)                     |
-| Q5  | GitHub            | Repo `MaYankk055/edureach-ai` (restarted on `main`; old work archived)                              |
+| Q5  | GitHub            | Repo `MaYankk055/Edureach` (new repo, 2026-11-18; first build kept on branch `archive/notebook-v1`) |
 | Q6  | Domain            | Free `*.vercel.app` subdomain, chosen at deploy time (Phase 8)                                      |
 | Q7  | Scope vs deadline | Core slice = Gr 1–5 Maths/EVS + Gr 6–8 Maths/Science. Gr 9–10 only after Phase 5 exit criteria pass |
 | Q8  | Board priority    | CBSE/NCERT first, GSEB mapping second                                                               |
