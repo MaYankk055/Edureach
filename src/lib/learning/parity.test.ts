@@ -52,7 +52,8 @@ beforeAll(async () => {
   const concepts = repo.chapters.flatMap((c) => c.data.concepts).slice(0, 6);
   let t = START;
   for (let day = 0; day < 12; day++) {
-    if (day === 5) continue; // a missed day breaks the streak
+    // Two days off in a row break the streak (one would be a rest day).
+    if (day === 4 || day === 5) continue;
     t = START + day * 24 * HOUR;
     for (let k = 0; k < 8; k++) {
       const c = concepts[Math.floor(rand() * concepts.length)];

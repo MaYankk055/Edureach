@@ -241,9 +241,17 @@ describe("rewards", () => {
     ];
     expect(streaks(days, "2026-11-11")).toEqual({ current: 2, best: 3 });
     expect(streaks(days, "2026-11-12")).toEqual({ current: 2, best: 3 }); // still alive today
-    expect(streaks(days, "2026-11-13")).toEqual({ current: 0, best: 3 });
+    expect(streaks(days, "2026-11-13")).toEqual({ current: 2, best: 3 }); // yesterday was a rest day
+    expect(streaks(days, "2026-11-14")).toEqual({ current: 0, best: 3 }); // two days off
     expect(streaks([], "2026-11-13")).toEqual({ current: 0, best: 0 });
     expect(streaks(["2026-10-31", "2026-11-01"], "2026-11-01").current).toBe(2); // across months
+    // One rest day inside a run keeps it going but isn't counted; two in a row end it.
+    expect(streaks(["2026-11-01", "2026-11-02", "2026-11-04", "2026-11-05"], "2026-11-05")).toEqual(
+      { current: 4, best: 4 },
+    );
+    expect(streaks(["2026-11-01", "2026-11-02", "2026-11-05", "2026-11-06"], "2026-11-06")).toEqual(
+      { current: 2, best: 2 },
+    );
   });
 
   it("evaluates every badge rule type", () => {

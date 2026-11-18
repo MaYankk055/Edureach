@@ -46,12 +46,11 @@ export async function POST(request: Request) {
   const tool = (body as { tool?: unknown })?.tool;
   try {
     const res = await handleAi(body, bearer(request), aiDeps(new URL(request.url).origin));
-    const b = res.body as { kind?: string; model?: string };
+    const b = res.body as { kind?: string };
     log(res.status >= 500 ? "error" : "info", "ai.request", {
       tool: typeof tool === "string" ? tool.slice(0, 20) : null,
       status: res.status,
       kind: b.kind ?? null,
-      model: b.model ?? null,
       ms: Date.now() - started,
     });
     return Response.json(res.body, { status: res.status, headers: noStore });

@@ -42,9 +42,13 @@ function dayNumber(key: string): number {
 }
 
 /**
- * Current and best streak of consecutive active days. The current streak survives until the
- * end of the day after the last activity (so it isn't lost before today's practice).
+ * Current and best streak of active days, with a rest-day grace (FR-GAME: gentle, no
+ * loss-aversion pressure): a single day off between active days doesn't break the streak (it
+ * just isn't counted); two days off in a row end it. The current streak is still alive today if
+ * the last active day was yesterday or the day before.
  */
+export const REST_DAYS_ALLOWED = 1;
+
 export function streaks(
   activeDays: Iterable<string>,
   today: string,
@@ -53,12 +57,12 @@ export function streaks(
   let best = 0;
   let run = 0;
   for (let i = 0; i < days.length; i++) {
-    run = i > 0 && days[i] === days[i - 1] + 1 ? run + 1 : 1;
+    run = i > 0 && days[i] - days[i - 1] <= 1 + REST_DAYS_ALLOWED ? run + 1 : 1;
     best = Math.max(best, run);
   }
   const t = dayNumber(today);
   const last = days[days.length - 1];
-  const current = last !== undefined && t - last <= 1 ? run : 0;
+  const current = last !== undefined && t - last <= 1 + REST_DAYS_ALLOWED ? run : 0;
   return { current, best };
 }
 

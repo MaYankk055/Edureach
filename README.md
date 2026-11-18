@@ -2,7 +2,7 @@
 
 A free, AI-powered, offline-first learning PWA for Grades 1–12 in Indian languages, built for shared low-cost Android phones with intermittent internet.
 
-> **Status: Phase 7 complete (quality).** Foundation (1), content pipeline and lesson player (2), learning engine (3), AI tools with guardrails (4), offline (5), roles (6), and quality: Lighthouse 99–100 in every category on throttled mobile, CSP and security headers, an [OWASP review](docs/security.md), and axe on every screen. **Seed lessons are AI-written; only owner-approved ones are visible.** Reports: [0](docs/reports/phase-0.md) · [1](docs/reports/phase-1.md) · [2](docs/reports/phase-2.md) · [3](docs/reports/phase-3.md) · [4](docs/reports/phase-4.md) · [5](docs/reports/phase-5.md) · [6](docs/reports/phase-6.md) · [7](docs/reports/phase-7.md).
+> **Status: all phases built (0–9); deployment waits for the owner's Vercel import.** Content pipeline, learning engine, AI tools with guardrails, offline mode, teacher/parent/admin roles, quality (Lighthouse 99–100, CSP, [OWASP review](docs/security.md)), deployment tooling ([guide](docs/deployment.md)) and evaluation docs ([pilot plan](docs/evaluation/pilot-plan.md)). **Seed lessons are AI-written; only owner-approved ones are visible.** Guides: [learners and parents](docs/guides/learner-and-parent.md) · [teachers](docs/guides/teacher.md) · [admins and reviewers](docs/guides/admin-and-reviewer.md) · [API](docs/api.md) · [limitations and roadmap](docs/limitations-and-roadmap.md). Reports: [0](docs/reports/phase-0.md) · [1](docs/reports/phase-1.md) · [2](docs/reports/phase-2.md) · [3](docs/reports/phase-3.md) · [4](docs/reports/phase-4.md) · [5](docs/reports/phase-5.md) · [6](docs/reports/phase-6.md) · [7](docs/reports/phase-7.md) · [8](docs/reports/phase-8.md) · [9](docs/reports/phase-9.md).
 
 ## Docs
 
@@ -53,6 +53,9 @@ and the Supabase dashboard steps for Google and email sign-in are in [supabase/R
 | `pnpm content approve <target>`     | Record a review decision               |
 | `pnpm content publish`              | Upsert content into Supabase (API)     |
 | `pnpm content coverage`             | Regenerate `docs/coverage.md`          |
+| `pnpm lighthouse`                   | Lighthouse on throttled mobile (≥ 90)  |
+| `BASE_URL=… pnpm smoke`             | Post-deploy smoke test                 |
+| `pnpm ai:smoke`                     | Live check of the AI provider          |
 
 CI (`.github/workflows/ci.yml`) runs format check, lint, typecheck, unit tests with coverage, build, production dependency audit, E2E with axe (phone + desktop, incl. offline), migrations + RLS tests on Postgres 16, and commitlint on pull requests.
 
