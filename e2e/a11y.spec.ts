@@ -16,15 +16,32 @@ test("sign-in screen has no WCAG 2.1 AA violations", async ({ page }) => {
   await scan(page);
 });
 
-test("onboarding, home, tutor, settings and profiles have no WCAG 2.1 AA violations", async ({
-  page,
-}) => {
+test("onboarding and every screen (in Hindi) have no WCAG 2.1 AA violations", async ({ page }) => {
   await page.goto("/onboarding");
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await scan(page);
   await onboardGuest(page, { lang: "हिन्दी", name: "आशा", grade: "कक्षा 4" });
   await scan(page);
-  for (const path of ["/tutor", "/settings", "/profiles"]) {
+  for (const path of [
+    "/home",
+    "/tutor",
+    "/homework",
+    "/quiz",
+    "/summary",
+    "/photo",
+    "/downloads",
+    "/badges",
+    "/class-board",
+    "/settings",
+    "/profiles",
+    "/courses",
+    "/review",
+    "/family",
+    "/teach",
+    "/admin",
+    "/privacy",
+    "/terms",
+  ]) {
     await page.goto(path);
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await scan(page);

@@ -3,11 +3,15 @@ import {
   BookOpen,
   Camera,
   Download,
+  Gauge,
+  HeartHandshake,
   House,
   ListChecks,
   MessageCircleQuestion,
   NotebookPen,
+  School,
   ScrollText,
+  ShieldCheck,
   UserRound,
   UsersRound,
   type LucideIcon,
@@ -61,32 +65,25 @@ export const BOTTOM_TABS: NavItem[] = [
 /** Tools that keep a conversation history (second column on desktop). */
 export const HISTORY_TOOLS = ["tutor", "homework", "photo"] as const;
 
-/** Routes that exist now but whose feature arrives in a later phase. */
-export const COMING_SOON = [
-  "courses",
-  "tutor",
-  "homework",
-  "quiz",
-  "photo",
-  "summary",
-  "downloads",
-  "badges",
-  "class-board",
-] as const;
-export type ComingSoonSlug = (typeof COMING_SOON)[number];
+/** Screens for adults (teacher, parent, reviewer, admin), shown by account role. */
+export interface RoleNavItem extends NavItem {
+  roles: readonly string[] | "signedIn";
+}
 
-export const SLUG_TO_NAV_KEY: Record<ComingSoonSlug, string> = {
-  courses: "courses",
-  tutor: "tutor",
-  homework: "homework",
-  quiz: "quiz",
-  photo: "photo",
-  summary: "summary",
-  downloads: "downloads",
-  badges: "badges",
-  "class-board": "classBoard",
-};
+export const ROLE_NAV: RoleNavItem[] = [
+  { href: "/family", key: "family", icon: HeartHandshake, roles: "signedIn" },
+  { href: "/teach", key: "teach", icon: School, roles: ["teacher", "admin"] },
+  { href: "/review", key: "review", icon: ShieldCheck, roles: ["reviewer", "admin"] },
+  { href: "/admin", key: "admin", icon: Gauge, roles: ["admin"] },
+];
+
+export function roleNavFor(role: string | null | undefined, signedIn: boolean): RoleNavItem[] {
+  if (!signedIn) return [];
+  return ROLE_NAV.filter((i) => i.roles === "signedIn" || (!!role && i.roles.includes(role)));
+}
 
 export function isActive(pathname: string, href: string) {
+  if (href === "/courses" && (pathname === "/lesson" || pathname.startsWith("/lesson/")))
+    return true;
   return pathname === href || pathname.startsWith(`${href}/`);
 }

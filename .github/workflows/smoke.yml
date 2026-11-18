@@ -1,0 +1,28 @@
+# Post-deploy smoke test (Phase 8). Vercel reports each deployment to GitHub; when one succeeds,
+# run the read-only smoke checks against its URL. Preview deployments are checked too.
+name: Smoke test
+
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: URL to check (e.g. https://edureach-ai.vercel.app)
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    if: github.event_name == 'workflow_dispatch' || github.event.deployment_status.state == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Smoke test
+        env:
+          BASE_URL: ${{ github.event.inputs.url || github.event.deployment_status.environment_url || github.event.deployment_status.target_url }}
+        run: node scripts/smoke.mjs

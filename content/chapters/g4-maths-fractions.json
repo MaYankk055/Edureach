@@ -1,0 +1,832 @@
+{
+  "key": "g4-maths-fractions",
+  "board": "CBSE",
+  "grade": 4,
+  "subject": "maths",
+  "number": 1,
+  "title": {
+    "en": "Fractions",
+    "hi": "भिन्न",
+    "gu": "અપૂર્ણાંક"
+  },
+  "ncert_ref": "Maths Mela (Class 4): halves, quarters and fractions of a collection",
+  "source": "ncert-maths-mela",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "concepts": [
+    {
+      "slug": "g4-maths-halves-and-quarters",
+      "title": {
+        "en": "Halves and quarters",
+        "hi": "आधा और चौथाई",
+        "gu": "અડધું અને પા"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Say what a fraction is", "Read and write 1/2, 1/4 and 3/4"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **fraction** is a part of a whole. When we cut a whole into **equal parts**, each part is a fraction of the whole.\n\nIf a roti is cut into 2 equal parts, each part is **one half**, written 1/2. If it is cut into 4 equal parts, each part is **one quarter**, written 1/4."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "fraction",
+                "parts": 4,
+                "shaded": 1
+              },
+              "alt": "A bar cut into 4 equal parts with 1 part shaded",
+              "caption": "1 out of 4 equal parts is shaded: 1/4."
+            },
+            {
+              "type": "text",
+              "title": "Reading a fraction",
+              "text": "In 3/4, the bottom number 4 tells how many equal parts the whole is cut into. The top number 3 tells how many of those parts we take.\n\n**Three quarters** (3/4) means 3 of the 4 equal parts."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "fraction",
+                "parts": 4,
+                "shaded": 3
+              },
+              "alt": "A bar cut into 4 equal parts with 3 parts shaded",
+              "caption": "3 out of 4 equal parts: 3/4."
+            },
+            {
+              "type": "example",
+              "problem": "Asha cuts a chikki bar into 4 equal pieces and eats 2 of them. What fraction of the bar did she eat?",
+              "steps": [
+                "The bar is cut into 4 equal pieces, so the bottom number is 4.",
+                "She ate 2 pieces, so the top number is 2.",
+                "2/4 is the same amount as 1/2."
+              ],
+              "answer": "She ate 2/4 of the bar, which is half of it."
+            },
+            {
+              "type": "tip",
+              "text": "The parts must be equal. If a roti breaks into one big piece and one small piece, the pieces are not halves."
+            },
+            {
+              "type": "activity",
+              "title": "Fold and colour",
+              "text": "Fold a sheet of paper into 2 equal parts, then fold it again to make 4 equal parts. Open it, colour 3 parts and write the fraction."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "fraction",
+              "meaning": "a part of a whole that is cut into equal parts"
+            },
+            {
+              "term": "half",
+              "meaning": "one of 2 equal parts, written 1/2"
+            },
+            {
+              "term": "quarter",
+              "meaning": "one of 4 equal parts, written 1/4"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["बताना कि भिन्न क्या है", "1/2, 1/4 और 3/4 पढ़ना और लिखना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**भिन्न** किसी पूरी चीज़ का एक भाग है। जब हम पूरी चीज़ को **बराबर भागों** में काटते हैं, तो हर भाग पूरी चीज़ का एक भिन्न होता है।\n\nअगर एक रोटी को 2 बराबर भागों में काटें, तो हर भाग **आधा** है, जिसे 1/2 लिखते हैं। अगर उसे 4 बराबर भागों में काटें, तो हर भाग **एक चौथाई** है, जिसे 1/4 लिखते हैं।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "fraction",
+                "parts": 4,
+                "shaded": 1
+              },
+              "alt": "4 बराबर भागों में बँटी एक पट्टी, जिसका 1 भाग रंगा है",
+              "caption": "4 बराबर भागों में से 1 भाग रंगा है: 1/4।"
+            },
+            {
+              "type": "text",
+              "title": "भिन्न पढ़ना",
+              "text": "3/4 में नीचे की संख्या 4 बताती है कि पूरी चीज़ को कितने बराबर भागों में काटा गया है। ऊपर की संख्या 3 बताती है कि उनमें से कितने भाग लिए गए हैं।\n\n**तीन चौथाई** (3/4) का अर्थ है 4 बराबर भागों में से 3 भाग।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "fraction",
+                "parts": 4,
+                "shaded": 3
+              },
+              "alt": "4 बराबर भागों में बँटी एक पट्टी, जिसके 3 भाग रंगे हैं",
+              "caption": "4 बराबर भागों में से 3: 3/4।"
+            },
+            {
+              "type": "example",
+              "problem": "आशा चिक्की की एक पट्टी को 4 बराबर टुकड़ों में काटती है और उनमें से 2 खा लेती है। उसने पट्टी का कौन-सा भिन्न खाया?",
+              "steps": [
+                "पट्टी 4 बराबर टुकड़ों में कटी है, इसलिए नीचे की संख्या 4 है।",
+                "उसने 2 टुकड़े खाए, इसलिए ऊपर की संख्या 2 है।",
+                "2/4 उतना ही है जितना 1/2।"
+              ],
+              "answer": "उसने पट्टी का 2/4 खाया, यानी आधी पट्टी।"
+            },
+            {
+              "type": "tip",
+              "text": "भाग बराबर होने चाहिए। अगर रोटी एक बड़े और एक छोटे टुकड़े में टूटे, तो वे टुकड़े आधे नहीं हैं।"
+            },
+            {
+              "type": "activity",
+              "title": "मोड़ो और रंगो",
+              "text": "एक काग़ज़ को मोड़कर 2 बराबर भाग बनाओ, फिर दोबारा मोड़कर 4 बराबर भाग बनाओ। उसे खोलो, 3 भागों में रंग भरो और भिन्न लिखो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "भिन्न",
+              "meaning": "किसी पूरी चीज़ का भाग, जब उसे बराबर भागों में बाँटा गया हो"
+            },
+            {
+              "term": "आधा",
+              "meaning": "2 बराबर भागों में से एक, 1/2"
+            },
+            {
+              "term": "चौथाई",
+              "meaning": "4 बराबर भागों में से एक, 1/4"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["અપૂર્ણાંક શું છે તે કહેવું", "1/2, 1/4 અને 3/4 વાંચવા અને લખવા"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**અપૂર્ણાંક** એ કોઈ આખી વસ્તુનો એક ભાગ છે. જ્યારે આપણે આખી વસ્તુને **સરખા ભાગો**માં કાપીએ, ત્યારે દરેક ભાગ આખી વસ્તુનો અપૂર્ણાંક છે.\n\nજો એક રોટલીને 2 સરખા ભાગમાં કાપીએ, તો દરેક ભાગ **અડધો** છે, જે 1/2 લખાય. જો તેને 4 સરખા ભાગમાં કાપીએ, તો દરેક ભાગ **પા** (એક ચોથો ભાગ) છે, જે 1/4 લખાય."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "fraction",
+                "parts": 4,
+                "shaded": 1
+              },
+              "alt": "4 સરખા ભાગમાં વહેંચાયેલી એક પટ્ટી, જેનો 1 ભાગ રંગેલો છે",
+              "caption": "4 સરખા ભાગમાંથી 1 ભાગ રંગેલો છે: 1/4."
+            },
+            {
+              "type": "text",
+              "title": "અપૂર્ણાંક વાંચવો",
+              "text": "3/4 માં નીચેની સંખ્યા 4 કહે છે કે આખી વસ્તુને કેટલા સરખા ભાગમાં કાપી છે. ઉપરની સંખ્યા 3 કહે છે કે તેમાંથી કેટલા ભાગ લીધા છે.\n\n**પોણું** (3/4) એટલે 4 સરખા ભાગમાંથી 3 ભાગ."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "fraction",
+                "parts": 4,
+                "shaded": 3
+              },
+              "alt": "4 સરખા ભાગમાં વહેંચાયેલી એક પટ્ટી, જેના 3 ભાગ રંગેલા છે",
+              "caption": "4 સરખા ભાગમાંથી 3: 3/4."
+            },
+            {
+              "type": "example",
+              "problem": "આશા ચીકીની એક પટ્ટીને 4 સરખા ટુકડામાં કાપે છે અને તેમાંથી 2 ખાય છે. તેણે પટ્ટીનો કયો અપૂર્ણાંક ખાધો?",
+              "steps": [
+                "પટ્ટી 4 સરખા ટુકડામાં કપાઈ છે, તેથી નીચેની સંખ્યા 4 છે.",
+                "તેણે 2 ટુકડા ખાધા, તેથી ઉપરની સંખ્યા 2 છે.",
+                "2/4 એટલું જ છે જેટલું 1/2."
+              ],
+              "answer": "તેણે પટ્ટીનો 2/4 ભાગ ખાધો, એટલે કે અડધી પટ્ટી."
+            },
+            {
+              "type": "tip",
+              "text": "ભાગ સરખા હોવા જોઈએ. જો રોટલી એક મોટા અને એક નાના ટુકડામાં તૂટે, તો તે ટુકડા અડધા નથી."
+            },
+            {
+              "type": "activity",
+              "title": "વાળો અને રંગો",
+              "text": "એક કાગળને વાળીને 2 સરખા ભાગ બનાવો, પછી ફરી વાળીને 4 સરખા ભાગ બનાવો. તેને ખોલો, 3 ભાગમાં રંગ પૂરો અને અપૂર્ણાંક લખો."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "અપૂર્ણાંક",
+              "meaning": "આખી વસ્તુનો ભાગ, જ્યારે તેને સરખા ભાગમાં વહેંચી હોય"
+            },
+            {
+              "term": "અડધું",
+              "meaning": "2 સરખા ભાગમાંથી એક, 1/2"
+            },
+            {
+              "term": "પા",
+              "meaning": "4 સરખા ભાગમાંથી એક, 1/4"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "pizza-slice",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A pizza is cut into 4 equal slices. What fraction is one slice?",
+              "options": [
+                {
+                  "text": "1/2",
+                  "correct": false
+                },
+                {
+                  "text": "1/4",
+                  "correct": true
+                },
+                {
+                  "text": "1/3",
+                  "correct": false
+                }
+              ],
+              "explanation": "The whole is cut into 4 equal parts, and one slice is 1 of them: 1/4."
+            },
+            "hi": {
+              "stem": "एक पिज़्ज़ा 4 बराबर टुकड़ों में कटा है। एक टुकड़ा कौन-सा भिन्न है?",
+              "options": [
+                {
+                  "text": "1/2",
+                  "correct": false
+                },
+                {
+                  "text": "1/4",
+                  "correct": true
+                },
+                {
+                  "text": "1/3",
+                  "correct": false
+                }
+              ],
+              "explanation": "पूरा पिज़्ज़ा 4 बराबर भागों में कटा है, और एक टुकड़ा उनमें से 1 है: 1/4।"
+            },
+            "gu": {
+              "stem": "એક પિઝા 4 સરખા ટુકડામાં કાપ્યો છે. એક ટુકડો કયો અપૂર્ણાંક છે?",
+              "options": [
+                {
+                  "text": "1/2",
+                  "correct": false
+                },
+                {
+                  "text": "1/4",
+                  "correct": true
+                },
+                {
+                  "text": "1/3",
+                  "correct": false
+                }
+              ],
+              "explanation": "આખો પિઝા 4 સરખા ભાગમાં કપાયો છે, અને એક ટુકડો તેમાંથી 1 છે: 1/4."
+            }
+          }
+        },
+        {
+          "id": "three-shaded",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A bar has 4 equal parts and 3 of them are shaded. The shaded fraction is ___/4.",
+              "answer": "3",
+              "hint": "Count the shaded parts.",
+              "explanation": "3 parts out of 4 equal parts are shaded, so the fraction is 3/4."
+            },
+            "hi": {
+              "stem": "एक पट्टी के 4 बराबर भाग हैं और उनमें से 3 रंगे हैं। रंगा हुआ भिन्न ___/4 है।",
+              "answer": "3",
+              "hint": "रंगे हुए भाग गिनो।",
+              "explanation": "4 बराबर भागों में से 3 भाग रंगे हैं, इसलिए भिन्न 3/4 है।"
+            },
+            "gu": {
+              "stem": "એક પટ્ટીના 4 સરખા ભાગ છે અને તેમાંથી 3 રંગેલા છે. રંગેલો અપૂર્ણાંક ___/4 છે.",
+              "answer": "3",
+              "hint": "રંગેલા ભાગ ગણો.",
+              "explanation": "4 સરખા ભાગમાંથી 3 ભાગ રંગેલા છે, તેથી અપૂર્ણાંક 3/4 છે."
+            }
+          }
+        },
+        {
+          "id": "which-half",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which fraction means one half?",
+              "options": [
+                {
+                  "text": "1/2",
+                  "correct": true
+                },
+                {
+                  "text": "2/1",
+                  "correct": false
+                },
+                {
+                  "text": "1/4",
+                  "correct": false
+                }
+              ],
+              "explanation": "One half is 1 of 2 equal parts, written 1/2."
+            },
+            "hi": {
+              "stem": "कौन-सा भिन्न आधा दिखाता है?",
+              "options": [
+                {
+                  "text": "1/2",
+                  "correct": true
+                },
+                {
+                  "text": "2/1",
+                  "correct": false
+                },
+                {
+                  "text": "1/4",
+                  "correct": false
+                }
+              ],
+              "explanation": "आधा 2 बराबर भागों में से 1 है, जिसे 1/2 लिखते हैं।"
+            },
+            "gu": {
+              "stem": "કયો અપૂર્ણાંક અડધું બતાવે છે?",
+              "options": [
+                {
+                  "text": "1/2",
+                  "correct": true
+                },
+                {
+                  "text": "2/1",
+                  "correct": false
+                },
+                {
+                  "text": "1/4",
+                  "correct": false
+                }
+              ],
+              "explanation": "અડધું એટલે 2 સરખા ભાગમાંથી 1, જે 1/2 લખાય."
+            }
+          }
+        },
+        {
+          "id": "unequal-pieces",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Rohan breaks a roti into one big piece and one small piece. Is each piece a half?",
+              "options": [
+                {
+                  "text": "Yes",
+                  "correct": false
+                },
+                {
+                  "text": "No, the pieces are not equal",
+                  "correct": true
+                }
+              ],
+              "explanation": "Halves must be equal. A big piece and a small piece are not halves."
+            },
+            "hi": {
+              "stem": "रोहन एक रोटी को एक बड़े और एक छोटे टुकड़े में तोड़ता है। क्या हर टुकड़ा आधा है?",
+              "options": [
+                {
+                  "text": "हाँ",
+                  "correct": false
+                },
+                {
+                  "text": "नहीं, टुकड़े बराबर नहीं हैं",
+                  "correct": true
+                }
+              ],
+              "explanation": "आधे भाग बराबर होने चाहिए। एक बड़ा और एक छोटा टुकड़ा आधे नहीं हैं।"
+            },
+            "gu": {
+              "stem": "રોહન એક રોટલીને એક મોટા અને એક નાના ટુકડામાં તોડે છે. શું દરેક ટુકડો અડધો છે?",
+              "options": [
+                {
+                  "text": "હા",
+                  "correct": false
+                },
+                {
+                  "text": "ના, ટુકડા સરખા નથી",
+                  "correct": true
+                }
+              ],
+              "explanation": "અડધા ભાગ સરખા હોવા જોઈએ. એક મોટો અને એક નાનો ટુકડો અડધા નથી."
+            }
+          }
+        },
+        {
+          "id": "two-quarters",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "2/4 is the same as 1/___",
+              "answer": "2",
+              "explanation": "Two quarters fill the same space as one half, so 2/4 = 1/2."
+            },
+            "hi": {
+              "stem": "2/4 उतना ही है जितना 1/___",
+              "answer": "2",
+              "explanation": "दो चौथाई उतनी ही जगह भरते हैं जितना एक आधा, इसलिए 2/4 = 1/2।"
+            },
+            "gu": {
+              "stem": "2/4 એટલું જ છે જેટલું 1/___",
+              "answer": "2",
+              "explanation": "બે પા એટલી જ જગ્યા ભરે છે જેટલું એક અડધું, તેથી 2/4 = 1/2."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "g4-maths-fraction-of-collection",
+      "title": {
+        "en": "Fraction of a group",
+        "hi": "किसी समूह का भिन्न",
+        "gu": "જૂથનો અપૂર્ણાંક"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g4-maths-halves-and-quarters"],
+      "lesson": {
+        "en": {
+          "objectives": ["Find a half or a quarter of a group of things", "Find 3/4 of a group"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We can also find a fraction of a **group of things**. To find 1/2 of a group, share it into 2 equal parts and take one part.\n\nTo find 1/4 of a group, share it into 4 equal parts and take one part."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [3, 3, 3, 3],
+                "shape": "dot"
+              },
+              "alt": "Twelve dots shared into four equal groups of three",
+              "caption": "1/4 of 12 is 3."
+            },
+            {
+              "type": "example",
+              "problem": "There are 12 bananas. Mother gives 1/4 of them to the neighbours. How many bananas does she give?",
+              "steps": [
+                "Share 12 bananas into 4 equal groups.",
+                "Each group has 12 ÷ 4 = 3 bananas.",
+                "1/4 means one of those groups."
+              ],
+              "answer": "She gives 3 bananas."
+            },
+            {
+              "type": "example",
+              "problem": "What is 3/4 of 12 bananas?",
+              "steps": ["1/4 of 12 is 3.", "3/4 means three of those groups: 3 + 3 + 3 = 9."],
+              "answer": "3/4 of 12 bananas is 9 bananas."
+            },
+            {
+              "type": "tip",
+              "text": "To find a fraction of a group: divide by the bottom number, then multiply by the top number."
+            },
+            {
+              "type": "activity",
+              "title": "Share fairly",
+              "text": "Take 8 small things such as peanuts. Share them equally between 2 people: how many is 1/2 of 8? Now share them among 4 people: how many is 1/4 of 8?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "group",
+              "meaning": "a number of things kept together"
+            },
+            {
+              "term": "share equally",
+              "meaning": "give everyone the same number"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["चीज़ों के समूह का आधा या चौथाई निकालना", "किसी समूह का 3/4 निकालना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "हम **चीज़ों के समूह** का भी भिन्न निकाल सकते हैं। किसी समूह का 1/2 निकालने के लिए उसे 2 बराबर भागों में बाँटो और एक भाग लो।\n\nकिसी समूह का 1/4 निकालने के लिए उसे 4 बराबर भागों में बाँटो और एक भाग लो।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [3, 3, 3, 3],
+                "shape": "dot"
+              },
+              "alt": "बारह बिंदु, तीन-तीन के चार बराबर समूहों में बँटे हुए",
+              "caption": "12 का 1/4 = 3।"
+            },
+            {
+              "type": "example",
+              "problem": "12 केले हैं। माँ उनमें से 1/4 पड़ोसियों को देती हैं। वे कितने केले देती हैं?",
+              "steps": [
+                "12 केलों को 4 बराबर समूहों में बाँटो।",
+                "हर समूह में 12 ÷ 4 = 3 केले हैं।",
+                "1/4 का अर्थ है उनमें से एक समूह।"
+              ],
+              "answer": "वे 3 केले देती हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "12 केलों का 3/4 कितना है?",
+              "steps": ["12 का 1/4 = 3।", "3/4 का अर्थ है ऐसे तीन समूह: 3 + 3 + 3 = 9।"],
+              "answer": "12 केलों का 3/4 यानी 9 केले।"
+            },
+            {
+              "type": "tip",
+              "text": "किसी समूह का भिन्न निकालने के लिए: नीचे की संख्या से भाग दो, फिर ऊपर की संख्या से गुणा करो।"
+            },
+            {
+              "type": "activity",
+              "title": "बराबर बाँटो",
+              "text": "मूँगफली जैसी 8 छोटी चीज़ें लो। उन्हें 2 लोगों में बराबर बाँटो: 8 का 1/2 कितना है? अब उन्हें 4 लोगों में बाँटो: 8 का 1/4 कितना है?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "समूह",
+              "meaning": "एक साथ रखी कई चीज़ें"
+            },
+            {
+              "term": "बराबर बाँटना",
+              "meaning": "सबको एक जैसी संख्या देना"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["વસ્તુઓના જૂથનો અડધો કે પા ભાગ શોધવો", "કોઈ જૂથનો 3/4 ભાગ શોધવો"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "આપણે **વસ્તુઓના જૂથ**નો પણ અપૂર્ણાંક શોધી શકીએ. કોઈ જૂથનો 1/2 ભાગ શોધવા તેને 2 સરખા ભાગમાં વહેંચો અને એક ભાગ લો.\n\nકોઈ જૂથનો 1/4 ભાગ શોધવા તેને 4 સરખા ભાગમાં વહેંચો અને એક ભાગ લો."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [3, 3, 3, 3],
+                "shape": "dot"
+              },
+              "alt": "બાર ટપકાં, ત્રણ-ત્રણનાં ચાર સરખાં જૂથમાં વહેંચાયેલાં",
+              "caption": "12 નો 1/4 ભાગ = 3."
+            },
+            {
+              "type": "example",
+              "problem": "12 કેળાં છે. મમ્મી તેમાંથી 1/4 ભાગ પડોશીઓને આપે છે. તે કેટલાં કેળાં આપે છે?",
+              "steps": [
+                "12 કેળાંને 4 સરખાં જૂથમાં વહેંચો.",
+                "દરેક જૂથમાં 12 ÷ 4 = 3 કેળાં છે.",
+                "1/4 એટલે તેમાંથી એક જૂથ."
+              ],
+              "answer": "તે 3 કેળાં આપે છે."
+            },
+            {
+              "type": "example",
+              "problem": "12 કેળાંનો 3/4 ભાગ કેટલો છે?",
+              "steps": ["12 નો 1/4 ભાગ = 3.", "3/4 એટલે એવાં ત્રણ જૂથ: 3 + 3 + 3 = 9."],
+              "answer": "12 કેળાંનો 3/4 ભાગ એટલે 9 કેળાં."
+            },
+            {
+              "type": "tip",
+              "text": "કોઈ જૂથનો અપૂર્ણાંક શોધવા: નીચેની સંખ્યાથી ભાગો, પછી ઉપરની સંખ્યાથી ગુણો."
+            },
+            {
+              "type": "activity",
+              "title": "સરખું વહેંચો",
+              "text": "મગફળી જેવી 8 નાની વસ્તુઓ લો. તેને 2 જણ વચ્ચે સરખી વહેંચો: 8 નો 1/2 ભાગ કેટલો? હવે તેને 4 જણ વચ્ચે વહેંચો: 8 નો 1/4 ભાગ કેટલો?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "જૂથ",
+              "meaning": "સાથે રાખેલી ઘણી વસ્તુઓ"
+            },
+            {
+              "term": "સરખું વહેંચવું",
+              "meaning": "દરેકને સરખી સંખ્યા આપવી"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "half-of-10",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "1/2 of 10 = ___",
+              "answer": "5",
+              "hint": "Share into 2 equal groups.",
+              "explanation": "Share 10 into 2 equal groups: each group has 5."
+            },
+            "hi": {
+              "stem": "10 का 1/2 = ___",
+              "answer": "5",
+              "hint": "2 बराबर समूहों में बाँटो।",
+              "explanation": "10 को 2 बराबर समूहों में बाँटो: हर समूह में 5 हैं।"
+            },
+            "gu": {
+              "stem": "10 નો 1/2 ભાગ = ___",
+              "answer": "5",
+              "hint": "2 સરખાં જૂથમાં વહેંચો.",
+              "explanation": "10 ને 2 સરખાં જૂથમાં વહેંચો: દરેક જૂથમાં 5 છે."
+            }
+          }
+        },
+        {
+          "id": "quarter-of-8",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "1/4 of 8 = ___",
+              "answer": "2",
+              "explanation": "Share 8 into 4 equal groups: each group has 2."
+            },
+            "hi": {
+              "stem": "8 का 1/4 = ___",
+              "answer": "2",
+              "explanation": "8 को 4 बराबर समूहों में बाँटो: हर समूह में 2 हैं।"
+            },
+            "gu": {
+              "stem": "8 નો 1/4 ભાગ = ___",
+              "answer": "2",
+              "explanation": "8 ને 4 સરખાં જૂથમાં વહેંચો: દરેક જૂથમાં 2 છે."
+            }
+          }
+        },
+        {
+          "id": "three-quarters-12",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What is 3/4 of 12?",
+              "options": [
+                {
+                  "text": "3",
+                  "correct": false
+                },
+                {
+                  "text": "9",
+                  "correct": true
+                },
+                {
+                  "text": "4",
+                  "correct": false
+                }
+              ],
+              "explanation": "1/4 of 12 is 3. Three of those groups make 3 × 3 = 9."
+            },
+            "hi": {
+              "stem": "12 का 3/4 कितना है?",
+              "options": [
+                {
+                  "text": "3",
+                  "correct": false
+                },
+                {
+                  "text": "9",
+                  "correct": true
+                },
+                {
+                  "text": "4",
+                  "correct": false
+                }
+              ],
+              "explanation": "12 का 1/4 = 3। ऐसे तीन समूह मिलकर 3 × 3 = 9 होते हैं।"
+            },
+            "gu": {
+              "stem": "12 નો 3/4 ભાગ કેટલો છે?",
+              "options": [
+                {
+                  "text": "3",
+                  "correct": false
+                },
+                {
+                  "text": "9",
+                  "correct": true
+                },
+                {
+                  "text": "4",
+                  "correct": false
+                }
+              ],
+              "explanation": "12 નો 1/4 ભાગ = 3. એવાં ત્રણ જૂથ મળીને 3 × 3 = 9 થાય."
+            }
+          }
+        },
+        {
+          "id": "third-of-15",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "To find 1/3 of 15 sweets, into how many equal groups do we share the 15 sweets?",
+              "options": [
+                {
+                  "text": "3",
+                  "correct": true
+                },
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "15",
+                  "correct": false
+                }
+              ],
+              "explanation": "The bottom number is 3, so we share into 3 equal groups. Each group has 5 sweets."
+            },
+            "hi": {
+              "stem": "15 मिठाइयों का 1/3 निकालने के लिए हम 15 मिठाइयों को कितने बराबर समूहों में बाँटते हैं?",
+              "options": [
+                {
+                  "text": "3",
+                  "correct": true
+                },
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "15",
+                  "correct": false
+                }
+              ],
+              "explanation": "नीचे की संख्या 3 है, इसलिए हम 3 बराबर समूहों में बाँटते हैं। हर समूह में 5 मिठाइयाँ हैं।"
+            },
+            "gu": {
+              "stem": "15 મીઠાઈનો 1/3 ભાગ શોધવા આપણે 15 મીઠાઈને કેટલાં સરખાં જૂથમાં વહેંચીએ?",
+              "options": [
+                {
+                  "text": "3",
+                  "correct": true
+                },
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "15",
+                  "correct": false
+                }
+              ],
+              "explanation": "નીચેની સંખ્યા 3 છે, તેથી આપણે 3 સરખાં જૂથમાં વહેંચીએ. દરેક જૂથમાં 5 મીઠાઈ છે."
+            }
+          }
+        },
+        {
+          "id": "half-children",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "There are 20 children in a class. 1/2 of them are girls. There are ___ girls.",
+              "answer": "10",
+              "explanation": "1/2 of 20: share 20 into 2 equal groups, each has 10."
+            },
+            "hi": {
+              "stem": "एक कक्षा में 20 बच्चे हैं। उनमें से 1/2 लड़कियाँ हैं। ___ लड़कियाँ हैं।",
+              "answer": "10",
+              "explanation": "20 का 1/2: 20 को 2 बराबर समूहों में बाँटो, हर समूह में 10।"
+            },
+            "gu": {
+              "stem": "એક વર્ગમાં 20 બાળકો છે. તેમાંથી 1/2 ભાગ છોકરીઓ છે. ___ છોકરીઓ છે.",
+              "answer": "10",
+              "explanation": "20 નો 1/2 ભાગ: 20 ને 2 સરખાં જૂથમાં વહેંચો, દરેકમાં 10."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

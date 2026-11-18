@@ -1,0 +1,268 @@
+{
+  "chapter": "g6-maths-prime-time",
+  "lang": "en",
+  "concepts": [
+    {
+      "slug": "g6-maths-factors-multiples",
+      "id": "89ace7a8-c9f1-58a1-a876-76e82a1ee096",
+      "lesson": {
+        "id": "f49a1a56-5b96-5866-a037-b0b9ff79741e",
+        "body": {
+          "objectives": ["Find all the factors of a number", "List multiples of a number"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "If a number divides another number exactly, with no remainder, it is a **factor** of that number. The bigger number is a **multiple** of the factor.\n\n3 × 4 = 12, so 3 and 4 are factors of 12, and 12 is a multiple of 3 and of 4."
+            },
+            {
+              "type": "visual",
+              "visual": { "kind": "grid", "rows": 3, "cols": 6, "shaded": 18 },
+              "alt": "18 squares arranged as 3 rows of 6",
+              "caption": "18 = 3 × 6, so 3 and 6 are factors of 18."
+            },
+            {
+              "type": "example",
+              "problem": "Find all the factors of 18.",
+              "steps": [
+                "Look for pairs of numbers that multiply to give 18.",
+                "1 × 18, 2 × 9, 3 × 6.",
+                "4 and 5 do not divide 18 exactly, and after 3 × 6 the pairs start repeating."
+              ],
+              "answer": "The factors of 18 are 1, 2, 3, 6, 9 and 18."
+            },
+            {
+              "type": "text",
+              "title": "Multiples",
+              "text": "We get the multiples of a number by multiplying it by 1, 2, 3 and so on. Multiples of 4: 4, 8, 12, 16, 20 …\n\nA number has only a few factors, but it has endless multiples."
+            },
+            {
+              "type": "tip",
+              "text": "1 is a factor of every number, and every number is a factor of itself."
+            },
+            {
+              "type": "activity",
+              "title": "Bean rectangles",
+              "text": "Take 12 beans or small stones. In how many different ways can you arrange all of them in equal rows to make a rectangle? Each rectangle shows a factor pair of 12."
+            }
+          ],
+          "key_terms": [
+            { "term": "factor", "meaning": "a number that divides another number exactly" },
+            {
+              "term": "multiple",
+              "meaning": "the result of multiplying a number by 1, 2, 3 and so on"
+            },
+            { "term": "remainder", "meaning": "what is left over after dividing" }
+          ]
+        },
+        "machineTranslated": false,
+        "reviewedBy": "E2E fixture",
+        "reviewedOn": "2026-11-18"
+      },
+      "questions": [
+        {
+          "id": "ac67c011-5f99-5b1f-9eed-95b8e9317038",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "stem": "Which of these is a factor of 20?",
+            "options": [
+              { "text": "3", "correct": false },
+              { "text": "6", "correct": false },
+              { "text": "5", "correct": true }
+            ],
+            "explanation": "20 ÷ 5 = 4 exactly, so 5 is a factor. 3 and 6 leave a remainder."
+          }
+        },
+        {
+          "id": "4c7f23d5-291e-5616-99ee-13698c7a4b94",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "stem": "Which number is a multiple of 7?",
+            "options": [
+              { "text": "27", "correct": false },
+              { "text": "35", "correct": true },
+              { "text": "17", "correct": false }
+            ],
+            "explanation": "7 × 5 = 35, so 35 is a multiple of 7."
+          }
+        },
+        {
+          "id": "5d51060d-41d4-502a-b59e-9e8244db99a9",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "stem": "How many factors does 18 have? ___",
+            "answer": "6",
+            "accept": [],
+            "hint": "Find the factor pairs first.",
+            "explanation": "The factors are 1, 2, 3, 6, 9 and 18: six factors."
+          }
+        },
+        {
+          "id": "0730686d-94d8-5222-93ac-d3ac145e4ce2",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": false,
+          "body": {
+            "stem": "Which statement is true?",
+            "options": [
+              { "text": "Every number has endless multiples", "correct": true },
+              { "text": "Every number has endless factors", "correct": false },
+              { "text": "0 is a factor of every number", "correct": false }
+            ],
+            "explanation": "We can keep multiplying by 1, 2, 3 … for ever, so multiples never end. Factors are limited, and we cannot divide by 0."
+          }
+        },
+        {
+          "id": "6967a441-2702-58b5-93a9-66ccb28cce5c",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "stem": "The smallest multiple of 9 (other than 0) is ___.",
+            "answer": "9",
+            "accept": [],
+            "explanation": "9 × 1 = 9. Every number is its own smallest multiple."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "g6-maths-prime-numbers",
+      "id": "0f04263f-1982-5cb1-ac12-8709581aaa9f",
+      "lesson": {
+        "id": "ea8c2d1a-6b8f-5eb9-b1e4-34b81c7d3b4f",
+        "body": {
+          "objectives": [
+            "Tell prime numbers from composite numbers",
+            "Write a number as a product of primes"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **prime number** has exactly two factors: 1 and itself. Examples: 2, 3, 5, 7, 11, 13.\n\nA **composite number** has more than two factors. Examples: 4, 6, 8, 9, 10, 12.\n\nThe number 1 has only one factor, so it is **neither prime nor composite**."
+            },
+            {
+              "type": "example",
+              "problem": "Is 21 prime or composite?",
+              "steps": [
+                "Try small numbers: 21 ÷ 3 = 7 exactly.",
+                "So 3 and 7 are factors, along with 1 and 21.",
+                "21 has more than two factors."
+              ],
+              "answer": "21 is composite."
+            },
+            {
+              "type": "text",
+              "title": "The sieve of Eratosthenes",
+              "text": "To find all primes up to 50, write the numbers 2 to 50. Circle 2 and cross out all its other multiples. Circle the next number that is not crossed out (3) and cross out its other multiples. Keep going. The circled numbers are the primes."
+            },
+            {
+              "type": "text",
+              "title": "Building numbers from primes",
+              "text": "Every composite number can be written as a product of prime numbers. For example, 12 = 2 × 2 × 3 and 30 = 2 × 3 × 5. This is called **prime factorisation**."
+            },
+            {
+              "type": "tip",
+              "text": "2 is the only even prime number. Every other even number has 2 as a factor, so it is composite."
+            },
+            {
+              "type": "activity",
+              "title": "Sieve it yourself",
+              "text": "Draw a grid of the numbers 1 to 50 and use the sieve. How many prime numbers did you find? (Check: there should be 15.)"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "prime number",
+              "meaning": "a number with exactly two factors, 1 and itself"
+            },
+            { "term": "composite number", "meaning": "a number with more than two factors" },
+            { "term": "prime factorisation", "meaning": "writing a number as a product of primes" }
+          ]
+        },
+        "machineTranslated": false,
+        "reviewedBy": "E2E fixture",
+        "reviewedOn": "2026-11-18"
+      },
+      "questions": [
+        {
+          "id": "a94e867b-d212-55b5-ac08-bc9cd67df9ef",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "stem": "Which of these is a prime number?",
+            "options": [
+              { "text": "9", "correct": false },
+              { "text": "15", "correct": false },
+              { "text": "13", "correct": true }
+            ],
+            "explanation": "13 has only the factors 1 and 13. 9 = 3 × 3 and 15 = 3 × 5 are composite."
+          }
+        },
+        {
+          "id": "05433e0a-722c-5653-af83-98aed97e4450",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "stem": "Why is 1 not a prime number?",
+            "options": [
+              { "text": "It has only one factor", "correct": true },
+              { "text": "It is even", "correct": false },
+              { "text": "It is too big", "correct": false }
+            ],
+            "explanation": "A prime needs exactly two factors. 1 has only one factor: 1."
+          }
+        },
+        {
+          "id": "a985daff-ad22-541a-9ec4-44bf4736156f",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "stem": "The only even prime number is ___.",
+            "answer": "2",
+            "accept": [],
+            "explanation": "2 has factors 1 and 2 only. Every larger even number is divisible by 2, so it is composite."
+          }
+        },
+        {
+          "id": "70b6fdc1-c143-5e4e-9a4e-1921e5566c74",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": false,
+          "body": {
+            "stem": "Which is the prime factorisation of 30?",
+            "options": [
+              { "text": "2 × 3 × 5", "correct": true },
+              { "text": "5 × 6", "correct": false },
+              { "text": "2 × 15", "correct": false }
+            ],
+            "explanation": "Only 2 × 3 × 5 uses prime numbers alone. 6 and 15 are composite."
+          }
+        },
+        {
+          "id": "21b02064-72bb-5513-8063-8c60d5f39a48",
+          "type": "mcq",
+          "difficulty": 0.6,
+          "check": false,
+          "body": {
+            "stem": "Is 51 prime or composite?",
+            "options": [
+              { "text": "Prime", "correct": false },
+              { "text": "Composite", "correct": true }
+            ],
+            "hint": "Add its digits: 5 + 1 = 6. What does that tell you about 3?",
+            "explanation": "51 = 3 × 17, so it has more than two factors. It is composite."
+          }
+        }
+      ]
+    }
+  ]
+}

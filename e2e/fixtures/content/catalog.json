@@ -1,0 +1,1145 @@
+{
+  "version": "e2e-fixture",
+  "sources": {
+    "ncf-foundational-stage-2022": {
+      "title": "National Curriculum Framework for Foundational Stage 2022 (NCERT)",
+      "url": "https://ncert.nic.in/pdf/focus-group/NCF-FS_2022EN.pdf",
+      "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+      "attribution": "Aligned to the NCF-FS 2022 learning goals for Classes 1-2 (NCERT). Original text by EduReach AI contributors."
+    },
+    "ncert-joyful-mathematics": {
+      "title": "Joyful Mathematics, Classes 1-2 (NCERT, 2023)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+      "attribution": "Aligned to NCERT Joyful Mathematics. Original text by EduReach AI contributors."
+    },
+    "ncert-maths-mela": {
+      "title": "Maths Mela, Classes 3-5 (NCERT, 2024-25)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+      "attribution": "Aligned to NCERT Maths Mela. Original text by EduReach AI contributors."
+    },
+    "ncert-our-wondrous-world": {
+      "title": "Our Wondrous World, Classes 3-5 (NCERT, 2024-25)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+      "attribution": "Aligned to NCERT Our Wondrous World (EVS). Original text by EduReach AI contributors."
+    },
+    "ncert-ganita-prakash": {
+      "title": "Ganita Prakash, Classes 6-8 (NCERT, 2024-25)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+      "attribution": "Aligned to NCERT Ganita Prakash. Original text by EduReach AI contributors."
+    },
+    "ncert-curiosity": {
+      "title": "Curiosity (Science), Classes 6-8 (NCERT, 2024-25)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+      "attribution": "Aligned to NCERT Curiosity. Original text by EduReach AI contributors."
+    }
+  },
+  "subjects": [
+    {
+      "key": "cbse-1-maths",
+      "id": "49544015-3328-5aea-8134-486491245eb3",
+      "board": "CBSE",
+      "grade": 1,
+      "code": "maths",
+      "name": { "en": "Mathematics", "hi": "गणित", "gu": "ગણિત" },
+      "sort": 1,
+      "chapters": [
+        {
+          "key": "g1-maths-numbers-to-nine",
+          "id": "d5745b18-21d1-5e63-8f04-0afa1179d7c3",
+          "number": 1,
+          "title": { "en": "Numbers up to 9", "hi": "9 तक की संख्याएँ", "gu": "9 સુધીની સંખ્યાઓ" },
+          "ncertRef": "Joyful Mathematics (Class 1): counting and comparing numbers up to 9",
+          "source": "ncert-joyful-mathematics",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g1-maths-counting-to-nine",
+              "id": "94972d65-0eb7-5c95-86b0-49913b407594",
+              "title": { "en": "Counting up to 9", "hi": "9 तक गिनती", "gu": "9 સુધી ગણતરી" },
+              "estMinutes": 5,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g1-maths-more-and-less",
+              "id": "4b831907-1032-5540-b703-4af9ef8c44ad",
+              "title": {
+                "en": "More, less and equal",
+                "hi": "ज़्यादा, कम और बराबर",
+                "gu": "વધારે, ઓછું અને સરખું"
+              },
+              "estMinutes": 5,
+              "prerequisites": ["g1-maths-counting-to-nine"],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-1-evs",
+      "id": "169ebac7-d6e0-55c6-ac37-7d09c8fe5d5b",
+      "board": "CBSE",
+      "grade": 1,
+      "code": "evs",
+      "name": { "en": "EVS: The World Around Us", "hi": "पर्यावरण अध्ययन", "gu": "પર્યાવરણ અભ્યાસ" },
+      "sort": 2,
+      "chapters": [
+        {
+          "key": "g1-evs-my-body",
+          "id": "58f4e07b-eff6-54a8-a9eb-0030ccb38f48",
+          "number": 1,
+          "title": { "en": "My body", "hi": "मेरा शरीर", "gu": "મારું શરીર" },
+          "ncertRef": "NCF Foundational Stage 2022: knowing my body and healthy habits",
+          "source": "ncf-foundational-stage-2022",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g1-evs-parts-of-body",
+              "id": "7af6a62e-1efd-566e-b66c-77a87c99c4a7",
+              "title": { "en": "Parts of my body", "hi": "मेरे शरीर के अंग", "gu": "મારા શરીરના અંગો" },
+              "estMinutes": 5,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g1-evs-keeping-clean",
+              "id": "ea0fe867-a447-5116-a4db-cd5a14e75de2",
+              "title": { "en": "Keeping clean", "hi": "साफ़-सफ़ाई", "gu": "સ્વચ્છતા" },
+              "estMinutes": 5,
+              "prerequisites": [],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-1-english",
+      "id": "42b9fe0f-5eaf-5f74-9581-c7f6f295c6b0",
+      "board": "CBSE",
+      "grade": 1,
+      "code": "english",
+      "name": { "en": "English", "hi": "अंग्रेज़ी", "gu": "અંગ્રેજી" },
+      "sort": 3,
+      "chapters": []
+    },
+    {
+      "key": "cbse-1-hindi",
+      "id": "a85437e3-0ecf-504c-8b33-2e9547b6116a",
+      "board": "CBSE",
+      "grade": 1,
+      "code": "hindi",
+      "name": { "en": "Hindi", "hi": "हिन्दी", "gu": "હિન્દી" },
+      "sort": 4,
+      "chapters": []
+    },
+    {
+      "key": "cbse-2-maths",
+      "id": "73b7de08-d237-5558-b331-e52c0d588e8c",
+      "board": "CBSE",
+      "grade": 2,
+      "code": "maths",
+      "name": { "en": "Mathematics", "hi": "गणित", "gu": "ગણિત" },
+      "sort": 1,
+      "chapters": [
+        {
+          "key": "g2-maths-place-value",
+          "id": "2f50676a-8f37-5ce8-ad45-e171625744a4",
+          "number": 1,
+          "title": { "en": "Tens and ones", "hi": "दहाई और इकाई", "gu": "દશક અને એકમ" },
+          "ncertRef": "Joyful Mathematics (Class 2): place value and addition of two-digit numbers",
+          "source": "ncert-joyful-mathematics",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g2-maths-tens-and-ones",
+              "id": "06a027b3-e7b4-5156-924d-bb947b2672ea",
+              "title": { "en": "Tens and ones", "hi": "दहाई और इकाई", "gu": "દશક અને એકમ" },
+              "estMinutes": 6,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g2-maths-adding-two-digit",
+              "id": "5aaaab4e-4a39-550a-8143-009d22996850",
+              "title": {
+                "en": "Adding two-digit numbers",
+                "hi": "दो अंकों की संख्याओं का जोड़",
+                "gu": "બે અંકની સંખ્યાઓનો સરવાળો"
+              },
+              "estMinutes": 7,
+              "prerequisites": ["g2-maths-tens-and-ones"],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-2-evs",
+      "id": "e776889e-8cd1-5c10-b452-d0ef6dc5c314",
+      "board": "CBSE",
+      "grade": 2,
+      "code": "evs",
+      "name": { "en": "EVS: The World Around Us", "hi": "पर्यावरण अध्ययन", "gu": "પર્યાવરણ અભ્યાસ" },
+      "sort": 2,
+      "chapters": [
+        {
+          "key": "g2-evs-plants-around-us",
+          "id": "2d113ada-09c6-5879-a088-a04d189c0161",
+          "number": 1,
+          "title": { "en": "Plants around us", "hi": "हमारे आसपास के पौधे", "gu": "આપણી આસપાસના છોડ" },
+          "ncertRef": "NCF Foundational Stage 2022: plants in our surroundings",
+          "source": "ncf-foundational-stage-2022",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g2-evs-parts-of-a-plant",
+              "id": "e5cd4777-48c7-599d-b467-9ea210756985",
+              "title": { "en": "Parts of a plant", "hi": "पौधे के भाग", "gu": "છોડના ભાગો" },
+              "estMinutes": 6,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g2-evs-what-plants-need",
+              "id": "396d8725-ed54-5df9-bc04-8ba85cc53b13",
+              "title": { "en": "What plants need", "hi": "पौधों को क्या चाहिए", "gu": "છોડને શું જોઈએ" },
+              "estMinutes": 6,
+              "prerequisites": ["g2-evs-parts-of-a-plant"],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-2-english",
+      "id": "732873e1-f8aa-53ab-89f7-aba41da8e5b8",
+      "board": "CBSE",
+      "grade": 2,
+      "code": "english",
+      "name": { "en": "English", "hi": "अंग्रेज़ी", "gu": "અંગ્રેજી" },
+      "sort": 3,
+      "chapters": []
+    },
+    {
+      "key": "cbse-2-hindi",
+      "id": "dc2338e1-44b3-5097-a572-de28e8081dae",
+      "board": "CBSE",
+      "grade": 2,
+      "code": "hindi",
+      "name": { "en": "Hindi", "hi": "हिन्दी", "gu": "હિન્દી" },
+      "sort": 4,
+      "chapters": []
+    },
+    {
+      "key": "cbse-3-maths",
+      "id": "693963a5-f137-507d-9663-c8c7794f555c",
+      "board": "CBSE",
+      "grade": 3,
+      "code": "maths",
+      "name": { "en": "Mathematics", "hi": "गणित", "gu": "ગણિત" },
+      "sort": 1,
+      "chapters": [
+        {
+          "key": "g3-maths-multiplication",
+          "id": "d3938890-b479-51c7-9f86-aa24dd7743a4",
+          "number": 1,
+          "title": { "en": "Multiplication", "hi": "गुणा", "gu": "ગુણાકાર" },
+          "ncertRef": "Maths Mela (Class 3): equal groups and multiplication",
+          "source": "ncert-maths-mela",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g3-maths-equal-groups",
+              "id": "1aefbe0c-a5e1-5660-b02f-333c6955fd0e",
+              "title": {
+                "en": "Equal groups and multiplication",
+                "hi": "बराबर समूह और गुणा",
+                "gu": "સરખાં જૂથ અને ગુણાકાર"
+              },
+              "estMinutes": 7,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g3-maths-tables-2-5-10",
+              "id": "801abf9a-bb7d-5509-b8cb-b4b7a32eb33f",
+              "title": {
+                "en": "Tables of 2, 5 and 10",
+                "hi": "2, 5 और 10 के पहाड़े",
+                "gu": "2, 5 અને 10 ના ઘડિયા"
+              },
+              "estMinutes": 7,
+              "prerequisites": ["g3-maths-equal-groups"],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-3-evs",
+      "id": "9251b9a8-0a6f-54b0-9ca4-30e9c0aed569",
+      "board": "CBSE",
+      "grade": 3,
+      "code": "evs",
+      "name": { "en": "EVS: The World Around Us", "hi": "पर्यावरण अध्ययन", "gu": "પર્યાવરણ અભ્યાસ" },
+      "sort": 2,
+      "chapters": [
+        {
+          "key": "g3-evs-water",
+          "id": "031c7699-e479-562c-b108-0e0027ad8db9",
+          "number": 1,
+          "title": { "en": "Water", "hi": "पानी", "gu": "પાણી" },
+          "ncertRef": "Our Wondrous World (Class 3): learning outcomes on water in our lives",
+          "source": "ncert-our-wondrous-world",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g3-evs-sources-of-water",
+              "id": "17916374-becd-5f45-8ffc-f47977404cf9",
+              "title": {
+                "en": "Where water comes from",
+                "hi": "पानी कहाँ से आता है",
+                "gu": "પાણી ક્યાંથી આવે છે"
+              },
+              "estMinutes": 6,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g3-evs-saving-water",
+              "id": "5662fdc7-a701-56c4-acb0-ce02e2206f84",
+              "title": { "en": "Saving water", "hi": "पानी बचाना", "gu": "પાણી બચાવવું" },
+              "estMinutes": 6,
+              "prerequisites": ["g3-evs-sources-of-water"],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-3-english",
+      "id": "ea5bc5e0-20ce-508f-ace7-b566dcca3882",
+      "board": "CBSE",
+      "grade": 3,
+      "code": "english",
+      "name": { "en": "English", "hi": "अंग्रेज़ी", "gu": "અંગ્રેજી" },
+      "sort": 3,
+      "chapters": []
+    },
+    {
+      "key": "cbse-3-hindi",
+      "id": "6928a52c-30bb-51fd-94b2-efe02e4ba156",
+      "board": "CBSE",
+      "grade": 3,
+      "code": "hindi",
+      "name": { "en": "Hindi", "hi": "हिन्दी", "gu": "હિન્દી" },
+      "sort": 4,
+      "chapters": []
+    },
+    {
+      "key": "cbse-4-maths",
+      "id": "e4ec1f81-0fa4-53ec-a7c0-7e28424cda75",
+      "board": "CBSE",
+      "grade": 4,
+      "code": "maths",
+      "name": { "en": "Mathematics", "hi": "गणित", "gu": "ગણિત" },
+      "sort": 1,
+      "chapters": [
+        {
+          "key": "g4-maths-fractions",
+          "id": "ca8a8142-cf05-5542-a57b-ec589c8db721",
+          "number": 1,
+          "title": { "en": "Fractions", "hi": "भिन्न", "gu": "અપૂર્ણાંક" },
+          "ncertRef": "Maths Mela (Class 4): halves, quarters and fractions of a collection",
+          "source": "ncert-maths-mela",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g4-maths-halves-and-quarters",
+              "id": "3cb03cf4-e1dc-5394-8bcd-b3ab1da32b5b",
+              "title": { "en": "Halves and quarters", "hi": "आधा और चौथाई", "gu": "અડધું અને પા" },
+              "estMinutes": 7,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g4-maths-fraction-of-collection",
+              "id": "681b7bea-79e1-5871-b38c-6ef75005c4f6",
+              "title": {
+                "en": "Fraction of a group",
+                "hi": "किसी समूह का भिन्न",
+                "gu": "જૂથનો અપૂર્ણાંક"
+              },
+              "estMinutes": 8,
+              "prerequisites": ["g4-maths-halves-and-quarters"],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-4-evs",
+      "id": "1d75d6c3-c4f3-5247-ae66-79f13b8663b1",
+      "board": "CBSE",
+      "grade": 4,
+      "code": "evs",
+      "name": { "en": "EVS: The World Around Us", "hi": "पर्यावरण अध्ययन", "gu": "પર્યાવરણ અભ્યાસ" },
+      "sort": 2,
+      "chapters": [
+        {
+          "key": "g4-evs-food",
+          "id": "bfa5fd90-5959-5ae2-a788-a3d062fe9353",
+          "number": 1,
+          "title": { "en": "Food we eat", "hi": "हमारा भोजन", "gu": "આપણો ખોરાક" },
+          "ncertRef": "Our Wondrous World (Class 4): learning outcomes on food and nutrition",
+          "source": "ncert-our-wondrous-world",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g4-evs-food-groups",
+              "id": "647da209-b5c5-5e9a-bb13-9953d1eeb128",
+              "title": {
+                "en": "Food groups and a balanced meal",
+                "hi": "भोजन के समूह और संतुलित भोजन",
+                "gu": "ખોરાકનાં જૂથ અને સમતોલ આહાર"
+              },
+              "estMinutes": 7,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g4-evs-where-food-comes-from",
+              "id": "7ac3ff76-ad26-58b8-b0e1-b6501d4d7f57",
+              "title": {
+                "en": "Where our food comes from",
+                "hi": "हमारा भोजन कहाँ से आता है",
+                "gu": "આપણો ખોરાક ક્યાંથી આવે છે"
+              },
+              "estMinutes": 6,
+              "prerequisites": [],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-4-english",
+      "id": "4eb40e01-e4ba-5a08-bf90-11660f8899b8",
+      "board": "CBSE",
+      "grade": 4,
+      "code": "english",
+      "name": { "en": "English", "hi": "अंग्रेज़ी", "gu": "અંગ્રેજી" },
+      "sort": 3,
+      "chapters": []
+    },
+    {
+      "key": "cbse-4-hindi",
+      "id": "41e5b90a-960d-5394-8f99-eaab88d07616",
+      "board": "CBSE",
+      "grade": 4,
+      "code": "hindi",
+      "name": { "en": "Hindi", "hi": "हिन्दी", "gu": "હિન્દી" },
+      "sort": 4,
+      "chapters": []
+    },
+    {
+      "key": "cbse-5-maths",
+      "id": "5e0c10db-c448-5d97-9742-c32aab047a65",
+      "board": "CBSE",
+      "grade": 5,
+      "code": "maths",
+      "name": { "en": "Mathematics", "hi": "गणित", "gu": "ગણિત" },
+      "sort": 1,
+      "chapters": [
+        {
+          "key": "g5-maths-perimeter-and-area",
+          "id": "58d1c147-6a62-5f65-be63-2fb6e26d01b0",
+          "number": 1,
+          "title": {
+            "en": "Perimeter and area",
+            "hi": "परिमाप और क्षेत्रफल",
+            "gu": "પરિમિતિ અને ક્ષેત્રફળ"
+          },
+          "ncertRef": "Maths Mela (Class 5): measuring boundaries and surfaces",
+          "source": "ncert-maths-mela",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g5-maths-perimeter",
+              "id": "4335f3e1-72da-5d53-9001-a3bd6e44b5fe",
+              "title": { "en": "Perimeter", "hi": "परिमाप", "gu": "પરિમિતિ" },
+              "estMinutes": 7,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g5-maths-area-squares",
+              "id": "a6abb03b-12d0-58fa-9a7c-7e7363c3d84f",
+              "title": { "en": "Area", "hi": "क्षेत्रफल", "gu": "ક્ષેત્રફળ" },
+              "estMinutes": 8,
+              "prerequisites": [],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-5-evs",
+      "id": "beb31526-9d58-5d61-a9a9-447e594770a8",
+      "board": "CBSE",
+      "grade": 5,
+      "code": "evs",
+      "name": { "en": "EVS: The World Around Us", "hi": "पर्यावरण अध्ययन", "gu": "પર્યાવરણ અભ્યાસ" },
+      "sort": 2,
+      "chapters": [
+        {
+          "key": "g5-evs-water-on-the-move",
+          "id": "06b08daa-01b3-5716-99ac-ff8d117eaaf2",
+          "number": 1,
+          "title": { "en": "Water on the move", "hi": "पानी का सफ़र", "gu": "પાણીની સફર" },
+          "ncertRef": "Our Wondrous World (Class 5): learning outcomes on water and weather",
+          "source": "ncert-our-wondrous-world",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g5-evs-evaporation-condensation",
+              "id": "4d67b839-148a-5bdf-91a1-6e7f0a472023",
+              "title": {
+                "en": "Evaporation and condensation",
+                "hi": "वाष्पीकरण और संघनन",
+                "gu": "બાષ્પીભવન અને ઘનીભવન"
+              },
+              "estMinutes": 7,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g5-evs-water-cycle",
+              "id": "c317c0ff-ae9c-5d2c-9f83-735a09e6babd",
+              "title": { "en": "The water cycle", "hi": "जल चक्र", "gu": "જળચક્ર" },
+              "estMinutes": 8,
+              "prerequisites": ["g5-evs-evaporation-condensation"],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-5-english",
+      "id": "ac2dfb3b-1e85-5ac9-871e-8792f799c021",
+      "board": "CBSE",
+      "grade": 5,
+      "code": "english",
+      "name": { "en": "English", "hi": "अंग्रेज़ी", "gu": "અંગ્રેજી" },
+      "sort": 3,
+      "chapters": []
+    },
+    {
+      "key": "cbse-5-hindi",
+      "id": "80600250-2f84-5780-91c0-5dd9959de18f",
+      "board": "CBSE",
+      "grade": 5,
+      "code": "hindi",
+      "name": { "en": "Hindi", "hi": "हिन्दी", "gu": "હિન્દી" },
+      "sort": 4,
+      "chapters": []
+    },
+    {
+      "key": "cbse-6-maths",
+      "id": "60a4aa53-98d3-5f92-96f2-255f4d2a2e30",
+      "board": "CBSE",
+      "grade": 6,
+      "code": "maths",
+      "name": { "en": "Mathematics", "hi": "गणित", "gu": "ગણિત" },
+      "sort": 1,
+      "chapters": [
+        {
+          "key": "g6-maths-prime-time",
+          "id": "3e408a90-68a4-5ce0-88c1-f472ae0a1be8",
+          "number": 5,
+          "title": {
+            "en": "Prime time",
+            "hi": "अभाज्य संख्याओं की दुनिया",
+            "gu": "અવિભાજ્ય સંખ્યાઓની દુનિયા"
+          },
+          "ncertRef": "Ganita Prakash (Class 6), Chapter 5: Prime Time",
+          "source": "ncert-ganita-prakash",
+          "packBytes": { "en": 7116, "hi": 12080 },
+          "concepts": [
+            {
+              "slug": "g6-maths-factors-multiples",
+              "id": "89ace7a8-c9f1-58a1-a876-76e82a1ee096",
+              "title": {
+                "en": "Factors and multiples",
+                "hi": "गुणनखंड और गुणज",
+                "gu": "અવયવ અને અવયવી"
+              },
+              "estMinutes": 8,
+              "prerequisites": [],
+              "published": ["en", "hi"]
+            },
+            {
+              "slug": "g6-maths-prime-numbers",
+              "id": "0f04263f-1982-5cb1-ac12-8709581aaa9f",
+              "title": {
+                "en": "Prime and composite numbers",
+                "hi": "अभाज्य और भाज्य संख्याएँ",
+                "gu": "અવિભાજ્ય અને વિભાજ્ય સંખ્યાઓ"
+              },
+              "estMinutes": 9,
+              "prerequisites": ["g6-maths-factors-multiples"],
+              "published": ["en", "hi"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-6-science",
+      "id": "ad0e6f10-e747-5d27-9df9-bd61baf6b06a",
+      "board": "CBSE",
+      "grade": 6,
+      "code": "science",
+      "name": { "en": "Science", "hi": "विज्ञान", "gu": "વિજ્ઞાન" },
+      "sort": 2,
+      "chapters": [
+        {
+          "key": "g6-science-exploring-magnets",
+          "id": "2777f694-2949-54d0-928a-eca1218f0c3a",
+          "number": 4,
+          "title": { "en": "Exploring magnets", "hi": "चुंबकों की खोज", "gu": "ચુંબકોની શોધ" },
+          "ncertRef": "Curiosity (Class 6), Chapter 4: Exploring Magnets",
+          "source": "ncert-curiosity",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g6-science-magnetic-materials",
+              "id": "09f00815-1374-5c57-a24d-17e16b1261da",
+              "title": {
+                "en": "Magnetic and non-magnetic materials",
+                "hi": "चुंबकीय और अचुंबकीय पदार्थ",
+                "gu": "ચુંબકીય અને અચુંબકીય પદાર્થો"
+              },
+              "estMinutes": 7,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g6-science-magnet-poles",
+              "id": "4853e2d0-5c93-5e67-9612-2727073c5398",
+              "title": { "en": "Poles of a magnet", "hi": "चुंबक के ध्रुव", "gu": "ચુંબકના ધ્રુવ" },
+              "estMinutes": 8,
+              "prerequisites": ["g6-science-magnetic-materials"],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-6-social_science",
+      "id": "c5157b5e-4689-5ce6-8fea-e3b9e772310c",
+      "board": "CBSE",
+      "grade": 6,
+      "code": "social_science",
+      "name": { "en": "Social Science", "hi": "सामाजिक विज्ञान", "gu": "સામાજિક વિજ્ઞાન" },
+      "sort": 3,
+      "chapters": []
+    },
+    {
+      "key": "cbse-6-english",
+      "id": "604197e0-537e-5d11-9ef2-0a73f70fb9ed",
+      "board": "CBSE",
+      "grade": 6,
+      "code": "english",
+      "name": { "en": "English", "hi": "अंग्रेज़ी", "gu": "અંગ્રેજી" },
+      "sort": 4,
+      "chapters": []
+    },
+    {
+      "key": "cbse-6-hindi",
+      "id": "fbee3f42-ea6d-5401-82b8-ce1b11046e21",
+      "board": "CBSE",
+      "grade": 6,
+      "code": "hindi",
+      "name": { "en": "Hindi", "hi": "हिन्दी", "gu": "હિન્દી" },
+      "sort": 5,
+      "chapters": []
+    },
+    {
+      "key": "cbse-7-maths",
+      "id": "674dac04-11c8-53cb-b478-cffa16d969e6",
+      "board": "CBSE",
+      "grade": 7,
+      "code": "maths",
+      "name": { "en": "Mathematics", "hi": "गणित", "gu": "ગણિત" },
+      "sort": 1,
+      "chapters": [
+        {
+          "key": "g7-maths-integers",
+          "id": "7be0bfa0-09b7-58c1-bccc-42e59a20e41b",
+          "number": 1,
+          "title": {
+            "en": "Operations with integers",
+            "hi": "पूर्णांकों पर संक्रियाएँ",
+            "gu": "પૂર્ણાંકો પરની ક્રિયાઓ"
+          },
+          "ncertRef": "Ganita Prakash (Class 7), Part 2: Operations with Integers",
+          "source": "ncert-ganita-prakash",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g7-maths-adding-integers",
+              "id": "ccb00c0f-3b4a-56c1-8c7b-689c112aae73",
+              "title": { "en": "Adding integers", "hi": "पूर्णांकों का जोड़", "gu": "પૂર્ણાંકોનો સરવાળો" },
+              "estMinutes": 8,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g7-maths-subtracting-integers",
+              "id": "587eddb9-868a-5312-8302-d81c5a22377d",
+              "title": {
+                "en": "Subtracting integers",
+                "hi": "पूर्णांकों का घटाव",
+                "gu": "પૂર્ણાંકોની બાદબાકી"
+              },
+              "estMinutes": 9,
+              "prerequisites": ["g7-maths-adding-integers"],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-7-science",
+      "id": "ed691c0e-6f0b-5b06-81eb-e8cda16dcb11",
+      "board": "CBSE",
+      "grade": 7,
+      "code": "science",
+      "name": { "en": "Science", "hi": "विज्ञान", "gu": "વિજ્ઞાન" },
+      "sort": 2,
+      "chapters": [
+        {
+          "key": "g7-science-acids-bases",
+          "id": "6c5d45eb-a4e4-5b5b-85a1-fcc7f026160b",
+          "number": 2,
+          "title": {
+            "en": "Acidic, basic and neutral substances",
+            "hi": "अम्लीय, क्षारकीय और उदासीन पदार्थ",
+            "gu": "એસિડિક, બેઝિક અને તટસ્થ પદાર્થો"
+          },
+          "ncertRef": "Curiosity (Class 7), Chapter 2: Exploring Substances: Acidic, Basic, and Neutral",
+          "source": "ncert-curiosity",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g7-science-indicators",
+              "id": "d0a999f0-1c09-55a1-b019-87d5d1f2d8bc",
+              "title": {
+                "en": "Acids, bases and indicators",
+                "hi": "अम्ल, क्षारक और सूचक",
+                "gu": "એસિડ, બેઇઝ અને સૂચક"
+              },
+              "estMinutes": 9,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g7-science-neutralisation",
+              "id": "339baf7d-fac9-59f4-bc75-62ed8c80aa81",
+              "title": { "en": "Neutralisation", "hi": "उदासीनीकरण", "gu": "તટસ્થીકરણ" },
+              "estMinutes": 8,
+              "prerequisites": ["g7-science-indicators"],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-7-social_science",
+      "id": "0a256b59-db08-5bd7-ab8e-c7b1ee44bdb8",
+      "board": "CBSE",
+      "grade": 7,
+      "code": "social_science",
+      "name": { "en": "Social Science", "hi": "सामाजिक विज्ञान", "gu": "સામાજિક વિજ્ઞાન" },
+      "sort": 3,
+      "chapters": []
+    },
+    {
+      "key": "cbse-7-english",
+      "id": "5734c72a-c973-502d-b6d5-f9ebbf61d2dd",
+      "board": "CBSE",
+      "grade": 7,
+      "code": "english",
+      "name": { "en": "English", "hi": "अंग्रेज़ी", "gu": "અંગ્રેજી" },
+      "sort": 4,
+      "chapters": []
+    },
+    {
+      "key": "cbse-7-hindi",
+      "id": "ddb227ad-e435-5302-959f-ab396e595862",
+      "board": "CBSE",
+      "grade": 7,
+      "code": "hindi",
+      "name": { "en": "Hindi", "hi": "हिन्दी", "gu": "હિન્દી" },
+      "sort": 5,
+      "chapters": []
+    },
+    {
+      "key": "cbse-8-maths",
+      "id": "ee0059f0-7e01-5130-a4c9-ceebb6acdc50",
+      "board": "CBSE",
+      "grade": 8,
+      "code": "maths",
+      "name": { "en": "Mathematics", "hi": "गणित", "gu": "ગણિત" },
+      "sort": 1,
+      "chapters": [
+        {
+          "key": "g8-maths-squares-and-cubes",
+          "id": "53b7867a-b307-5390-a469-19ca60776d33",
+          "number": 1,
+          "title": { "en": "A square and a cube", "hi": "वर्ग और घन", "gu": "વર્ગ અને ઘન" },
+          "ncertRef": "Ganita Prakash (Class 8), Part 1, Chapter 1: A Square and A Cube",
+          "source": "ncert-ganita-prakash",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g8-maths-square-numbers",
+              "id": "ae5ed67d-86bf-5dd6-83b0-a4448ec653f1",
+              "title": {
+                "en": "Square numbers and square roots",
+                "hi": "वर्ग संख्याएँ और वर्गमूल",
+                "gu": "વર્ગ સંખ્યાઓ અને વર્ગમૂળ"
+              },
+              "estMinutes": 9,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g8-maths-cube-numbers",
+              "id": "a09aef22-8aa5-57f7-885c-0941735fedab",
+              "title": {
+                "en": "Cube numbers and cube roots",
+                "hi": "घन संख्याएँ और घनमूल",
+                "gu": "ઘન સંખ્યાઓ અને ઘનમૂળ"
+              },
+              "estMinutes": 9,
+              "prerequisites": ["g8-maths-square-numbers"],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-8-science",
+      "id": "171fb8d8-c383-5128-bad4-470f96338ab3",
+      "board": "CBSE",
+      "grade": 8,
+      "code": "science",
+      "name": { "en": "Science", "hi": "विज्ञान", "gu": "વિજ્ઞાન" },
+      "sort": 2,
+      "chapters": [
+        {
+          "key": "g8-science-exploring-forces",
+          "id": "5d3c9f99-ea34-50f6-95c4-e2bc0f540533",
+          "number": 5,
+          "title": { "en": "Exploring forces", "hi": "बलों की खोज", "gu": "બળોની શોધ" },
+          "ncertRef": "Curiosity (Class 8), Chapter 5: Exploring Forces",
+          "source": "ncert-curiosity",
+          "packBytes": {},
+          "concepts": [
+            {
+              "slug": "g8-science-contact-forces",
+              "id": "d6e6b5c5-7545-5daa-8008-5386d74d2905",
+              "title": {
+                "en": "Contact and non-contact forces",
+                "hi": "संपर्क और असंपर्क बल",
+                "gu": "સંપર્ક અને બિનસંપર્ક બળ"
+              },
+              "estMinutes": 9,
+              "prerequisites": [],
+              "published": []
+            },
+            {
+              "slug": "g8-science-friction",
+              "id": "bb3ac4b5-58ae-5270-98ca-4a019f7b8071",
+              "title": { "en": "Friction", "hi": "घर्षण", "gu": "ઘર્ષણ" },
+              "estMinutes": 9,
+              "prerequisites": ["g8-science-contact-forces"],
+              "published": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbse-8-social_science",
+      "id": "528a6555-9e8c-5866-9bd0-841c14474257",
+      "board": "CBSE",
+      "grade": 8,
+      "code": "social_science",
+      "name": { "en": "Social Science", "hi": "सामाजिक विज्ञान", "gu": "સામાજિક વિજ્ઞાન" },
+      "sort": 3,
+      "chapters": []
+    },
+    {
+      "key": "cbse-8-english",
+      "id": "b778af72-8f56-5aa1-8832-3bededa01942",
+      "board": "CBSE",
+      "grade": 8,
+      "code": "english",
+      "name": { "en": "English", "hi": "अंग्रेज़ी", "gu": "અંગ્રેજી" },
+      "sort": 4,
+      "chapters": []
+    },
+    {
+      "key": "cbse-8-hindi",
+      "id": "46cf3332-56be-5ea8-9e5c-d10c7902f745",
+      "board": "CBSE",
+      "grade": 8,
+      "code": "hindi",
+      "name": { "en": "Hindi", "hi": "हिन्दी", "gu": "હિન્દી" },
+      "sort": 5,
+      "chapters": []
+    },
+    {
+      "key": "cbse-9-maths",
+      "id": "33a17ba7-44f6-5383-91bf-7573cd87b79f",
+      "board": "CBSE",
+      "grade": 9,
+      "code": "maths",
+      "name": { "en": "Mathematics", "hi": "गणित", "gu": "ગણિત" },
+      "sort": 1,
+      "chapters": []
+    },
+    {
+      "key": "cbse-9-science",
+      "id": "01dc7179-47ce-5aca-994b-0af724b4bb4d",
+      "board": "CBSE",
+      "grade": 9,
+      "code": "science",
+      "name": { "en": "Science", "hi": "विज्ञान", "gu": "વિજ્ઞાન" },
+      "sort": 2,
+      "chapters": []
+    },
+    {
+      "key": "cbse-9-social_science",
+      "id": "b0be610e-e27b-5f26-8fa9-e6a2afa6a0ab",
+      "board": "CBSE",
+      "grade": 9,
+      "code": "social_science",
+      "name": { "en": "Social Science", "hi": "सामाजिक विज्ञान", "gu": "સામાજિક વિજ્ઞાન" },
+      "sort": 3,
+      "chapters": []
+    },
+    {
+      "key": "cbse-9-english",
+      "id": "ff7e476c-6647-534b-89bb-e3f6f29c84b0",
+      "board": "CBSE",
+      "grade": 9,
+      "code": "english",
+      "name": { "en": "English", "hi": "अंग्रेज़ी", "gu": "અંગ્રેજી" },
+      "sort": 4,
+      "chapters": []
+    },
+    {
+      "key": "cbse-9-hindi",
+      "id": "a9549a08-d80a-5cc0-92a4-145565b071c6",
+      "board": "CBSE",
+      "grade": 9,
+      "code": "hindi",
+      "name": { "en": "Hindi", "hi": "हिन्दी", "gu": "હિન્દી" },
+      "sort": 5,
+      "chapters": []
+    },
+    {
+      "key": "cbse-10-maths",
+      "id": "d1dbb96a-834b-5a75-9297-9fa341fae82a",
+      "board": "CBSE",
+      "grade": 10,
+      "code": "maths",
+      "name": { "en": "Mathematics", "hi": "गणित", "gu": "ગણિત" },
+      "sort": 1,
+      "chapters": []
+    },
+    {
+      "key": "cbse-10-science",
+      "id": "926ebb66-0516-5c71-8a3e-928493c5586b",
+      "board": "CBSE",
+      "grade": 10,
+      "code": "science",
+      "name": { "en": "Science", "hi": "विज्ञान", "gu": "વિજ્ઞાન" },
+      "sort": 2,
+      "chapters": []
+    },
+    {
+      "key": "cbse-10-social_science",
+      "id": "7cc802c6-351a-586d-9300-826753ddfc86",
+      "board": "CBSE",
+      "grade": 10,
+      "code": "social_science",
+      "name": { "en": "Social Science", "hi": "सामाजिक विज्ञान", "gu": "સામાજિક વિજ્ઞાન" },
+      "sort": 3,
+      "chapters": []
+    },
+    {
+      "key": "cbse-10-english",
+      "id": "06fa638d-2597-5327-942c-4819b3f40e64",
+      "board": "CBSE",
+      "grade": 10,
+      "code": "english",
+      "name": { "en": "English", "hi": "अंग्रेज़ी", "gu": "અંગ્રેજી" },
+      "sort": 4,
+      "chapters": []
+    },
+    {
+      "key": "cbse-10-hindi",
+      "id": "9b8e44f3-b43a-5364-bb7b-9e3ae8aa5815",
+      "board": "CBSE",
+      "grade": 10,
+      "code": "hindi",
+      "name": { "en": "Hindi", "hi": "हिन्दी", "gu": "હિન્દી" },
+      "sort": 5,
+      "chapters": []
+    },
+    {
+      "key": "cbse-11-physics",
+      "id": "4a76839e-bad1-5d8d-a7bb-965aaa8d5c28",
+      "board": "CBSE",
+      "grade": 11,
+      "code": "physics",
+      "name": { "en": "Physics", "hi": "भौतिकी", "gu": "ભૌતિકશાસ્ત્ર" },
+      "sort": 1,
+      "chapters": []
+    },
+    {
+      "key": "cbse-11-chemistry",
+      "id": "d1ba6bd5-9d31-5dd6-84cf-0a5ec6120de4",
+      "board": "CBSE",
+      "grade": 11,
+      "code": "chemistry",
+      "name": { "en": "Chemistry", "hi": "रसायन विज्ञान", "gu": "રસાયણશાસ્ત્ર" },
+      "sort": 2,
+      "chapters": []
+    },
+    {
+      "key": "cbse-11-maths",
+      "id": "dc02cc54-6348-5249-b05b-51d621d078b8",
+      "board": "CBSE",
+      "grade": 11,
+      "code": "maths",
+      "name": { "en": "Mathematics", "hi": "गणित", "gu": "ગણિત" },
+      "sort": 3,
+      "chapters": []
+    },
+    {
+      "key": "cbse-11-biology",
+      "id": "5ab357ce-dbde-5b56-8908-b5850f0b51a1",
+      "board": "CBSE",
+      "grade": 11,
+      "code": "biology",
+      "name": { "en": "Biology", "hi": "जीव विज्ञान", "gu": "જીવવિજ્ઞાન" },
+      "sort": 4,
+      "chapters": []
+    },
+    {
+      "key": "cbse-11-economics",
+      "id": "de7e85c7-98ef-5de0-8d91-f43e847f6be6",
+      "board": "CBSE",
+      "grade": 11,
+      "code": "economics",
+      "name": { "en": "Economics", "hi": "अर्थशास्त्र", "gu": "અર્થશાસ્ત્ર" },
+      "sort": 5,
+      "chapters": []
+    },
+    {
+      "key": "cbse-11-english",
+      "id": "fb01c622-44bb-5515-b9b4-85d50b04c0d4",
+      "board": "CBSE",
+      "grade": 11,
+      "code": "english",
+      "name": { "en": "English", "hi": "अंग्रेज़ी", "gu": "અંગ્રેજી" },
+      "sort": 6,
+      "chapters": []
+    },
+    {
+      "key": "cbse-12-physics",
+      "id": "13ce13b9-16c1-5a85-bb91-0bef1b6d5cce",
+      "board": "CBSE",
+      "grade": 12,
+      "code": "physics",
+      "name": { "en": "Physics", "hi": "भौतिकी", "gu": "ભૌતિકશાસ્ત્ર" },
+      "sort": 1,
+      "chapters": []
+    },
+    {
+      "key": "cbse-12-chemistry",
+      "id": "93fa77e9-e2d0-5305-9123-80619529d356",
+      "board": "CBSE",
+      "grade": 12,
+      "code": "chemistry",
+      "name": { "en": "Chemistry", "hi": "रसायन विज्ञान", "gu": "રસાયણશાસ્ત્ર" },
+      "sort": 2,
+      "chapters": []
+    },
+    {
+      "key": "cbse-12-maths",
+      "id": "f08d9ed0-739c-562e-a735-2f9c3041835c",
+      "board": "CBSE",
+      "grade": 12,
+      "code": "maths",
+      "name": { "en": "Mathematics", "hi": "गणित", "gu": "ગણિત" },
+      "sort": 3,
+      "chapters": []
+    },
+    {
+      "key": "cbse-12-biology",
+      "id": "29efd0a1-8f88-5f2d-942d-237b36d72f25",
+      "board": "CBSE",
+      "grade": 12,
+      "code": "biology",
+      "name": { "en": "Biology", "hi": "जीव विज्ञान", "gu": "જીવવિજ્ઞાન" },
+      "sort": 4,
+      "chapters": []
+    },
+    {
+      "key": "cbse-12-economics",
+      "id": "bc99b101-dc65-53ee-98b0-6473dffd1545",
+      "board": "CBSE",
+      "grade": 12,
+      "code": "economics",
+      "name": { "en": "Economics", "hi": "अर्थशास्त्र", "gu": "અર્થશાસ્ત્ર" },
+      "sort": 5,
+      "chapters": []
+    },
+    {
+      "key": "cbse-12-english",
+      "id": "7c3a1bb4-bfd1-5a28-9c06-22b6a396478f",
+      "board": "CBSE",
+      "grade": 12,
+      "code": "english",
+      "name": { "en": "English", "hi": "अंग्रेज़ी", "gu": "અંગ્રેજી" },
+      "sort": 6,
+      "chapters": []
+    }
+  ]
+}

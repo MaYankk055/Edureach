@@ -8,7 +8,7 @@ test("phone: drawer opens, navigates, and the bottom tabs are shown", async ({ p
   await page.getByRole("button", { name: "Open menu" }).click();
   await page.getByRole("dialog").getByRole("link", { name: "Chapter Notes" }).click();
   await expect(page).toHaveURL(/\/summary$/);
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Chapter Notes is being built");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Chapter Notes");
 });
 
 test("desktop: sidebar and tutor history column are shown", async ({ page }, info) => {

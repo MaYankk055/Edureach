@@ -1,9 +1,16 @@
 "use client";
 
-import { useEffect, useState, type FormEvent, type ReactNode } from "react";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useEffect, useState, useSyncExternalStore, type FormEvent, type ReactNode } from "react";
+import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { ArrowLeft, ArrowRight, BookOpenCheck, GraduationCap, School } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  BookOpenCheck,
+  GraduationCap,
+  HeartHandshake,
+  School,
+} from "lucide-react";
 import { LanguagePicker } from "@/components/language-picker";
 import { BOARDS, GRADES } from "@/components/learner/profile-selectors";
 import { Avatar } from "@/components/ui/avatar";
@@ -41,10 +48,21 @@ interface Draft {
   classCode: string | null;
 }
 
+const noop = () => () => {};
+
 export function Onboarding() {
   const t = useTranslations();
   const router = useRouter();
-  const params = useSearchParams();
+  // Read the query string directly (not useSearchParams) so the first step is prerendered into
+  // the HTML and shows before any JavaScript runs (Phase 7: first paint 3.5 s → under 2 s).
+  const saveId = useSyncExternalStore(
+    noop,
+    () =>
+      new URLSearchParams(location.search).get("step") === "save"
+        ? (new URLSearchParams(location.search).get("profile") ?? "")
+        : null,
+    () => null,
+  );
   const session = useApp((s) => s.session);
   const authReady = useApp((s) => s.authReady);
   const deviceLocale = useApp((s) => s.deviceLocale);
@@ -53,7 +71,8 @@ export function Onboarding() {
   const setPendingClassCode = useApp((s) => s.setPendingClassCode);
   const setActiveProfile = useApp((s) => s.setActiveProfile);
 
-  const [step, setStep] = useState<OnboardingStep | null>(null);
+  // The language step is always first; the "save to account" flow (?step=save) jumps to consent.
+  const [step, setStep] = useState<OnboardingStep | null>("language");
   const [history, setHistory] = useState<OnboardingStep[]>([]);
   const [draft, setDraft] = useState<Draft>({
     nickname: "",
@@ -67,12 +86,13 @@ export function Onboarding() {
 
   const steps = onboardingSteps({ signedIn: !!session, hasClassCode: !!pendingClassCode });
 
-  // Decide where to start once auth state is known.
+  // "Save this learner to my account": once auth state is known, go to the consent step.
+  const [saveHandled, setSaveHandled] = useState(false);
   useEffect(() => {
-    if (!authReady || step !== null) return;
+    if (!authReady || saveId === null || saveHandled) return;
     (async () => {
-      if (params.get("step") === "save") {
-        const id = params.get("profile");
+      {
+        const id = saveId;
         const p = id ? await db().profiles.get(id) : undefined;
         if (!p) return router.replace("/home");
         if (!session) {
@@ -81,11 +101,11 @@ export function Onboarding() {
         }
         localStorage.removeItem(SAVE_AFTER_LOGIN);
         setConsentFor(p);
-        return setStep("consent");
+        setSaveHandled(true);
+        setStep("consent");
       }
-      setStep("language");
     })();
-  }, [authReady, session, params, router, step]);
+  }, [authReady, session, saveId, saveHandled, router]);
 
   const go = (from: OnboardingStep) => {
     const next = nextStep(steps, from);
@@ -98,6 +118,14 @@ export function Onboarding() {
     if (!prev) return router.back();
     setHistory((h) => h.slice(0, -1));
     setStep(prev);
+  };
+
+  /** Teacher or parent account (allowed once, from a new student account). */
+  const chooseRole = async (role: "teacher" | "parent") => {
+    const supabase = getSupabase();
+    if (!supabase || !session) return false;
+    const { error } = await supabase.from("users").update({ role }).eq("id", session.user.id);
+    return !error;
   };
 
   /** Create the learner on this device (it reaches the server only after consent). */
@@ -122,7 +150,8 @@ export function Onboarding() {
     go(from);
   };
 
-  if (!step) return <div className="bg-bg flex-1" aria-busy="true" />;
+  if (!step || (saveId !== null && !saveHandled))
+    return <div className="bg-bg flex-1" aria-busy="true" />;
 
   const progressSteps: OnboardingStep[] = steps.filter((s) => s !== "consent");
   const idx = progressSteps.indexOf(step);
@@ -191,13 +220,21 @@ export function Onboarding() {
                 title={t("onboarding.roleTeacher")}
                 hint={t("onboarding.roleTeacherHint")}
                 onClick={async () => {
-                  const supabase = getSupabase();
-                  if (supabase && session) {
-                    await supabase
-                      .from("users")
-                      .update({ role: "teacher" })
-                      .eq("id", session.user.id);
-                  }
+                  // Teachers don't need a learner profile; they go to their classes.
+                  if (await chooseRole("teacher")) router.replace("/teach");
+                  else go("role");
+                }}
+              />
+              <Choice
+                icon={
+                  <RoleIcon>
+                    <HeartHandshake />
+                  </RoleIcon>
+                }
+                title={t("onboarding.roleParent")}
+                hint={t("onboarding.roleParentHint")}
+                onClick={async () => {
+                  await chooseRole("parent");
                   go("role");
                 }}
               />

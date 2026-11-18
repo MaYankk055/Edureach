@@ -1,0 +1,869 @@
+{
+  "key": "g8-maths-squares-and-cubes",
+  "board": "CBSE",
+  "grade": 8,
+  "subject": "maths",
+  "number": 1,
+  "title": {
+    "en": "A square and a cube",
+    "hi": "वर्ग और घन",
+    "gu": "વર્ગ અને ઘન"
+  },
+  "ncert_ref": "Ganita Prakash (Class 8), Part 1, Chapter 1: A Square and A Cube",
+  "source": "ncert-ganita-prakash",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "concepts": [
+    {
+      "slug": "g8-maths-square-numbers",
+      "title": {
+        "en": "Square numbers and square roots",
+        "hi": "वर्ग संख्याएँ और वर्गमूल",
+        "gu": "વર્ગ સંખ્યાઓ અને વર્ગમૂળ"
+      },
+      "est_minutes": 9,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Recognise square numbers",
+            "Find square roots of perfect squares",
+            "Use patterns of square numbers"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "When a number is multiplied by itself, the result is a **square number**, also called a perfect square. 4 × 4 = 16, so 16 is a square number. We write 4² = 16 and read it as \"4 squared\".\n\nThe first ten square numbers are 1, 4, 9, 16, 25, 36, 49, 64, 81 and 100."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "grid",
+                "rows": 4,
+                "cols": 4,
+                "shaded": 16
+              },
+              "alt": "A 4 by 4 square made of 16 small squares",
+              "caption": "4² = 16: square numbers make square shapes."
+            },
+            {
+              "type": "text",
+              "title": "Square roots",
+              "text": "The **square root** of a number is the number that was squared to get it. The square root of 49 is 7, because 7² = 49. We write √49 = 7."
+            },
+            {
+              "type": "example",
+              "problem": "A square garden has an area of 64 sq m. How long is each side?",
+              "steps": [
+                "Area of a square = side × side.",
+                "Find the number which, multiplied by itself, gives 64.",
+                "8 × 8 = 64, so √64 = 8."
+              ],
+              "answer": "Each side is 8 m long."
+            },
+            {
+              "type": "text",
+              "title": "Patterns",
+              "text": "A square number never ends in 2, 3, 7 or 8.\n\nThe sum of the first n odd numbers is n². For example, 1 + 3 + 5 = 9 = 3²."
+            },
+            {
+              "type": "tip",
+              "text": "To check whether a number could be a perfect square, look at its last digit first. 1357 ends in 7, so it cannot be one."
+            },
+            {
+              "type": "activity",
+              "title": "Growing squares",
+              "text": "Arrange buttons into squares: 1 button, then a 2 × 2 square, then a 3 × 3 square. How many buttons do you add each time? Do you see the odd numbers?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "square number",
+              "meaning": "a number made by multiplying a whole number by itself"
+            },
+            {
+              "term": "square root",
+              "meaning": "the number that is squared to give a number"
+            },
+            {
+              "term": "perfect square",
+              "meaning": "another name for a square number"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "वर्ग संख्याएँ पहचानना",
+            "पूर्ण वर्गों के वर्गमूल निकालना",
+            "वर्ग संख्याओं के पैटर्न का प्रयोग करना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "जब किसी संख्या को उसी से गुणा करते हैं, तो परिणाम **वर्ग संख्या** होता है, जिसे पूर्ण वर्ग भी कहते हैं। 4 × 4 = 16, इसलिए 16 एक वर्ग संख्या है। हम 4² = 16 लिखते हैं और इसे \"4 का वर्ग\" पढ़ते हैं।\n\nपहली दस वर्ग संख्याएँ हैं 1, 4, 9, 16, 25, 36, 49, 64, 81 और 100।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "grid",
+                "rows": 4,
+                "cols": 4,
+                "shaded": 16
+              },
+              "alt": "16 छोटे वर्गों से बना 4 × 4 का वर्ग",
+              "caption": "4² = 16: वर्ग संख्याएँ वर्गाकार आकृतियाँ बनाती हैं।"
+            },
+            {
+              "type": "text",
+              "title": "वर्गमूल",
+              "text": "किसी संख्या का **वर्गमूल** वह संख्या है जिसका वर्ग करने पर वह संख्या मिलती है। 49 का वर्गमूल 7 है, क्योंकि 7² = 49। हम √49 = 7 लिखते हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "एक वर्गाकार बगीचे का क्षेत्रफल 64 वर्ग मीटर है। हर भुजा कितनी लंबी है?",
+              "steps": [
+                "वर्ग का क्षेत्रफल = भुजा × भुजा।",
+                "वह संख्या ढूँढो जिसे उसी से गुणा करने पर 64 मिले।",
+                "8 × 8 = 64, इसलिए √64 = 8।"
+              ],
+              "answer": "हर भुजा 8 मीटर लंबी है।"
+            },
+            {
+              "type": "text",
+              "title": "पैटर्न",
+              "text": "वर्ग संख्या के अंत में कभी 2, 3, 7 या 8 नहीं होता।\n\nपहली n विषम संख्याओं का योग n² होता है। जैसे 1 + 3 + 5 = 9 = 3²।"
+            },
+            {
+              "type": "tip",
+              "text": "कोई संख्या पूर्ण वर्ग हो सकती है या नहीं, यह जानने के लिए पहले उसका आख़िरी अंक देखो। 1357 के अंत में 7 है, इसलिए यह पूर्ण वर्ग नहीं हो सकती।"
+            },
+            {
+              "type": "activity",
+              "title": "बढ़ते वर्ग",
+              "text": "बटनों से वर्ग बनाओ: 1 बटन, फिर 2 × 2 का वर्ग, फिर 3 × 3 का वर्ग। हर बार कितने बटन जोड़ने पड़ते हैं? क्या तुम्हें विषम संख्याएँ दिखती हैं?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "वर्ग संख्या",
+              "meaning": "किसी पूर्ण संख्या को उसी से गुणा करके बनी संख्या"
+            },
+            {
+              "term": "वर्गमूल",
+              "meaning": "वह संख्या जिसका वर्ग करने पर दी गई संख्या मिले"
+            },
+            {
+              "term": "पूर्ण वर्ग",
+              "meaning": "वर्ग संख्या का दूसरा नाम"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "વર્ગ સંખ્યાઓ ઓળખવી",
+            "પૂર્ણ વર્ગોનાં વર્ગમૂળ શોધવાં",
+            "વર્ગ સંખ્યાઓની ભાતનો ઉપયોગ કરવો"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "જ્યારે કોઈ સંખ્યાને તેના વડે જ ગુણીએ, ત્યારે પરિણામ **વર્ગ સંખ્યા** છે, જેને પૂર્ણ વર્ગ પણ કહે છે. 4 × 4 = 16, તેથી 16 એક વર્ગ સંખ્યા છે. આપણે 4² = 16 લખીએ છીએ અને તેને \"4 નો વર્ગ\" વાંચીએ છીએ.\n\nપહેલી દસ વર્ગ સંખ્યાઓ 1, 4, 9, 16, 25, 36, 49, 64, 81 અને 100 છે."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "grid",
+                "rows": 4,
+                "cols": 4,
+                "shaded": 16
+              },
+              "alt": "16 નાના ચોરસથી બનેલો 4 × 4 નો ચોરસ",
+              "caption": "4² = 16: વર્ગ સંખ્યાઓ ચોરસ આકાર બનાવે છે."
+            },
+            {
+              "type": "text",
+              "title": "વર્ગમૂળ",
+              "text": "કોઈ સંખ્યાનું **વર્ગમૂળ** એ સંખ્યા છે જેનો વર્ગ કરવાથી તે સંખ્યા મળે. 49 નું વર્ગમૂળ 7 છે, કારણ કે 7² = 49. આપણે √49 = 7 લખીએ છીએ."
+            },
+            {
+              "type": "example",
+              "problem": "એક ચોરસ બગીચાનું ક્ષેત્રફળ 64 ચોરસ મીટર છે. દરેક બાજુ કેટલી લાંબી છે?",
+              "steps": [
+                "ચોરસનું ક્ષેત્રફળ = બાજુ × બાજુ.",
+                "એવી સંખ્યા શોધો જેને તેના વડે જ ગુણતાં 64 મળે.",
+                "8 × 8 = 64, તેથી √64 = 8."
+              ],
+              "answer": "દરેક બાજુ 8 મીટર લાંબી છે."
+            },
+            {
+              "type": "text",
+              "title": "ભાત",
+              "text": "વર્ગ સંખ્યાને છેડે ક્યારેય 2, 3, 7 કે 8 હોતા નથી.\n\nપહેલી n એકી સંખ્યાઓનો સરવાળો n² થાય. જેમ કે 1 + 3 + 5 = 9 = 3²."
+            },
+            {
+              "type": "tip",
+              "text": "કોઈ સંખ્યા પૂર્ણ વર્ગ હોઈ શકે કે નહીં તે જાણવા પહેલાં તેનો છેલ્લો અંક જુઓ. 1357 ને છેડે 7 છે, તેથી તે પૂર્ણ વર્ગ ન હોઈ શકે."
+            },
+            {
+              "type": "activity",
+              "title": "વધતા ચોરસ",
+              "text": "બટનથી ચોરસ બનાવો: 1 બટન, પછી 2 × 2 નો ચોરસ, પછી 3 × 3 નો ચોરસ. દરેક વખતે કેટલાં બટન ઉમેરવાં પડે છે? શું તમને એકી સંખ્યાઓ દેખાય છે?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "વર્ગ સંખ્યા",
+              "meaning": "કોઈ પૂર્ણ સંખ્યાને તેના વડે જ ગુણીને બનતી સંખ્યા"
+            },
+            {
+              "term": "વર્ગમૂળ",
+              "meaning": "એ સંખ્યા જેનો વર્ગ કરવાથી આપેલી સંખ્યા મળે"
+            },
+            {
+              "term": "પૂર્ણ વર્ગ",
+              "meaning": "વર્ગ સંખ્યાનું બીજું નામ"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "9-squared",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "9² = ___",
+              "answer": "81",
+              "hint": "Multiply 9 by itself.",
+              "explanation": "9² means 9 × 9 = 81."
+            },
+            "hi": {
+              "stem": "9² = ___",
+              "answer": "81",
+              "hint": "9 को 9 से गुणा करो।",
+              "explanation": "9² का अर्थ 9 × 9 = 81 है।"
+            },
+            "gu": {
+              "stem": "9² = ___",
+              "answer": "81",
+              "hint": "9 ને 9 વડે ગુણો.",
+              "explanation": "9² એટલે 9 × 9 = 81."
+            }
+          }
+        },
+        {
+          "id": "perfect-square",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which of these is a perfect square?",
+              "options": [
+                {
+                  "text": "48",
+                  "correct": false
+                },
+                {
+                  "text": "50",
+                  "correct": false
+                },
+                {
+                  "text": "49",
+                  "correct": true
+                }
+              ],
+              "explanation": "49 = 7 × 7. No whole number multiplied by itself gives 48 or 50."
+            },
+            "hi": {
+              "stem": "इनमें से कौन-सा पूर्ण वर्ग है?",
+              "options": [
+                {
+                  "text": "48",
+                  "correct": false
+                },
+                {
+                  "text": "50",
+                  "correct": false
+                },
+                {
+                  "text": "49",
+                  "correct": true
+                }
+              ],
+              "explanation": "49 = 7 × 7। कोई भी पूर्ण संख्या ख़ुद से गुणा होकर 48 या 50 नहीं बनती।"
+            },
+            "gu": {
+              "stem": "આમાંથી કયો પૂર્ણ વર્ગ છે?",
+              "options": [
+                {
+                  "text": "48",
+                  "correct": false
+                },
+                {
+                  "text": "50",
+                  "correct": false
+                },
+                {
+                  "text": "49",
+                  "correct": true
+                }
+              ],
+              "explanation": "49 = 7 × 7. કોઈ પણ પૂર્ણ સંખ્યાને તેના વડે જ ગુણતાં 48 કે 50 મળતા નથી."
+            }
+          }
+        },
+        {
+          "id": "root-64",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "√64 = ___",
+              "answer": "8",
+              "explanation": "8 × 8 = 64, so the square root of 64 is 8."
+            },
+            "hi": {
+              "stem": "√64 = ___",
+              "answer": "8",
+              "explanation": "8 × 8 = 64, इसलिए 64 का वर्गमूल 8 है।"
+            },
+            "gu": {
+              "stem": "√64 = ___",
+              "answer": "8",
+              "explanation": "8 × 8 = 64, તેથી 64 નું વર્ગમૂળ 8 છે."
+            }
+          }
+        },
+        {
+          "id": "last-digit",
+          "type": "mcq",
+          "difficulty": 0.6,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Just by looking at the last digit, which number cannot be a perfect square?",
+              "options": [
+                {
+                  "text": "1296",
+                  "correct": false
+                },
+                {
+                  "text": "3722",
+                  "correct": true
+                },
+                {
+                  "text": "4489",
+                  "correct": false
+                }
+              ],
+              "explanation": "Square numbers never end in 2, 3, 7 or 8. 3722 ends in 2. (1296 = 36² and 4489 = 67².)"
+            },
+            "hi": {
+              "stem": "सिर्फ़ आख़िरी अंक देखकर बताओ, कौन-सी संख्या पूर्ण वर्ग नहीं हो सकती?",
+              "options": [
+                {
+                  "text": "1296",
+                  "correct": false
+                },
+                {
+                  "text": "3722",
+                  "correct": true
+                },
+                {
+                  "text": "4489",
+                  "correct": false
+                }
+              ],
+              "explanation": "वर्ग संख्याओं के अंत में कभी 2, 3, 7 या 8 नहीं होता। 3722 के अंत में 2 है। (1296 = 36² और 4489 = 67²।)"
+            },
+            "gu": {
+              "stem": "ફક્ત છેલ્લો અંક જોઈને કહો, કઈ સંખ્યા પૂર્ણ વર્ગ ન હોઈ શકે?",
+              "options": [
+                {
+                  "text": "1296",
+                  "correct": false
+                },
+                {
+                  "text": "3722",
+                  "correct": true
+                },
+                {
+                  "text": "4489",
+                  "correct": false
+                }
+              ],
+              "explanation": "વર્ગ સંખ્યાઓને છેડે ક્યારેય 2, 3, 7 કે 8 હોતા નથી. 3722 ને છેડે 2 છે. (1296 = 36² અને 4489 = 67².)"
+            }
+          }
+        },
+        {
+          "id": "odd-sum",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "1 + 3 + 5 + 7 = ?",
+              "options": [
+                {
+                  "text": "16",
+                  "correct": true
+                },
+                {
+                  "text": "15",
+                  "correct": false
+                },
+                {
+                  "text": "14",
+                  "correct": false
+                }
+              ],
+              "explanation": "These are the first 4 odd numbers, so the sum is 4² = 16."
+            },
+            "hi": {
+              "stem": "1 + 3 + 5 + 7 = ?",
+              "options": [
+                {
+                  "text": "16",
+                  "correct": true
+                },
+                {
+                  "text": "15",
+                  "correct": false
+                },
+                {
+                  "text": "14",
+                  "correct": false
+                }
+              ],
+              "explanation": "ये पहली 4 विषम संख्याएँ हैं, इसलिए योग 4² = 16 है।"
+            },
+            "gu": {
+              "stem": "1 + 3 + 5 + 7 = ?",
+              "options": [
+                {
+                  "text": "16",
+                  "correct": true
+                },
+                {
+                  "text": "15",
+                  "correct": false
+                },
+                {
+                  "text": "14",
+                  "correct": false
+                }
+              ],
+              "explanation": "આ પહેલી 4 એકી સંખ્યાઓ છે, તેથી સરવાળો 4² = 16 છે."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "g8-maths-cube-numbers",
+      "title": {
+        "en": "Cube numbers and cube roots",
+        "hi": "घन संख्याएँ और घनमूल",
+        "gu": "ઘન સંખ્યાઓ અને ઘનમૂળ"
+      },
+      "est_minutes": 9,
+      "prerequisites": ["g8-maths-square-numbers"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Recognise cube numbers",
+            "Use prime factors to test for a perfect cube",
+            "Find cube roots"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "When a number is multiplied by itself three times, the result is a **cube number**, or perfect cube. 3 × 3 × 3 = 27, so 27 is a cube number. We write 3³ = 27 and read it as \"3 cubed\".\n\nThe first ten cubes are 1, 8, 27, 64, 125, 216, 343, 512, 729 and 1000."
+            },
+            {
+              "type": "text",
+              "title": "Why \"cube\"?",
+              "text": "If you build a big cube from small unit cubes, with n cubes along each edge, you need n × n × n = n³ small cubes. A 2 × 2 × 2 cube uses 8 small cubes."
+            },
+            {
+              "type": "example",
+              "problem": "Is 216 a perfect cube? Use prime factors.",
+              "steps": [
+                "216 = 2 × 2 × 2 × 3 × 3 × 3.",
+                "Group the factors in threes: (2 × 2 × 2) × (3 × 3 × 3).",
+                "So 216 = (2 × 3)³ = 6³."
+              ],
+              "answer": "Yes, 216 is a perfect cube: 6³ = 216."
+            },
+            {
+              "type": "text",
+              "title": "Cube roots",
+              "text": "The **cube root** of 125 is 5, because 5³ = 125. We write ∛125 = 5."
+            },
+            {
+              "type": "tip",
+              "text": "Cubes of even numbers are even, and cubes of odd numbers are odd. The cube of a negative number is negative: (−2)³ = −8."
+            },
+            {
+              "type": "activity",
+              "title": "Build a cube",
+              "text": "Make small cubes from clay or folded paper. How many do you need to build a 3 × 3 × 3 cube? Check with 3³."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "cube number",
+              "meaning": "a number made by multiplying a whole number by itself three times"
+            },
+            {
+              "term": "cube root",
+              "meaning": "the number that is cubed to give a number"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["घन संख्याएँ पहचानना", "अभाज्य गुणनखंडों से पूर्ण घन की जाँच करना", "घनमूल निकालना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "जब किसी संख्या को उसी से तीन बार गुणा करते हैं, तो परिणाम **घन संख्या** या पूर्ण घन होता है। 3 × 3 × 3 = 27, इसलिए 27 एक घन संख्या है। हम 3³ = 27 लिखते हैं और इसे \"3 का घन\" पढ़ते हैं।\n\nपहले दस घन हैं 1, 8, 27, 64, 125, 216, 343, 512, 729 और 1000।"
+            },
+            {
+              "type": "text",
+              "title": "\"घन\" क्यों?",
+              "text": "अगर तुम छोटे इकाई घनों से एक बड़ा घन बनाओ, जिसके हर किनारे पर n घन हों, तो तुम्हें n × n × n = n³ छोटे घन चाहिए। 2 × 2 × 2 के घन में 8 छोटे घन लगते हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "क्या 216 पूर्ण घन है? अभाज्य गुणनखंडों से जाँचो।",
+              "steps": [
+                "216 = 2 × 2 × 2 × 3 × 3 × 3।",
+                "गुणनखंडों को तीन-तीन के समूहों में रखो: (2 × 2 × 2) × (3 × 3 × 3)।",
+                "इसलिए 216 = (2 × 3)³ = 6³।"
+              ],
+              "answer": "हाँ, 216 पूर्ण घन है: 6³ = 216।"
+            },
+            {
+              "type": "text",
+              "title": "घनमूल",
+              "text": "125 का **घनमूल** 5 है, क्योंकि 5³ = 125। हम ∛125 = 5 लिखते हैं।"
+            },
+            {
+              "type": "tip",
+              "text": "सम संख्याओं के घन सम और विषम संख्याओं के घन विषम होते हैं। ऋणात्मक संख्या का घन ऋणात्मक होता है: (−2)³ = −8।"
+            },
+            {
+              "type": "activity",
+              "title": "घन बनाओ",
+              "text": "मिट्टी या मोड़े हुए काग़ज़ से छोटे घन बनाओ। 3 × 3 × 3 का घन बनाने के लिए कितने चाहिए? 3³ से जाँचो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "घन संख्या",
+              "meaning": "किसी पूर्ण संख्या को उसी से तीन बार गुणा करके बनी संख्या"
+            },
+            {
+              "term": "घनमूल",
+              "meaning": "वह संख्या जिसका घन करने पर दी गई संख्या मिले"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["ઘન સંખ્યાઓ ઓળખવી", "અવિભાજ્ય અવયવો વડે પૂર્ણ ઘનની ચકાસણી કરવી", "ઘનમૂળ શોધવાં"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "જ્યારે કોઈ સંખ્યાને તેના વડે જ ત્રણ વાર ગુણીએ, ત્યારે પરિણામ **ઘન સંખ્યા** કે પૂર્ણ ઘન છે. 3 × 3 × 3 = 27, તેથી 27 એક ઘન સંખ્યા છે. આપણે 3³ = 27 લખીએ છીએ અને તેને \"3 નો ઘન\" વાંચીએ છીએ.\n\nપહેલા દસ ઘન 1, 8, 27, 64, 125, 216, 343, 512, 729 અને 1000 છે."
+            },
+            {
+              "type": "text",
+              "title": "\"ઘન\" કેમ?",
+              "text": "જો તમે નાના એકમ ઘનમાંથી એક મોટો ઘન બનાવો, જેની દરેક ધાર પર n ઘન હોય, તો તમને n × n × n = n³ નાના ઘન જોઈએ. 2 × 2 × 2 ના ઘનમાં 8 નાના ઘન લાગે."
+            },
+            {
+              "type": "example",
+              "problem": "શું 216 પૂર્ણ ઘન છે? અવિભાજ્ય અવયવો વડે ચકાસો.",
+              "steps": [
+                "216 = 2 × 2 × 2 × 3 × 3 × 3.",
+                "અવયવોને ત્રણ-ત્રણનાં જૂથમાં મૂકો: (2 × 2 × 2) × (3 × 3 × 3).",
+                "તેથી 216 = (2 × 3)³ = 6³."
+              ],
+              "answer": "હા, 216 પૂર્ણ ઘન છે: 6³ = 216."
+            },
+            {
+              "type": "text",
+              "title": "ઘનમૂળ",
+              "text": "125 નું **ઘનમૂળ** 5 છે, કારણ કે 5³ = 125. આપણે ∛125 = 5 લખીએ છીએ."
+            },
+            {
+              "type": "tip",
+              "text": "બેકી સંખ્યાઓના ઘન બેકી અને એકી સંખ્યાઓના ઘન એકી હોય છે. ઋણ સંખ્યાનો ઘન ઋણ હોય છે: (−2)³ = −8."
+            },
+            {
+              "type": "activity",
+              "title": "ઘન બનાવો",
+              "text": "માટી કે વાળેલા કાગળમાંથી નાના ઘન બનાવો. 3 × 3 × 3 નો ઘન બનાવવા કેટલા જોઈએ? 3³ વડે ચકાસો."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ઘન સંખ્યા",
+              "meaning": "કોઈ પૂર્ણ સંખ્યાને તેના વડે જ ત્રણ વાર ગુણીને બનતી સંખ્યા"
+            },
+            {
+              "term": "ઘનમૂળ",
+              "meaning": "એ સંખ્યા જેનો ઘન કરવાથી આપેલી સંખ્યા મળે"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "4-cubed",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "4³ = ___",
+              "answer": "64",
+              "hint": "Multiply 4 by itself three times.",
+              "explanation": "4³ = 4 × 4 × 4 = 16 × 4 = 64."
+            },
+            "hi": {
+              "stem": "4³ = ___",
+              "answer": "64",
+              "hint": "4 को उसी से तीन बार गुणा करो।",
+              "explanation": "4³ = 4 × 4 × 4 = 16 × 4 = 64।"
+            },
+            "gu": {
+              "stem": "4³ = ___",
+              "answer": "64",
+              "hint": "4 ને તેના વડે જ ત્રણ વાર ગુણો.",
+              "explanation": "4³ = 4 × 4 × 4 = 16 × 4 = 64."
+            }
+          }
+        },
+        {
+          "id": "perfect-cube",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which of these is a perfect cube?",
+              "options": [
+                {
+                  "text": "100",
+                  "correct": false
+                },
+                {
+                  "text": "125",
+                  "correct": true
+                },
+                {
+                  "text": "150",
+                  "correct": false
+                }
+              ],
+              "explanation": "125 = 5 × 5 × 5. 100 and 150 are not cubes of whole numbers."
+            },
+            "hi": {
+              "stem": "इनमें से कौन-सा पूर्ण घन है?",
+              "options": [
+                {
+                  "text": "100",
+                  "correct": false
+                },
+                {
+                  "text": "125",
+                  "correct": true
+                },
+                {
+                  "text": "150",
+                  "correct": false
+                }
+              ],
+              "explanation": "125 = 5 × 5 × 5। 100 और 150 किसी पूर्ण संख्या के घन नहीं हैं।"
+            },
+            "gu": {
+              "stem": "આમાંથી કયો પૂર્ણ ઘન છે?",
+              "options": [
+                {
+                  "text": "100",
+                  "correct": false
+                },
+                {
+                  "text": "125",
+                  "correct": true
+                },
+                {
+                  "text": "150",
+                  "correct": false
+                }
+              ],
+              "explanation": "125 = 5 × 5 × 5. 100 અને 150 કોઈ પૂર્ણ સંખ્યાના ઘન નથી."
+            }
+          }
+        },
+        {
+          "id": "cube-root-1000",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "∛1000 = ___",
+              "answer": "10",
+              "explanation": "10 × 10 × 10 = 1000, so the cube root of 1000 is 10."
+            },
+            "hi": {
+              "stem": "∛1000 = ___",
+              "answer": "10",
+              "explanation": "10 × 10 × 10 = 1000, इसलिए 1000 का घनमूल 10 है।"
+            },
+            "gu": {
+              "stem": "∛1000 = ___",
+              "answer": "10",
+              "explanation": "10 × 10 × 10 = 1000, તેથી 1000 નું ઘનમૂળ 10 છે."
+            }
+          }
+        },
+        {
+          "id": "unit-cubes",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "How many small unit cubes make a 5 × 5 × 5 cube?",
+              "options": [
+                {
+                  "text": "25",
+                  "correct": false
+                },
+                {
+                  "text": "15",
+                  "correct": false
+                },
+                {
+                  "text": "125",
+                  "correct": true
+                }
+              ],
+              "explanation": "5 × 5 × 5 = 125 small cubes."
+            },
+            "hi": {
+              "stem": "5 × 5 × 5 का घन बनाने में कितने छोटे इकाई घन लगते हैं?",
+              "options": [
+                {
+                  "text": "25",
+                  "correct": false
+                },
+                {
+                  "text": "15",
+                  "correct": false
+                },
+                {
+                  "text": "125",
+                  "correct": true
+                }
+              ],
+              "explanation": "5 × 5 × 5 = 125 छोटे घन।"
+            },
+            "gu": {
+              "stem": "5 × 5 × 5 નો ઘન બનાવવા કેટલા નાના એકમ ઘન લાગે?",
+              "options": [
+                {
+                  "text": "25",
+                  "correct": false
+                },
+                {
+                  "text": "15",
+                  "correct": false
+                },
+                {
+                  "text": "125",
+                  "correct": true
+                }
+              ],
+              "explanation": "5 × 5 × 5 = 125 નાના ઘન."
+            }
+          }
+        },
+        {
+          "id": "neg-3-cubed",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "(−3)³ = ?",
+              "options": [
+                {
+                  "text": "27",
+                  "correct": false
+                },
+                {
+                  "text": "−27",
+                  "correct": true
+                },
+                {
+                  "text": "−9",
+                  "correct": false
+                }
+              ],
+              "explanation": "(−3) × (−3) = 9, and 9 × (−3) = −27. The cube of a negative number is negative."
+            },
+            "hi": {
+              "stem": "(−3)³ = ?",
+              "options": [
+                {
+                  "text": "27",
+                  "correct": false
+                },
+                {
+                  "text": "−27",
+                  "correct": true
+                },
+                {
+                  "text": "−9",
+                  "correct": false
+                }
+              ],
+              "explanation": "(−3) × (−3) = 9, और 9 × (−3) = −27। ऋणात्मक संख्या का घन ऋणात्मक होता है।"
+            },
+            "gu": {
+              "stem": "(−3)³ = ?",
+              "options": [
+                {
+                  "text": "27",
+                  "correct": false
+                },
+                {
+                  "text": "−27",
+                  "correct": true
+                },
+                {
+                  "text": "−9",
+                  "correct": false
+                }
+              ],
+              "explanation": "(−3) × (−3) = 9, અને 9 × (−3) = −27. ઋણ સંખ્યાનો ઘન ઋણ હોય છે."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

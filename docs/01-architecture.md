@@ -53,7 +53,7 @@ flowchart LR
   AIP -- "RAG: hybrid search" --> PG
   RH -.-> SENTRY
 
-  subgraph Pipeline["Content pipeline (Python, offline/batch)"]
+  subgraph Pipeline["Content pipeline (TypeScript CLI; Python only for PDF ingest/embedding)"]
     ING["ingest → clean → chunk by concept → tag"]
     EMBJ["embed"]
     AIS["AI-assisted simplify / translate"]
@@ -145,8 +145,8 @@ edureach-ai/
 │  └─ messages/            # en.json, hi.json, gu.json
 ├─ public/brand/           # logo mark and brand assets (original artwork)
 ├─ supabase/               # migrations (SQL, incl. RLS), seed.sql, config.toml
-├─ content-pipeline/       # Python ingestion → publish scripts
-├─ content/                # source JSON/CSV/Markdown seed content (licensed)
+├─ scripts/content/        # content pipeline CLI (validate, build, review, coverage), ADR-0016
+├─ content/                # chapter JSON, sources and licences, curriculum tree
 ├─ e2e/                    # Playwright tests (incl. offline)
 ├─ docs/                   # requirements, architecture, ER, ADRs, guides
 └─ .github/workflows/      # CI

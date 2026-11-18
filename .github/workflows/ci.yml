@@ -42,6 +42,9 @@ jobs:
     runs-on: ubuntu-latest
     env:
       AI_PROVIDER: mock
+      # Placeholder project so the signed-in screens are built; E2E mocks every Supabase request.
+      NEXT_PUBLIC_SUPABASE_URL: https://e2etest.supabase.co
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: e2e-placeholder-key
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -61,7 +64,7 @@ jobs:
           retention-days: 7
 
   database:
-    name: Database (migrations + RLS tests)
+    name: Database (migrations, RLS tests, content load)
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
@@ -73,6 +76,14 @@ jobs:
         run: |
           sudo systemctl start postgresql
           sudo -u postgres psql -qc "alter user postgres password 'postgres'"
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Build content SQL
+        run: pnpm content build
       - run: supabase/ci/run-db-tests.sh
         env:
           DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres

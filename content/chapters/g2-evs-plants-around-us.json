@@ -1,0 +1,863 @@
+{
+  "key": "g2-evs-plants-around-us",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "evs",
+  "number": 1,
+  "title": {
+    "en": "Plants around us",
+    "hi": "हमारे आसपास के पौधे",
+    "gu": "આપણી આસપાસના છોડ"
+  },
+  "ncert_ref": "NCF Foundational Stage 2022: plants in our surroundings",
+  "source": "ncf-foundational-stage-2022",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "concepts": [
+    {
+      "slug": "g2-evs-parts-of-a-plant",
+      "title": {
+        "en": "Parts of a plant",
+        "hi": "पौधे के भाग",
+        "gu": "છોડના ભાગો"
+      },
+      "est_minutes": 6,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Name the parts of a plant", "Say what each part does"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Most plants have **roots**, a **stem** and **leaves**. Many plants also have **flowers**, **fruits** and **seeds**."
+            },
+            {
+              "type": "text",
+              "title": "What each part does",
+              "text": "**Roots** hold the plant in the soil and take in water.\n\nThe **stem** holds the plant up and carries water to the leaves.\n\n**Leaves** make food for the plant using sunlight.\n\n**Seeds** can grow into new plants."
+            },
+            {
+              "type": "example",
+              "problem": "Neha pulls a small weed out of the garden. She sees thin, hair-like parts that were under the soil. What are they?",
+              "steps": [
+                "These parts were under the soil.",
+                "Roots grow under the soil and take in water."
+              ],
+              "answer": "They are roots."
+            },
+            {
+              "type": "tip",
+              "text": "We eat many plant parts. A carrot is a root, spinach is a leaf, and a mango is a fruit."
+            },
+            {
+              "type": "activity",
+              "title": "Plant walk",
+              "text": "Go outside with an adult and find a small plant. Point to its stem, leaves and flowers. Draw the plant and write the names of its parts."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "roots",
+              "meaning": "plant parts under the soil that take in water"
+            },
+            {
+              "term": "stem",
+              "meaning": "the part that holds the plant up"
+            },
+            {
+              "term": "seed",
+              "meaning": "a small part from which a new plant grows"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["पौधे के भागों के नाम बताना", "बताना कि हर भाग क्या करता है"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "ज़्यादातर पौधों में **जड़**, **तना** और **पत्तियाँ** होती हैं। बहुत से पौधों में **फूल**, **फल** और **बीज** भी होते हैं।"
+            },
+            {
+              "type": "text",
+              "title": "हर भाग क्या करता है",
+              "text": "**जड़ें** पौधे को मिट्टी में पकड़कर रखती हैं और पानी सोखती हैं।\n\n**तना** पौधे को खड़ा रखता है और पानी को पत्तियों तक पहुँचाता है।\n\n**पत्तियाँ** धूप की मदद से पौधे के लिए भोजन बनाती हैं।\n\n**बीज** से नया पौधा उग सकता है।"
+            },
+            {
+              "type": "example",
+              "problem": "नेहा बगीचे से एक छोटी घास उखाड़ती है। वह मिट्टी के नीचे के पतले, बाल जैसे भाग देखती है। ये क्या हैं?",
+              "steps": ["ये भाग मिट्टी के नीचे थे।", "जड़ें मिट्टी के नीचे बढ़ती हैं और पानी सोखती हैं।"],
+              "answer": "ये जड़ें हैं।"
+            },
+            {
+              "type": "tip",
+              "text": "हम पौधों के कई भाग खाते हैं। गाजर एक जड़ है, पालक एक पत्ती है, और आम एक फल है।"
+            },
+            {
+              "type": "activity",
+              "title": "पौधों की सैर",
+              "text": "किसी बड़े के साथ बाहर जाओ और एक छोटा पौधा ढूँढो। उसके तने, पत्तियों और फूलों की ओर इशारा करो। पौधे का चित्र बनाओ और उसके भागों के नाम लिखो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "जड़",
+              "meaning": "पौधे का मिट्टी के नीचे का भाग जो पानी सोखता है"
+            },
+            {
+              "term": "तना",
+              "meaning": "वह भाग जो पौधे को खड़ा रखता है"
+            },
+            {
+              "term": "बीज",
+              "meaning": "छोटा भाग जिससे नया पौधा उगता है"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["છોડના ભાગોનાં નામ કહેવાં", "દરેક ભાગ શું કરે છે તે કહેવું"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "મોટા ભાગના છોડમાં **મૂળ**, **થડ** અને **પાંદડાં** હોય છે. ઘણા છોડમાં **ફૂલ**, **ફળ** અને **બીજ** પણ હોય છે."
+            },
+            {
+              "type": "text",
+              "title": "દરેક ભાગ શું કરે છે",
+              "text": "**મૂળ** છોડને જમીનમાં પકડી રાખે છે અને પાણી શોષે છે.\n\n**થડ** છોડને ઊભો રાખે છે અને પાણીને પાંદડાં સુધી પહોંચાડે છે.\n\n**પાંદડાં** સૂર્યપ્રકાશની મદદથી છોડ માટે ખોરાક બનાવે છે.\n\n**બીજ**માંથી નવો છોડ ઊગી શકે છે."
+            },
+            {
+              "type": "example",
+              "problem": "નેહા બગીચામાંથી એક નાનું ઘાસ ઉખાડે છે. તે જમીન નીચેના પાતળા, વાળ જેવા ભાગ જુએ છે. તે શું છે?",
+              "steps": ["આ ભાગ જમીનની નીચે હતા.", "મૂળ જમીનની નીચે વધે છે અને પાણી શોષે છે."],
+              "answer": "તે મૂળ છે."
+            },
+            {
+              "type": "tip",
+              "text": "આપણે છોડના ઘણા ભાગ ખાઈએ છીએ. ગાજર મૂળ છે, પાલક પાંદડું છે, અને કેરી ફળ છે."
+            },
+            {
+              "type": "activity",
+              "title": "છોડની સફર",
+              "text": "કોઈ મોટાની સાથે બહાર જાઓ અને એક નાનો છોડ શોધો. તેના થડ, પાંદડાં અને ફૂલ તરફ આંગળી ચીંધો. છોડનું ચિત્ર દોરો અને તેના ભાગોનાં નામ લખો."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "મૂળ",
+              "meaning": "છોડનો જમીન નીચેનો ભાગ જે પાણી શોષે છે"
+            },
+            {
+              "term": "થડ",
+              "meaning": "જે ભાગ છોડને ઊભો રાખે છે"
+            },
+            {
+              "term": "બીજ",
+              "meaning": "નાનો ભાગ જેમાંથી નવો છોડ ઊગે છે"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "under-soil",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which part of a plant grows under the soil?",
+              "options": [
+                {
+                  "text": "Roots",
+                  "correct": true
+                },
+                {
+                  "text": "Leaves",
+                  "correct": false
+                },
+                {
+                  "text": "Flowers",
+                  "correct": false
+                }
+              ],
+              "explanation": "Roots grow under the soil. They hold the plant and take in water."
+            },
+            "hi": {
+              "stem": "पौधे का कौन-सा भाग मिट्टी के नीचे बढ़ता है?",
+              "options": [
+                {
+                  "text": "जड़ें",
+                  "correct": true
+                },
+                {
+                  "text": "पत्तियाँ",
+                  "correct": false
+                },
+                {
+                  "text": "फूल",
+                  "correct": false
+                }
+              ],
+              "explanation": "जड़ें मिट्टी के नीचे बढ़ती हैं। वे पौधे को पकड़ती हैं और पानी सोखती हैं।"
+            },
+            "gu": {
+              "stem": "છોડનો કયો ભાગ જમીનની નીચે વધે છે?",
+              "options": [
+                {
+                  "text": "મૂળ",
+                  "correct": true
+                },
+                {
+                  "text": "પાંદડાં",
+                  "correct": false
+                },
+                {
+                  "text": "ફૂલ",
+                  "correct": false
+                }
+              ],
+              "explanation": "મૂળ જમીનની નીચે વધે છે. તે છોડને પકડી રાખે છે અને પાણી શોષે છે."
+            }
+          }
+        },
+        {
+          "id": "makes-food",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which part makes food for the plant?",
+              "options": [
+                {
+                  "text": "Stem",
+                  "correct": false
+                },
+                {
+                  "text": "Leaves",
+                  "correct": true
+                },
+                {
+                  "text": "Roots",
+                  "correct": false
+                }
+              ],
+              "explanation": "Leaves use sunlight to make food for the plant."
+            },
+            "hi": {
+              "stem": "पौधे के लिए भोजन कौन-सा भाग बनाता है?",
+              "options": [
+                {
+                  "text": "तना",
+                  "correct": false
+                },
+                {
+                  "text": "पत्तियाँ",
+                  "correct": true
+                },
+                {
+                  "text": "जड़ें",
+                  "correct": false
+                }
+              ],
+              "explanation": "पत्तियाँ धूप की मदद से पौधे के लिए भोजन बनाती हैं।"
+            },
+            "gu": {
+              "stem": "છોડ માટે ખોરાક કયો ભાગ બનાવે છે?",
+              "options": [
+                {
+                  "text": "થડ",
+                  "correct": false
+                },
+                {
+                  "text": "પાંદડાં",
+                  "correct": true
+                },
+                {
+                  "text": "મૂળ",
+                  "correct": false
+                }
+              ],
+              "explanation": "પાંદડાં સૂર્યપ્રકાશની મદદથી છોડ માટે ખોરાક બનાવે છે."
+            }
+          }
+        },
+        {
+          "id": "carrot",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which part of a plant is a carrot?",
+              "options": [
+                {
+                  "text": "Root",
+                  "correct": true
+                },
+                {
+                  "text": "Leaf",
+                  "correct": false
+                },
+                {
+                  "text": "Flower",
+                  "correct": false
+                }
+              ],
+              "explanation": "A carrot grows under the soil. It is a root."
+            },
+            "hi": {
+              "stem": "गाजर पौधे का कौन-सा भाग है?",
+              "options": [
+                {
+                  "text": "जड़",
+                  "correct": true
+                },
+                {
+                  "text": "पत्ती",
+                  "correct": false
+                },
+                {
+                  "text": "फूल",
+                  "correct": false
+                }
+              ],
+              "explanation": "गाजर मिट्टी के नीचे उगती है। यह एक जड़ है।"
+            },
+            "gu": {
+              "stem": "ગાજર છોડનો કયો ભાગ છે?",
+              "options": [
+                {
+                  "text": "મૂળ",
+                  "correct": true
+                },
+                {
+                  "text": "પાંદડું",
+                  "correct": false
+                },
+                {
+                  "text": "ફૂલ",
+                  "correct": false
+                }
+              ],
+              "explanation": "ગાજર જમીનની નીચે ઊગે છે. તે મૂળ છે."
+            }
+          }
+        },
+        {
+          "id": "new-plant",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "A new plant can grow from a ___.",
+              "answer": "seed",
+              "accept": ["seeds"],
+              "explanation": "Seeds grow into new plants when they get water, air and warmth."
+            },
+            "hi": {
+              "stem": "नया पौधा ___ से उग सकता है।",
+              "answer": "बीज",
+              "explanation": "पानी, हवा और गर्मी मिलने पर बीज से नया पौधा उगता है।"
+            },
+            "gu": {
+              "stem": "નવો છોડ ___ માંથી ઊગી શકે છે.",
+              "answer": "બીજ",
+              "explanation": "પાણી, હવા અને હૂંફ મળે ત્યારે બીજમાંથી નવો છોડ ઊગે છે."
+            }
+          }
+        },
+        {
+          "id": "stem-does",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "What does the stem do?",
+              "options": [
+                {
+                  "text": "Holds the plant up and carries water",
+                  "correct": true
+                },
+                {
+                  "text": "Only makes seeds",
+                  "correct": false
+                },
+                {
+                  "text": "Lives under the soil",
+                  "correct": false
+                }
+              ],
+              "explanation": "The stem holds the plant up and carries water from the roots to the leaves."
+            },
+            "hi": {
+              "stem": "तना क्या करता है?",
+              "options": [
+                {
+                  "text": "पौधे को खड़ा रखता है और पानी पहुँचाता है",
+                  "correct": true
+                },
+                {
+                  "text": "सिर्फ़ बीज बनाता है",
+                  "correct": false
+                },
+                {
+                  "text": "मिट्टी के नीचे रहता है",
+                  "correct": false
+                }
+              ],
+              "explanation": "तना पौधे को खड़ा रखता है और जड़ों से पत्तियों तक पानी पहुँचाता है।"
+            },
+            "gu": {
+              "stem": "થડ શું કરે છે?",
+              "options": [
+                {
+                  "text": "છોડને ઊભો રાખે છે અને પાણી પહોંચાડે છે",
+                  "correct": true
+                },
+                {
+                  "text": "ફક્ત બીજ બનાવે છે",
+                  "correct": false
+                },
+                {
+                  "text": "જમીનની નીચે રહે છે",
+                  "correct": false
+                }
+              ],
+              "explanation": "થડ છોડને ઊભો રાખે છે અને મૂળમાંથી પાંદડાં સુધી પાણી પહોંચાડે છે."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "g2-evs-what-plants-need",
+      "title": {
+        "en": "What plants need",
+        "hi": "पौधों को क्या चाहिए",
+        "gu": "છોડને શું જોઈએ"
+      },
+      "est_minutes": 6,
+      "prerequisites": ["g2-evs-parts-of-a-plant"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "List what a plant needs to grow",
+            "Explain why plants need sunlight and water"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Plants are living things. They grow, just like you. To grow well, a plant needs **water**, **sunlight**, **air** and good **soil**."
+            },
+            {
+              "type": "example",
+              "problem": "Raju kept one pot of plants in a dark cupboard and another pot near a sunny window. He watered both. After a week, which plant looked healthier?",
+              "steps": [
+                "Both plants got water.",
+                "Only the plant near the window got sunlight.",
+                "Leaves need sunlight to make food."
+              ],
+              "answer": "The plant near the sunny window looked healthier."
+            },
+            {
+              "type": "tip",
+              "text": "Too much water is also bad for plants. The soil should feel damp, not full of water."
+            },
+            {
+              "type": "activity",
+              "title": "Grow sprouts",
+              "text": "Soak a few moong seeds in water overnight. Put them on a wet cloth in a bowl. Keep the cloth damp and watch them sprout over two or three days."
+            },
+            {
+              "type": "text",
+              "title": "Plants grow",
+              "text": "A seed grows into a small plant, and the small plant grows bigger. Plants also need space to spread their roots and leaves."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "sunlight",
+              "meaning": "light from the sun"
+            },
+            {
+              "term": "sprout",
+              "meaning": "when a seed starts to grow a tiny shoot"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "बताना कि पौधे को बढ़ने के लिए क्या चाहिए",
+            "समझाना कि पौधों को धूप और पानी क्यों चाहिए"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "पौधे सजीव होते हैं। वे तुम्हारी तरह बढ़ते हैं। अच्छी तरह बढ़ने के लिए पौधे को **पानी**, **धूप**, **हवा** और अच्छी **मिट्टी** चाहिए।"
+            },
+            {
+              "type": "example",
+              "problem": "राजू ने पौधे का एक गमला अँधेरी अलमारी में और दूसरा धूप वाली खिड़की के पास रखा। उसने दोनों में पानी डाला। एक हफ़्ते बाद कौन-सा पौधा ज़्यादा स्वस्थ दिखा?",
+              "steps": [
+                "दोनों पौधों को पानी मिला।",
+                "सिर्फ़ खिड़की वाले पौधे को धूप मिली।",
+                "पत्तियों को भोजन बनाने के लिए धूप चाहिए।"
+              ],
+              "answer": "धूप वाली खिड़की के पास का पौधा ज़्यादा स्वस्थ दिखा।"
+            },
+            {
+              "type": "tip",
+              "text": "बहुत ज़्यादा पानी भी पौधों के लिए अच्छा नहीं है। मिट्टी नम होनी चाहिए, पानी से भरी नहीं।"
+            },
+            {
+              "type": "activity",
+              "title": "अंकुर उगाओ",
+              "text": "कुछ मूँग के दाने रात भर पानी में भिगोओ। उन्हें एक कटोरे में गीले कपड़े पर रखो। कपड़े को नम रखो और दो-तीन दिन में उन्हें अंकुरित होते देखो।"
+            },
+            {
+              "type": "text",
+              "title": "पौधे बढ़ते हैं",
+              "text": "बीज से छोटा पौधा उगता है, और छोटा पौधा बड़ा होता जाता है। पौधों को अपनी जड़ें और पत्तियाँ फैलाने के लिए जगह भी चाहिए।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "धूप",
+              "meaning": "सूरज की रोशनी"
+            },
+            {
+              "term": "अंकुरित होना",
+              "meaning": "जब बीज से एक छोटा अंकुर निकलने लगता है"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["છોડને વધવા શું જોઈએ તે કહેવું", "છોડને સૂર્યપ્રકાશ અને પાણી કેમ જોઈએ તે સમજાવવું"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "છોડ સજીવ છે. તે તમારી જેમ વધે છે. સારી રીતે વધવા છોડને **પાણી**, **સૂર્યપ્રકાશ**, **હવા** અને સારી **માટી** જોઈએ."
+            },
+            {
+              "type": "example",
+              "problem": "રાજુએ છોડનું એક કૂંડું અંધારા કબાટમાં અને બીજું તડકાવાળી બારી પાસે મૂક્યું. તેણે બંનેમાં પાણી રેડ્યું. એક અઠવાડિયા પછી કયો છોડ વધુ તંદુરસ્ત દેખાયો?",
+              "steps": [
+                "બંને છોડને પાણી મળ્યું.",
+                "ફક્ત બારી પાસેના છોડને સૂર્યપ્રકાશ મળ્યો.",
+                "પાંદડાંને ખોરાક બનાવવા સૂર્યપ્રકાશ જોઈએ."
+              ],
+              "answer": "તડકાવાળી બારી પાસેનો છોડ વધુ તંદુરસ્ત દેખાયો."
+            },
+            {
+              "type": "tip",
+              "text": "વધારે પડતું પાણી પણ છોડ માટે સારું નથી. માટી ભીની હોવી જોઈએ, પાણીથી ભરેલી નહીં."
+            },
+            {
+              "type": "activity",
+              "title": "ફણગા ઉગાડો",
+              "text": "થોડા મગ આખી રાત પાણીમાં પલાળો. તેને એક વાટકામાં ભીના કપડા પર મૂકો. કપડું ભીનું રાખો અને બે-ત્રણ દિવસમાં તેને ફણગાતા જુઓ."
+            },
+            {
+              "type": "text",
+              "title": "છોડ વધે છે",
+              "text": "બીજમાંથી નાનો છોડ ઊગે છે, અને નાનો છોડ મોટો થતો જાય છે. છોડને પોતાનાં મૂળ અને પાંદડાં ફેલાવવા જગ્યા પણ જોઈએ."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "સૂર્યપ્રકાશ",
+              "meaning": "સૂરજનો પ્રકાશ"
+            },
+            {
+              "term": "ફણગો ફૂટવો",
+              "meaning": "જ્યારે બીજમાંથી નાનો અંકુર નીકળવા લાગે"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "not-needed",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which of these does a plant NOT need to grow?",
+              "options": [
+                {
+                  "text": "Water",
+                  "correct": false
+                },
+                {
+                  "text": "Sunlight",
+                  "correct": false
+                },
+                {
+                  "text": "Toys",
+                  "correct": true
+                }
+              ],
+              "explanation": "Plants need water, sunlight, air and soil. They do not need toys."
+            },
+            "hi": {
+              "stem": "पौधे को बढ़ने के लिए इनमें से क्या नहीं चाहिए?",
+              "options": [
+                {
+                  "text": "पानी",
+                  "correct": false
+                },
+                {
+                  "text": "धूप",
+                  "correct": false
+                },
+                {
+                  "text": "खिलौने",
+                  "correct": true
+                }
+              ],
+              "explanation": "पौधों को पानी, धूप, हवा और मिट्टी चाहिए। उन्हें खिलौनों की ज़रूरत नहीं होती।"
+            },
+            "gu": {
+              "stem": "છોડને વધવા માટે આમાંથી શું નથી જોઈતું?",
+              "options": [
+                {
+                  "text": "પાણી",
+                  "correct": false
+                },
+                {
+                  "text": "સૂર્યપ્રકાશ",
+                  "correct": false
+                },
+                {
+                  "text": "રમકડાં",
+                  "correct": true
+                }
+              ],
+              "explanation": "છોડને પાણી, સૂર્યપ્રકાશ, હવા અને માટી જોઈએ. તેને રમકડાંની જરૂર નથી."
+            }
+          }
+        },
+        {
+          "id": "kept-dark",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A plant kept in the dark for many days will most likely…",
+              "options": [
+                {
+                  "text": "Grow very well",
+                  "correct": false
+                },
+                {
+                  "text": "Become weak and pale",
+                  "correct": true
+                },
+                {
+                  "text": "Turn into a tree overnight",
+                  "correct": false
+                }
+              ],
+              "explanation": "Without sunlight the leaves cannot make food, so the plant becomes weak and pale."
+            },
+            "hi": {
+              "stem": "कई दिन अँधेरे में रखा पौधा सबसे अधिक संभावना से…",
+              "options": [
+                {
+                  "text": "बहुत अच्छा बढ़ेगा",
+                  "correct": false
+                },
+                {
+                  "text": "कमज़ोर और पीला पड़ जाएगा",
+                  "correct": true
+                },
+                {
+                  "text": "रात भर में पेड़ बन जाएगा",
+                  "correct": false
+                }
+              ],
+              "explanation": "धूप के बिना पत्तियाँ भोजन नहीं बना पातीं, इसलिए पौधा कमज़ोर और पीला पड़ जाता है।"
+            },
+            "gu": {
+              "stem": "ઘણા દિવસ અંધારામાં રાખેલો છોડ મોટે ભાગે…",
+              "options": [
+                {
+                  "text": "ખૂબ સારો વધશે",
+                  "correct": false
+                },
+                {
+                  "text": "નબળો અને ફિક્કો પડી જશે",
+                  "correct": true
+                },
+                {
+                  "text": "રાતોરાત ઝાડ બની જશે",
+                  "correct": false
+                }
+              ],
+              "explanation": "સૂર્યપ્રકાશ વગર પાંદડાં ખોરાક બનાવી શકતાં નથી, તેથી છોડ નબળો અને ફિક્કો પડી જાય છે."
+            }
+          }
+        },
+        {
+          "id": "needs-list",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Plants need water, air, soil and ___ to grow.",
+              "answer": "sunlight",
+              "accept": ["sun", "sunshine", "light"],
+              "explanation": "Plants need sunlight to make their food."
+            },
+            "hi": {
+              "stem": "पौधों को बढ़ने के लिए पानी, हवा, मिट्टी और ___ चाहिए।",
+              "answer": "धूप",
+              "accept": ["सूरज की रोशनी", "रोशनी", "प्रकाश"],
+              "explanation": "पौधों को अपना भोजन बनाने के लिए धूप चाहिए।"
+            },
+            "gu": {
+              "stem": "છોડને વધવા પાણી, હવા, માટી અને ___ જોઈએ.",
+              "answer": "સૂર્યપ્રકાશ",
+              "accept": ["તડકો", "પ્રકાશ"],
+              "explanation": "છોડને પોતાનો ખોરાક બનાવવા સૂર્યપ્રકાશ જોઈએ."
+            }
+          }
+        },
+        {
+          "id": "wet-seeds",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "What happens when moong seeds are kept damp for two or three days?",
+              "options": [
+                {
+                  "text": "They sprout",
+                  "correct": true
+                },
+                {
+                  "text": "They melt",
+                  "correct": false
+                },
+                {
+                  "text": "They turn into stones",
+                  "correct": false
+                }
+              ],
+              "explanation": "With water and air, seeds start to grow tiny shoots. They sprout."
+            },
+            "hi": {
+              "stem": "मूँग के दानों को दो-तीन दिन नम रखने पर क्या होता है?",
+              "options": [
+                {
+                  "text": "वे अंकुरित होते हैं",
+                  "correct": true
+                },
+                {
+                  "text": "वे पिघल जाते हैं",
+                  "correct": false
+                },
+                {
+                  "text": "वे पत्थर बन जाते हैं",
+                  "correct": false
+                }
+              ],
+              "explanation": "पानी और हवा मिलने पर बीजों से छोटे अंकुर निकलते हैं। वे अंकुरित होते हैं।"
+            },
+            "gu": {
+              "stem": "મગને બે-ત્રણ દિવસ ભીના રાખવાથી શું થાય છે?",
+              "options": [
+                {
+                  "text": "તે ફણગે છે",
+                  "correct": true
+                },
+                {
+                  "text": "તે ઓગળી જાય છે",
+                  "correct": false
+                },
+                {
+                  "text": "તે પથ્થર બની જાય છે",
+                  "correct": false
+                }
+              ],
+              "explanation": "પાણી અને હવા મળવાથી બીજમાંથી નાના અંકુર નીકળે છે. તે ફણગે છે."
+            }
+          }
+        },
+        {
+          "id": "how-much-water",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "How much water should a pot plant get?",
+              "options": [
+                {
+                  "text": "Enough to keep the soil damp",
+                  "correct": true
+                },
+                {
+                  "text": "No water at all",
+                  "correct": false
+                },
+                {
+                  "text": "So much that the pot overflows every hour",
+                  "correct": false
+                }
+              ],
+              "explanation": "Plants need water, but too much water harms the roots. Damp soil is best."
+            },
+            "hi": {
+              "stem": "गमले के पौधे को कितना पानी मिलना चाहिए?",
+              "options": [
+                {
+                  "text": "इतना कि मिट्टी नम रहे",
+                  "correct": true
+                },
+                {
+                  "text": "बिल्कुल पानी नहीं",
+                  "correct": false
+                },
+                {
+                  "text": "इतना कि गमला हर घंटे भर कर बहने लगे",
+                  "correct": false
+                }
+              ],
+              "explanation": "पौधों को पानी चाहिए, पर बहुत ज़्यादा पानी जड़ों को नुक़सान पहुँचाता है। नम मिट्टी सबसे अच्छी है।"
+            },
+            "gu": {
+              "stem": "કૂંડાના છોડને કેટલું પાણી મળવું જોઈએ?",
+              "options": [
+                {
+                  "text": "એટલું કે માટી ભીની રહે",
+                  "correct": true
+                },
+                {
+                  "text": "બિલકુલ પાણી નહીં",
+                  "correct": false
+                },
+                {
+                  "text": "એટલું કે કૂંડું દર કલાકે છલકાય",
+                  "correct": false
+                }
+              ],
+              "explanation": "છોડને પાણી જોઈએ, પણ વધારે પડતું પાણી મૂળને નુકસાન કરે છે. ભીની માટી સૌથી સારી છે."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

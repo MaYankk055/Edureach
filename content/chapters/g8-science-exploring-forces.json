@@ -1,0 +1,933 @@
+{
+  "key": "g8-science-exploring-forces",
+  "board": "CBSE",
+  "grade": 8,
+  "subject": "science",
+  "number": 5,
+  "title": {
+    "en": "Exploring forces",
+    "hi": "बलों की खोज",
+    "gu": "બળોની શોધ"
+  },
+  "ncert_ref": "Curiosity (Class 8), Chapter 5: Exploring Forces",
+  "source": "ncert-curiosity",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "concepts": [
+    {
+      "slug": "g8-science-contact-forces",
+      "title": {
+        "en": "Contact and non-contact forces",
+        "hi": "संपर्क और असंपर्क बल",
+        "gu": "સંપર્ક અને બિનસંપર્ક બળ"
+      },
+      "est_minutes": 9,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Say what a force can do",
+            "Sort forces into contact and non-contact forces"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **force** is a push or a pull. A force can make a still object move, change the speed or direction of a moving object, or change the shape of an object."
+            },
+            {
+              "type": "text",
+              "title": "Contact forces",
+              "text": "Some forces act only when objects touch. These are **contact forces**.\n\n**Muscular force** is the force we apply using our muscles, such as lifting a bucket or kicking a ball.\n\n**Friction** acts between two surfaces in contact and opposes motion."
+            },
+            {
+              "type": "text",
+              "title": "Non-contact forces",
+              "text": "Some forces act from a distance, without touching.\n\n**Magnetic force**: a magnet pulls iron pins from a distance.\n\n**Electrostatic force**: a plastic comb rubbed in dry hair attracts small bits of paper.\n\n**Gravitational force (gravity)**: the Earth pulls everything towards it."
+            },
+            {
+              "type": "example",
+              "problem": "A ball thrown upwards comes back down. Which force pulls it down? Is it a contact or a non-contact force?",
+              "steps": [
+                "Nothing touches the ball while it is in the air.",
+                "Still, it slows down, stops and falls back.",
+                "The Earth's gravity pulls it from a distance."
+              ],
+              "answer": "Gravity, which is a non-contact force."
+            },
+            {
+              "type": "tip",
+              "text": "The weight of an object is the force of gravity on it. Force is measured in newtons (N)."
+            },
+            {
+              "type": "activity",
+              "title": "Charged comb",
+              "text": "Rub a plastic scale or comb in dry hair and bring it near small pieces of paper. Then try the same with a steel spoon. What do you notice?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "force",
+              "meaning": "a push or a pull"
+            },
+            {
+              "term": "contact force",
+              "meaning": "a force that acts only when objects touch"
+            },
+            {
+              "term": "non-contact force",
+              "meaning": "a force that acts from a distance"
+            },
+            {
+              "term": "gravity",
+              "meaning": "the pull of the Earth on every object"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["बताना कि बल क्या-क्या कर सकता है", "बलों को संपर्क और असंपर्क बलों में बाँटना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**बल** एक धक्का या खिंचाव है। बल रुकी हुई वस्तु को चला सकता है, चलती वस्तु की चाल या दिशा बदल सकता है, या वस्तु का आकार बदल सकता है।"
+            },
+            {
+              "type": "text",
+              "title": "संपर्क बल",
+              "text": "कुछ बल तभी लगते हैं जब वस्तुएँ एक-दूसरे को छूती हैं। ये **संपर्क बल** हैं।\n\n**पेशीय बल** वह बल है जो हम अपनी मांसपेशियों से लगाते हैं, जैसे बाल्टी उठाना या गेंद को किक मारना।\n\n**घर्षण** संपर्क में आई दो सतहों के बीच लगता है और गति का विरोध करता है।"
+            },
+            {
+              "type": "text",
+              "title": "असंपर्क बल",
+              "text": "कुछ बल बिना छुए, दूर से लगते हैं।\n\n**चुंबकीय बल**: चुंबक दूर से लोहे की पिनें खींचता है।\n\n**स्थिरवैद्युत बल**: सूखे बालों में रगड़ा गया प्लास्टिक का कंघा काग़ज़ के छोटे टुकड़ों को खींचता है।\n\n**गुरुत्वाकर्षण बल**: पृथ्वी हर चीज़ को अपनी ओर खींचती है।"
+            },
+            {
+              "type": "example",
+              "problem": "ऊपर फेंकी गई गेंद वापस नीचे आती है। कौन-सा बल उसे नीचे खींचता है? यह संपर्क बल है या असंपर्क बल?",
+              "steps": [
+                "हवा में गेंद को कोई चीज़ नहीं छू रही।",
+                "फिर भी वह धीमी होती है, रुकती है और वापस गिरती है।",
+                "पृथ्वी का गुरुत्वाकर्षण उसे दूर से खींचता है।"
+              ],
+              "answer": "गुरुत्वाकर्षण, जो एक असंपर्क बल है।"
+            },
+            {
+              "type": "tip",
+              "text": "किसी वस्तु का भार उस पर लगने वाला गुरुत्वाकर्षण बल है। बल को न्यूटन (N) में मापते हैं।"
+            },
+            {
+              "type": "activity",
+              "title": "आवेशित कंघा",
+              "text": "प्लास्टिक के पैमाने या कंघे को सूखे बालों में रगड़कर काग़ज़ के छोटे टुकड़ों के पास लाओ। फिर यही स्टील के चम्मच से करो। तुमने क्या देखा?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "बल",
+              "meaning": "धक्का या खिंचाव"
+            },
+            {
+              "term": "संपर्क बल",
+              "meaning": "वह बल जो वस्तुओं के छूने पर ही लगता है"
+            },
+            {
+              "term": "असंपर्क बल",
+              "meaning": "वह बल जो दूर से लगता है"
+            },
+            {
+              "term": "गुरुत्वाकर्षण",
+              "meaning": "पृथ्वी का हर वस्तु पर खिंचाव"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["બળ શું શું કરી શકે છે તે કહેવું", "બળોને સંપર્ક અને બિનસંપર્ક બળમાં વહેંચવાં"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**બળ** એટલે ધક્કો કે ખેંચાણ. બળ સ્થિર વસ્તુને ગતિમાં લાવી શકે, ગતિ કરતી વસ્તુની ઝડપ કે દિશા બદલી શકે, કે વસ્તુનો આકાર બદલી શકે."
+            },
+            {
+              "type": "text",
+              "title": "સંપર્ક બળ",
+              "text": "કેટલાંક બળ ત્યારે જ લાગે છે જ્યારે વસ્તુઓ એકબીજાને અડકે છે. તે **સંપર્ક બળ** છે.\n\n**સ્નાયુબળ** એ બળ છે જે આપણે સ્નાયુઓ વડે લગાડીએ છીએ, જેમ કે ડોલ ઉપાડવી કે દડાને લાત મારવી.\n\n**ઘર્ષણ** સંપર્કમાં રહેલી બે સપાટી વચ્ચે લાગે છે અને ગતિનો વિરોધ કરે છે."
+            },
+            {
+              "type": "text",
+              "title": "બિનસંપર્ક બળ",
+              "text": "કેટલાંક બળ અડક્યા વગર, દૂરથી લાગે છે.\n\n**ચુંબકીય બળ**: ચુંબક દૂરથી લોખંડની ટાંકણીઓ ખેંચે છે.\n\n**સ્થિત વિદ્યુત બળ**: સૂકા વાળમાં ઘસેલો પ્લાસ્ટિકનો કાંસકો કાગળના નાના ટુકડા ખેંચે છે.\n\n**ગુરુત્વાકર્ષણ બળ**: પૃથ્વી દરેક વસ્તુને પોતાની તરફ ખેંચે છે."
+            },
+            {
+              "type": "example",
+              "problem": "ઉપર ફેંકેલો દડો પાછો નીચે આવે છે. કયું બળ તેને નીચે ખેંચે છે? તે સંપર્ક બળ છે કે બિનસંપર્ક બળ?",
+              "steps": [
+                "હવામાં દડાને કોઈ વસ્તુ અડકતી નથી.",
+                "છતાં તે ધીમો પડે છે, અટકે છે અને પાછો પડે છે.",
+                "પૃથ્વીનું ગુરુત્વાકર્ષણ તેને દૂરથી ખેંચે છે."
+              ],
+              "answer": "ગુરુત્વાકર્ષણ, જે બિનસંપર્ક બળ છે."
+            },
+            {
+              "type": "tip",
+              "text": "કોઈ વસ્તુનું વજન એ તેના પર લાગતું ગુરુત્વાકર્ષણ બળ છે. બળ ન્યૂટન (N) માં મપાય છે."
+            },
+            {
+              "type": "activity",
+              "title": "વિદ્યુતભારિત કાંસકો",
+              "text": "પ્લાસ્ટિકની ફૂટપટ્ટી કે કાંસકાને સૂકા વાળમાં ઘસીને કાગળના નાના ટુકડા પાસે લાવો. પછી એ જ સ્ટીલની ચમચી સાથે કરો. તમે શું જોયું?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "બળ",
+              "meaning": "ધક્કો કે ખેંચાણ"
+            },
+            {
+              "term": "સંપર્ક બળ",
+              "meaning": "જે બળ વસ્તુઓ અડકે ત્યારે જ લાગે"
+            },
+            {
+              "term": "બિનસંપર્ક બળ",
+              "meaning": "જે બળ દૂરથી લાગે"
+            },
+            {
+              "term": "ગુરુત્વાકર્ષણ",
+              "meaning": "પૃથ્વીનું દરેક વસ્તુ પરનું ખેંચાણ"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "force-is",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What is a force?",
+              "options": [
+                {
+                  "text": "A push or a pull",
+                  "correct": true
+                },
+                {
+                  "text": "A kind of energy drink",
+                  "correct": false
+                },
+                {
+                  "text": "Only a pull",
+                  "correct": false
+                }
+              ],
+              "explanation": "A force is any push or pull on an object."
+            },
+            "hi": {
+              "stem": "बल क्या है?",
+              "options": [
+                {
+                  "text": "धक्का या खिंचाव",
+                  "correct": true
+                },
+                {
+                  "text": "एक तरह का पेय",
+                  "correct": false
+                },
+                {
+                  "text": "सिर्फ़ खिंचाव",
+                  "correct": false
+                }
+              ],
+              "explanation": "किसी वस्तु पर लगा कोई भी धक्का या खिंचाव बल है।"
+            },
+            "gu": {
+              "stem": "બળ શું છે?",
+              "options": [
+                {
+                  "text": "ધક્કો કે ખેંચાણ",
+                  "correct": true
+                },
+                {
+                  "text": "એક પ્રકારનું પીણું",
+                  "correct": false
+                },
+                {
+                  "text": "ફક્ત ખેંચાણ",
+                  "correct": false
+                }
+              ],
+              "explanation": "કોઈ વસ્તુ પર લાગતો કોઈ પણ ધક્કો કે ખેંચાણ બળ છે."
+            }
+          }
+        },
+        {
+          "id": "non-contact",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which of these is a non-contact force?",
+              "options": [
+                {
+                  "text": "Magnetic force",
+                  "correct": true
+                },
+                {
+                  "text": "Muscular force",
+                  "correct": false
+                },
+                {
+                  "text": "Friction",
+                  "correct": false
+                }
+              ],
+              "explanation": "A magnet can pull iron without touching it. Muscular force and friction need contact."
+            },
+            "hi": {
+              "stem": "इनमें से कौन असंपर्क बल है?",
+              "options": [
+                {
+                  "text": "चुंबकीय बल",
+                  "correct": true
+                },
+                {
+                  "text": "पेशीय बल",
+                  "correct": false
+                },
+                {
+                  "text": "घर्षण",
+                  "correct": false
+                }
+              ],
+              "explanation": "चुंबक लोहे को बिना छुए खींच सकता है। पेशीय बल और घर्षण के लिए संपर्क ज़रूरी है।"
+            },
+            "gu": {
+              "stem": "આમાંથી કયું બિનસંપર્ક બળ છે?",
+              "options": [
+                {
+                  "text": "ચુંબકીય બળ",
+                  "correct": true
+                },
+                {
+                  "text": "સ્નાયુબળ",
+                  "correct": false
+                },
+                {
+                  "text": "ઘર્ષણ",
+                  "correct": false
+                }
+              ],
+              "explanation": "ચુંબક લોખંડને અડક્યા વગર ખેંચી શકે. સ્નાયુબળ અને ઘર્ષણ માટે સંપર્ક જરૂરી છે."
+            }
+          }
+        },
+        {
+          "id": "ball-down",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What makes a ball thrown upwards come back down?",
+              "options": [
+                {
+                  "text": "Gravity",
+                  "correct": true
+                },
+                {
+                  "text": "Friction",
+                  "correct": false
+                },
+                {
+                  "text": "Magnetic force",
+                  "correct": false
+                }
+              ],
+              "explanation": "The Earth's gravity pulls the ball back down."
+            },
+            "hi": {
+              "stem": "ऊपर फेंकी गई गेंद को वापस नीचे कौन लाता है?",
+              "options": [
+                {
+                  "text": "गुरुत्वाकर्षण",
+                  "correct": true
+                },
+                {
+                  "text": "घर्षण",
+                  "correct": false
+                },
+                {
+                  "text": "चुंबकीय बल",
+                  "correct": false
+                }
+              ],
+              "explanation": "पृथ्वी का गुरुत्वाकर्षण गेंद को वापस नीचे खींचता है।"
+            },
+            "gu": {
+              "stem": "ઉપર ફેંકેલા દડાને પાછો નીચે કોણ લાવે છે?",
+              "options": [
+                {
+                  "text": "ગુરુત્વાકર્ષણ",
+                  "correct": true
+                },
+                {
+                  "text": "ઘર્ષણ",
+                  "correct": false
+                },
+                {
+                  "text": "ચુંબકીય બળ",
+                  "correct": false
+                }
+              ],
+              "explanation": "પૃથ્વીનું ગુરુત્વાકર્ષણ દડાને પાછો નીચે ખેંચે છે."
+            }
+          }
+        },
+        {
+          "id": "si-unit",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "The SI unit of force is the ___.",
+              "answer": "newton",
+              "accept": ["newtons", "N"],
+              "explanation": "Force is measured in newtons, written N."
+            },
+            "hi": {
+              "stem": "बल का SI मात्रक ___ है।",
+              "answer": "न्यूटन",
+              "accept": ["N"],
+              "explanation": "बल को न्यूटन में मापते हैं, जिसे N लिखते हैं।"
+            },
+            "gu": {
+              "stem": "બળનો SI એકમ ___ છે.",
+              "answer": "ન્યૂટન",
+              "accept": ["N"],
+              "explanation": "બળ ન્યૂટનમાં મપાય છે, જે N લખાય છે."
+            }
+          }
+        },
+        {
+          "id": "comb-paper",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "A comb rubbed in dry hair picks up bits of paper. Which force is this?",
+              "options": [
+                {
+                  "text": "Electrostatic force",
+                  "correct": true
+                },
+                {
+                  "text": "Muscular force",
+                  "correct": false
+                },
+                {
+                  "text": "Magnetic force",
+                  "correct": false
+                }
+              ],
+              "explanation": "Rubbing gives the comb an electric charge, which attracts paper: electrostatic force."
+            },
+            "hi": {
+              "stem": "सूखे बालों में रगड़ा गया कंघा काग़ज़ के टुकड़े उठा लेता है। यह कौन-सा बल है?",
+              "options": [
+                {
+                  "text": "स्थिरवैद्युत बल",
+                  "correct": true
+                },
+                {
+                  "text": "पेशीय बल",
+                  "correct": false
+                },
+                {
+                  "text": "चुंबकीय बल",
+                  "correct": false
+                }
+              ],
+              "explanation": "रगड़ने से कंघे पर विद्युत आवेश आता है, जो काग़ज़ को खींचता है: स्थिरवैद्युत बल।"
+            },
+            "gu": {
+              "stem": "સૂકા વાળમાં ઘસેલો કાંસકો કાગળના ટુકડા ઉપાડે છે. આ કયું બળ છે?",
+              "options": [
+                {
+                  "text": "સ્થિત વિદ્યુત બળ",
+                  "correct": true
+                },
+                {
+                  "text": "સ્નાયુબળ",
+                  "correct": false
+                },
+                {
+                  "text": "ચુંબકીય બળ",
+                  "correct": false
+                }
+              ],
+              "explanation": "ઘસવાથી કાંસકા પર વિદ્યુતભાર આવે છે, જે કાગળને ખેંચે છે: સ્થિત વિદ્યુત બળ."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "g8-science-friction",
+      "title": {
+        "en": "Friction",
+        "hi": "घर्षण",
+        "gu": "ઘર્ષણ"
+      },
+      "est_minutes": 9,
+      "prerequisites": ["g8-science-contact-forces"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Explain what friction is and what affects it",
+            "Give ways friction helps and ways to reduce it"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Friction** is a force between two surfaces that touch each other. It always acts **against the motion**, or against any attempt to move. A ball rolling on the ground slows down and stops because of friction."
+            },
+            {
+              "type": "text",
+              "title": "What affects friction",
+              "text": "**Rough surfaces** give more friction than smooth ones, because their tiny bumps catch on each other.\n\n**Pressing harder** increases friction.\n\nFriction also produces **heat**: rub your palms together and feel them get warm."
+            },
+            {
+              "type": "example",
+              "problem": "Why is it easier to walk on a dry road than on a wet, muddy one?",
+              "steps": [
+                "To walk, our shoes must grip the ground, which needs friction.",
+                "Water and mud make the surface slippery and reduce friction.",
+                "With less friction, our feet slide."
+              ],
+              "answer": "A dry road gives more friction, so our shoes grip it."
+            },
+            {
+              "type": "text",
+              "title": "Friend and foe",
+              "text": "**Useful**: friction lets us walk, write and hold things, and lets brakes stop a bicycle. Shoe soles and tyres have grooves to increase grip.\n\n**A nuisance**: friction wears out shoe soles and machine parts, and wastes energy as heat. We reduce it with oil and grease (lubricants), ball bearings, and smooth, streamlined shapes."
+            },
+            {
+              "type": "tip",
+              "text": "Rolling friction is much smaller than sliding friction. That is why heavy suitcases have wheels."
+            },
+            {
+              "type": "activity",
+              "title": "Marble race",
+              "text": "Roll a marble down a slope onto a smooth floor, then onto a cloth, then onto sand. On which surface does it go the farthest? Why?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "friction",
+              "meaning": "a force between surfaces in contact that opposes motion"
+            },
+            {
+              "term": "lubricant",
+              "meaning": "oil or grease used to reduce friction"
+            },
+            {
+              "term": "ball bearing",
+              "meaning": "small steel balls placed between moving parts to reduce friction"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "समझाना कि घर्षण क्या है और इस पर क्या असर डालता है",
+            "घर्षण के फ़ायदे और इसे कम करने के तरीक़े बताना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**घर्षण** एक-दूसरे को छूती दो सतहों के बीच का बल है। यह हमेशा **गति के विरुद्ध**, या चलने की किसी भी कोशिश के विरुद्ध लगता है। ज़मीन पर लुढ़कती गेंद घर्षण के कारण धीमी होकर रुक जाती है।"
+            },
+            {
+              "type": "text",
+              "title": "घर्षण पर क्या असर डालता है",
+              "text": "**खुरदरी सतहें** चिकनी सतहों से ज़्यादा घर्षण देती हैं, क्योंकि उनके छोटे-छोटे उभार एक-दूसरे में अटकते हैं।\n\n**ज़्यादा दबाने** से घर्षण बढ़ता है।\n\nघर्षण से **ऊष्मा** भी पैदा होती है: अपनी हथेलियाँ आपस में रगड़ो और उन्हें गर्म होते महसूस करो।"
+            },
+            {
+              "type": "example",
+              "problem": "गीली, कीचड़ भरी सड़क की बजाय सूखी सड़क पर चलना आसान क्यों है?",
+              "steps": [
+                "चलने के लिए जूतों को ज़मीन पकड़नी पड़ती है, जिसके लिए घर्षण चाहिए।",
+                "पानी और कीचड़ सतह को फिसलन भरा बनाकर घर्षण घटाते हैं।",
+                "कम घर्षण में पैर फिसलते हैं।"
+              ],
+              "answer": "सूखी सड़क ज़्यादा घर्षण देती है, इसलिए जूते उसे पकड़ पाते हैं।"
+            },
+            {
+              "type": "text",
+              "title": "दोस्त भी, दुश्मन भी",
+              "text": "**उपयोगी**: घर्षण से हम चल, लिख और चीज़ें पकड़ पाते हैं, और ब्रेक साइकिल को रोक पाते हैं। पकड़ बढ़ाने के लिए जूतों के तलों और टायरों पर खाँचे होते हैं।\n\n**परेशानी**: घर्षण जूतों के तले और मशीनों के पुर्ज़े घिसता है, और ऊर्जा को ऊष्मा के रूप में बर्बाद करता है। हम इसे तेल और ग्रीस (स्नेहक), बॉल बेयरिंग, और चिकनी, धारारेखित आकृतियों से कम करते हैं।"
+            },
+            {
+              "type": "tip",
+              "text": "लोटनिक (लुढ़कने वाला) घर्षण सर्पी (फिसलने वाले) घर्षण से बहुत कम होता है। इसीलिए भारी सूटकेसों में पहिये होते हैं।"
+            },
+            {
+              "type": "activity",
+              "title": "कंचों की दौड़",
+              "text": "एक कंचे को ढलान से चिकने फ़र्श पर, फिर कपड़े पर, फिर रेत पर लुढ़काओ। किस सतह पर वह सबसे दूर जाता है? क्यों?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "घर्षण",
+              "meaning": "संपर्क वाली सतहों के बीच गति का विरोध करने वाला बल"
+            },
+            {
+              "term": "स्नेहक",
+              "meaning": "घर्षण कम करने के लिए इस्तेमाल तेल या ग्रीस"
+            },
+            {
+              "term": "बॉल बेयरिंग",
+              "meaning": "घर्षण कम करने के लिए चलते पुर्ज़ों के बीच रखी स्टील की छोटी गोलियाँ"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "ઘર્ષણ શું છે અને તેના પર શેની અસર થાય છે તે સમજાવવું",
+            "ઘર્ષણના ફાયદા અને તેને ઘટાડવાની રીતો કહેવી"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**ઘર્ષણ** એકબીજાને અડકતી બે સપાટી વચ્ચેનું બળ છે. તે હંમેશાં **ગતિની વિરુદ્ધ**, કે ખસવાના કોઈ પણ પ્રયત્નની વિરુદ્ધ લાગે છે. જમીન પર ગબડતો દડો ઘર્ષણને કારણે ધીમો પડીને અટકી જાય છે."
+            },
+            {
+              "type": "text",
+              "title": "ઘર્ષણ પર શેની અસર થાય છે",
+              "text": "**ખરબચડી સપાટીઓ** લીસી સપાટીઓ કરતાં વધુ ઘર્ષણ આપે છે, કારણ કે તેના નાના નાના ઉપસાવ એકબીજામાં ભરાય છે.\n\n**વધુ દબાવવાથી** ઘર્ષણ વધે છે.\n\nઘર્ષણથી **ઉષ્મા** પણ પેદા થાય છે: તમારી હથેળીઓ એકબીજા સાથે ઘસો અને તેને ગરમ થતી અનુભવો."
+            },
+            {
+              "type": "example",
+              "problem": "ભીના, કાદવવાળા રસ્તા કરતાં સૂકા રસ્તા પર ચાલવું કેમ સહેલું છે?",
+              "steps": [
+                "ચાલવા માટે જોડાંએ જમીન પકડવી પડે છે, જેના માટે ઘર્ષણ જોઈએ.",
+                "પાણી અને કાદવ સપાટીને લપસણી બનાવીને ઘર્ષણ ઘટાડે છે.",
+                "ઓછા ઘર્ષણમાં પગ લપસે છે."
+              ],
+              "answer": "સૂકો રસ્તો વધુ ઘર્ષણ આપે છે, તેથી જોડાં તેને પકડી શકે છે."
+            },
+            {
+              "type": "text",
+              "title": "મિત્ર પણ, દુશ્મન પણ",
+              "text": "**ઉપયોગી**: ઘર્ષણથી આપણે ચાલી, લખી અને વસ્તુઓ પકડી શકીએ છીએ, અને બ્રેક સાઇકલને રોકી શકે છે. પકડ વધારવા જોડાંનાં તળિયાં અને ટાયર પર ખાંચા હોય છે.\n\n**મુશ્કેલી**: ઘર્ષણ જોડાંનાં તળિયાં અને મશીનના ભાગો ઘસી નાખે છે, અને ઊર્જાને ઉષ્મા રૂપે વેડફે છે. આપણે તેને તેલ અને ગ્રીસ (ઊંજણ), બોલ બેરિંગ, અને લીસા, ધારારેખી આકારો વડે ઘટાડીએ છીએ."
+            },
+            {
+              "type": "tip",
+              "text": "ગબડવાનું (રોલિંગ) ઘર્ષણ સરકવાના ઘર્ષણ કરતાં ઘણું ઓછું હોય છે. તેથી ભારે સૂટકેસને પૈડાં હોય છે."
+            },
+            {
+              "type": "activity",
+              "title": "લખોટીની દોડ",
+              "text": "એક લખોટીને ઢાળ પરથી લીસી ભોંય પર, પછી કપડા પર, પછી રેતી પર ગબડાવો. કઈ સપાટી પર તે સૌથી દૂર જાય છે? કેમ?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ઘર્ષણ",
+              "meaning": "સંપર્કમાં રહેલી સપાટીઓ વચ્ચે ગતિનો વિરોધ કરતું બળ"
+            },
+            {
+              "term": "ઊંજણ",
+              "meaning": "ઘર્ષણ ઘટાડવા વપરાતું તેલ કે ગ્રીસ"
+            },
+            {
+              "term": "બોલ બેરિંગ",
+              "meaning": "ઘર્ષણ ઘટાડવા ફરતા ભાગો વચ્ચે મૂકેલી સ્ટીલની નાની ગોળીઓ"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "acts-against",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "In which direction does friction act?",
+              "options": [
+                {
+                  "text": "Against the motion",
+                  "correct": true
+                },
+                {
+                  "text": "In the direction of motion",
+                  "correct": false
+                },
+                {
+                  "text": "Only upwards",
+                  "correct": false
+                }
+              ],
+              "explanation": "Friction always opposes motion."
+            },
+            "hi": {
+              "stem": "घर्षण किस दिशा में लगता है?",
+              "options": [
+                {
+                  "text": "गति के विरुद्ध",
+                  "correct": true
+                },
+                {
+                  "text": "गति की दिशा में",
+                  "correct": false
+                },
+                {
+                  "text": "सिर्फ़ ऊपर की ओर",
+                  "correct": false
+                }
+              ],
+              "explanation": "घर्षण हमेशा गति का विरोध करता है।"
+            },
+            "gu": {
+              "stem": "ઘર્ષણ કઈ દિશામાં લાગે છે?",
+              "options": [
+                {
+                  "text": "ગતિની વિરુદ્ધ",
+                  "correct": true
+                },
+                {
+                  "text": "ગતિની દિશામાં",
+                  "correct": false
+                },
+                {
+                  "text": "ફક્ત ઉપરની તરફ",
+                  "correct": false
+                }
+              ],
+              "explanation": "ઘર્ષણ હંમેશાં ગતિનો વિરોધ કરે છે."
+            }
+          }
+        },
+        {
+          "id": "marble-farthest",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "On which surface will a marble roll the farthest?",
+              "options": [
+                {
+                  "text": "A smooth floor",
+                  "correct": true
+                },
+                {
+                  "text": "Sand",
+                  "correct": false
+                },
+                {
+                  "text": "A carpet",
+                  "correct": false
+                }
+              ],
+              "explanation": "A smooth floor gives the least friction, so the marble keeps rolling longer."
+            },
+            "hi": {
+              "stem": "कंचा किस सतह पर सबसे दूर तक लुढ़केगा?",
+              "options": [
+                {
+                  "text": "चिकना फ़र्श",
+                  "correct": true
+                },
+                {
+                  "text": "रेत",
+                  "correct": false
+                },
+                {
+                  "text": "दरी",
+                  "correct": false
+                }
+              ],
+              "explanation": "चिकना फ़र्श सबसे कम घर्षण देता है, इसलिए कंचा ज़्यादा देर लुढ़कता रहता है।"
+            },
+            "gu": {
+              "stem": "લખોટી કઈ સપાટી પર સૌથી દૂર સુધી ગબડશે?",
+              "options": [
+                {
+                  "text": "લીસી ભોંય",
+                  "correct": true
+                },
+                {
+                  "text": "રેતી",
+                  "correct": false
+                },
+                {
+                  "text": "શેતરંજી",
+                  "correct": false
+                }
+              ],
+              "explanation": "લીસી ભોંય સૌથી ઓછું ઘર્ષણ આપે છે, તેથી લખોટી વધુ વાર ગબડતી રહે છે."
+            }
+          }
+        },
+        {
+          "id": "tyre-grooves",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Why do tyres have grooves?",
+              "options": [
+                {
+                  "text": "To increase friction and grip",
+                  "correct": true
+                },
+                {
+                  "text": "To make them lighter",
+                  "correct": false
+                },
+                {
+                  "text": "To reduce friction",
+                  "correct": false
+                }
+              ],
+              "explanation": "Grooves increase friction with the road, so tyres grip better, even when the road is wet."
+            },
+            "hi": {
+              "stem": "टायरों पर खाँचे क्यों होते हैं?",
+              "options": [
+                {
+                  "text": "घर्षण और पकड़ बढ़ाने के लिए",
+                  "correct": true
+                },
+                {
+                  "text": "उन्हें हल्का करने के लिए",
+                  "correct": false
+                },
+                {
+                  "text": "घर्षण घटाने के लिए",
+                  "correct": false
+                }
+              ],
+              "explanation": "खाँचे सड़क के साथ घर्षण बढ़ाते हैं, जिससे गीली सड़क पर भी टायर अच्छी पकड़ बनाते हैं।"
+            },
+            "gu": {
+              "stem": "ટાયર પર ખાંચા કેમ હોય છે?",
+              "options": [
+                {
+                  "text": "ઘર્ષણ અને પકડ વધારવા",
+                  "correct": true
+                },
+                {
+                  "text": "તેને હલકાં બનાવવા",
+                  "correct": false
+                },
+                {
+                  "text": "ઘર્ષણ ઘટાડવા",
+                  "correct": false
+                }
+              ],
+              "explanation": "ખાંચા રસ્તા સાથે ઘર્ષણ વધારે છે, તેથી ભીના રસ્તે પણ ટાયર સારી પકડ રાખે છે."
+            }
+          }
+        },
+        {
+          "id": "lubricants",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Oil and grease used to reduce friction are called ___.",
+              "answer": "lubricants",
+              "accept": ["lubricant"],
+              "explanation": "Lubricants form a slippery layer between surfaces and reduce friction."
+            },
+            "hi": {
+              "stem": "घर्षण कम करने के लिए इस्तेमाल होने वाले तेल और ग्रीस को ___ कहते हैं।",
+              "answer": "स्नेहक",
+              "explanation": "स्नेहक सतहों के बीच फिसलन भरी परत बनाकर घर्षण कम करते हैं।"
+            },
+            "gu": {
+              "stem": "ઘર્ષણ ઘટાડવા વપરાતાં તેલ અને ગ્રીસને ___ કહે છે.",
+              "answer": "ઊંજણ",
+              "accept": ["સ્નેહક", "ઊંજણ દ્રવ્યો"],
+              "explanation": "ઊંજણ સપાટીઓ વચ્ચે લપસણું પડ બનાવીને ઘર્ષણ ઘટાડે છે."
+            }
+          }
+        },
+        {
+          "id": "warm-palms",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Why do your palms feel warm when you rub them together?",
+              "options": [
+                {
+                  "text": "Friction produces heat",
+                  "correct": true
+                },
+                {
+                  "text": "Gravity pulls them",
+                  "correct": false
+                },
+                {
+                  "text": "Magnetism",
+                  "correct": false
+                }
+              ],
+              "explanation": "Rubbing creates friction, and friction produces heat."
+            },
+            "hi": {
+              "stem": "हथेलियाँ रगड़ने पर वे गर्म क्यों लगती हैं?",
+              "options": [
+                {
+                  "text": "घर्षण से ऊष्मा पैदा होती है",
+                  "correct": true
+                },
+                {
+                  "text": "गुरुत्वाकर्षण उन्हें खींचता है",
+                  "correct": false
+                },
+                {
+                  "text": "चुंबकत्व",
+                  "correct": false
+                }
+              ],
+              "explanation": "रगड़ने से घर्षण होता है, और घर्षण से ऊष्मा पैदा होती है।"
+            },
+            "gu": {
+              "stem": "હથેળીઓ ઘસવાથી તે ગરમ કેમ લાગે છે?",
+              "options": [
+                {
+                  "text": "ઘર્ષણથી ઉષ્મા પેદા થાય છે",
+                  "correct": true
+                },
+                {
+                  "text": "ગુરુત્વાકર્ષણ તેને ખેંચે છે",
+                  "correct": false
+                },
+                {
+                  "text": "ચુંબકત્વ",
+                  "correct": false
+                }
+              ],
+              "explanation": "ઘસવાથી ઘર્ષણ થાય છે, અને ઘર્ષણથી ઉષ્મા પેદા થાય છે."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

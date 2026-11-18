@@ -6,3 +6,4 @@ test-results
 docs/diagrams/*.svg
 docs/design/*.html
 supabase/templates
+supabase/.temp

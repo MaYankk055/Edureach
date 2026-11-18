@@ -4,16 +4,24 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils";
-import { NAV_SECTIONS, isActive } from "./nav-items";
+import { useAccountRole } from "@/lib/use-role";
+import { useApp } from "@/stores/app";
+import { NAV_SECTIONS, isActive, roleNavFor, type NavItem } from "./nav-items";
 import { UsageMeter } from "./usage-meter";
 
 /** Navigation shared by the desktop sidebar and the phone drawer. */
 export function SidebarNav({ onNavigate }: { onNavigate?: () => void }) {
   const t = useTranslations("nav");
   const pathname = usePathname();
+  const signedIn = useApp((s) => !!s.session);
+  const role = useAccountRole();
+  const adult = roleNavFor(role, signedIn);
+  const sections: { key: string; items: NavItem[] }[] = adult.length
+    ? [...NAV_SECTIONS, { key: "adults", items: adult }]
+    : NAV_SECTIONS;
   return (
     <div className="flex h-full flex-col gap-1">
-      {NAV_SECTIONS.map((section) => (
+      {sections.map((section) => (
         <div key={section.key} className="flex flex-col gap-0.5">
           <h2 className="text-muted mx-2.5 mt-3.5 mb-1.5 text-xs font-bold tracking-[0.09em] uppercase">
             {t(section.key)}

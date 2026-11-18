@@ -59,3 +59,8 @@ public/sw.js.map
 
 # local-only Playwright config (uses the system Chrome)
 pw.local.config.ts
+
+# Built by `pnpm content build` (never commit: preview packs contain unreviewed text)
+/public/content/
+/public/content-preview/
+/supabase/content/

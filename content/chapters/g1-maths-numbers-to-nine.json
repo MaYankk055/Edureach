@@ -1,0 +1,853 @@
+{
+  "key": "g1-maths-numbers-to-nine",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "maths",
+  "number": 1,
+  "title": {
+    "en": "Numbers up to 9",
+    "hi": "9 तक की संख्याएँ",
+    "gu": "9 સુધીની સંખ્યાઓ"
+  },
+  "ncert_ref": "Joyful Mathematics (Class 1): counting and comparing numbers up to 9",
+  "source": "ncert-joyful-mathematics",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "concepts": [
+    {
+      "slug": "g1-maths-counting-to-nine",
+      "title": {
+        "en": "Counting up to 9",
+        "hi": "9 तक गिनती",
+        "gu": "9 સુધી ગણતરી"
+      },
+      "est_minutes": 5,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Count things up to 9", "Say how many things are in a group"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We count to find out **how many** things there are. Touch each thing once and say the next number: 1, 2, 3 and so on.\n\nThe last number you say tells you how many things there are."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [5],
+                "shape": "dot"
+              },
+              "alt": "Five dots in a row",
+              "caption": "1, 2, 3, 4, 5. There are 5 dots."
+            },
+            {
+              "type": "example",
+              "problem": "Meena puts mangoes in a basket. She touches each mango and counts: 1, 2, 3, 4, 5, 6, 7. How many mangoes are there?",
+              "steps": [
+                "Touch the first mango and say 1.",
+                "Touch one new mango for each new number.",
+                "The last number Meena says is 7."
+              ],
+              "answer": "There are 7 mangoes."
+            },
+            {
+              "type": "tip",
+              "text": "Do not count the same thing twice. Move each thing to one side after you count it."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [9],
+                "shape": "star"
+              },
+              "alt": "Nine stars in a row",
+              "caption": "Count the stars. There are 9."
+            },
+            {
+              "type": "activity",
+              "title": "Try it at home",
+              "text": "Collect some small stones or buttons. Make a group of 6. Then make a group of 9. Count each group out loud with someone at home."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "count",
+              "meaning": "say numbers in order to find how many"
+            },
+            {
+              "term": "number",
+              "meaning": "a word or sign that tells how many"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["9 तक चीज़ें गिनना", "बताना कि किसी समूह में कितनी चीज़ें हैं"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "हम यह जानने के लिए गिनते हैं कि **कितनी** चीज़ें हैं। हर चीज़ को एक बार छुओ और अगली संख्या बोलो: 1, 2, 3 और आगे।\n\nजो संख्या तुम आख़िर में बोलते हो, वही बताती है कि कितनी चीज़ें हैं।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [5],
+                "shape": "dot"
+              },
+              "alt": "एक पंक्ति में पाँच बिंदु",
+              "caption": "1, 2, 3, 4, 5. यहाँ 5 बिंदु हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "मीना टोकरी में आम रखती है। वह हर आम को छूकर गिनती है: 1, 2, 3, 4, 5, 6, 7। कितने आम हैं?",
+              "steps": [
+                "पहले आम को छुओ और 1 बोलो।",
+                "हर नई संख्या के लिए एक नया आम छुओ।",
+                "मीना आख़िर में 7 बोलती है।"
+              ],
+              "answer": "7 आम हैं।"
+            },
+            {
+              "type": "tip",
+              "text": "एक ही चीज़ को दो बार मत गिनो। गिनने के बाद हर चीज़ को एक तरफ़ रख दो।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [9],
+                "shape": "star"
+              },
+              "alt": "एक पंक्ति में नौ तारे",
+              "caption": "तारे गिनो। यहाँ 9 तारे हैं।"
+            },
+            {
+              "type": "activity",
+              "title": "घर पर करके देखो",
+              "text": "कुछ छोटे पत्थर या बटन इकट्ठा करो। 6 का एक समूह बनाओ। फिर 9 का एक समूह बनाओ। घर पर किसी के साथ हर समूह को ज़ोर से गिनो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "गिनना",
+              "meaning": "कितनी चीज़ें हैं, यह जानने के लिए संख्याएँ क्रम से बोलना"
+            },
+            {
+              "term": "संख्या",
+              "meaning": "एक शब्द या चिह्न जो बताता है कि कितने हैं"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["9 સુધી વસ્તુઓ ગણવી", "કોઈ જૂથમાં કેટલી વસ્તુઓ છે તે કહેવું"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "કેટલી વસ્તુઓ છે તે જાણવા આપણે ગણીએ છીએ. દરેક વસ્તુને એક વાર અડકો અને પછીની સંખ્યા બોલો: 1, 2, 3 અને આગળ.\n\nતમે છેલ્લે જે સંખ્યા બોલો છો, તે કહે છે કે **કેટલી** વસ્તુઓ છે."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [5],
+                "shape": "dot"
+              },
+              "alt": "એક હારમાં પાંચ ટપકાં",
+              "caption": "1, 2, 3, 4, 5. અહીં 5 ટપકાં છે."
+            },
+            {
+              "type": "example",
+              "problem": "મીના ટોપલીમાં કેરી મૂકે છે. તે દરેક કેરીને અડકીને ગણે છે: 1, 2, 3, 4, 5, 6, 7. કેટલી કેરી છે?",
+              "steps": [
+                "પહેલી કેરીને અડકો અને 1 બોલો.",
+                "દરેક નવી સંખ્યા માટે એક નવી કેરીને અડકો.",
+                "મીના છેલ્લે 7 બોલે છે."
+              ],
+              "answer": "7 કેરી છે."
+            },
+            {
+              "type": "tip",
+              "text": "એક જ વસ્તુને બે વાર ન ગણો. ગણ્યા પછી દરેક વસ્તુને એક બાજુ મૂકી દો."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [9],
+                "shape": "star"
+              },
+              "alt": "એક હારમાં નવ તારા",
+              "caption": "તારા ગણો. અહીં 9 તારા છે."
+            },
+            {
+              "type": "activity",
+              "title": "ઘરે કરી જુઓ",
+              "text": "થોડા નાના પથ્થર કે બટન ભેગા કરો. 6 નું એક જૂથ બનાવો. પછી 9 નું એક જૂથ બનાવો. ઘરે કોઈની સાથે દરેક જૂથ મોટેથી ગણો."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ગણવું",
+              "meaning": "કેટલી વસ્તુઓ છે તે જાણવા સંખ્યાઓ ક્રમમાં બોલવી"
+            },
+            {
+              "term": "સંખ્યા",
+              "meaning": "એક શબ્દ કે ચિહ્ન જે કહે છે કે કેટલું છે"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "fingers",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "How many fingers are there on one hand?",
+              "options": [
+                {
+                  "text": "4",
+                  "correct": false
+                },
+                {
+                  "text": "5",
+                  "correct": true
+                },
+                {
+                  "text": "6",
+                  "correct": false
+                }
+              ],
+              "hint": "Touch each finger and count.",
+              "explanation": "Count the fingers on one hand: 1, 2, 3, 4, 5. There are 5."
+            },
+            "hi": {
+              "stem": "एक हाथ में कितनी उँगलियाँ होती हैं?",
+              "options": [
+                {
+                  "text": "4",
+                  "correct": false
+                },
+                {
+                  "text": "5",
+                  "correct": true
+                },
+                {
+                  "text": "6",
+                  "correct": false
+                }
+              ],
+              "hint": "हर उँगली को छूकर गिनो।",
+              "explanation": "एक हाथ की उँगलियाँ गिनो: 1, 2, 3, 4, 5। कुल 5 हैं।"
+            },
+            "gu": {
+              "stem": "એક હાથમાં કેટલી આંગળીઓ હોય છે?",
+              "options": [
+                {
+                  "text": "4",
+                  "correct": false
+                },
+                {
+                  "text": "5",
+                  "correct": true
+                },
+                {
+                  "text": "6",
+                  "correct": false
+                }
+              ],
+              "hint": "દરેક આંગળીને અડકીને ગણો.",
+              "explanation": "એક હાથની આંગળીઓ ગણો: 1, 2, 3, 4, 5. કુલ 5 છે."
+            }
+          }
+        },
+        {
+          "id": "after-six",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "When we count, which number comes just after 6?",
+              "options": [
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "7",
+                  "correct": true
+                },
+                {
+                  "text": "8",
+                  "correct": false
+                }
+              ],
+              "explanation": "We count 5, 6, 7. So 7 comes just after 6."
+            },
+            "hi": {
+              "stem": "गिनते समय 6 के ठीक बाद कौन-सी संख्या आती है?",
+              "options": [
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "7",
+                  "correct": true
+                },
+                {
+                  "text": "8",
+                  "correct": false
+                }
+              ],
+              "explanation": "हम गिनते हैं 5, 6, 7। इसलिए 6 के ठीक बाद 7 आता है।"
+            },
+            "gu": {
+              "stem": "ગણતી વખતે 6 પછી તરત કઈ સંખ્યા આવે?",
+              "options": [
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "7",
+                  "correct": true
+                },
+                {
+                  "text": "8",
+                  "correct": false
+                }
+              ],
+              "explanation": "આપણે ગણીએ છીએ 5, 6, 7. તેથી 6 પછી તરત 7 આવે."
+            }
+          }
+        },
+        {
+          "id": "missing-four",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Fill in the missing number: 1, 2, 3, ___, 5",
+              "answer": "4",
+              "hint": "Say the numbers out loud.",
+              "explanation": "Counting goes 1, 2, 3, 4, 5. The missing number is 4."
+            },
+            "hi": {
+              "stem": "छूटी हुई संख्या भरो: 1, 2, 3, ___, 5",
+              "answer": "4",
+              "hint": "संख्याएँ ज़ोर से बोलो।",
+              "explanation": "गिनती 1, 2, 3, 4, 5 होती है। छूटी हुई संख्या 4 है।"
+            },
+            "gu": {
+              "stem": "ખૂટતી સંખ્યા લખો: 1, 2, 3, ___, 5",
+              "answer": "4",
+              "hint": "સંખ્યાઓ મોટેથી બોલો.",
+              "explanation": "ગણતરી 1, 2, 3, 4, 5 છે. ખૂટતી સંખ્યા 4 છે."
+            }
+          }
+        },
+        {
+          "id": "pencils",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Ravi has 2 pencils. His sister gives him 1 more pencil. How many pencils does Ravi have now?",
+              "options": [
+                {
+                  "text": "1",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": false
+                },
+                {
+                  "text": "3",
+                  "correct": true
+                }
+              ],
+              "explanation": "Count all the pencils: 1, 2, and then 3. Ravi has 3 pencils."
+            },
+            "hi": {
+              "stem": "रवि के पास 2 पेंसिलें हैं। उसकी बहन उसे 1 और पेंसिल देती है। अब रवि के पास कितनी पेंसिलें हैं?",
+              "options": [
+                {
+                  "text": "1",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": false
+                },
+                {
+                  "text": "3",
+                  "correct": true
+                }
+              ],
+              "explanation": "सब पेंसिलें गिनो: 1, 2, और फिर 3। रवि के पास 3 पेंसिलें हैं।"
+            },
+            "gu": {
+              "stem": "રવિ પાસે 2 પેન્સિલ છે. તેની બહેન તેને 1 વધુ પેન્સિલ આપે છે. હવે રવિ પાસે કેટલી પેન્સિલ છે?",
+              "options": [
+                {
+                  "text": "1",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": false
+                },
+                {
+                  "text": "3",
+                  "correct": true
+                }
+              ],
+              "explanation": "બધી પેન્સિલ ગણો: 1, 2, અને પછી 3. રવિ પાસે 3 પેન્સિલ છે."
+            }
+          }
+        },
+        {
+          "id": "cat-legs",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "A cat has ___ legs.",
+              "answer": "4",
+              "explanation": "Count a cat's legs: 1, 2, 3, 4. A cat has 4 legs."
+            },
+            "hi": {
+              "stem": "एक बिल्ली के ___ पैर होते हैं।",
+              "answer": "4",
+              "explanation": "बिल्ली के पैर गिनो: 1, 2, 3, 4। बिल्ली के 4 पैर होते हैं।"
+            },
+            "gu": {
+              "stem": "બિલાડીને ___ પગ હોય છે.",
+              "answer": "4",
+              "explanation": "બિલાડીના પગ ગણો: 1, 2, 3, 4. બિલાડીને 4 પગ હોય છે."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "g1-maths-more-and-less",
+      "title": {
+        "en": "More, less and equal",
+        "hi": "ज़्यादा, कम और बराबर",
+        "gu": "વધારે, ઓછું અને સરખું"
+      },
+      "est_minutes": 5,
+      "prerequisites": ["g1-maths-counting-to-nine"],
+      "lesson": {
+        "en": {
+          "objectives": ["Compare two groups", "Use the words more, less and equal"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "When we compare two groups, the group with **more** things has the bigger number. The group with **less** things has the smaller number.\n\nIf both groups have the same number of things, they are **equal**."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [6, 3],
+                "shape": "dot"
+              },
+              "alt": "A group of 6 dots and a group of 3 dots",
+              "caption": "6 is more than 3."
+            },
+            {
+              "type": "example",
+              "problem": "Anil has 4 laddoos. Sara has 7 laddoos. Who has more?",
+              "steps": [
+                "Count Anil's laddoos: 4.",
+                "Count Sara's laddoos: 7.",
+                "When we count, 7 comes after 4, so 7 is more."
+              ],
+              "answer": "Sara has more laddoos."
+            },
+            {
+              "type": "tip",
+              "text": "A number that comes later when we count is more. A number that comes earlier is less."
+            },
+            {
+              "type": "activity",
+              "title": "Match and see",
+              "text": "Put some spoons in one row and some cups in another row. Match one spoon with one cup. If some spoons are left over, there are more spoons."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "more",
+              "meaning": "the bigger number of things"
+            },
+            {
+              "term": "less",
+              "meaning": "the smaller number of things"
+            },
+            {
+              "term": "equal",
+              "meaning": "the same number of things"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["दो समूहों की तुलना करना", "ज़्यादा, कम और बराबर शब्दों का प्रयोग करना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "जब हम दो समूहों की तुलना करते हैं, तो जिस समूह में **ज़्यादा** चीज़ें होती हैं, उसकी संख्या बड़ी होती है। जिस समूह में **कम** चीज़ें होती हैं, उसकी संख्या छोटी होती है।\n\nअगर दोनों समूहों में चीज़ों की संख्या एक जैसी हो, तो वे **बराबर** हैं।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [6, 3],
+                "shape": "dot"
+              },
+              "alt": "6 बिंदुओं का एक समूह और 3 बिंदुओं का एक समूह",
+              "caption": "6, 3 से ज़्यादा है।"
+            },
+            {
+              "type": "example",
+              "problem": "अनिल के पास 4 लड्डू हैं। सारा के पास 7 लड्डू हैं। किसके पास ज़्यादा हैं?",
+              "steps": [
+                "अनिल के लड्डू गिनो: 4।",
+                "सारा के लड्डू गिनो: 7।",
+                "गिनते समय 7, 4 के बाद आता है, इसलिए 7 ज़्यादा है।"
+              ],
+              "answer": "सारा के पास ज़्यादा लड्डू हैं।"
+            },
+            {
+              "type": "tip",
+              "text": "गिनते समय जो संख्या बाद में आती है, वह ज़्यादा होती है। जो पहले आती है, वह कम होती है।"
+            },
+            {
+              "type": "activity",
+              "title": "मिलाकर देखो",
+              "text": "कुछ चम्मच एक पंक्ति में और कुछ कप दूसरी पंक्ति में रखो। एक चम्मच को एक कप से मिलाओ। अगर कुछ चम्मच बच जाएँ, तो चम्मच ज़्यादा हैं।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ज़्यादा",
+              "meaning": "चीज़ों की बड़ी संख्या"
+            },
+            {
+              "term": "कम",
+              "meaning": "चीज़ों की छोटी संख्या"
+            },
+            {
+              "term": "बराबर",
+              "meaning": "चीज़ों की एक जैसी संख्या"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["બે જૂથોની સરખામણી કરવી", "વધારે, ઓછું અને સરખું શબ્દો વાપરવા"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "જ્યારે આપણે બે જૂથોની સરખામણી કરીએ, ત્યારે જે જૂથમાં **વધારે** વસ્તુઓ હોય તેની સંખ્યા મોટી હોય છે. જે જૂથમાં **ઓછી** વસ્તુઓ હોય તેની સંખ્યા નાની હોય છે.\n\nજો બંને જૂથમાં વસ્તુઓની સંખ્યા એકસરખી હોય, તો તે **સરખાં** છે."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [6, 3],
+                "shape": "dot"
+              },
+              "alt": "6 ટપકાંનું એક જૂથ અને 3 ટપકાંનું એક જૂથ",
+              "caption": "6 એ 3 કરતાં વધારે છે."
+            },
+            {
+              "type": "example",
+              "problem": "અનિલ પાસે 4 લાડુ છે. સારા પાસે 7 લાડુ છે. કોની પાસે વધારે છે?",
+              "steps": [
+                "અનિલના લાડુ ગણો: 4.",
+                "સારાના લાડુ ગણો: 7.",
+                "ગણતી વખતે 7 એ 4 પછી આવે છે, તેથી 7 વધારે છે."
+              ],
+              "answer": "સારા પાસે વધારે લાડુ છે."
+            },
+            {
+              "type": "tip",
+              "text": "ગણતી વખતે જે સંખ્યા પછી આવે તે વધારે હોય છે. જે પહેલાં આવે તે ઓછી હોય છે."
+            },
+            {
+              "type": "activity",
+              "title": "જોડીને જુઓ",
+              "text": "થોડી ચમચી એક હારમાં અને થોડા કપ બીજી હારમાં મૂકો. એક ચમચીને એક કપ સાથે જોડો. જો થોડી ચમચી વધે, તો ચમચી વધારે છે."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "વધારે",
+              "meaning": "વસ્તુઓની મોટી સંખ્યા"
+            },
+            {
+              "term": "ઓછું",
+              "meaning": "વસ્તુઓની નાની સંખ્યા"
+            },
+            {
+              "term": "સરખું",
+              "meaning": "વસ્તુઓની એકસરખી સંખ્યા"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "more-5-8",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which number is more: 5 or 8?",
+              "options": [
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "8",
+                  "correct": true
+                }
+              ],
+              "explanation": "When we count, 8 comes after 5. So 8 is more."
+            },
+            "hi": {
+              "stem": "कौन-सी संख्या ज़्यादा है: 5 या 8?",
+              "options": [
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "8",
+                  "correct": true
+                }
+              ],
+              "explanation": "गिनते समय 8, 5 के बाद आता है। इसलिए 8 ज़्यादा है।"
+            },
+            "gu": {
+              "stem": "કઈ સંખ્યા વધારે છે: 5 કે 8?",
+              "options": [
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "8",
+                  "correct": true
+                }
+              ],
+              "explanation": "ગણતી વખતે 8 એ 5 પછી આવે છે. તેથી 8 વધારે છે."
+            }
+          }
+        },
+        {
+          "id": "less-9-2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which number is less: 9 or 2?",
+              "options": [
+                {
+                  "text": "9",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": true
+                }
+              ],
+              "explanation": "When we count, 2 comes before 9. So 2 is less."
+            },
+            "hi": {
+              "stem": "कौन-सी संख्या कम है: 9 या 2?",
+              "options": [
+                {
+                  "text": "9",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": true
+                }
+              ],
+              "explanation": "गिनते समय 2, 9 से पहले आता है। इसलिए 2 कम है।"
+            },
+            "gu": {
+              "stem": "કઈ સંખ્યા ઓછી છે: 9 કે 2?",
+              "options": [
+                {
+                  "text": "9",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": true
+                }
+              ],
+              "explanation": "ગણતી વખતે 2 એ 9 પહેલાં આવે છે. તેથી 2 ઓછી છે."
+            }
+          }
+        },
+        {
+          "id": "equal-balls",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Group A has 4 balls. Group B has 4 balls. Which is true?",
+              "options": [
+                {
+                  "text": "Group A has more",
+                  "correct": false
+                },
+                {
+                  "text": "Group B has more",
+                  "correct": false
+                },
+                {
+                  "text": "Both groups are equal",
+                  "correct": true
+                }
+              ],
+              "explanation": "Both groups have 4 balls, so they are equal."
+            },
+            "hi": {
+              "stem": "समूह A में 4 गेंदें हैं। समूह B में 4 गेंदें हैं। क्या सही है?",
+              "options": [
+                {
+                  "text": "समूह A में ज़्यादा हैं",
+                  "correct": false
+                },
+                {
+                  "text": "समूह B में ज़्यादा हैं",
+                  "correct": false
+                },
+                {
+                  "text": "दोनों समूह बराबर हैं",
+                  "correct": true
+                }
+              ],
+              "explanation": "दोनों समूहों में 4 गेंदें हैं, इसलिए वे बराबर हैं।"
+            },
+            "gu": {
+              "stem": "જૂથ A માં 4 દડા છે. જૂથ B માં 4 દડા છે. શું સાચું છે?",
+              "options": [
+                {
+                  "text": "જૂથ A માં વધારે છે",
+                  "correct": false
+                },
+                {
+                  "text": "જૂથ B માં વધારે છે",
+                  "correct": false
+                },
+                {
+                  "text": "બંને જૂથ સરખાં છે",
+                  "correct": true
+                }
+              ],
+              "explanation": "બંને જૂથમાં 4 દડા છે, તેથી તે સરખાં છે."
+            }
+          }
+        },
+        {
+          "id": "more-3-1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Which is more, 3 or 1? Write it: ___",
+              "answer": "3",
+              "explanation": "3 comes after 1 when we count, so 3 is more."
+            },
+            "hi": {
+              "stem": "कौन-सा ज़्यादा है, 3 या 1? लिखो: ___",
+              "answer": "3",
+              "explanation": "गिनते समय 3, 1 के बाद आता है, इसलिए 3 ज़्यादा है।"
+            },
+            "gu": {
+              "stem": "કયું વધારે છે, 3 કે 1? લખો: ___",
+              "answer": "3",
+              "explanation": "ગણતી વખતે 3 એ 1 પછી આવે છે, તેથી 3 વધારે છે."
+            }
+          }
+        },
+        {
+          "id": "fewer-birds",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "One tree has 7 birds. Another tree has 2 birds. Which tree has fewer birds?",
+              "options": [
+                {
+                  "text": "7 birds",
+                  "correct": false
+                },
+                {
+                  "text": "2 birds",
+                  "correct": true
+                }
+              ],
+              "explanation": "2 is less than 7, so the tree with 2 birds has fewer."
+            },
+            "hi": {
+              "stem": "एक पेड़ पर 7 चिड़ियाँ हैं। दूसरे पेड़ पर 2 चिड़ियाँ हैं। किस पेड़ पर कम चिड़ियाँ हैं?",
+              "options": [
+                {
+                  "text": "7 चिड़ियाँ",
+                  "correct": false
+                },
+                {
+                  "text": "2 चिड़ियाँ",
+                  "correct": true
+                }
+              ],
+              "explanation": "2, 7 से कम है, इसलिए 2 चिड़ियों वाले पेड़ पर कम हैं।"
+            },
+            "gu": {
+              "stem": "એક ઝાડ પર 7 પક્ષી છે. બીજા ઝાડ પર 2 પક્ષી છે. કયા ઝાડ પર ઓછાં પક્ષી છે?",
+              "options": [
+                {
+                  "text": "7 પક્ષી",
+                  "correct": false
+                },
+                {
+                  "text": "2 પક્ષી",
+                  "correct": true
+                }
+              ],
+              "explanation": "2 એ 7 કરતાં ઓછું છે, તેથી 2 પક્ષીવાળા ઝાડ પર ઓછાં છે."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 import { useState, type ReactNode } from "react";
 import Link from "next/link";
-import { KeyRound, LogIn } from "lucide-react";
+import { KeyRound, LogIn, ShieldCheck } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { LanguagePicker } from "@/components/language-picker";
 import { useActiveProfile } from "@/components/providers";
@@ -12,6 +12,8 @@ import { PinPad } from "@/components/ui/pin-pad";
 import type { ProfileSettings } from "@/lib/db";
 import { setPin, updateProfile, updateSettings } from "@/lib/profiles/service";
 import { markUnlocked } from "@/lib/profiles/unlock";
+import { SyncStatus } from "@/components/offline/sync-status";
+import { useAccountRole } from "@/lib/use-role";
 import { cn } from "@/lib/utils";
 import { useApp } from "@/stores/app";
 
@@ -71,6 +73,7 @@ export default function SettingsPage() {
   const t = useTranslations();
   const profile = useActiveProfile();
   const session = useApp((s) => s.session);
+  const role = useAccountRole();
   const [pinMode, setPinMode] = useState(false);
   const [pin, setPinValue] = useState("");
   if (!profile) return null;
@@ -159,6 +162,10 @@ export default function SettingsPage() {
         )}
       </Card>
 
+      <Card title={t("sync.title")}>
+        <SyncStatus profile={profile} signedIn={!!session} />
+      </Card>
+
       <Card title={t("settings.account")}>
         <p className="text-muted">
           {session?.user.email
@@ -169,6 +176,12 @@ export default function SettingsPage() {
           <Link href="/login" className={buttonVariants({ variant: "outline" })}>
             <LogIn aria-hidden />
             {t("nav.signIn")}
+          </Link>
+        ) : null}
+        {role === "reviewer" || role === "admin" ? (
+          <Link href="/review" className={buttonVariants({ variant: "outline" })}>
+            <ShieldCheck aria-hidden />
+            {t("settings.reviewContent")}
           </Link>
         ) : null}
       </Card>

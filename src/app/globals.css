@@ -102,3 +102,8 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* The entry page is leaving for Home (see src/app/page.tsx): don't flash the sign-in screen. */
+html[data-redirect] body {
+  visibility: hidden;
+}

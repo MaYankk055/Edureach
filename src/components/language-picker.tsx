@@ -1,7 +1,7 @@
 "use client";
 
 import { Volume2 } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { LOCALES, LOCALE_NAMES, SPEECH_LANG, type Locale } from "@/lib/i18n/config";
 import { cn, speak } from "@/lib/utils";
 
@@ -21,6 +21,7 @@ export function LanguagePicker({
   className?: string;
 }) {
   const t = useTranslations("a11y");
+  const locale = useLocale() as Locale;
   return (
     <div
       role="radiogroup"
@@ -51,7 +52,11 @@ export function LanguagePicker({
             )}
           >
             {on || size === "lg" ? <Volume2 aria-hidden className="size-4.5" /> : null}
-            <span>{LOCALE_NAMES[l]}</span>
+            {/* Names in a script the page isn't using are drawn with the phone's own font, so an
+                English page doesn't download ~250 KB of Hindi and Gujarati fonts for two words. */}
+            <span className={cn(l !== locale && "font-[system-ui,sans-serif]")}>
+              {LOCALE_NAMES[l]}
+            </span>
           </button>
         );
       })}

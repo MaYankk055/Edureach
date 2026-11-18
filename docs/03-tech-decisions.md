@@ -21,6 +21,10 @@ Restart note (2026-11-18): these decisions carry over from the first build (arch
 | 0013 | Static app shell; session in the browser; API auth by Bearer token                                                        | Accepted (validated in first build) |
 | 0014 | Profile PIN and guardian consent model                                                                                    | Accepted (validated in first build) |
 | 0015 | Brand and layout: original "EduReach" identity, reference-style shell, self-hosted Baloo 2 + Noto Sans                    | Proposed (owner to approve mockup)  |
+| 0016 | Content: chapter JSON in git, TypeScript pipeline, static packs for learners, review recorded per concept and language    | Accepted (Phase 2, 2026-11-18)      |
+| 0017 | AI tools: account + consent required, shared MiniSearch retrieval, Postgres daily allowance, layered guardrails           | Accepted (Phase 4, 2026-11-18)      |
+| 0018 | Offline: JSON packs per chapter in Cache Storage, cache-first by version, direct idempotent sync under RLS                | Accepted (Phase 5, 2026-11-19)      |
+| 0019 | Roles: adult screens outside the learner shell, SECURITY DEFINER aggregate RPCs, opt-in Class Board, client-side CSV      | Accepted (Phase 6, 2026-11-19)      |
 
 ---
 
@@ -69,6 +73,17 @@ pnpm (fast, strict), Node 22 LTS (`.nvmrc`), TypeScript `strict`, ESLint (next c
 **Decision.** Standard 4-parameter BKT per concept (p_init, p_transit, p_slip, p_guess), with per-concept defaults in the DB, plus SM-2-lite intervals for revision. The next-best lesson is the lowest-mastery concept whose prerequisites all have p_known ≥ 0.8; ties are broken by curriculum order.
 **Why BKT over Elo.** It is interpretable for teachers ("70 % likely mastered"), works per concept with few attempts, and is well studied. Elo is kept for question difficulty calibration in Phase 7 if data allows.
 **Shared code.** The engine runs on the device (offline) and on the server (authoritative recompute after sync), so it must stay pure and deterministic.
+
+**Amended in Phase 3 (2026-11-18), as built in `src/lib/engine/`:**
+
+- **Recommendation order** changed from "lowest mastery whose prerequisites reach 0.8": due reviews first (most overdue first), then weak areas (3 or more scored answers and P(known) < 0.5, lowest first), then the next lesson **in curriculum order**, at most one per subject. A prerequisite counts as met when its lesson check is finished or P(known) ≥ 0.6, unless practice has since marked it weak. Reason: with 0.8, a child who just finished a lesson (2 of 3 right gives about 0.7) would be held back; curriculum order matches the textbook the child is following.
+- **Retries** after a hint are not scored: a second answer to the same question within 10 minutes of the last scored one is ignored, so hints don't inflate mastery.
+- **Mastery** is P(known) ≥ 0.95 (three right answers from the default prior). It is never stored on the device; it is recomputed from the attempt log, which is deduplicated by attempt id and sorted by time, then id.
+- **Spaced repetition** starts when a concept is first mastered: gaps of 1, 3, 8, 20 … days (×2.5, at most 60); a wrong answer at any time resets the gap to 1 day.
+- **Practice difficulty** targets 0.2 + 0.6 × P(known), and skips questions answered right in the last 24 hours when there is another choice. Placement uses one middle-difficulty lesson-check question per concept, one try each, recorded as ordinary attempts.
+- **Streaks** use the calendar day in India (Asia/Kolkata), whatever the device's time zone.
+- **Parity.** `public.concepts.bkt_*` columns are `real`; the server rounds them to 4 places (`bktParamsFromRow`) so its results match the device exactly. A test runs the same log through IndexedDB and Postgres and compares.
+- **Not yet:** periodic re-assessment beyond spaced reviews (FR-ADAPT-4 second half), and the server job that recomputes `public.mastery` after sync (it arrives with the sync endpoint in Phase 5; the mapping functions are ready).
 
 ## ADR-0007 — Embeddings (Accepted)
 
@@ -123,3 +138,57 @@ Client-generated UUIDv7 ids. Attempts, xp_events and feedback are append-only (`
 - **Wording.** Our own copy ("Namaste! Ready to learn?", "Start without an account"); no "topper" or competitive language.
   **Consequences.** Two display families add about 60–90 KB of woff2 per script; only the active script's files are loaded (unicode-range). Colour pairs are checked for WCAG AA in Phase 1 with an automated contrast test.
   Spec: `docs/06-design-system.md`; mockup: `docs/design/`.
+
+## ADR-0016 — Content pipeline, delivery and review (Phase 2)
+
+**Context.** Learners must be able to read lessons as guests, without Supabase keys and offline (ADR-0013). Every lesson is AI-written or machine-translated for now, and the schema already refuses to insert such rows as published. The paused start of Phase 2 fetched lessons from Supabase and mirrored them into IndexedDB, which fails for guests and in CI.
+**Decision.**
+
+- **Source of truth.** One JSON file per chapter in `content/chapters/`, validated by Zod schemas shared with the app (`src/lib/content/schemas.ts`). Sources and licences live in `content/sources.json`; the Class 1–12 subject tree in `content/curriculum.json`.
+- **Pipeline in TypeScript.** `pnpm content validate | build | status | approve | reject | pull-reviews | coverage` (`scripts/content/cli.ts`, bundled by esbuild). It shares types with the app, so there is one schema. Python stays reserved for PDF ingestion and batch embedding when those are needed (ADR-0001), not for the Phase 2 stages.
+- **Delivery.** `build` writes static packs to `public/content/` (a catalog plus one JSON per chapter and language, published concepts only) and `supabase/content/content.sql` (an idempotent upsert of everything, with deterministic UUIDv5 ids). The app reads the packs from its own origin; the service worker caches them (network first). Supabase holds the same rows for the review queue, attempts, RAG chunks and coverage. Phase 5 adds explicit pack downloads on top of the same files.
+- **Review.** The reviewed unit is one concept in one language: the lesson and its questions. A decision is stored in the chapter file with the reviewer, the date and a hash of the reviewed text, so any later edit puts it back into review. Reviewers decide either with `pnpm content approve/reject` or in the app (`/review`, `review_decide()` RPC), and `pnpm content pull-reviews` copies in-app decisions into the files. AI-written rows are always inserted as `pending_review` and promoted afterwards, so the insert guard still holds.
+- **Coverage.** `content_coverage()` returns counts only (no text), so anyone may call it. `pnpm content coverage` loads the real migrations and content SQL into PGlite and writes `docs/coverage.md`.
+
+**Consequences.** Content changes go through git review, and builds fail on invalid content. Publishing needs a build and deploy. Unreviewed preview packs exist only locally (`build --preview`) and every normal build deletes them.
+
+## ADR-0017 — AI tools (Phase 4)
+
+**Context.** The AI tools send a child's words to a third-party model. ADR-0014 says no learner data leaves the device before guardian consent, and the free Gemini tier may use inputs to improve its products (risk register). Upstash is not provisioned, and embeddings are off (`EMBEDDINGS_PROVIDER=none`).
+**Decision.**
+
+- **Who can use AI.** A signed-in account that owns the profile, with consent granted. Guests and learners without consent get each tool's offline version: lesson search for Tutor and Homework, the question bank for Quiz Maker, notes built from lessons for Chapter Notes, and a photo queue for Photo Solve. The same offline versions are used offline and after the daily limit.
+- **Endpoint.** `POST /api/ai` (Bearer token, ADR-0013). The handler (`src/lib/ai/handler.ts`) takes its dependencies as parameters: auth, limiter, provider, retriever, chat store. Order: validate → authorise → screen input → take from the allowance → redact PII → retrieve → call model → screen output → validate JSON → store redacted.
+- **Guardrails.** Provider safety settings at their strictest, plus our own: PII redaction (phone, email, Aadhaar-like numbers, links, "my name is …") before the model sees or we store anything; input screening in English, Hindi and Gujarati for self-harm (answered with Tele-MANAS 14416, CHILDLINE 1098 and 112), sexual content, violence, drugs, hate, personal-information requests, prompt injection and exam cheating; learner text and lesson passages wrapped in tags and declared data; a canary in the system prompt; output screening. Our refusals don't use the allowance and never reach the model. A red-team set (`src/lib/ai/redteam.ts`) and a benign set guard against regressions both ways.
+- **Retrieval.** MiniSearch (BM25-style, ADR-0004) over published packs, on the server for grounding and on the device for the offline tutor, so both cite the same passages. This supersedes ADR-0007's pgvector + FTS hybrid for now; `content_chunks` is filled and ready if embeddings are switched on later.
+- **Daily allowance (amends ADR-0011).** `public.ai_usage_take()` counts atomically per learner and Indian calendar day in Postgres; Upstash is not needed. If the limiter fails, the request is refused (fail closed). A per-IP burst limit runs in memory per server instance. `AI_LIMITER=memory` is for local development only.
+- **Providers (ADR-0005).** Mock (default; deterministic, used by tests), Gemini over REST, Claude through the official SDK (default model `claude-opus-5-5`, effort `low`, server-side refusal fallbacks).
+- **AI quiz questions** are not stored and their answers are not recorded as attempts (they are not in the reviewed question bank).
+
+**Consequences.** Children without an adult's account still get useful, reviewed help offline. All AI behaviour is testable without network access. Moderation by keyword lists is conservative and will need tuning from reports (`public.feedback`).
+
+## ADR-0018 — Offline packs and sync (Phase 5; amends ADR-0004 and ADR-0010)
+
+**Context.** ADR-0004 planned zipped packs in Supabase Storage with HTTP Range resume; ADR-0010 planned a batch sync endpoint with a server-side ledger. The content pipeline (ADR-0016) already produces one small JSON file per chapter and language on the app's own origin.
+**Decision.**
+
+- **Packs** are those chapter files. The Downloads screen saves a subject (all its chapters in one language) into Cache Storage; resuming is per chapter (a download continues where it stopped). No zip, no Range requests, no second storage system. Sizes come from the catalog (`packBytes`).
+- **Service worker.** The catalog is network-first; chapter packs are cache-first and never expire, because their URL carries the content version (`?v=`), so a URL's content never changes. Packs are excluded from precaching, so a phone downloads only what the learner chooses (or opens). Precached pages ignore query strings (`/lesson?c=…` opens offline).
+- **Updates.** After a content update, saved subjects are re-downloaded in the background when online, unless data saver is on (then the Downloads screen shows Update). Old versions of those chapters are deleted.
+- **Sync.** Attempts and XP events are inserted directly through supabase-js under the learner's session with `ON CONFLICT DO NOTHING` on the client UUIDv7 id, so RLS enforces consent and a resend never duplicates. An attempt whose question the server doesn't have yet is deferred and retried once per app start. Mastery is never sent: `POST /api/sync/mastery` recomputes it on the server with the shared engine. Settings are last-write-wins. Badges and lesson progress stay on the device for now. The `sync_queue` table is not used.
+
+**Consequences.** One delivery path for browsing and offline use; tested end to end in airplane mode. Packs are uncompressed JSON (served gzipped over HTTP; about 15 KB per chapter and language today).
+
+## ADR-0019 — Roles: teacher, parent, admin screens (Phase 6)
+
+**Context.** FR-ROLE asks for a teacher dashboard with join codes, mastery heatmap, weak concepts, assignments and CSV export; a parent summary viewable offline; reviewer and admin tools; and an opt-in class-only leaderboard. The schema from Phase 1 already had classes, members and RLS helpers.
+**Decision.**
+
+- **Adult screens** (`/teach`, `/teach/class`, `/family`, `/admin`, and `/review` from Phase 2) live outside the learner shell, so an adult needs no learner profile or PIN. A "For grown-ups" section appears in the menu by account role.
+- **Reads go through RLS or narrow RPCs.** Teachers read mastery and attempts of their own members through the existing policies; everything that aggregates other tables (activity, XP, assignment progress, the Class Board, a learner's week, admin totals) is a `SECURITY DEFINER` function that checks the caller first and returns only aggregates. Teachers never get `profiles`, `xp_events` or `consents` rows. Only learners with guardian consent can join a class (unchanged from Phase 1).
+- **Class Board** returns nickname, picture and XP this week of members who opted in, never profile ids; visible to the class and its teacher only. Off by default.
+- **Parent summary** is computed on the phone from the local log (works offline, includes unsaved answers) and, when online, from `learner_week()`; the larger of the two is shown and the server copy is cached on the phone.
+- **CSV export** is generated in the browser from what the dashboard already loaded (UTF-8 BOM for Excel, formula-injection safe). No export endpoint.
+- **Role changes** stay admin-only (plus the one-time student → teacher/parent choice at onboarding) and every change is written to `audit_log` by a trigger.
+
+**Consequences.** No new server code paths; all rules are in SQL and covered by PGlite and pgTAP tests. Aggregates are computed per request; fine for classes of tens of learners, to revisit if a school uses one class for hundreds.

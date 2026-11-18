@@ -1,0 +1,575 @@
+{
+  "board": "CBSE",
+  "subjects": [
+    {
+      "grade": 1,
+      "code": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित",
+        "gu": "ગણિત"
+      },
+      "sort": 1
+    },
+    {
+      "grade": 1,
+      "code": "evs",
+      "name": {
+        "en": "EVS: The World Around Us",
+        "hi": "पर्यावरण अध्ययन",
+        "gu": "પર્યાવરણ અભ્યાસ"
+      },
+      "sort": 2
+    },
+    {
+      "grade": 1,
+      "code": "english",
+      "name": {
+        "en": "English",
+        "hi": "अंग्रेज़ी",
+        "gu": "અંગ્રેજી"
+      },
+      "sort": 3
+    },
+    {
+      "grade": 1,
+      "code": "hindi",
+      "name": {
+        "en": "Hindi",
+        "hi": "हिन्दी",
+        "gu": "હિન્દી"
+      },
+      "sort": 4
+    },
+    {
+      "grade": 2,
+      "code": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित",
+        "gu": "ગણિત"
+      },
+      "sort": 1
+    },
+    {
+      "grade": 2,
+      "code": "evs",
+      "name": {
+        "en": "EVS: The World Around Us",
+        "hi": "पर्यावरण अध्ययन",
+        "gu": "પર્યાવરણ અભ્યાસ"
+      },
+      "sort": 2
+    },
+    {
+      "grade": 2,
+      "code": "english",
+      "name": {
+        "en": "English",
+        "hi": "अंग्रेज़ी",
+        "gu": "અંગ્રેજી"
+      },
+      "sort": 3
+    },
+    {
+      "grade": 2,
+      "code": "hindi",
+      "name": {
+        "en": "Hindi",
+        "hi": "हिन्दी",
+        "gu": "હિન્દી"
+      },
+      "sort": 4
+    },
+    {
+      "grade": 3,
+      "code": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित",
+        "gu": "ગણિત"
+      },
+      "sort": 1
+    },
+    {
+      "grade": 3,
+      "code": "evs",
+      "name": {
+        "en": "EVS: The World Around Us",
+        "hi": "पर्यावरण अध्ययन",
+        "gu": "પર્યાવરણ અભ્યાસ"
+      },
+      "sort": 2
+    },
+    {
+      "grade": 3,
+      "code": "english",
+      "name": {
+        "en": "English",
+        "hi": "अंग्रेज़ी",
+        "gu": "અંગ્રેજી"
+      },
+      "sort": 3
+    },
+    {
+      "grade": 3,
+      "code": "hindi",
+      "name": {
+        "en": "Hindi",
+        "hi": "हिन्दी",
+        "gu": "હિન્દી"
+      },
+      "sort": 4
+    },
+    {
+      "grade": 4,
+      "code": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित",
+        "gu": "ગણિત"
+      },
+      "sort": 1
+    },
+    {
+      "grade": 4,
+      "code": "evs",
+      "name": {
+        "en": "EVS: The World Around Us",
+        "hi": "पर्यावरण अध्ययन",
+        "gu": "પર્યાવરણ અભ્યાસ"
+      },
+      "sort": 2
+    },
+    {
+      "grade": 4,
+      "code": "english",
+      "name": {
+        "en": "English",
+        "hi": "अंग्रेज़ी",
+        "gu": "અંગ્રેજી"
+      },
+      "sort": 3
+    },
+    {
+      "grade": 4,
+      "code": "hindi",
+      "name": {
+        "en": "Hindi",
+        "hi": "हिन्दी",
+        "gu": "હિન્દી"
+      },
+      "sort": 4
+    },
+    {
+      "grade": 5,
+      "code": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित",
+        "gu": "ગણિત"
+      },
+      "sort": 1
+    },
+    {
+      "grade": 5,
+      "code": "evs",
+      "name": {
+        "en": "EVS: The World Around Us",
+        "hi": "पर्यावरण अध्ययन",
+        "gu": "પર્યાવરણ અભ્યાસ"
+      },
+      "sort": 2
+    },
+    {
+      "grade": 5,
+      "code": "english",
+      "name": {
+        "en": "English",
+        "hi": "अंग्रेज़ी",
+        "gu": "અંગ્રેજી"
+      },
+      "sort": 3
+    },
+    {
+      "grade": 5,
+      "code": "hindi",
+      "name": {
+        "en": "Hindi",
+        "hi": "हिन्दी",
+        "gu": "હિન્દી"
+      },
+      "sort": 4
+    },
+    {
+      "grade": 6,
+      "code": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित",
+        "gu": "ગણિત"
+      },
+      "sort": 1
+    },
+    {
+      "grade": 6,
+      "code": "science",
+      "name": {
+        "en": "Science",
+        "hi": "विज्ञान",
+        "gu": "વિજ્ઞાન"
+      },
+      "sort": 2
+    },
+    {
+      "grade": 6,
+      "code": "social_science",
+      "name": {
+        "en": "Social Science",
+        "hi": "सामाजिक विज्ञान",
+        "gu": "સામાજિક વિજ્ઞાન"
+      },
+      "sort": 3
+    },
+    {
+      "grade": 6,
+      "code": "english",
+      "name": {
+        "en": "English",
+        "hi": "अंग्रेज़ी",
+        "gu": "અંગ્રેજી"
+      },
+      "sort": 4
+    },
+    {
+      "grade": 6,
+      "code": "hindi",
+      "name": {
+        "en": "Hindi",
+        "hi": "हिन्दी",
+        "gu": "હિન્દી"
+      },
+      "sort": 5
+    },
+    {
+      "grade": 7,
+      "code": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित",
+        "gu": "ગણિત"
+      },
+      "sort": 1
+    },
+    {
+      "grade": 7,
+      "code": "science",
+      "name": {
+        "en": "Science",
+        "hi": "विज्ञान",
+        "gu": "વિજ્ઞાન"
+      },
+      "sort": 2
+    },
+    {
+      "grade": 7,
+      "code": "social_science",
+      "name": {
+        "en": "Social Science",
+        "hi": "सामाजिक विज्ञान",
+        "gu": "સામાજિક વિજ્ઞાન"
+      },
+      "sort": 3
+    },
+    {
+      "grade": 7,
+      "code": "english",
+      "name": {
+        "en": "English",
+        "hi": "अंग्रेज़ी",
+        "gu": "અંગ્રેજી"
+      },
+      "sort": 4
+    },
+    {
+      "grade": 7,
+      "code": "hindi",
+      "name": {
+        "en": "Hindi",
+        "hi": "हिन्दी",
+        "gu": "હિન્દી"
+      },
+      "sort": 5
+    },
+    {
+      "grade": 8,
+      "code": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित",
+        "gu": "ગણિત"
+      },
+      "sort": 1
+    },
+    {
+      "grade": 8,
+      "code": "science",
+      "name": {
+        "en": "Science",
+        "hi": "विज्ञान",
+        "gu": "વિજ્ઞાન"
+      },
+      "sort": 2
+    },
+    {
+      "grade": 8,
+      "code": "social_science",
+      "name": {
+        "en": "Social Science",
+        "hi": "सामाजिक विज्ञान",
+        "gu": "સામાજિક વિજ્ઞાન"
+      },
+      "sort": 3
+    },
+    {
+      "grade": 8,
+      "code": "english",
+      "name": {
+        "en": "English",
+        "hi": "अंग्रेज़ी",
+        "gu": "અંગ્રેજી"
+      },
+      "sort": 4
+    },
+    {
+      "grade": 8,
+      "code": "hindi",
+      "name": {
+        "en": "Hindi",
+        "hi": "हिन्दी",
+        "gu": "હિન્દી"
+      },
+      "sort": 5
+    },
+    {
+      "grade": 9,
+      "code": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित",
+        "gu": "ગણિત"
+      },
+      "sort": 1
+    },
+    {
+      "grade": 9,
+      "code": "science",
+      "name": {
+        "en": "Science",
+        "hi": "विज्ञान",
+        "gu": "વિજ્ઞાન"
+      },
+      "sort": 2
+    },
+    {
+      "grade": 9,
+      "code": "social_science",
+      "name": {
+        "en": "Social Science",
+        "hi": "सामाजिक विज्ञान",
+        "gu": "સામાજિક વિજ્ઞાન"
+      },
+      "sort": 3
+    },
+    {
+      "grade": 9,
+      "code": "english",
+      "name": {
+        "en": "English",
+        "hi": "अंग्रेज़ी",
+        "gu": "અંગ્રેજી"
+      },
+      "sort": 4
+    },
+    {
+      "grade": 9,
+      "code": "hindi",
+      "name": {
+        "en": "Hindi",
+        "hi": "हिन्दी",
+        "gu": "હિન્દી"
+      },
+      "sort": 5
+    },
+    {
+      "grade": 10,
+      "code": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित",
+        "gu": "ગણિત"
+      },
+      "sort": 1
+    },
+    {
+      "grade": 10,
+      "code": "science",
+      "name": {
+        "en": "Science",
+        "hi": "विज्ञान",
+        "gu": "વિજ્ઞાન"
+      },
+      "sort": 2
+    },
+    {
+      "grade": 10,
+      "code": "social_science",
+      "name": {
+        "en": "Social Science",
+        "hi": "सामाजिक विज्ञान",
+        "gu": "સામાજિક વિજ્ઞાન"
+      },
+      "sort": 3
+    },
+    {
+      "grade": 10,
+      "code": "english",
+      "name": {
+        "en": "English",
+        "hi": "अंग्रेज़ी",
+        "gu": "અંગ્રેજી"
+      },
+      "sort": 4
+    },
+    {
+      "grade": 10,
+      "code": "hindi",
+      "name": {
+        "en": "Hindi",
+        "hi": "हिन्दी",
+        "gu": "હિન્દી"
+      },
+      "sort": 5
+    },
+    {
+      "grade": 11,
+      "code": "physics",
+      "name": {
+        "en": "Physics",
+        "hi": "भौतिकी",
+        "gu": "ભૌતિકશાસ્ત્ર"
+      },
+      "sort": 1
+    },
+    {
+      "grade": 11,
+      "code": "chemistry",
+      "name": {
+        "en": "Chemistry",
+        "hi": "रसायन विज्ञान",
+        "gu": "રસાયણશાસ્ત્ર"
+      },
+      "sort": 2
+    },
+    {
+      "grade": 11,
+      "code": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित",
+        "gu": "ગણિત"
+      },
+      "sort": 3
+    },
+    {
+      "grade": 11,
+      "code": "biology",
+      "name": {
+        "en": "Biology",
+        "hi": "जीव विज्ञान",
+        "gu": "જીવવિજ્ઞાન"
+      },
+      "sort": 4
+    },
+    {
+      "grade": 11,
+      "code": "economics",
+      "name": {
+        "en": "Economics",
+        "hi": "अर्थशास्त्र",
+        "gu": "અર્થશાસ્ત્ર"
+      },
+      "sort": 5
+    },
+    {
+      "grade": 11,
+      "code": "english",
+      "name": {
+        "en": "English",
+        "hi": "अंग्रेज़ी",
+        "gu": "અંગ્રેજી"
+      },
+      "sort": 6
+    },
+    {
+      "grade": 12,
+      "code": "physics",
+      "name": {
+        "en": "Physics",
+        "hi": "भौतिकी",
+        "gu": "ભૌતિકશાસ્ત્ર"
+      },
+      "sort": 1
+    },
+    {
+      "grade": 12,
+      "code": "chemistry",
+      "name": {
+        "en": "Chemistry",
+        "hi": "रसायन विज्ञान",
+        "gu": "રસાયણશાસ્ત્ર"
+      },
+      "sort": 2
+    },
+    {
+      "grade": 12,
+      "code": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित",
+        "gu": "ગણિત"
+      },
+      "sort": 3
+    },
+    {
+      "grade": 12,
+      "code": "biology",
+      "name": {
+        "en": "Biology",
+        "hi": "जीव विज्ञान",
+        "gu": "જીવવિજ્ઞાન"
+      },
+      "sort": 4
+    },
+    {
+      "grade": 12,
+      "code": "economics",
+      "name": {
+        "en": "Economics",
+        "hi": "अर्थशास्त्र",
+        "gu": "અર્થશાસ્ત્ર"
+      },
+      "sort": 5
+    },
+    {
+      "grade": 12,
+      "code": "english",
+      "name": {
+        "en": "English",
+        "hi": "अंग्रेज़ी",
+        "gu": "અંગ્રેજી"
+      },
+      "sort": 6
+    }
+  ]
+}

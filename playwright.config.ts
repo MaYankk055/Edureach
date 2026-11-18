@@ -1,5 +1,9 @@
 import { defineConfig, devices } from "@playwright/test";
 
+// Lets context.route() see requests made by the service worker, so offline tests can serve
+// fixture lesson packs to the real service worker (Phase 5).
+process.env.PW_EXPERIMENTAL_SERVICE_WORKER_NETWORK_EVENTS = "1";
+
 /**
  * E2E runs against a production build (`pnpm build` first) because the
  * service worker and offline behaviour only exist in production mode.

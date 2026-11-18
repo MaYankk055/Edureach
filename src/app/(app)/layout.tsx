@@ -10,6 +10,9 @@ import { SidebarNav } from "@/components/shell/sidebar";
 import { TopBar } from "@/components/shell/top-bar";
 import { useActiveProfile, useHydrated } from "@/components/providers";
 import { clearUnlocked, isUnlocked } from "@/lib/profiles/unlock";
+import { useCatalog } from "@/lib/content/client";
+import { settleRewards } from "@/lib/learning/learner";
+import { useBackgroundSync } from "@/lib/offline/background";
 import { getSupabase } from "@/lib/supabase/client";
 import { useOnline } from "@/lib/use-online";
 import { useApp } from "@/stores/app";
@@ -27,6 +30,16 @@ export default function AppLayout({ children }: LayoutProps<"/">) {
   const setActiveProfile = useApp((s) => s.setActiveProfile);
   const online = useOnline();
   const [menuOpen, setMenuOpen] = useState(false);
+  const catalog = useCatalog();
+
+  // Award anything left pending, e.g. when the learner left a result screen before it finished
+  // saving. Settling is idempotent, so running it whenever the app opens is safe.
+  const profileId = profile?.id;
+  const cat = catalog.status === "ready" ? catalog.data : null;
+  useEffect(() => {
+    if (profileId && cat) void settleRewards(profileId, cat);
+  }, [profileId, cat]);
+  useBackgroundSync(profileId, cat);
 
   const locked = !!profile?.pin && !isUnlocked(profile.id);
 

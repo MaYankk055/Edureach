@@ -21,6 +21,7 @@ erDiagram
   profiles ||--o{ consents : "covered by"
   classes ||--o{ class_members : has
   profiles ||--o{ class_members : joins
+  classes ||--o{ assignments : sets
 
   boards ||--o{ subjects : offers
   grades ||--o{ subjects : has
@@ -98,6 +99,15 @@ erDiagram
     uuid profile_id PK,FK
     timestamptz joined_at
   }
+  assignments {
+    uuid id PK
+    uuid class_id FK
+    text title
+    text chapter_key
+    uuid_array concept_ids
+    date due_on
+    uuid created_by FK
+  }
   grades {
     smallint level PK "0..12"
     text band "foundation|1-3|4-5|6-8|9-10|11-12"
@@ -141,9 +151,10 @@ erDiagram
     uuid concept_id FK
     text lang
     text status
-    jsonb body "objectives, blocks, key_terms, check"
+    jsonb body "objectives, blocks, key_terms"
     int est_minutes
     uuid source_id FK
+    text origin "authored|ai_generated|imported"
     boolean machine_translated
     int version
   }

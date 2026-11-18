@@ -1,0 +1,841 @@
+{
+  "key": "g1-evs-my-body",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "evs",
+  "number": 1,
+  "title": {
+    "en": "My body",
+    "hi": "मेरा शरीर",
+    "gu": "મારું શરીર"
+  },
+  "ncert_ref": "NCF Foundational Stage 2022: knowing my body and healthy habits",
+  "source": "ncf-foundational-stage-2022",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "concepts": [
+    {
+      "slug": "g1-evs-parts-of-body",
+      "title": {
+        "en": "Parts of my body",
+        "hi": "मेरे शरीर के अंग",
+        "gu": "મારા શરીરના અંગો"
+      },
+      "est_minutes": 5,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Name the main parts of the body", "Say what each part helps us do"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Our body has many parts. Each part helps us in a special way.\n\nWe **see** with our eyes. We **hear** with our ears. We **smell** with our nose. We **taste** with our tongue. We **feel** with our skin."
+            },
+            {
+              "type": "text",
+              "title": "Hands and legs",
+              "text": "We use our **hands** to hold, write and eat. We use our **legs** and **feet** to walk, run and jump."
+            },
+            {
+              "type": "example",
+              "problem": "Riya hears a bell ringing at school. Which part of her body helps her hear it?",
+              "steps": ["The bell makes a sound.", "We hear sounds with our ears."],
+              "answer": "Riya's ears help her hear the bell."
+            },
+            {
+              "type": "activity",
+              "title": "Guess the fruit",
+              "text": "Close your eyes. Ask someone to give you a fruit to hold and smell. Can you tell which fruit it is? Which body parts did you use?"
+            },
+            {
+              "type": "tip",
+              "text": "Eyes, ears, nose, tongue and skin are called our **sense organs**. They tell us about the world around us."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "sense organs",
+              "meaning": "eyes, ears, nose, tongue and skin"
+            },
+            {
+              "term": "body",
+              "meaning": "all the parts of a person together"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["शरीर के मुख्य अंगों के नाम बताना", "बताना कि हर अंग हमारी किस तरह मदद करता है"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "हमारे शरीर के कई अंग हैं। हर अंग हमारी किसी ख़ास तरह से मदद करता है।\n\nहम आँखों से **देखते** हैं। हम कानों से **सुनते** हैं। हम नाक से **सूँघते** हैं। हम जीभ से **स्वाद** लेते हैं। हम त्वचा से **छूकर महसूस** करते हैं।"
+            },
+            {
+              "type": "text",
+              "title": "हाथ और पैर",
+              "text": "हम **हाथों** से पकड़ते, लिखते और खाते हैं। हम **पैरों** से चलते, दौड़ते और कूदते हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "रिया स्कूल में घंटी बजने की आवाज़ सुनती है। उसके शरीर का कौन-सा अंग उसे सुनने में मदद करता है?",
+              "steps": ["घंटी आवाज़ करती है।", "हम आवाज़ कानों से सुनते हैं।"],
+              "answer": "रिया के कान उसे घंटी सुनने में मदद करते हैं।"
+            },
+            {
+              "type": "activity",
+              "title": "फल पहचानो",
+              "text": "आँखें बंद करो। किसी से कहो कि वह तुम्हें पकड़ने और सूँघने के लिए एक फल दे। क्या तुम बता सकते हो कि वह कौन-सा फल है? तुमने कौन-से अंगों का प्रयोग किया?"
+            },
+            {
+              "type": "tip",
+              "text": "आँख, कान, नाक, जीभ और त्वचा को **ज्ञानेंद्रियाँ** कहते हैं। ये हमें आसपास की दुनिया के बारे में बताती हैं।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ज्ञानेंद्रियाँ",
+              "meaning": "आँख, कान, नाक, जीभ और त्वचा"
+            },
+            {
+              "term": "शरीर",
+              "meaning": "किसी व्यक्ति के सभी अंग एक साथ"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["શરીરના મુખ્ય અંગોનાં નામ કહેવાં", "દરેક અંગ આપણને શું કરવામાં મદદ કરે છે તે કહેવું"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "આપણા શરીરના ઘણા અંગો છે. દરેક અંગ આપણને ખાસ રીતે મદદ કરે છે.\n\nઆપણે આંખોથી **જોઈએ** છીએ. આપણે કાનથી **સાંભળીએ** છીએ. આપણે નાકથી **સૂંઘીએ** છીએ. આપણે જીભથી **સ્વાદ** લઈએ છીએ. આપણે ચામડીથી **સ્પર્શ** અનુભવીએ છીએ."
+            },
+            {
+              "type": "text",
+              "title": "હાથ અને પગ",
+              "text": "આપણે **હાથ**થી પકડીએ, લખીએ અને ખાઈએ છીએ. આપણે **પગ**થી ચાલીએ, દોડીએ અને કૂદીએ છીએ."
+            },
+            {
+              "type": "example",
+              "problem": "રિયા શાળામાં ઘંટ વાગતો સાંભળે છે. તેના શરીરનું કયું અંગ તેને સાંભળવામાં મદદ કરે છે?",
+              "steps": ["ઘંટ અવાજ કરે છે.", "આપણે અવાજ કાનથી સાંભળીએ છીએ."],
+              "answer": "રિયાના કાન તેને ઘંટ સાંભળવામાં મદદ કરે છે."
+            },
+            {
+              "type": "activity",
+              "title": "ફળ ઓળખો",
+              "text": "આંખો બંધ કરો. કોઈને કહો કે તમને પકડવા અને સૂંઘવા માટે એક ફળ આપે. શું તમે કહી શકો કે તે કયું ફળ છે? તમે કયાં અંગો વાપર્યાં?"
+            },
+            {
+              "type": "tip",
+              "text": "આંખ, કાન, નાક, જીભ અને ચામડીને **જ્ઞાનેન્દ્રિયો** કહે છે. તે આપણને આસપાસની દુનિયા વિશે કહે છે."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "જ્ઞાનેન્દ્રિયો",
+              "meaning": "આંખ, કાન, નાક, જીભ અને ચામડી"
+            },
+            {
+              "term": "શરીર",
+              "meaning": "વ્યક્તિના બધા અંગો સાથે મળીને"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "see-with",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which part of the body do we use to see?",
+              "options": [
+                {
+                  "text": "Eyes",
+                  "correct": true
+                },
+                {
+                  "text": "Ears",
+                  "correct": false
+                },
+                {
+                  "text": "Nose",
+                  "correct": false
+                }
+              ],
+              "explanation": "We see with our eyes."
+            },
+            "hi": {
+              "stem": "हम देखने के लिए शरीर के किस अंग का प्रयोग करते हैं?",
+              "options": [
+                {
+                  "text": "आँखें",
+                  "correct": true
+                },
+                {
+                  "text": "कान",
+                  "correct": false
+                },
+                {
+                  "text": "नाक",
+                  "correct": false
+                }
+              ],
+              "explanation": "हम आँखों से देखते हैं।"
+            },
+            "gu": {
+              "stem": "આપણે જોવા માટે શરીરનું કયું અંગ વાપરીએ છીએ?",
+              "options": [
+                {
+                  "text": "આંખો",
+                  "correct": true
+                },
+                {
+                  "text": "કાન",
+                  "correct": false
+                },
+                {
+                  "text": "નાક",
+                  "correct": false
+                }
+              ],
+              "explanation": "આપણે આંખોથી જોઈએ છીએ."
+            }
+          }
+        },
+        {
+          "id": "smell-flower",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which part helps you smell a flower?",
+              "options": [
+                {
+                  "text": "Tongue",
+                  "correct": false
+                },
+                {
+                  "text": "Hands",
+                  "correct": false
+                },
+                {
+                  "text": "Nose",
+                  "correct": true
+                }
+              ],
+              "explanation": "We smell with our nose."
+            },
+            "hi": {
+              "stem": "फूल को सूँघने में कौन-सा अंग मदद करता है?",
+              "options": [
+                {
+                  "text": "जीभ",
+                  "correct": false
+                },
+                {
+                  "text": "हाथ",
+                  "correct": false
+                },
+                {
+                  "text": "नाक",
+                  "correct": true
+                }
+              ],
+              "explanation": "हम नाक से सूँघते हैं।"
+            },
+            "gu": {
+              "stem": "ફૂલ સૂંઘવામાં કયું અંગ મદદ કરે છે?",
+              "options": [
+                {
+                  "text": "જીભ",
+                  "correct": false
+                },
+                {
+                  "text": "હાથ",
+                  "correct": false
+                },
+                {
+                  "text": "નાક",
+                  "correct": true
+                }
+              ],
+              "explanation": "આપણે નાકથી સૂંઘીએ છીએ."
+            }
+          }
+        },
+        {
+          "id": "taste-sweet",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "How do you know that a laddoo is sweet?",
+              "options": [
+                {
+                  "text": "Ears",
+                  "correct": false
+                },
+                {
+                  "text": "Tongue",
+                  "correct": true
+                },
+                {
+                  "text": "Legs",
+                  "correct": false
+                }
+              ],
+              "hint": "Think about eating.",
+              "explanation": "Our tongue tells us how food tastes: sweet, salty or sour."
+            },
+            "hi": {
+              "stem": "तुम्हें कैसे पता चलता है कि लड्डू मीठा है?",
+              "options": [
+                {
+                  "text": "कान",
+                  "correct": false
+                },
+                {
+                  "text": "जीभ",
+                  "correct": true
+                },
+                {
+                  "text": "पैर",
+                  "correct": false
+                }
+              ],
+              "hint": "खाने के बारे में सोचो।",
+              "explanation": "जीभ से हमें खाने का स्वाद पता चलता है: मीठा, नमकीन या खट्टा।"
+            },
+            "gu": {
+              "stem": "લાડુ ગળ્યો છે તે તમને કેવી રીતે ખબર પડે છે?",
+              "options": [
+                {
+                  "text": "કાન",
+                  "correct": false
+                },
+                {
+                  "text": "જીભ",
+                  "correct": true
+                },
+                {
+                  "text": "પગ",
+                  "correct": false
+                }
+              ],
+              "hint": "ખાવા વિશે વિચારો.",
+              "explanation": "જીભથી આપણને ખોરાકનો સ્વાદ ખબર પડે છે: ગળ્યો, ખારો કે ખાટો."
+            }
+          }
+        },
+        {
+          "id": "hear-with",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "We hear with our ___.",
+              "answer": "ears",
+              "accept": ["ear"],
+              "explanation": "Our ears help us hear sounds."
+            },
+            "hi": {
+              "stem": "हम ___ से सुनते हैं।",
+              "answer": "कानों",
+              "accept": ["कान"],
+              "explanation": "कान हमें आवाज़ सुनने में मदद करते हैं।"
+            },
+            "gu": {
+              "stem": "આપણે ___ થી સાંભળીએ છીએ.",
+              "answer": "કાન",
+              "accept": ["કાનો"],
+              "explanation": "કાન આપણને અવાજ સાંભળવામાં મદદ કરે છે."
+            }
+          }
+        },
+        {
+          "id": "run-with",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Which body parts help us run?",
+              "options": [
+                {
+                  "text": "Legs",
+                  "correct": true
+                },
+                {
+                  "text": "Eyes",
+                  "correct": false
+                },
+                {
+                  "text": "Nose",
+                  "correct": false
+                }
+              ],
+              "explanation": "We use our legs and feet to walk and run."
+            },
+            "hi": {
+              "stem": "दौड़ने में शरीर के कौन-से अंग मदद करते हैं?",
+              "options": [
+                {
+                  "text": "पैर",
+                  "correct": true
+                },
+                {
+                  "text": "आँखें",
+                  "correct": false
+                },
+                {
+                  "text": "नाक",
+                  "correct": false
+                }
+              ],
+              "explanation": "हम चलने और दौड़ने के लिए पैरों का प्रयोग करते हैं।"
+            },
+            "gu": {
+              "stem": "દોડવામાં શરીરના કયા અંગો મદદ કરે છે?",
+              "options": [
+                {
+                  "text": "પગ",
+                  "correct": true
+                },
+                {
+                  "text": "આંખો",
+                  "correct": false
+                },
+                {
+                  "text": "નાક",
+                  "correct": false
+                }
+              ],
+              "explanation": "આપણે ચાલવા અને દોડવા માટે પગ વાપરીએ છીએ."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "g1-evs-keeping-clean",
+      "title": {
+        "en": "Keeping clean",
+        "hi": "साफ़-सफ़ाई",
+        "gu": "સ્વચ્છતા"
+      },
+      "est_minutes": 5,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Say why we keep our body clean", "List good habits for staying clean"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Germs are tiny living things. They are too small to see, and some of them can make us ill. Keeping clean keeps germs away."
+            },
+            {
+              "type": "text",
+              "title": "Good habits",
+              "text": "**Wash your hands with soap** before eating and after using the toilet.\n\n**Brush your teeth** in the morning and before sleeping.\n\n**Take a bath** every day and wear clean clothes.\n\n**Cut your nails** so dirt cannot hide under them."
+            },
+            {
+              "type": "example",
+              "problem": "Arjun comes home after playing in the park. It is time to eat. What should he do first?",
+              "steps": [
+                "His hands touched the ground and toys in the park.",
+                "Dirty hands can carry germs into his mouth."
+              ],
+              "answer": "He should wash his hands with soap and water before eating."
+            },
+            {
+              "type": "tip",
+              "text": "Wash your hands for as long as it takes to count slowly to 20. Rub the front, the back and between the fingers."
+            },
+            {
+              "type": "activity",
+              "title": "My clean chart",
+              "text": "Make a chart of your day. Draw a tick each time you wash your hands. How many ticks did you get?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "germs",
+              "meaning": "tiny living things that can make us ill"
+            },
+            {
+              "term": "habit",
+              "meaning": "something we do again and again"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["बताना कि हम शरीर को साफ़ क्यों रखते हैं", "साफ़ रहने की अच्छी आदतें बताना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "कीटाणु बहुत छोटे जीव होते हैं। वे इतने छोटे होते हैं कि दिखाई नहीं देते, और उनमें से कुछ हमें बीमार कर सकते हैं। साफ़ रहने से कीटाणु दूर रहते हैं।"
+            },
+            {
+              "type": "text",
+              "title": "अच्छी आदतें",
+              "text": "खाने से पहले और शौचालय के बाद **साबुन से हाथ धोओ**।\n\nसुबह और सोने से पहले **दाँत साफ़ करो**।\n\nरोज़ **नहाओ** और साफ़ कपड़े पहनो।\n\n**नाख़ून काटो** ताकि उनके नीचे गंदगी न छिपे।"
+            },
+            {
+              "type": "example",
+              "problem": "अर्जुन पार्क में खेलकर घर आता है। खाने का समय है। उसे पहले क्या करना चाहिए?",
+              "steps": [
+                "पार्क में उसके हाथों ने ज़मीन और खिलौनों को छुआ।",
+                "गंदे हाथ कीटाणुओं को उसके मुँह तक ले जा सकते हैं।"
+              ],
+              "answer": "उसे खाने से पहले साबुन और पानी से हाथ धोने चाहिए।"
+            },
+            {
+              "type": "tip",
+              "text": "हाथ उतनी देर धोओ जितनी देर में तुम धीरे-धीरे 20 तक गिनते हो। हथेली, हाथ का पिछला भाग और उँगलियों के बीच रगड़ो।"
+            },
+            {
+              "type": "activity",
+              "title": "मेरा सफ़ाई चार्ट",
+              "text": "अपने दिन का एक चार्ट बनाओ। हर बार हाथ धोने पर एक सही का निशान लगाओ। तुम्हें कितने निशान मिले?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "कीटाणु",
+              "meaning": "बहुत छोटे जीव जो हमें बीमार कर सकते हैं"
+            },
+            {
+              "term": "आदत",
+              "meaning": "कोई काम जो हम बार-बार करते हैं"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["આપણે શરીર સ્વચ્છ કેમ રાખીએ છીએ તે કહેવું", "સ્વચ્છ રહેવાની સારી ટેવો કહેવી"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "જંતુઓ ખૂબ નાના સજીવો છે. તે એટલા નાના છે કે દેખાતા નથી, અને તેમાંથી કેટલાક આપણને બીમાર કરી શકે છે. સ્વચ્છ રહેવાથી જંતુઓ દૂર રહે છે."
+            },
+            {
+              "type": "text",
+              "title": "સારી ટેવો",
+              "text": "જમતાં પહેલાં અને શૌચાલય પછી **સાબુથી હાથ ધુઓ**.\n\nસવારે અને સૂતાં પહેલાં **દાંત સાફ કરો**.\n\nરોજ **નહાઓ** અને સ્વચ્છ કપડાં પહેરો.\n\n**નખ કાપો** જેથી તેની નીચે મેલ ન છુપાય."
+            },
+            {
+              "type": "example",
+              "problem": "અર્જુન બગીચામાં રમીને ઘરે આવે છે. જમવાનો સમય છે. તેણે પહેલાં શું કરવું જોઈએ?",
+              "steps": [
+                "બગીચામાં તેના હાથ જમીન અને રમકડાંને અડક્યા હતા.",
+                "ગંદા હાથ જંતુઓને તેના મોં સુધી લઈ જઈ શકે છે."
+              ],
+              "answer": "તેણે જમતાં પહેલાં સાબુ અને પાણીથી હાથ ધોવા જોઈએ."
+            },
+            {
+              "type": "tip",
+              "text": "ધીમે ધીમે 20 સુધી ગણો તેટલી વાર હાથ ધુઓ. હથેળી, હાથની પાછળનો ભાગ અને આંગળીઓની વચ્ચે ઘસો."
+            },
+            {
+              "type": "activity",
+              "title": "મારો સ્વચ્છતા ચાર્ટ",
+              "text": "તમારા દિવસનો એક ચાર્ટ બનાવો. દરેક વખતે હાથ ધુઓ ત્યારે એક ખરાની નિશાની કરો. તમને કેટલી નિશાનીઓ મળી?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "જંતુઓ",
+              "meaning": "ખૂબ નાના સજીવો જે આપણને બીમાર કરી શકે"
+            },
+            {
+              "term": "ટેવ",
+              "meaning": "કોઈ કામ જે આપણે વારંવાર કરીએ છીએ"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "before-eating",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What should you do before eating?",
+              "options": [
+                {
+                  "text": "Go to sleep",
+                  "correct": false
+                },
+                {
+                  "text": "Wash hands with soap",
+                  "correct": true
+                },
+                {
+                  "text": "Play outside",
+                  "correct": false
+                }
+              ],
+              "explanation": "Washing hands with soap removes germs before they reach your mouth."
+            },
+            "hi": {
+              "stem": "खाने से पहले तुम्हें क्या करना चाहिए?",
+              "options": [
+                {
+                  "text": "सो जाओ",
+                  "correct": false
+                },
+                {
+                  "text": "साबुन से हाथ धोओ",
+                  "correct": true
+                },
+                {
+                  "text": "बाहर खेलो",
+                  "correct": false
+                }
+              ],
+              "explanation": "साबुन से हाथ धोने से कीटाणु मुँह तक पहुँचने से पहले हट जाते हैं।"
+            },
+            "gu": {
+              "stem": "જમતાં પહેલાં તમારે શું કરવું જોઈએ?",
+              "options": [
+                {
+                  "text": "સૂઈ જાઓ",
+                  "correct": false
+                },
+                {
+                  "text": "સાબુથી હાથ ધુઓ",
+                  "correct": true
+                },
+                {
+                  "text": "બહાર રમો",
+                  "correct": false
+                }
+              ],
+              "explanation": "સાબુથી હાથ ધોવાથી જંતુઓ મોં સુધી પહોંચે તે પહેલાં દૂર થાય છે."
+            }
+          }
+        },
+        {
+          "id": "germs-are",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What are germs?",
+              "options": [
+                {
+                  "text": "Tiny living things that can make us ill",
+                  "correct": true
+                },
+                {
+                  "text": "A kind of food",
+                  "correct": false
+                },
+                {
+                  "text": "Big insects we can see",
+                  "correct": false
+                }
+              ],
+              "explanation": "Germs are too small to see. Some germs can make us ill."
+            },
+            "hi": {
+              "stem": "कीटाणु क्या होते हैं?",
+              "options": [
+                {
+                  "text": "छोटे जीव जो हमें बीमार कर सकते हैं",
+                  "correct": true
+                },
+                {
+                  "text": "एक तरह का खाना",
+                  "correct": false
+                },
+                {
+                  "text": "बड़े कीड़े जो हमें दिखते हैं",
+                  "correct": false
+                }
+              ],
+              "explanation": "कीटाणु इतने छोटे होते हैं कि दिखते नहीं। कुछ कीटाणु हमें बीमार कर सकते हैं।"
+            },
+            "gu": {
+              "stem": "જંતુઓ શું છે?",
+              "options": [
+                {
+                  "text": "નાના સજીવો જે આપણને બીમાર કરી શકે",
+                  "correct": true
+                },
+                {
+                  "text": "એક પ્રકારનો ખોરાક",
+                  "correct": false
+                },
+                {
+                  "text": "મોટા જીવડાં જે આપણને દેખાય",
+                  "correct": false
+                }
+              ],
+              "explanation": "જંતુઓ એટલા નાના છે કે દેખાતા નથી. કેટલાક જંતુઓ આપણને બીમાર કરી શકે છે."
+            }
+          }
+        },
+        {
+          "id": "brush-when",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "When should we brush our teeth?",
+              "options": [
+                {
+                  "text": "Only once a week",
+                  "correct": false
+                },
+                {
+                  "text": "Never",
+                  "correct": false
+                },
+                {
+                  "text": "In the morning and before sleeping",
+                  "correct": true
+                }
+              ],
+              "explanation": "Brushing twice a day, in the morning and before sleeping, keeps teeth clean and strong."
+            },
+            "hi": {
+              "stem": "हमें दाँत कब साफ़ करने चाहिए?",
+              "options": [
+                {
+                  "text": "हफ़्ते में सिर्फ़ एक बार",
+                  "correct": false
+                },
+                {
+                  "text": "कभी नहीं",
+                  "correct": false
+                },
+                {
+                  "text": "सुबह और सोने से पहले",
+                  "correct": true
+                }
+              ],
+              "explanation": "दिन में दो बार, सुबह और सोने से पहले, दाँत साफ़ करने से दाँत साफ़ और मज़बूत रहते हैं।"
+            },
+            "gu": {
+              "stem": "આપણે દાંત ક્યારે સાફ કરવા જોઈએ?",
+              "options": [
+                {
+                  "text": "અઠવાડિયે ફક્ત એક વાર",
+                  "correct": false
+                },
+                {
+                  "text": "ક્યારેય નહીં",
+                  "correct": false
+                },
+                {
+                  "text": "સવારે અને સૂતાં પહેલાં",
+                  "correct": true
+                }
+              ],
+              "explanation": "દિવસમાં બે વાર, સવારે અને સૂતાં પહેલાં, દાંત સાફ કરવાથી દાંત સ્વચ્છ અને મજબૂત રહે છે."
+            }
+          }
+        },
+        {
+          "id": "count-twenty",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Wash your hands while you count slowly up to ___.",
+              "answer": "20",
+              "explanation": "Counting slowly to 20 gives the soap enough time to clean your hands."
+            },
+            "hi": {
+              "stem": "धीरे-धीरे ___ तक गिनते हुए हाथ धोओ।",
+              "answer": "20",
+              "explanation": "धीरे-धीरे 20 तक गिनने से साबुन को हाथ साफ़ करने का पूरा समय मिलता है।"
+            },
+            "gu": {
+              "stem": "ધીમે ધીમે ___ સુધી ગણતાં ગણતાં હાથ ધુઓ.",
+              "answer": "20",
+              "explanation": "ધીમે ધીમે 20 સુધી ગણવાથી સાબુને હાથ સાફ કરવાનો પૂરતો સમય મળે છે."
+            }
+          }
+        },
+        {
+          "id": "nails",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Why should we cut our nails?",
+              "options": [
+                {
+                  "text": "To make them shine",
+                  "correct": false
+                },
+                {
+                  "text": "So dirt cannot hide under them",
+                  "correct": true
+                },
+                {
+                  "text": "To make them grow faster",
+                  "correct": false
+                }
+              ],
+              "explanation": "Dirt and germs can hide under long nails."
+            },
+            "hi": {
+              "stem": "हमें नाख़ून क्यों काटने चाहिए?",
+              "options": [
+                {
+                  "text": "ताकि वे चमकें",
+                  "correct": false
+                },
+                {
+                  "text": "ताकि उनके नीचे गंदगी न छिपे",
+                  "correct": true
+                },
+                {
+                  "text": "ताकि वे जल्दी बढ़ें",
+                  "correct": false
+                }
+              ],
+              "explanation": "लंबे नाख़ूनों के नीचे गंदगी और कीटाणु छिप सकते हैं।"
+            },
+            "gu": {
+              "stem": "આપણે નખ કેમ કાપવા જોઈએ?",
+              "options": [
+                {
+                  "text": "જેથી તે ચમકે",
+                  "correct": false
+                },
+                {
+                  "text": "જેથી તેની નીચે મેલ ન છુપાય",
+                  "correct": true
+                },
+                {
+                  "text": "જેથી તે ઝડપથી વધે",
+                  "correct": false
+                }
+              ],
+              "explanation": "લાંબા નખ નીચે મેલ અને જંતુઓ છુપાઈ શકે છે."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

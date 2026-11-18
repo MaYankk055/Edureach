@@ -15,3 +15,12 @@ run supabase/ci/grants.sql
 run supabase/seed.sql
 psql "$URL" -qc "create extension if not exists pgtap"
 pg_prove -d "$URL" supabase/tests/*.sql
+# Every test rolls back, so the database is clean again. Load the generated content
+# (`pnpm content build`) to prove it applies to real Postgres, twice to prove it is idempotent.
+if [ -f supabase/content/content.sql ]; then
+  run supabase/content/content.sql
+  run supabase/content/content.sql
+  psql "$URL" -qAt -c "select 'content: ' || count(*) || ' lessons, ' ||
+    (select count(*) from public.lessons l join public.sources s on s.id = l.source_id
+      where btrim(s.licence) = '') || ' without licence' from public.lessons"
+fi

@@ -15,19 +15,26 @@ interface Action {
 }
 
 /** Big quick-action cards (Continue, Quiz, Photo, Voice). */
-export function QuickActions({ className }: { className?: string }) {
+export function QuickActions({
+  className,
+  continueTo,
+}: {
+  className?: string;
+  /** The recommended next step, when there is one. */
+  continueTo?: { href: string; hint: string } | null;
+}) {
   const t = useTranslations("home");
   const actions: Action[] = [
     {
-      href: "/courses",
+      href: continueTo?.href ?? "/courses",
       title: t("continue"),
-      hint: t("continueEmpty"),
+      hint: continueTo?.hint ?? t("continueEmpty"),
       icon: BookOpen,
       tone: "bg-primary text-white border-primary",
       iconTone: "bg-white/15",
     },
     {
-      href: "/quiz",
+      href: "/practice",
       title: t("quiz"),
       hint: t("quizHint"),
       icon: ListChecks,

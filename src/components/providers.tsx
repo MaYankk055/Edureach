@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useSyncExternalStore, type ReactNode } from "react";
+import { useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
 import { NextIntlClientProvider } from "next-intl";
 import { useLiveQuery } from "dexie-react-hooks";
 import { db, type LocalProfile } from "@/lib/db";
@@ -9,12 +9,35 @@ import { pullServerProfiles } from "@/lib/profiles/service";
 import { useApp } from "@/stores/app";
 import type { Locale } from "@/lib/i18n/config";
 import en from "@/messages/en.json";
-import hi from "@/messages/hi.json";
-import gu from "@/messages/gu.json";
 
-// The three launch catalogues are small (a few KB gzipped) and bundled so the shell works
-// offline in every language. Phase 2+ languages will be lazy-loaded per locale (ADR-0008).
-const MESSAGES = { en, hi, gu } as const;
+type Messages = typeof en;
+
+/**
+ * English is bundled; Hindi and Gujarati load on demand (Phase 7: keeps ~25 KB of JavaScript off
+ * every first page load). Their chunks are part of the service worker's precache, so switching
+ * language works offline too.
+ */
+const MESSAGES: Partial<Record<Locale, Messages>> = { en };
+const pending: Partial<Record<Locale, Promise<Messages>>> = {};
+
+function loadMessages(locale: Locale): Promise<Messages> {
+  const ready = MESSAGES[locale];
+  if (ready) return Promise.resolve(ready);
+  pending[locale] ??= (
+    locale === "hi" ? import("@/messages/hi.json") : import("@/messages/gu.json")
+  ).then((m) => (MESSAGES[locale] = m.default as Messages));
+  return pending[locale];
+}
+
+// Start fetching the saved language as soon as this module runs, before React renders.
+if (typeof window !== "undefined") {
+  try {
+    const saved = JSON.parse(localStorage.getItem("edureach-app") ?? "{}")?.state?.deviceLocale;
+    if (saved === "hi" || saved === "gu") void loadMessages(saved);
+  } catch {
+    // Storage blocked: the language loads when it is needed.
+  }
+}
 
 /** The active profile: undefined while IndexedDB loads, null when none is chosen. */
 export function useActiveProfile(): LocalProfile | null | undefined {
@@ -62,7 +85,24 @@ export function Providers({ children }: { children: ReactNode }) {
     return () => data.subscription.unsubscribe();
   }, [setSession]);
 
-  const messages = useMemo(() => MESSAGES[locale], [locale]);
+  // Re-render once a lazily loaded language arrives.
+  const [, setLoaded] = useState(0);
+  const messages = MESSAGES[locale];
+  useEffect(() => {
+    if (MESSAGES[locale]) return;
+    let alive = true;
+    loadMessages(locale).then(
+      () => alive && setLoaded((n) => n + 1),
+      () => undefined,
+    );
+    return () => {
+      alive = false;
+    };
+  }, [locale]);
+
+  // A moment while Hindi or Gujarati loads (from the phone's cache after the first visit):
+  // a blank screen rather than a flash of English.
+  if (!messages) return <div className="bg-bg flex-1" aria-busy="true" />;
   return (
     <NextIntlClientProvider locale={locale} messages={messages} timeZone="Asia/Kolkata">
       {children}

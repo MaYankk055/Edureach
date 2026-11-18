@@ -13,7 +13,10 @@ on conflict (code) do nothing;
 insert into public.badges (code, name_i18n, rule) values
   ('first_lesson', '{"en":"First Lesson","hi":"पहला पाठ","gu":"પહેલો પાઠ"}', '{"type":"lessons_completed","gte":1}'),
   ('streak_7', '{"en":"7-Day Streak","hi":"7 दिन लगातार","gu":"7 દિવસ સતત"}', '{"type":"streak_days","gte":7}'),
-  ('maths_explorer', '{"en":"Maths Explorer","hi":"गणित खोजी","gu":"ગણિત શોધક"}', '{"type":"subject_concepts_mastered","subject":"maths","gte":5}')
+  ('maths_explorer', '{"en":"Maths Explorer","hi":"गणित खोजी","gu":"ગણિત શોધક"}', '{"type":"subject_concepts_mastered","subject":"maths","gte":5}'),
+  ('found_my_level', '{"en":"Found My Level","hi":"अपना स्तर जाना","gu":"મારું સ્તર જાણ્યું"}', '{"type":"placement_done","gte":1}'),
+  ('first_mastery', '{"en":"First Mastery","hi":"पहली महारत","gu":"પહેલી નિપુણતા"}', '{"type":"concepts_mastered","gte":1}'),
+  ('right_50', '{"en":"50 Right Answers","hi":"50 सही उत्तर","gu":"50 સાચા જવાબ"}', '{"type":"questions_correct","gte":50}')
 on conflict (code) do nothing;
 
 insert into public.feature_flags (key, enabled) values

@@ -51,3 +51,16 @@ test("settings: high contrast applies to the page", async ({ page }) => {
   await page.getByText("High contrast").click();
   await expect(page.locator("html")).toHaveAttribute("data-contrast", "high");
 });
+
+test("the start page signs in a first-time visitor and sends a returning learner to Home", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await expect(page.getByRole("button", { name: /Start without an account/ })).toBeVisible();
+  await expect(page).toHaveURL(/\/$/);
+
+  await onboardGuest(page);
+  await page.goto("/");
+  await expect(page).toHaveURL(/\/home$/);
+  await expect(page.getByRole("heading", { name: /Namaste, Asha/ })).toBeVisible();
+});

@@ -1,0 +1,859 @@
+{
+  "key": "g5-maths-perimeter-and-area",
+  "board": "CBSE",
+  "grade": 5,
+  "subject": "maths",
+  "number": 1,
+  "title": {
+    "en": "Perimeter and area",
+    "hi": "परिमाप और क्षेत्रफल",
+    "gu": "પરિમિતિ અને ક્ષેત્રફળ"
+  },
+  "ncert_ref": "Maths Mela (Class 5): measuring boundaries and surfaces",
+  "source": "ncert-maths-mela",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "concepts": [
+    {
+      "slug": "g5-maths-perimeter",
+      "title": {
+        "en": "Perimeter",
+        "hi": "परिमाप",
+        "gu": "પરિમિતિ"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Say what perimeter means",
+            "Find the perimeter of rectangles and squares"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The **perimeter** of a shape is the total length of its boundary. To find it, add the lengths of all its sides."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "grid",
+                "rows": 3,
+                "cols": 5,
+                "shaded": 0
+              },
+              "alt": "A rectangle 5 units long and 3 units wide drawn on a grid",
+              "caption": "Perimeter = 5 + 3 + 5 + 3 = 16 units."
+            },
+            {
+              "type": "example",
+              "problem": "A rectangular garden is 8 m long and 5 m wide. How much fencing is needed to go all around it?",
+              "steps": [
+                "A rectangle has 2 long sides and 2 short sides.",
+                "Add all the sides: 8 + 5 + 8 + 5 = 26.",
+                "Or: 2 × (8 + 5) = 2 × 13 = 26."
+              ],
+              "answer": "26 m of fencing is needed."
+            },
+            {
+              "type": "text",
+              "title": "Squares",
+              "text": "A square has 4 equal sides. So the perimeter of a square = 4 × side."
+            },
+            {
+              "type": "tip",
+              "text": "Perimeter is a length, so we write it in cm or m."
+            },
+            {
+              "type": "activity",
+              "title": "Measure with a thread",
+              "text": "Put a thread around the edge of your notebook. Measure the thread with a ruler. That is the perimeter. Check by measuring the four sides and adding them."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "perimeter",
+              "meaning": "the total length around a shape"
+            },
+            {
+              "term": "boundary",
+              "meaning": "the outer edge of a shape"
+            },
+            {
+              "term": "rectangle",
+              "meaning": "a four-sided shape with square corners and opposite sides equal"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["बताना कि परिमाप का क्या अर्थ है", "आयत और वर्ग का परिमाप निकालना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "किसी आकृति का **परिमाप** उसकी सीमा की कुल लंबाई है। इसे निकालने के लिए उसकी सभी भुजाओं की लंबाइयाँ जोड़ो।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "grid",
+                "rows": 3,
+                "cols": 5,
+                "shaded": 0
+              },
+              "alt": "ग्रिड पर बना 5 इकाई लंबा और 3 इकाई चौड़ा एक आयत",
+              "caption": "परिमाप = 5 + 3 + 5 + 3 = 16 इकाई।"
+            },
+            {
+              "type": "example",
+              "problem": "एक आयताकार बगीचा 8 मीटर लंबा और 5 मीटर चौड़ा है। उसके चारों ओर कितनी बाड़ लगेगी?",
+              "steps": [
+                "आयत की 2 लंबी और 2 छोटी भुजाएँ होती हैं।",
+                "सभी भुजाएँ जोड़ो: 8 + 5 + 8 + 5 = 26।",
+                "या: 2 × (8 + 5) = 2 × 13 = 26।"
+              ],
+              "answer": "26 मीटर बाड़ लगेगी।"
+            },
+            {
+              "type": "text",
+              "title": "वर्ग",
+              "text": "वर्ग की 4 भुजाएँ बराबर होती हैं। इसलिए वर्ग का परिमाप = 4 × भुजा।"
+            },
+            {
+              "type": "tip",
+              "text": "परिमाप एक लंबाई है, इसलिए इसे सेमी या मीटर में लिखते हैं।"
+            },
+            {
+              "type": "activity",
+              "title": "धागे से नापो",
+              "text": "अपनी कॉपी के किनारे के चारों ओर एक धागा रखो। धागे को रूलर से नापो। वही परिमाप है। चारों भुजाएँ नापकर और जोड़कर जाँचो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "परिमाप",
+              "meaning": "किसी आकृति के चारों ओर की कुल लंबाई"
+            },
+            {
+              "term": "सीमा",
+              "meaning": "किसी आकृति का बाहरी किनारा"
+            },
+            {
+              "term": "आयत",
+              "meaning": "चार भुजाओं वाली आकृति जिसके कोने समकोण हों और आमने-सामने की भुजाएँ बराबर हों"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["પરિમિતિનો અર્થ કહેવો", "લંબચોરસ અને ચોરસની પરિમિતિ શોધવી"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "કોઈ આકૃતિની **પરિમિતિ** એટલે તેની સરહદની કુલ લંબાઈ. તે શોધવા તેની બધી બાજુઓની લંબાઈ ઉમેરો."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "grid",
+                "rows": 3,
+                "cols": 5,
+                "shaded": 0
+              },
+              "alt": "ગ્રિડ પર દોરેલો 5 એકમ લાંબો અને 3 એકમ પહોળો લંબચોરસ",
+              "caption": "પરિમિતિ = 5 + 3 + 5 + 3 = 16 એકમ."
+            },
+            {
+              "type": "example",
+              "problem": "એક લંબચોરસ બગીચો 8 મીટર લાંબો અને 5 મીટર પહોળો છે. તેની ચારે બાજુ કેટલી વાડ જોઈશે?",
+              "steps": [
+                "લંબચોરસને 2 લાંબી અને 2 ટૂંકી બાજુ હોય છે.",
+                "બધી બાજુઓ ઉમેરો: 8 + 5 + 8 + 5 = 26.",
+                "અથવા: 2 × (8 + 5) = 2 × 13 = 26."
+              ],
+              "answer": "26 મીટર વાડ જોઈશે."
+            },
+            {
+              "type": "text",
+              "title": "ચોરસ",
+              "text": "ચોરસની 4 બાજુઓ સરખી હોય છે. તેથી ચોરસની પરિમિતિ = 4 × બાજુ."
+            },
+            {
+              "type": "tip",
+              "text": "પરિમિતિ એક લંબાઈ છે, તેથી તેને સેમી કે મીટરમાં લખાય છે."
+            },
+            {
+              "type": "activity",
+              "title": "દોરાથી માપો",
+              "text": "તમારી નોટબુકની કિનારીની ચારે બાજુ એક દોરો મૂકો. દોરાને ફૂટપટ્ટીથી માપો. એ જ પરિમિતિ છે. ચારેય બાજુ માપીને અને ઉમેરીને ચકાસો."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "પરિમિતિ",
+              "meaning": "આકૃતિની ચારે બાજુની કુલ લંબાઈ"
+            },
+            {
+              "term": "સરહદ",
+              "meaning": "આકૃતિની બહારની કિનારી"
+            },
+            {
+              "term": "લંબચોરસ",
+              "meaning": "ચાર બાજુવાળી આકૃતિ જેના ખૂણા કાટખૂણા હોય અને સામસામેની બાજુઓ સરખી હોય"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "square-6",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A square has sides of 6 cm. Its perimeter is ___ cm.",
+              "answer": "24",
+              "hint": "A square has 4 equal sides.",
+              "explanation": "Perimeter of a square = 4 × side = 4 × 6 = 24 cm."
+            },
+            "hi": {
+              "stem": "एक वर्ग की भुजा 6 सेमी है। उसका परिमाप ___ सेमी है।",
+              "answer": "24",
+              "hint": "वर्ग की 4 भुजाएँ बराबर होती हैं।",
+              "explanation": "वर्ग का परिमाप = 4 × भुजा = 4 × 6 = 24 सेमी।"
+            },
+            "gu": {
+              "stem": "એક ચોરસની બાજુ 6 સેમી છે. તેની પરિમિતિ ___ સેમી છે.",
+              "answer": "24",
+              "hint": "ચોરસની 4 બાજુઓ સરખી હોય છે.",
+              "explanation": "ચોરસની પરિમિતિ = 4 × બાજુ = 4 × 6 = 24 સેમી."
+            }
+          }
+        },
+        {
+          "id": "rect-7-3",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A rectangle is 7 cm long and 3 cm wide. What is its perimeter?",
+              "options": [
+                {
+                  "text": "10 cm",
+                  "correct": false
+                },
+                {
+                  "text": "20 cm",
+                  "correct": true
+                },
+                {
+                  "text": "21 cm",
+                  "correct": false
+                }
+              ],
+              "explanation": "7 + 3 + 7 + 3 = 20 cm. (21 is the area in sq cm, not the perimeter.)"
+            },
+            "hi": {
+              "stem": "एक आयत 7 सेमी लंबा और 3 सेमी चौड़ा है। उसका परिमाप क्या है?",
+              "options": [
+                {
+                  "text": "10 सेमी",
+                  "correct": false
+                },
+                {
+                  "text": "20 सेमी",
+                  "correct": true
+                },
+                {
+                  "text": "21 सेमी",
+                  "correct": false
+                }
+              ],
+              "explanation": "7 + 3 + 7 + 3 = 20 सेमी। (21 वर्ग सेमी क्षेत्रफल है, परिमाप नहीं।)"
+            },
+            "gu": {
+              "stem": "એક લંબચોરસ 7 સેમી લાંબો અને 3 સેમી પહોળો છે. તેની પરિમિતિ કેટલી છે?",
+              "options": [
+                {
+                  "text": "10 સેમી",
+                  "correct": false
+                },
+                {
+                  "text": "20 સેમી",
+                  "correct": true
+                },
+                {
+                  "text": "21 સેમી",
+                  "correct": false
+                }
+              ],
+              "explanation": "7 + 3 + 7 + 3 = 20 સેમી. (21 ચોરસ સેમી ક્ષેત્રફળ છે, પરિમિતિ નહીં.)"
+            }
+          }
+        },
+        {
+          "id": "means",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What does perimeter mean?",
+              "options": [
+                {
+                  "text": "The length around the edge of a shape",
+                  "correct": true
+                },
+                {
+                  "text": "The space inside a shape",
+                  "correct": false
+                },
+                {
+                  "text": "How heavy a shape is",
+                  "correct": false
+                }
+              ],
+              "explanation": "Perimeter is the total length around the boundary."
+            },
+            "hi": {
+              "stem": "परिमाप का क्या अर्थ है?",
+              "options": [
+                {
+                  "text": "किसी आकृति के किनारे के चारों ओर की लंबाई",
+                  "correct": true
+                },
+                {
+                  "text": "किसी आकृति के अंदर की जगह",
+                  "correct": false
+                },
+                {
+                  "text": "कोई आकृति कितनी भारी है",
+                  "correct": false
+                }
+              ],
+              "explanation": "परिमाप सीमा के चारों ओर की कुल लंबाई है।"
+            },
+            "gu": {
+              "stem": "પરિમિતિનો અર્થ શો છે?",
+              "options": [
+                {
+                  "text": "આકૃતિની કિનારીની ચારે બાજુની લંબાઈ",
+                  "correct": true
+                },
+                {
+                  "text": "આકૃતિની અંદરની જગ્યા",
+                  "correct": false
+                },
+                {
+                  "text": "આકૃતિ કેટલી ભારે છે",
+                  "correct": false
+                }
+              ],
+              "explanation": "પરિમિતિ એટલે સરહદની ચારે બાજુની કુલ લંબાઈ."
+            }
+          }
+        },
+        {
+          "id": "triangle",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "A triangle has sides of 4 cm, 5 cm and 6 cm. Its perimeter is ___ cm.",
+              "answer": "15",
+              "explanation": "Add all three sides: 4 + 5 + 6 = 15 cm."
+            },
+            "hi": {
+              "stem": "एक त्रिभुज की भुजाएँ 4 सेमी, 5 सेमी और 6 सेमी हैं। उसका परिमाप ___ सेमी है।",
+              "answer": "15",
+              "explanation": "तीनों भुजाएँ जोड़ो: 4 + 5 + 6 = 15 सेमी।"
+            },
+            "gu": {
+              "stem": "એક ત્રિકોણની બાજુઓ 4 સેમી, 5 સેમી અને 6 સેમી છે. તેની પરિમિતિ ___ સેમી છે.",
+              "answer": "15",
+              "explanation": "ત્રણેય બાજુ ઉમેરો: 4 + 5 + 6 = 15 સેમી."
+            }
+          }
+        },
+        {
+          "id": "needs-perimeter",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "For which job do we need to know the perimeter?",
+              "options": [
+                {
+                  "text": "Sewing lace around a handkerchief",
+                  "correct": true
+                },
+                {
+                  "text": "Painting a wall",
+                  "correct": false
+                },
+                {
+                  "text": "Filling a bottle with water",
+                  "correct": false
+                }
+              ],
+              "explanation": "Lace goes around the edge, so we need the length of the boundary: the perimeter."
+            },
+            "hi": {
+              "stem": "किस काम के लिए हमें परिमाप जानना ज़रूरी है?",
+              "options": [
+                {
+                  "text": "रूमाल के चारों ओर लेस सिलना",
+                  "correct": true
+                },
+                {
+                  "text": "दीवार रंगना",
+                  "correct": false
+                },
+                {
+                  "text": "बोतल में पानी भरना",
+                  "correct": false
+                }
+              ],
+              "explanation": "लेस किनारे के चारों ओर लगती है, इसलिए हमें सीमा की लंबाई, यानी परिमाप चाहिए।"
+            },
+            "gu": {
+              "stem": "કયા કામ માટે આપણે પરિમિતિ જાણવી જરૂરી છે?",
+              "options": [
+                {
+                  "text": "રૂમાલની ચારે બાજુ લેસ સીવવી",
+                  "correct": true
+                },
+                {
+                  "text": "દીવાલ રંગવી",
+                  "correct": false
+                },
+                {
+                  "text": "બોટલમાં પાણી ભરવું",
+                  "correct": false
+                }
+              ],
+              "explanation": "લેસ કિનારીની ચારે બાજુ લાગે છે, તેથી આપણને સરહદની લંબાઈ, એટલે કે પરિમિતિ જોઈએ."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "g5-maths-area-squares",
+      "title": {
+        "en": "Area",
+        "hi": "क्षेत्रफल",
+        "gu": "ક્ષેત્રફળ"
+      },
+      "est_minutes": 8,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Measure area by counting unit squares", "Find the area of a rectangle"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The **area** of a shape is the amount of surface it covers. We can measure area by counting how many unit squares cover the shape.\n\nA square that is 1 cm long and 1 cm wide has an area of **1 square centimetre** (1 sq cm)."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "grid",
+                "rows": 3,
+                "cols": 4,
+                "shaded": 12
+              },
+              "alt": "A rectangle made of 3 rows of 4 squares, all shaded",
+              "caption": "3 rows of 4 squares = 12 squares, so the area is 12 sq cm."
+            },
+            {
+              "type": "example",
+              "problem": "A rectangle is 6 cm long and 4 cm wide. What is its area?",
+              "steps": [
+                "It can be covered by 4 rows of 6 squares.",
+                "4 × 6 = 24 squares.",
+                "Each square is 1 sq cm."
+              ],
+              "answer": "The area is 24 sq cm."
+            },
+            {
+              "type": "tip",
+              "text": "Area of a rectangle = length × width. Area is written in square units, such as sq cm or sq m."
+            },
+            {
+              "type": "text",
+              "title": "Same perimeter, different area",
+              "text": "A 4 cm × 2 cm rectangle and a 3 cm × 3 cm square both have a perimeter of 12 cm. But their areas are different: 8 sq cm and 9 sq cm."
+            },
+            {
+              "type": "activity",
+              "title": "Cover and count",
+              "text": "Cover a book with same-sized paper squares or old bus tickets. Count how many you need. That count is the area of the book in those units."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "area",
+              "meaning": "the amount of surface a shape covers"
+            },
+            {
+              "term": "square unit",
+              "meaning": "a square used to measure area, such as 1 sq cm"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["इकाई वर्ग गिनकर क्षेत्रफल नापना", "आयत का क्षेत्रफल निकालना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "किसी आकृति का **क्षेत्रफल** वह सतह है जितनी वह घेरती है। आकृति को ढकने वाले इकाई वर्ग गिनकर हम क्षेत्रफल नाप सकते हैं।\n\n1 सेमी लंबे और 1 सेमी चौड़े वर्ग का क्षेत्रफल **1 वर्ग सेंटीमीटर** (1 वर्ग सेमी) होता है।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "grid",
+                "rows": 3,
+                "cols": 4,
+                "shaded": 12
+              },
+              "alt": "4-4 वर्गों की 3 पंक्तियों से बना आयत, सभी वर्ग रंगे हुए",
+              "caption": "4 वर्गों की 3 पंक्तियाँ = 12 वर्ग, इसलिए क्षेत्रफल 12 वर्ग सेमी है।"
+            },
+            {
+              "type": "example",
+              "problem": "एक आयत 6 सेमी लंबा और 4 सेमी चौड़ा है। उसका क्षेत्रफल क्या है?",
+              "steps": [
+                "इसे 6-6 वर्गों की 4 पंक्तियों से ढका जा सकता है।",
+                "4 × 6 = 24 वर्ग।",
+                "हर वर्ग 1 वर्ग सेमी है।"
+              ],
+              "answer": "क्षेत्रफल 24 वर्ग सेमी है।"
+            },
+            {
+              "type": "tip",
+              "text": "आयत का क्षेत्रफल = लंबाई × चौड़ाई। क्षेत्रफल वर्ग इकाइयों में लिखते हैं, जैसे वर्ग सेमी या वर्ग मीटर।"
+            },
+            {
+              "type": "text",
+              "title": "परिमाप एक, क्षेत्रफल अलग",
+              "text": "4 सेमी × 2 सेमी के आयत और 3 सेमी × 3 सेमी के वर्ग, दोनों का परिमाप 12 सेमी है। पर उनके क्षेत्रफल अलग हैं: 8 वर्ग सेमी और 9 वर्ग सेमी।"
+            },
+            {
+              "type": "activity",
+              "title": "ढको और गिनो",
+              "text": "एक किताब को एक जैसे काग़ज़ के वर्गों या पुराने बस टिकटों से ढको। गिनो कि कितने लगे। वह गिनती उन इकाइयों में किताब का क्षेत्रफल है।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "क्षेत्रफल",
+              "meaning": "कोई आकृति जितनी सतह घेरती है"
+            },
+            {
+              "term": "वर्ग इकाई",
+              "meaning": "क्षेत्रफल नापने वाला वर्ग, जैसे 1 वर्ग सेमी"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["એકમ ચોરસ ગણીને ક્ષેત્રફળ માપવું", "લંબચોરસનું ક્ષેત્રફળ શોધવું"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "કોઈ આકૃતિનું **ક્ષેત્રફળ** એટલે તે જેટલી સપાટી રોકે છે તે. આકૃતિને ઢાંકતા એકમ ચોરસ ગણીને આપણે ક્ષેત્રફળ માપી શકીએ.\n\n1 સેમી લાંબા અને 1 સેમી પહોળા ચોરસનું ક્ષેત્રફળ **1 ચોરસ સેન્ટિમીટર** (1 ચોરસ સેમી) છે."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "grid",
+                "rows": 3,
+                "cols": 4,
+                "shaded": 12
+              },
+              "alt": "4-4 ચોરસની 3 હારથી બનેલો લંબચોરસ, બધા ચોરસ રંગેલા",
+              "caption": "4 ચોરસની 3 હાર = 12 ચોરસ, તેથી ક્ષેત્રફળ 12 ચોરસ સેમી છે."
+            },
+            {
+              "type": "example",
+              "problem": "એક લંબચોરસ 6 સેમી લાંબો અને 4 સેમી પહોળો છે. તેનું ક્ષેત્રફળ કેટલું છે?",
+              "steps": [
+                "તેને 6-6 ચોરસની 4 હારથી ઢાંકી શકાય.",
+                "4 × 6 = 24 ચોરસ.",
+                "દરેક ચોરસ 1 ચોરસ સેમી છે."
+              ],
+              "answer": "ક્ષેત્રફળ 24 ચોરસ સેમી છે."
+            },
+            {
+              "type": "tip",
+              "text": "લંબચોરસનું ક્ષેત્રફળ = લંબાઈ × પહોળાઈ. ક્ષેત્રફળ ચોરસ એકમમાં લખાય છે, જેમ કે ચોરસ સેમી કે ચોરસ મીટર."
+            },
+            {
+              "type": "text",
+              "title": "પરિમિતિ સરખી, ક્ષેત્રફળ જુદું",
+              "text": "4 સેમી × 2 સેમીના લંબચોરસ અને 3 સેમી × 3 સેમીના ચોરસ, બંનેની પરિમિતિ 12 સેમી છે. પણ તેમનાં ક્ષેત્રફળ જુદાં છે: 8 ચોરસ સેમી અને 9 ચોરસ સેમી."
+            },
+            {
+              "type": "activity",
+              "title": "ઢાંકો અને ગણો",
+              "text": "એક પુસ્તકને એકસરખા કાગળના ચોરસ કે જૂની બસ ટિકિટથી ઢાંકો. કેટલા લાગ્યા તે ગણો. એ ગણતરી તે એકમમાં પુસ્તકનું ક્ષેત્રફળ છે."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ક્ષેત્રફળ",
+              "meaning": "આકૃતિ જેટલી સપાટી રોકે છે તે"
+            },
+            {
+              "term": "ચોરસ એકમ",
+              "meaning": "ક્ષેત્રફળ માપવાનો ચોરસ, જેમ કે 1 ચોરસ સેમી"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "rect-5-3",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A rectangle is 5 cm long and 3 cm wide. Its area is ___ sq cm.",
+              "answer": "15",
+              "hint": "Multiply length by width.",
+              "explanation": "Area = length × width = 5 × 3 = 15 sq cm."
+            },
+            "hi": {
+              "stem": "एक आयत 5 सेमी लंबा और 3 सेमी चौड़ा है। उसका क्षेत्रफल ___ वर्ग सेमी है।",
+              "answer": "15",
+              "hint": "लंबाई को चौड़ाई से गुणा करो।",
+              "explanation": "क्षेत्रफल = लंबाई × चौड़ाई = 5 × 3 = 15 वर्ग सेमी।"
+            },
+            "gu": {
+              "stem": "એક લંબચોરસ 5 સેમી લાંબો અને 3 સેમી પહોળો છે. તેનું ક્ષેત્રફળ ___ ચોરસ સેમી છે.",
+              "answer": "15",
+              "hint": "લંબાઈને પહોળાઈથી ગુણો.",
+              "explanation": "ક્ષેત્રફળ = લંબાઈ × પહોળાઈ = 5 × 3 = 15 ચોરસ સેમી."
+            }
+          }
+        },
+        {
+          "id": "area-tells",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What does area tell us?",
+              "options": [
+                {
+                  "text": "How much surface a shape covers",
+                  "correct": true
+                },
+                {
+                  "text": "The length around a shape",
+                  "correct": false
+                },
+                {
+                  "text": "How heavy a shape is",
+                  "correct": false
+                }
+              ],
+              "explanation": "Area is the amount of surface a shape covers. The length around it is the perimeter."
+            },
+            "hi": {
+              "stem": "क्षेत्रफल हमें क्या बताता है?",
+              "options": [
+                {
+                  "text": "कोई आकृति कितनी सतह घेरती है",
+                  "correct": true
+                },
+                {
+                  "text": "किसी आकृति के चारों ओर की लंबाई",
+                  "correct": false
+                },
+                {
+                  "text": "कोई आकृति कितनी भारी है",
+                  "correct": false
+                }
+              ],
+              "explanation": "क्षेत्रफल वह सतह है जितनी आकृति घेरती है। चारों ओर की लंबाई परिमाप है।"
+            },
+            "gu": {
+              "stem": "ક્ષેત્રફળ આપણને શું કહે છે?",
+              "options": [
+                {
+                  "text": "આકૃતિ કેટલી સપાટી રોકે છે",
+                  "correct": true
+                },
+                {
+                  "text": "આકૃતિની ચારે બાજુની લંબાઈ",
+                  "correct": false
+                },
+                {
+                  "text": "આકૃતિ કેટલી ભારે છે",
+                  "correct": false
+                }
+              ],
+              "explanation": "ક્ષેત્રફળ એટલે આકૃતિ જેટલી સપાટી રોકે છે તે. ચારે બાજુની લંબાઈ પરિમિતિ છે."
+            }
+          }
+        },
+        {
+          "id": "square-4",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A square has sides of 4 cm. What is its area?",
+              "options": [
+                {
+                  "text": "16 sq cm",
+                  "correct": true
+                },
+                {
+                  "text": "16 cm",
+                  "correct": false
+                },
+                {
+                  "text": "8 sq cm",
+                  "correct": false
+                }
+              ],
+              "explanation": "Area = 4 × 4 = 16 sq cm. Area is in square units, so 16 cm is wrong (that is the perimeter)."
+            },
+            "hi": {
+              "stem": "एक वर्ग की भुजा 4 सेमी है। उसका क्षेत्रफल क्या है?",
+              "options": [
+                {
+                  "text": "16 वर्ग सेमी",
+                  "correct": true
+                },
+                {
+                  "text": "16 सेमी",
+                  "correct": false
+                },
+                {
+                  "text": "8 वर्ग सेमी",
+                  "correct": false
+                }
+              ],
+              "explanation": "क्षेत्रफल = 4 × 4 = 16 वर्ग सेमी। क्षेत्रफल वर्ग इकाइयों में होता है, इसलिए 16 सेमी ग़लत है (वह परिमाप है)।"
+            },
+            "gu": {
+              "stem": "એક ચોરસની બાજુ 4 સેમી છે. તેનું ક્ષેત્રફળ કેટલું છે?",
+              "options": [
+                {
+                  "text": "16 ચોરસ સેમી",
+                  "correct": true
+                },
+                {
+                  "text": "16 સેમી",
+                  "correct": false
+                },
+                {
+                  "text": "8 ચોરસ સેમી",
+                  "correct": false
+                }
+              ],
+              "explanation": "ક્ષેત્રફળ = 4 × 4 = 16 ચોરસ સેમી. ક્ષેત્રફળ ચોરસ એકમમાં હોય છે, તેથી 16 સેમી ખોટું છે (તે પરિમિતિ છે)."
+            }
+          }
+        },
+        {
+          "id": "needs-area",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "For which job do we need to know the area?",
+              "options": [
+                {
+                  "text": "Buying tiles to cover a floor",
+                  "correct": true
+                },
+                {
+                  "text": "Putting a border around a photo",
+                  "correct": false
+                },
+                {
+                  "text": "Measuring a pencil",
+                  "correct": false
+                }
+              ],
+              "explanation": "Tiles cover the surface of the floor, so we need the area."
+            },
+            "hi": {
+              "stem": "किस काम के लिए हमें क्षेत्रफल जानना ज़रूरी है?",
+              "options": [
+                {
+                  "text": "फ़र्श ढकने के लिए टाइलें ख़रीदना",
+                  "correct": true
+                },
+                {
+                  "text": "फ़ोटो के चारों ओर किनारी लगाना",
+                  "correct": false
+                },
+                {
+                  "text": "पेंसिल नापना",
+                  "correct": false
+                }
+              ],
+              "explanation": "टाइलें फ़र्श की सतह ढकती हैं, इसलिए हमें क्षेत्रफल चाहिए।"
+            },
+            "gu": {
+              "stem": "કયા કામ માટે આપણે ક્ષેત્રફળ જાણવું જરૂરી છે?",
+              "options": [
+                {
+                  "text": "ભોંયતળિયું ઢાંકવા ટાઇલ્સ ખરીદવી",
+                  "correct": true
+                },
+                {
+                  "text": "ફોટાની ચારે બાજુ કિનારી લગાવવી",
+                  "correct": false
+                },
+                {
+                  "text": "પેન્સિલ માપવી",
+                  "correct": false
+                }
+              ],
+              "explanation": "ટાઇલ્સ ભોંયતળિયાની સપાટી ઢાંકે છે, તેથી આપણને ક્ષેત્રફળ જોઈએ."
+            }
+          }
+        },
+        {
+          "id": "count-7",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "A shape covers 7 full squares, and each square is 1 sq cm. Its area is ___ sq cm.",
+              "answer": "7",
+              "explanation": "Each square is 1 sq cm, so 7 squares make 7 sq cm."
+            },
+            "hi": {
+              "stem": "एक आकृति 7 पूरे वर्ग घेरती है, और हर वर्ग 1 वर्ग सेमी का है। उसका क्षेत्रफल ___ वर्ग सेमी है।",
+              "answer": "7",
+              "explanation": "हर वर्ग 1 वर्ग सेमी है, इसलिए 7 वर्ग मिलकर 7 वर्ग सेमी होते हैं।"
+            },
+            "gu": {
+              "stem": "એક આકૃતિ 7 પૂરા ચોરસ રોકે છે, અને દરેક ચોરસ 1 ચોરસ સેમીનો છે. તેનું ક્ષેત્રફળ ___ ચોરસ સેમી છે.",
+              "answer": "7",
+              "explanation": "દરેક ચોરસ 1 ચોરસ સેમી છે, તેથી 7 ચોરસ મળીને 7 ચોરસ સેમી થાય."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

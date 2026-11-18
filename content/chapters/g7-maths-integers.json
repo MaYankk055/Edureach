@@ -1,0 +1,895 @@
+{
+  "key": "g7-maths-integers",
+  "board": "CBSE",
+  "grade": 7,
+  "subject": "maths",
+  "number": 1,
+  "title": {
+    "en": "Operations with integers",
+    "hi": "पूर्णांकों पर संक्रियाएँ",
+    "gu": "પૂર્ણાંકો પરની ક્રિયાઓ"
+  },
+  "ncert_ref": "Ganita Prakash (Class 7), Part 2: Operations with Integers",
+  "source": "ncert-ganita-prakash",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "concepts": [
+    {
+      "slug": "g7-maths-adding-integers",
+      "title": {
+        "en": "Adding integers",
+        "hi": "पूर्णांकों का जोड़",
+        "gu": "પૂર્ણાંકોનો સરવાળો"
+      },
+      "est_minutes": 8,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Add integers using a number line",
+            "Use the sign rules for adding integers"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Integers** are the numbers …, −3, −2, −1, 0, 1, 2, 3, … Positive integers are greater than 0 and negative integers are less than 0. We use negative numbers for temperatures below zero, money owed and floors below the ground."
+            },
+            {
+              "type": "text",
+              "title": "Adding on the number line",
+              "text": "To add a **positive** number, move **right** on the number line. To add a **negative** number, move **left**."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": -6,
+                "to": 6,
+                "marks": [-2, 3],
+                "jumps": [
+                  {
+                    "from": -2,
+                    "to": 3
+                  }
+                ]
+              },
+              "alt": "A number line from −6 to 6 with an arrow from −2 moving 5 steps right to 3",
+              "caption": "−2 + 5 = 3"
+            },
+            {
+              "type": "example",
+              "problem": "At night the temperature in Leh is −4 °C. By noon it rises by 9 °C. What is the temperature at noon?",
+              "steps": [
+                "Start at −4 on the number line.",
+                "Rising by 9 means adding 9, so move 9 steps right.",
+                "−4 + 9 = 5."
+              ],
+              "answer": "The temperature at noon is 5 °C."
+            },
+            {
+              "type": "text",
+              "title": "Sign rules",
+              "text": "**Same signs**: add the numbers and keep the sign. (−3) + (−5) = −8.\n\n**Different signs**: subtract the smaller number from the bigger one, and keep the sign of the bigger one. (−7) + 4 = −3."
+            },
+            {
+              "type": "tip",
+              "text": "A number and its opposite add up to zero: 6 + (−6) = 0. Think of +1 and −1 tokens cancelling each other out."
+            },
+            {
+              "type": "activity",
+              "title": "Number line walk",
+              "text": "Draw a number line from −10 to 10 on the floor with chalk. Stand on 0. Ask someone to call out moves such as +3 or −5. Where do you end up?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "integer",
+              "meaning": "a whole number that can be positive, negative or zero"
+            },
+            {
+              "term": "negative number",
+              "meaning": "a number less than zero"
+            },
+            {
+              "term": "opposite",
+              "meaning": "the number that adds to a number to make zero, such as 4 and −4"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["संख्या रेखा से पूर्णांक जोड़ना", "पूर्णांक जोड़ने के चिह्न नियम अपनाना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**पूर्णांक** ये संख्याएँ हैं: …, −3, −2, −1, 0, 1, 2, 3, … धनात्मक पूर्णांक 0 से बड़े और ऋणात्मक पूर्णांक 0 से छोटे होते हैं। शून्य से नीचे का तापमान, उधार की रक़म और ज़मीन के नीचे की मंज़िलों के लिए हम ऋणात्मक संख्याओं का प्रयोग करते हैं।"
+            },
+            {
+              "type": "text",
+              "title": "संख्या रेखा पर जोड़",
+              "text": "**धनात्मक** संख्या जोड़ने के लिए संख्या रेखा पर **दाईं ओर** चलो। **ऋणात्मक** संख्या जोड़ने के लिए **बाईं ओर** चलो।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": -6,
+                "to": 6,
+                "marks": [-2, 3],
+                "jumps": [
+                  {
+                    "from": -2,
+                    "to": 3
+                  }
+                ]
+              },
+              "alt": "−6 से 6 तक की संख्या रेखा, जिस पर −2 से 5 क़दम दाईं ओर 3 तक तीर है",
+              "caption": "−2 + 5 = 3"
+            },
+            {
+              "type": "example",
+              "problem": "रात में लेह का तापमान −4 °C है। दोपहर तक यह 9 °C बढ़ जाता है। दोपहर में तापमान क्या है?",
+              "steps": [
+                "संख्या रेखा पर −4 से शुरू करो।",
+                "9 बढ़ने का अर्थ है 9 जोड़ना, इसलिए 9 क़दम दाईं ओर चलो।",
+                "−4 + 9 = 5।"
+              ],
+              "answer": "दोपहर में तापमान 5 °C है।"
+            },
+            {
+              "type": "text",
+              "title": "चिह्न नियम",
+              "text": "**समान चिह्न**: संख्याएँ जोड़ो और वही चिह्न रखो। (−3) + (−5) = −8।\n\n**अलग चिह्न**: बड़ी संख्या में से छोटी घटाओ, और बड़ी संख्या का चिह्न रखो। (−7) + 4 = −3।"
+            },
+            {
+              "type": "tip",
+              "text": "कोई संख्या और उसकी विपरीत संख्या जोड़ने पर शून्य आता है: 6 + (−6) = 0। +1 और −1 के टोकन एक-दूसरे को काट देते हैं, ऐसा सोचो।"
+            },
+            {
+              "type": "activity",
+              "title": "संख्या रेखा पर सैर",
+              "text": "चॉक से फ़र्श पर −10 से 10 तक की संख्या रेखा बनाओ। 0 पर खड़े हो जाओ। किसी से +3 या −5 जैसी चालें बोलने को कहो। तुम कहाँ पहुँचे?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "पूर्णांक",
+              "meaning": "ऐसी पूरी संख्या जो धनात्मक, ऋणात्मक या शून्य हो"
+            },
+            {
+              "term": "ऋणात्मक संख्या",
+              "meaning": "शून्य से छोटी संख्या"
+            },
+            {
+              "term": "विपरीत संख्या",
+              "meaning": "वह संख्या जिसे जोड़ने पर शून्य आए, जैसे 4 और −4"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["સંખ્યારેખા વડે પૂર્ણાંકોનો સરવાળો કરવો", "પૂર્ણાંકોના સરવાળાના ચિહ્ન નિયમો વાપરવા"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**પૂર્ણાંકો** આ સંખ્યાઓ છે: …, −3, −2, −1, 0, 1, 2, 3, … ધન પૂર્ણાંકો 0 કરતાં મોટા અને ઋણ પૂર્ણાંકો 0 કરતાં નાના હોય છે. શૂન્યથી નીચું તાપમાન, ઉધારની રકમ અને જમીન નીચેના માળ માટે આપણે ઋણ સંખ્યાઓ વાપરીએ છીએ."
+            },
+            {
+              "type": "text",
+              "title": "સંખ્યારેખા પર સરવાળો",
+              "text": "**ધન** સંખ્યા ઉમેરવા સંખ્યારેખા પર **જમણી બાજુ** જાઓ. **ઋણ** સંખ્યા ઉમેરવા **ડાબી બાજુ** જાઓ."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": -6,
+                "to": 6,
+                "marks": [-2, 3],
+                "jumps": [
+                  {
+                    "from": -2,
+                    "to": 3
+                  }
+                ]
+              },
+              "alt": "−6 થી 6 સુધીની સંખ્યારેખા, જેના પર −2 થી 5 પગલાં જમણે 3 સુધી તીર છે",
+              "caption": "−2 + 5 = 3"
+            },
+            {
+              "type": "example",
+              "problem": "રાત્રે લેહનું તાપમાન −4 °C છે. બપોર સુધીમાં તે 9 °C વધે છે. બપોરે તાપમાન કેટલું છે?",
+              "steps": [
+                "સંખ્યારેખા પર −4 થી શરૂ કરો.",
+                "9 વધવું એટલે 9 ઉમેરવા, તેથી 9 પગલાં જમણે જાઓ.",
+                "−4 + 9 = 5."
+              ],
+              "answer": "બપોરે તાપમાન 5 °C છે."
+            },
+            {
+              "type": "text",
+              "title": "ચિહ્ન નિયમો",
+              "text": "**સમાન ચિહ્ન**: સંખ્યાઓ ઉમેરો અને એ જ ચિહ્ન રાખો. (−3) + (−5) = −8.\n\n**જુદાં ચિહ્ન**: મોટી સંખ્યામાંથી નાની બાદ કરો, અને મોટી સંખ્યાનું ચિહ્ન રાખો. (−7) + 4 = −3."
+            },
+            {
+              "type": "tip",
+              "text": "કોઈ સંખ્યા અને તેની વિરોધી સંખ્યાનો સરવાળો શૂન્ય થાય: 6 + (−6) = 0. +1 અને −1 ના ટોકન એકબીજાને રદ કરે છે એમ વિચારો."
+            },
+            {
+              "type": "activity",
+              "title": "સંખ્યારેખા પર ચાલ",
+              "text": "ચોકથી ભોંય પર −10 થી 10 સુધીની સંખ્યારેખા દોરો. 0 પર ઊભા રહો. કોઈને +3 કે −5 જેવી ચાલ બોલવા કહો. તમે ક્યાં પહોંચ્યા?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "પૂર્ણાંક",
+              "meaning": "એવી પૂર્ણ સંખ્યા જે ધન, ઋણ કે શૂન્ય હોય"
+            },
+            {
+              "term": "ઋણ સંખ્યા",
+              "meaning": "શૂન્ય કરતાં નાની સંખ્યા"
+            },
+            {
+              "term": "વિરોધી સંખ્યા",
+              "meaning": "જે સંખ્યા ઉમેરવાથી શૂન્ય થાય, જેમ કે 4 અને −4"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "neg3-plus-neg5",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "(−3) + (−5) = ___",
+              "answer": "-8",
+              "hint": "Both numbers are negative.",
+              "explanation": "Same signs: add 3 and 5 to get 8, and keep the minus sign: −8."
+            },
+            "hi": {
+              "stem": "(−3) + (−5) = ___",
+              "answer": "-8",
+              "hint": "दोनों संख्याएँ ऋणात्मक हैं।",
+              "explanation": "समान चिह्न: 3 और 5 जोड़कर 8, और ऋण चिह्न रखो: −8।"
+            },
+            "gu": {
+              "stem": "(−3) + (−5) = ___",
+              "answer": "-8",
+              "hint": "બંને સંખ્યાઓ ઋણ છે.",
+              "explanation": "સમાન ચિહ્ન: 3 અને 5 ઉમેરીને 8, અને ઋણ ચિહ્ન રાખો: −8."
+            }
+          }
+        },
+        {
+          "id": "neg7-plus-4",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "(−7) + 4 = ?",
+              "options": [
+                {
+                  "text": "−3",
+                  "correct": true
+                },
+                {
+                  "text": "3",
+                  "correct": false
+                },
+                {
+                  "text": "−11",
+                  "correct": false
+                }
+              ],
+              "explanation": "Different signs: 7 − 4 = 3. The bigger number, 7, is negative, so the answer is −3."
+            },
+            "hi": {
+              "stem": "(−7) + 4 = ?",
+              "options": [
+                {
+                  "text": "−3",
+                  "correct": true
+                },
+                {
+                  "text": "3",
+                  "correct": false
+                },
+                {
+                  "text": "−11",
+                  "correct": false
+                }
+              ],
+              "explanation": "अलग चिह्न: 7 − 4 = 3। बड़ी संख्या 7 ऋणात्मक है, इसलिए उत्तर −3 है।"
+            },
+            "gu": {
+              "stem": "(−7) + 4 = ?",
+              "options": [
+                {
+                  "text": "−3",
+                  "correct": true
+                },
+                {
+                  "text": "3",
+                  "correct": false
+                },
+                {
+                  "text": "−11",
+                  "correct": false
+                }
+              ],
+              "explanation": "જુદાં ચિહ્ન: 7 − 4 = 3. મોટી સંખ્યા 7 ઋણ છે, તેથી જવાબ −3 છે."
+            }
+          }
+        },
+        {
+          "id": "lift",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A lift is at floor −2 (a basement). It goes up 6 floors. Which floor is it on now?",
+              "options": [
+                {
+                  "text": "4",
+                  "correct": true
+                },
+                {
+                  "text": "−8",
+                  "correct": false
+                },
+                {
+                  "text": "8",
+                  "correct": false
+                }
+              ],
+              "explanation": "−2 + 6 = 4. The lift is on floor 4."
+            },
+            "hi": {
+              "stem": "एक लिफ़्ट मंज़िल −2 (तहख़ाने) पर है। वह 6 मंज़िल ऊपर जाती है। अब वह किस मंज़िल पर है?",
+              "options": [
+                {
+                  "text": "4",
+                  "correct": true
+                },
+                {
+                  "text": "−8",
+                  "correct": false
+                },
+                {
+                  "text": "8",
+                  "correct": false
+                }
+              ],
+              "explanation": "−2 + 6 = 4। लिफ़्ट मंज़िल 4 पर है।"
+            },
+            "gu": {
+              "stem": "એક લિફ્ટ માળ −2 (ભોંયરા) પર છે. તે 6 માળ ઉપર જાય છે. હવે તે કયા માળ પર છે?",
+              "options": [
+                {
+                  "text": "4",
+                  "correct": true
+                },
+                {
+                  "text": "−8",
+                  "correct": false
+                },
+                {
+                  "text": "8",
+                  "correct": false
+                }
+              ],
+              "explanation": "−2 + 6 = 4. લિફ્ટ માળ 4 પર છે."
+            }
+          }
+        },
+        {
+          "id": "opposites",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "8 + (−8) = ___",
+              "answer": "0",
+              "explanation": "A number and its opposite always add up to 0."
+            },
+            "hi": {
+              "stem": "8 + (−8) = ___",
+              "answer": "0",
+              "explanation": "कोई संख्या और उसकी विपरीत संख्या जोड़ने पर हमेशा 0 आता है।"
+            },
+            "gu": {
+              "stem": "8 + (−8) = ___",
+              "answer": "0",
+              "explanation": "કોઈ સંખ્યા અને તેની વિરોધી સંખ્યાનો સરવાળો હંમેશાં 0 થાય."
+            }
+          }
+        },
+        {
+          "id": "move-direction",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "To add a negative number on a number line, which way do we move?",
+              "options": [
+                {
+                  "text": "Left",
+                  "correct": true
+                },
+                {
+                  "text": "Right",
+                  "correct": false
+                }
+              ],
+              "explanation": "Adding a negative number makes the result smaller, so we move left."
+            },
+            "hi": {
+              "stem": "संख्या रेखा पर ऋणात्मक संख्या जोड़ने के लिए हम किस ओर चलते हैं?",
+              "options": [
+                {
+                  "text": "बाईं ओर",
+                  "correct": true
+                },
+                {
+                  "text": "दाईं ओर",
+                  "correct": false
+                }
+              ],
+              "explanation": "ऋणात्मक संख्या जोड़ने से परिणाम छोटा होता है, इसलिए हम बाईं ओर चलते हैं।"
+            },
+            "gu": {
+              "stem": "સંખ્યારેખા પર ઋણ સંખ્યા ઉમેરવા આપણે કઈ બાજુ જઈએ છીએ?",
+              "options": [
+                {
+                  "text": "ડાબી બાજુ",
+                  "correct": true
+                },
+                {
+                  "text": "જમણી બાજુ",
+                  "correct": false
+                }
+              ],
+              "explanation": "ઋણ સંખ્યા ઉમેરવાથી પરિણામ નાનું થાય છે, તેથી આપણે ડાબી બાજુ જઈએ છીએ."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "g7-maths-subtracting-integers",
+      "title": {
+        "en": "Subtracting integers",
+        "hi": "पूर्णांकों का घटाव",
+        "gu": "પૂર્ણાંકોની બાદબાકી"
+      },
+      "est_minutes": 9,
+      "prerequisites": ["g7-maths-adding-integers"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Subtract integers by adding the opposite",
+            "Explain why subtracting a negative number increases the result"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "To subtract an integer, **add its opposite**.\n\n5 − 3 = 5 + (−3) = 2\n\n5 − (−3) = 5 + 3 = 8"
+            },
+            {
+              "type": "text",
+              "title": "Why subtracting a negative adds",
+              "text": "Subtraction finds how far it is from the second number to the first. On the number line, from −3 to 5 is 8 steps. So 5 − (−3) = 8."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": -4,
+                "to": 6,
+                "marks": [-3, 5],
+                "jumps": [
+                  {
+                    "from": -3,
+                    "to": 5
+                  }
+                ]
+              },
+              "alt": "A number line from −4 to 6 with an arrow from −3 to 5, covering 8 steps",
+              "caption": "The distance from −3 to 5 is 8, so 5 − (−3) = 8."
+            },
+            {
+              "type": "example",
+              "problem": "At midnight the temperature was −5 °C. At 6 am it is 2 °C. How much warmer is it at 6 am?",
+              "steps": ["Find 2 − (−5).", "Subtracting −5 is the same as adding 5.", "2 + 5 = 7."],
+              "answer": "It is 7 °C warmer."
+            },
+            {
+              "type": "tip",
+              "text": "Two minus signs side by side, as in − (−4), become a plus: + 4."
+            },
+            {
+              "type": "activity",
+              "title": "Money with signs",
+              "text": "Ask an elder how a shopkeeper keeps track of credit (udhaar). Write one example using positive and negative numbers. What does it mean to subtract a debt?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "opposite",
+              "meaning": "the number with the same size and the other sign"
+            },
+            {
+              "term": "difference",
+              "meaning": "the result of a subtraction"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "विपरीत संख्या जोड़कर पूर्णांक घटाना",
+            "समझाना कि ऋणात्मक संख्या घटाने से परिणाम क्यों बढ़ता है"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "किसी पूर्णांक को घटाने के लिए **उसकी विपरीत संख्या जोड़ो**।\n\n5 − 3 = 5 + (−3) = 2\n\n5 − (−3) = 5 + 3 = 8"
+            },
+            {
+              "type": "text",
+              "title": "ऋणात्मक घटाने से जोड़ क्यों होता है",
+              "text": "घटाव बताता है कि दूसरी संख्या से पहली संख्या तक कितनी दूरी है। संख्या रेखा पर −3 से 5 तक 8 क़दम हैं। इसलिए 5 − (−3) = 8।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": -4,
+                "to": 6,
+                "marks": [-3, 5],
+                "jumps": [
+                  {
+                    "from": -3,
+                    "to": 5
+                  }
+                ]
+              },
+              "alt": "−4 से 6 तक की संख्या रेखा, जिस पर −3 से 5 तक 8 क़दम का तीर है",
+              "caption": "−3 से 5 की दूरी 8 है, इसलिए 5 − (−3) = 8।"
+            },
+            {
+              "type": "example",
+              "problem": "आधी रात को तापमान −5 °C था। सुबह 6 बजे यह 2 °C है। सुबह 6 बजे कितना ज़्यादा गर्म है?",
+              "steps": ["2 − (−5) निकालो।", "−5 घटाना 5 जोड़ने जैसा है।", "2 + 5 = 7।"],
+              "answer": "7 °C ज़्यादा गर्म है।"
+            },
+            {
+              "type": "tip",
+              "text": "दो ऋण चिह्न साथ-साथ, जैसे − (−4), मिलकर धन बन जाते हैं: + 4।"
+            },
+            {
+              "type": "activity",
+              "title": "चिह्नों वाला पैसा",
+              "text": "किसी बड़े से पूछो कि दुकानदार उधार का हिसाब कैसे रखता है। धनात्मक और ऋणात्मक संख्याओं से एक उदाहरण लिखो। उधार घटाने का क्या अर्थ है?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "विपरीत संख्या",
+              "meaning": "उतनी ही बड़ी पर उलटे चिह्न वाली संख्या"
+            },
+            {
+              "term": "अंतर",
+              "meaning": "घटाने का परिणाम"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "વિરોધી સંખ્યા ઉમેરીને પૂર્ણાંકો બાદ કરવા",
+            "ઋણ સંખ્યા બાદ કરવાથી પરિણામ કેમ વધે છે તે સમજાવવું"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "કોઈ પૂર્ણાંક બાદ કરવા **તેની વિરોધી સંખ્યા ઉમેરો**.\n\n5 − 3 = 5 + (−3) = 2\n\n5 − (−3) = 5 + 3 = 8"
+            },
+            {
+              "type": "text",
+              "title": "ઋણ બાદ કરવાથી સરવાળો કેમ થાય",
+              "text": "બાદબાકી બતાવે છે કે બીજી સંખ્યાથી પહેલી સંખ્યા સુધી કેટલું અંતર છે. સંખ્યારેખા પર −3 થી 5 સુધી 8 પગલાં છે. તેથી 5 − (−3) = 8."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": -4,
+                "to": 6,
+                "marks": [-3, 5],
+                "jumps": [
+                  {
+                    "from": -3,
+                    "to": 5
+                  }
+                ]
+              },
+              "alt": "−4 થી 6 સુધીની સંખ્યારેખા, જેના પર −3 થી 5 સુધી 8 પગલાંનું તીર છે",
+              "caption": "−3 થી 5 નું અંતર 8 છે, તેથી 5 − (−3) = 8."
+            },
+            {
+              "type": "example",
+              "problem": "મધરાતે તાપમાન −5 °C હતું. સવારે 6 વાગ્યે તે 2 °C છે. સવારે 6 વાગ્યે કેટલું વધુ ગરમ છે?",
+              "steps": ["2 − (−5) શોધો.", "−5 બાદ કરવું એ 5 ઉમેરવા બરાબર છે.", "2 + 5 = 7."],
+              "answer": "7 °C વધુ ગરમ છે."
+            },
+            {
+              "type": "tip",
+              "text": "બે ઋણ ચિહ્નો બાજુબાજુમાં, જેમ કે − (−4), મળીને ધન બને છે: + 4."
+            },
+            {
+              "type": "activity",
+              "title": "ચિહ્નોવાળા પૈસા",
+              "text": "કોઈ વડીલને પૂછો કે દુકાનદાર ઉધારનો હિસાબ કેવી રીતે રાખે છે. ધન અને ઋણ સંખ્યાઓ વડે એક ઉદાહરણ લખો. ઉધાર બાદ કરવાનો અર્થ શો?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "વિરોધી સંખ્યા",
+              "meaning": "એટલી જ મોટી પણ ઊલટા ચિહ્નવાળી સંખ્યા"
+            },
+            {
+              "term": "તફાવત",
+              "meaning": "બાદબાકીનું પરિણામ"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "5-minus-neg3",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "5 − (−3) = ___",
+              "answer": "8",
+              "hint": "Add the opposite.",
+              "explanation": "Subtracting −3 means adding 3: 5 + 3 = 8."
+            },
+            "hi": {
+              "stem": "5 − (−3) = ___",
+              "answer": "8",
+              "hint": "विपरीत संख्या जोड़ो।",
+              "explanation": "−3 घटाने का अर्थ 3 जोड़ना है: 5 + 3 = 8।"
+            },
+            "gu": {
+              "stem": "5 − (−3) = ___",
+              "answer": "8",
+              "hint": "વિરોધી સંખ્યા ઉમેરો.",
+              "explanation": "−3 બાદ કરવું એટલે 3 ઉમેરવા: 5 + 3 = 8."
+            }
+          }
+        },
+        {
+          "id": "neg4-minus-6",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "−4 − 6 = ?",
+              "options": [
+                {
+                  "text": "−10",
+                  "correct": true
+                },
+                {
+                  "text": "2",
+                  "correct": false
+                },
+                {
+                  "text": "−2",
+                  "correct": false
+                }
+              ],
+              "explanation": "Subtracting 6 means adding −6: (−4) + (−6) = −10."
+            },
+            "hi": {
+              "stem": "−4 − 6 = ?",
+              "options": [
+                {
+                  "text": "−10",
+                  "correct": true
+                },
+                {
+                  "text": "2",
+                  "correct": false
+                },
+                {
+                  "text": "−2",
+                  "correct": false
+                }
+              ],
+              "explanation": "6 घटाने का अर्थ −6 जोड़ना है: (−4) + (−6) = −10।"
+            },
+            "gu": {
+              "stem": "−4 − 6 = ?",
+              "options": [
+                {
+                  "text": "−10",
+                  "correct": true
+                },
+                {
+                  "text": "2",
+                  "correct": false
+                },
+                {
+                  "text": "−2",
+                  "correct": false
+                }
+              ],
+              "explanation": "6 બાદ કરવું એટલે −6 ઉમેરવા: (−4) + (−6) = −10."
+            }
+          }
+        },
+        {
+          "id": "same-as",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which is the same as 7 − (−2)?",
+              "options": [
+                {
+                  "text": "7 + 2",
+                  "correct": true
+                },
+                {
+                  "text": "7 − 2",
+                  "correct": false
+                },
+                {
+                  "text": "−7 − 2",
+                  "correct": false
+                }
+              ],
+              "explanation": "Subtracting −2 is the same as adding 2, so 7 − (−2) = 7 + 2 = 9."
+            },
+            "hi": {
+              "stem": "7 − (−2) किसके बराबर है?",
+              "options": [
+                {
+                  "text": "7 + 2",
+                  "correct": true
+                },
+                {
+                  "text": "7 − 2",
+                  "correct": false
+                },
+                {
+                  "text": "−7 − 2",
+                  "correct": false
+                }
+              ],
+              "explanation": "−2 घटाना 2 जोड़ने जैसा है, इसलिए 7 − (−2) = 7 + 2 = 9।"
+            },
+            "gu": {
+              "stem": "7 − (−2) કોના બરાબર છે?",
+              "options": [
+                {
+                  "text": "7 + 2",
+                  "correct": true
+                },
+                {
+                  "text": "7 − 2",
+                  "correct": false
+                },
+                {
+                  "text": "−7 − 2",
+                  "correct": false
+                }
+              ],
+              "explanation": "−2 બાદ કરવું એ 2 ઉમેરવા બરાબર છે, તેથી 7 − (−2) = 7 + 2 = 9."
+            }
+          }
+        },
+        {
+          "id": "neg9-minus-neg9",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "(−9) − (−9) = ___",
+              "answer": "0",
+              "explanation": "Any number minus itself is 0: (−9) + 9 = 0."
+            },
+            "hi": {
+              "stem": "(−9) − (−9) = ___",
+              "answer": "0",
+              "explanation": "किसी संख्या में से वही संख्या घटाने पर 0 आता है: (−9) + 9 = 0।"
+            },
+            "gu": {
+              "stem": "(−9) − (−9) = ___",
+              "answer": "0",
+              "explanation": "કોઈ સંખ્યામાંથી એ જ સંખ્યા બાદ કરતાં 0 આવે: (−9) + 9 = 0."
+            }
+          }
+        },
+        {
+          "id": "hill-sea",
+          "type": "mcq",
+          "difficulty": 0.6,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "The top of a hill is 300 m above sea level. The sea floor nearby is at −200 m. What is the difference in height?",
+              "options": [
+                {
+                  "text": "500 m",
+                  "correct": true
+                },
+                {
+                  "text": "100 m",
+                  "correct": false
+                },
+                {
+                  "text": "−100 m",
+                  "correct": false
+                }
+              ],
+              "explanation": "300 − (−200) = 300 + 200 = 500 m."
+            },
+            "hi": {
+              "stem": "एक पहाड़ी की चोटी समुद्र तल से 300 मीटर ऊपर है। पास का समुद्र तल −200 मीटर पर है। ऊँचाई में अंतर कितना है?",
+              "options": [
+                {
+                  "text": "500 मीटर",
+                  "correct": true
+                },
+                {
+                  "text": "100 मीटर",
+                  "correct": false
+                },
+                {
+                  "text": "−100 मीटर",
+                  "correct": false
+                }
+              ],
+              "explanation": "300 − (−200) = 300 + 200 = 500 मीटर।"
+            },
+            "gu": {
+              "stem": "એક ટેકરીની ટોચ દરિયાની સપાટીથી 300 મીટર ઊંચી છે. નજીકનું દરિયાનું તળિયું −200 મીટર પર છે. ઊંચાઈમાં તફાવત કેટલો છે?",
+              "options": [
+                {
+                  "text": "500 મીટર",
+                  "correct": true
+                },
+                {
+                  "text": "100 મીટર",
+                  "correct": false
+                },
+                {
+                  "text": "−100 મીટર",
+                  "correct": false
+                }
+              ],
+              "explanation": "300 − (−200) = 300 + 200 = 500 મીટર."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

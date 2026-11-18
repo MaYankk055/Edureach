@@ -2,7 +2,7 @@
 
 A free, AI-powered, offline-first learning PWA for Grades 1–12 in Indian languages, built for shared low-cost Android phones with intermittent internet.
 
-> **Status: Phase 1 complete (foundation).** Installable PWA shell in the new design, English/Hindi/Gujarati, sign-in (Google, email code, guest), onboarding with guardian consent, sibling profiles with PINs, and the Supabase schema with RLS (applied to the cloud project). No lessons or AI tools yet. Reports: [Phase 0](docs/reports/phase-0.md) · [Phase 1](docs/reports/phase-1.md).
+> **Status: Phase 7 complete (quality).** Foundation (1), content pipeline and lesson player (2), learning engine (3), AI tools with guardrails (4), offline (5), roles (6), and quality: Lighthouse 99–100 in every category on throttled mobile, CSP and security headers, an [OWASP review](docs/security.md), and axe on every screen. **Seed lessons are AI-written; only owner-approved ones are visible.** Reports: [0](docs/reports/phase-0.md) · [1](docs/reports/phase-1.md) · [2](docs/reports/phase-2.md) · [3](docs/reports/phase-3.md) · [4](docs/reports/phase-4.md) · [5](docs/reports/phase-5.md) · [6](docs/reports/phase-6.md) · [7](docs/reports/phase-7.md).
 
 ## Docs
 
@@ -15,6 +15,8 @@ A free, AI-powered, offline-first learning PWA for Grades 1–12 in Indian langu
 | [04 Phase plan](docs/04-phase-plan.md)         | Phases 0–9 with exit criteria                                                    |
 | [05 Open questions](docs/05-open-questions.md) | Owner decisions                                                                  |
 | [06 Design system](docs/06-design-system.md)   | Brand, colour and type tokens, layout, components; mockups in `docs/design/`     |
+| [Coverage](docs/coverage.md)                   | Content coverage per class, subject and language, generated from the database    |
+| [Content guide](content/README.md)             | Chapter file format, licensing rules, review workflow                            |
 
 ## Stack
 
@@ -46,6 +48,11 @@ and the Supabase dashboard steps for Google and email sign-in are in [supabase/R
 | `pnpm build && pnpm test:e2e`       | Production build, Playwright + axe     |
 | `pnpm format` / `pnpm format:check` | Prettier (with Tailwind class sorting) |
 | `scripts/render-diagrams.sh`        | Re-render Mermaid diagrams in `docs/`  |
+| `pnpm content validate`             | Check every content file               |
+| `pnpm content build [--preview]`    | Build lesson packs and the content SQL |
+| `pnpm content approve <target>`     | Record a review decision               |
+| `pnpm content publish`              | Upsert content into Supabase (API)     |
+| `pnpm content coverage`             | Regenerate `docs/coverage.md`          |
 
 CI (`.github/workflows/ci.yml`) runs format check, lint, typecheck, unit tests with coverage, build, production dependency audit, E2E with axe (phone + desktop, incl. offline), migrations + RLS tests on Postgres 16, and commitlint on pull requests.
 

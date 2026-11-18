@@ -1,0 +1,59 @@
+# Weekly database backup (Phase 8). The Supabase free plan has no point-in-time recovery, so a
+# logical dump is taken with pg_dump, encrypted with a passphrase (it contains learner
+# data), and kept as a workflow artifact for 30 days. Restore steps: docs/deployment.md.
+#
+# Repository secrets needed:
+#   SUPABASE_DB_URL     Dashboard → Connect → Session pooler connection string (with password)
+#   BACKUP_PASSPHRASE   a long random passphrase, also kept in the owner's password manager
+name: Database backup
+
+on:
+  schedule:
+    - cron: "30 20 * * 0" # Sundays 02:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check secrets
+        env:
+          DB: ${{ secrets.SUPABASE_DB_URL }}
+          PASS: ${{ secrets.BACKUP_PASSPHRASE }}
+        run: |
+          if [ -z "$DB" ] || [ -z "$PASS" ]; then
+            echo "::error::Set SUPABASE_DB_URL and BACKUP_PASSPHRASE in the repository secrets."
+            exit 1
+          fi
+      - name: Install pg_dump 17 (matches the Supabase server)
+        run: |
+          sudo apt-get install -y postgresql-common
+          sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y
+          sudo apt-get install -y postgresql-client-17
+      - name: Dump the app schemas and accounts
+        env:
+          DB: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          mkdir dump
+          PGDUMP=/usr/lib/postgresql/17/bin/pg_dump
+          # App tables, functions and policies (schema + data).
+          $PGDUMP "$DB" --no-owner --no-privileges --schema=public --schema=private -f dump/app.sql
+          # Sign-in accounts that profiles and classes point to (data only; Supabase owns the schema).
+          $PGDUMP "$DB" --data-only --table=auth.users --table=auth.identities -f dump/auth.sql
+          ls -la dump
+      - name: Encrypt
+        env:
+          PASS: ${{ secrets.BACKUP_PASSPHRASE }}
+        run: |
+          tar czf backup.tgz dump
+          gpg --batch --yes --pinentry-mode loopback --passphrase "$PASS" \
+              --symmetric --cipher-algo AES256 -o backup.tgz.gpg backup.tgz
+          rm -rf dump backup.tgz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: edureach-db-${{ github.run_id }}
+          path: backup.tgz.gpg
+          retention-days: 30

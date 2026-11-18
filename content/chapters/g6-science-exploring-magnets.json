@@ -1,0 +1,882 @@
+{
+  "key": "g6-science-exploring-magnets",
+  "board": "CBSE",
+  "grade": 6,
+  "subject": "science",
+  "number": 4,
+  "title": {
+    "en": "Exploring magnets",
+    "hi": "चुंबकों की खोज",
+    "gu": "ચુંબકોની શોધ"
+  },
+  "ncert_ref": "Curiosity (Class 6), Chapter 4: Exploring Magnets",
+  "source": "ncert-curiosity",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "concepts": [
+    {
+      "slug": "g6-science-magnetic-materials",
+      "title": {
+        "en": "Magnetic and non-magnetic materials",
+        "hi": "चुंबकीय और अचुंबकीय पदार्थ",
+        "gu": "ચુંબકીય અને અચુંબકીય પદાર્થો"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Sort materials into magnetic and non-magnetic", "Name uses of magnets"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **magnet** attracts (pulls) objects made of certain materials. Materials that a magnet attracts are called **magnetic materials**: iron, nickel, cobalt and steel, which is mostly iron.\n\nMaterials that a magnet does not attract are **non-magnetic**: wood, plastic, rubber, paper, glass and aluminium."
+            },
+            {
+              "type": "example",
+              "problem": "Sunita brings a magnet close to an iron nail, a plastic spoon, a steel pin and an eraser. Which objects will stick to it?",
+              "steps": [
+                "Iron and steel are magnetic materials.",
+                "Plastic and rubber are non-magnetic."
+              ],
+              "answer": "The iron nail and the steel pin will be attracted."
+            },
+            {
+              "type": "text",
+              "title": "Magnets in daily life",
+              "text": "Magnets are used in fridge door seals, pencil boxes, speakers, toys and cranes that lift scrap iron. Hospitals use very strong magnets in MRI machines to see inside the body."
+            },
+            {
+              "type": "tip",
+              "text": "Not every shiny metal is magnetic. Aluminium, copper and brass are not attracted by a magnet."
+            },
+            {
+              "type": "activity",
+              "title": "Magnet hunt",
+              "text": "With an adult's permission, test ten objects at home with a magnet from a toy or a fridge. Make two lists: attracted and not attracted. Were you surprised by any object?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "magnet",
+              "meaning": "an object that attracts iron and some other metals"
+            },
+            {
+              "term": "magnetic material",
+              "meaning": "a material that a magnet attracts"
+            },
+            {
+              "term": "attract",
+              "meaning": "pull towards itself"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["पदार्थों को चुंबकीय और अचुंबकीय में बाँटना", "चुंबक के उपयोग बताना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**चुंबक** कुछ ख़ास पदार्थों से बनी चीज़ों को अपनी ओर खींचता (आकर्षित करता) है। जिन पदार्थों को चुंबक आकर्षित करता है, उन्हें **चुंबकीय पदार्थ** कहते हैं: लोहा, निकल, कोबाल्ट और स्टील, जो ज़्यादातर लोहा ही होता है।\n\nजिन पदार्थों को चुंबक आकर्षित नहीं करता, वे **अचुंबकीय** हैं: लकड़ी, प्लास्टिक, रबर, काग़ज़, काँच और एल्युमिनियम।"
+            },
+            {
+              "type": "example",
+              "problem": "सुनीता एक चुंबक को लोहे की कील, प्लास्टिक के चम्मच, स्टील की पिन और रबर के पास लाती है। कौन-सी चीज़ें उससे चिपकेंगी?",
+              "steps": ["लोहा और स्टील चुंबकीय पदार्थ हैं।", "प्लास्टिक और रबर अचुंबकीय हैं।"],
+              "answer": "लोहे की कील और स्टील की पिन आकर्षित होंगी।"
+            },
+            {
+              "type": "text",
+              "title": "रोज़मर्रा में चुंबक",
+              "text": "चुंबक का प्रयोग फ़्रिज के दरवाज़े की सील, पेंसिल बॉक्स, स्पीकर, खिलौनों और कबाड़ का लोहा उठाने वाली क्रेनों में होता है। अस्पताल शरीर के अंदर देखने के लिए MRI मशीनों में बहुत शक्तिशाली चुंबक इस्तेमाल करते हैं।"
+            },
+            {
+              "type": "tip",
+              "text": "हर चमकदार धातु चुंबकीय नहीं होती। एल्युमिनियम, ताँबा और पीतल को चुंबक आकर्षित नहीं करता।"
+            },
+            {
+              "type": "activity",
+              "title": "चुंबक की खोज",
+              "text": "किसी बड़े की अनुमति से, खिलौने या फ़्रिज के चुंबक से घर की दस चीज़ें जाँचो। दो सूचियाँ बनाओ: आकर्षित हुईं और आकर्षित नहीं हुईं। क्या किसी चीज़ ने तुम्हें हैरान किया?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "चुंबक",
+              "meaning": "ऐसी वस्तु जो लोहे और कुछ अन्य धातुओं को आकर्षित करती है"
+            },
+            {
+              "term": "चुंबकीय पदार्थ",
+              "meaning": "ऐसा पदार्थ जिसे चुंबक आकर्षित करता है"
+            },
+            {
+              "term": "आकर्षित करना",
+              "meaning": "अपनी ओर खींचना"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["પદાર્થોને ચુંબકીય અને અચુંબકીય તરીકે વહેંચવા", "ચુંબકના ઉપયોગો કહેવા"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**ચુંબક** અમુક ખાસ પદાર્થોમાંથી બનેલી વસ્તુઓને પોતાની તરફ ખેંચે (આકર્ષે) છે. જે પદાર્થોને ચુંબક આકર્ષે છે, તેમને **ચુંબકીય પદાર્થો** કહે છે: લોખંડ, નિકલ, કોબાલ્ટ અને સ્ટીલ, જે મોટે ભાગે લોખંડ જ હોય છે.\n\nજે પદાર્થોને ચુંબક આકર્ષતું નથી, તે **અચુંબકીય** છે: લાકડું, પ્લાસ્ટિક, રબર, કાગળ, કાચ અને એલ્યુમિનિયમ."
+            },
+            {
+              "type": "example",
+              "problem": "સુનીતા એક ચુંબકને લોખંડની ખીલી, પ્લાસ્ટિકની ચમચી, સ્ટીલની ટાંકણી અને રબર પાસે લાવે છે. કઈ વસ્તુઓ તેને ચોંટશે?",
+              "steps": ["લોખંડ અને સ્ટીલ ચુંબકીય પદાર્થો છે.", "પ્લાસ્ટિક અને રબર અચુંબકીય છે."],
+              "answer": "લોખંડની ખીલી અને સ્ટીલની ટાંકણી આકર્ષાશે."
+            },
+            {
+              "type": "text",
+              "title": "રોજિંદા જીવનમાં ચુંબક",
+              "text": "ચુંબકનો ઉપયોગ ફ્રિજના દરવાજાની સીલ, પેન્સિલ બોક્સ, સ્પીકર, રમકડાં અને ભંગારનું લોખંડ ઉપાડતી ક્રેનમાં થાય છે. હોસ્પિટલો શરીરની અંદર જોવા MRI મશીનમાં ખૂબ શક્તિશાળી ચુંબક વાપરે છે."
+            },
+            {
+              "type": "tip",
+              "text": "દરેક ચળકતી ધાતુ ચુંબકીય નથી હોતી. એલ્યુમિનિયમ, તાંબું અને પિત્તળ ચુંબકથી આકર્ષાતાં નથી."
+            },
+            {
+              "type": "activity",
+              "title": "ચુંબકની શોધ",
+              "text": "કોઈ મોટાની પરવાનગીથી, રમકડા કે ફ્રિજના ચુંબક વડે ઘરની દસ વસ્તુઓ ચકાસો. બે યાદી બનાવો: આકર્ષાઈ અને ન આકર્ષાઈ. શું કોઈ વસ્તુએ તમને નવાઈ પમાડી?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ચુંબક",
+              "meaning": "એવી વસ્તુ જે લોખંડ અને બીજી કેટલીક ધાતુઓને આકર્ષે છે"
+            },
+            {
+              "term": "ચુંબકીય પદાર્થ",
+              "meaning": "એવો પદાર્થ જેને ચુંબક આકર્ષે છે"
+            },
+            {
+              "term": "આકર્ષવું",
+              "meaning": "પોતાની તરફ ખેંચવું"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "attracts",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which object will a magnet attract?",
+              "options": [
+                {
+                  "text": "An iron nail",
+                  "correct": true
+                },
+                {
+                  "text": "A wooden scale",
+                  "correct": false
+                },
+                {
+                  "text": "A rubber band",
+                  "correct": false
+                }
+              ],
+              "explanation": "Iron is a magnetic material. Wood and rubber are not."
+            },
+            "hi": {
+              "stem": "चुंबक किस वस्तु को आकर्षित करेगा?",
+              "options": [
+                {
+                  "text": "लोहे की कील",
+                  "correct": true
+                },
+                {
+                  "text": "लकड़ी का पैमाना",
+                  "correct": false
+                },
+                {
+                  "text": "रबर बैंड",
+                  "correct": false
+                }
+              ],
+              "explanation": "लोहा चुंबकीय पदार्थ है। लकड़ी और रबर नहीं।"
+            },
+            "gu": {
+              "stem": "ચુંબક કઈ વસ્તુને આકર્ષશે?",
+              "options": [
+                {
+                  "text": "લોખંડની ખીલી",
+                  "correct": true
+                },
+                {
+                  "text": "લાકડાની ફૂટપટ્ટી",
+                  "correct": false
+                },
+                {
+                  "text": "રબર બેન્ડ",
+                  "correct": false
+                }
+              ],
+              "explanation": "લોખંડ ચુંબકીય પદાર્થ છે. લાકડું અને રબર નહીં."
+            }
+          }
+        },
+        {
+          "id": "non-magnetic",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which of these is a non-magnetic material?",
+              "options": [
+                {
+                  "text": "Iron",
+                  "correct": false
+                },
+                {
+                  "text": "Nickel",
+                  "correct": false
+                },
+                {
+                  "text": "Plastic",
+                  "correct": true
+                }
+              ],
+              "explanation": "Iron and nickel are magnetic. Plastic is not attracted by a magnet."
+            },
+            "hi": {
+              "stem": "इनमें से कौन-सा अचुंबकीय पदार्थ है?",
+              "options": [
+                {
+                  "text": "लोहा",
+                  "correct": false
+                },
+                {
+                  "text": "निकल",
+                  "correct": false
+                },
+                {
+                  "text": "प्लास्टिक",
+                  "correct": true
+                }
+              ],
+              "explanation": "लोहा और निकल चुंबकीय हैं। प्लास्टिक को चुंबक आकर्षित नहीं करता।"
+            },
+            "gu": {
+              "stem": "આમાંથી કયો અચુંબકીય પદાર્થ છે?",
+              "options": [
+                {
+                  "text": "લોખંડ",
+                  "correct": false
+                },
+                {
+                  "text": "નિકલ",
+                  "correct": false
+                },
+                {
+                  "text": "પ્લાસ્ટિક",
+                  "correct": true
+                }
+              ],
+              "explanation": "લોખંડ અને નિકલ ચુંબકીય છે. પ્લાસ્ટિકને ચુંબક આકર્ષતું નથી."
+            }
+          }
+        },
+        {
+          "id": "all-metals",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Is every metal attracted by a magnet?",
+              "options": [
+                {
+                  "text": "Yes, all metals are",
+                  "correct": false
+                },
+                {
+                  "text": "No, metals such as copper and aluminium are not",
+                  "correct": true
+                }
+              ],
+              "explanation": "Only some metals, like iron, nickel and cobalt, are magnetic. Copper and aluminium are not."
+            },
+            "hi": {
+              "stem": "क्या चुंबक हर धातु को आकर्षित करता है?",
+              "options": [
+                {
+                  "text": "हाँ, सभी धातुएँ होती हैं",
+                  "correct": false
+                },
+                {
+                  "text": "नहीं, ताँबा और एल्युमिनियम जैसी धातुएँ नहीं होतीं",
+                  "correct": true
+                }
+              ],
+              "explanation": "सिर्फ़ कुछ धातुएँ, जैसे लोहा, निकल और कोबाल्ट, चुंबकीय हैं। ताँबा और एल्युमिनियम नहीं।"
+            },
+            "gu": {
+              "stem": "શું ચુંબક દરેક ધાતુને આકર્ષે છે?",
+              "options": [
+                {
+                  "text": "હા, બધી ધાતુઓ આકર્ષાય છે",
+                  "correct": false
+                },
+                {
+                  "text": "ના, તાંબું અને એલ્યુમિનિયમ જેવી ધાતુઓ નથી આકર્ષાતી",
+                  "correct": true
+                }
+              ],
+              "explanation": "ફક્ત કેટલીક ધાતુઓ, જેમ કે લોખંડ, નિકલ અને કોબાલ્ટ, ચુંબકીય છે. તાંબું અને એલ્યુમિનિયમ નહીં."
+            }
+          }
+        },
+        {
+          "id": "magnetic-word",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Materials that a magnet attracts are called ___ materials.",
+              "answer": "magnetic",
+              "explanation": "Materials attracted by a magnet are magnetic materials."
+            },
+            "hi": {
+              "stem": "जिन पदार्थों को चुंबक आकर्षित करता है, उन्हें ___ पदार्थ कहते हैं।",
+              "answer": "चुंबकीय",
+              "explanation": "चुंबक से आकर्षित होने वाले पदार्थ चुंबकीय पदार्थ हैं।"
+            },
+            "gu": {
+              "stem": "જે પદાર્થોને ચુંબક આકર્ષે છે, તેમને ___ પદાર્થો કહે છે.",
+              "answer": "ચુંબકીય",
+              "explanation": "ચુંબકથી આકર્ષાતા પદાર્થો ચુંબકીય પદાર્થો છે."
+            }
+          }
+        },
+        {
+          "id": "separate",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "A magnet can be used to separate…",
+              "options": [
+                {
+                  "text": "Iron pins mixed with sand",
+                  "correct": true
+                },
+                {
+                  "text": "Salt mixed with water",
+                  "correct": false
+                },
+                {
+                  "text": "Sugar mixed with flour",
+                  "correct": false
+                }
+              ],
+              "explanation": "A magnet pulls out the iron pins and leaves the sand behind."
+            },
+            "hi": {
+              "stem": "चुंबक की मदद से किसे अलग किया जा सकता है?",
+              "options": [
+                {
+                  "text": "रेत में मिली लोहे की पिनें",
+                  "correct": true
+                },
+                {
+                  "text": "पानी में घुला नमक",
+                  "correct": false
+                },
+                {
+                  "text": "आटे में मिली चीनी",
+                  "correct": false
+                }
+              ],
+              "explanation": "चुंबक लोहे की पिनें खींच लेता है और रेत पीछे रह जाती है।"
+            },
+            "gu": {
+              "stem": "ચુંબકની મદદથી શું અલગ કરી શકાય?",
+              "options": [
+                {
+                  "text": "રેતીમાં ભળેલી લોખંડની ટાંકણીઓ",
+                  "correct": true
+                },
+                {
+                  "text": "પાણીમાં ઓગળેલું મીઠું",
+                  "correct": false
+                },
+                {
+                  "text": "લોટમાં ભળેલી ખાંડ",
+                  "correct": false
+                }
+              ],
+              "explanation": "ચુંબક લોખંડની ટાંકણીઓ ખેંચી લે છે અને રેતી પાછળ રહી જાય છે."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "g6-science-magnet-poles",
+      "title": {
+        "en": "Poles of a magnet",
+        "hi": "चुंबक के ध्रुव",
+        "gu": "ચુંબકના ધ્રુવ"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g6-science-magnetic-materials"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Name the poles of a magnet",
+            "Explain attraction and repulsion between poles",
+            "Explain how a compass works"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Every magnet has two ends where its pull is strongest. These are its **poles**: the **North pole (N)** and the **South pole (S)**.\n\nA magnet always has both poles. If a magnet breaks, each piece still has an N pole and an S pole."
+            },
+            {
+              "type": "text",
+              "title": "Magnets point north–south",
+              "text": "If a bar magnet hangs freely from a thread, it comes to rest pointing **north–south**. The end that points north is its North pole. A **compass** uses a small magnetic needle to show directions."
+            },
+            {
+              "type": "text",
+              "title": "Attraction and repulsion",
+              "text": "**Like poles repel** (push away): N and N, or S and S.\n\n**Unlike poles attract** (pull together): N and S."
+            },
+            {
+              "type": "example",
+              "problem": "Two ring magnets are put on a pencil. The top magnet floats above the bottom one without touching it. Why?",
+              "steps": [
+                "The magnets do not touch, so something pushes the top one up.",
+                "The faces turned towards each other must be like poles.",
+                "Like poles repel, so the top magnet is pushed up."
+              ],
+              "answer": "The facing poles are the same, and like poles repel each other."
+            },
+            {
+              "type": "tip",
+              "text": "Keep magnets away from phones and bank cards. Store bar magnets in pairs, with unlike poles side by side and a piece of wood between them."
+            },
+            {
+              "type": "activity",
+              "title": "Make a compass",
+              "text": "Rub a sewing needle about 30 times along one pole of a magnet, always in the same direction. Lay the needle on a small leaf floating in a bowl of water. Which way does it turn?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "pole",
+              "meaning": "an end of a magnet where its pull is strongest"
+            },
+            {
+              "term": "repel",
+              "meaning": "push away"
+            },
+            {
+              "term": "compass",
+              "meaning": "a device with a magnetic needle that shows directions"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "चुंबक के ध्रुवों के नाम बताना",
+            "ध्रुवों के बीच आकर्षण और प्रतिकर्षण समझाना",
+            "समझाना कि दिक्सूचक कैसे काम करता है"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "हर चुंबक के दो सिरे होते हैं जहाँ उसका खिंचाव सबसे ज़्यादा होता है। ये उसके **ध्रुव** हैं: **उत्तरी ध्रुव (N)** और **दक्षिणी ध्रुव (S)**।\n\nचुंबक में हमेशा दोनों ध्रुव होते हैं। अगर चुंबक टूट जाए, तो हर टुकड़े में फिर भी N और S ध्रुव होते हैं।"
+            },
+            {
+              "type": "text",
+              "title": "चुंबक उत्तर-दक्षिण दिखाता है",
+              "text": "अगर छड़ चुंबक को धागे से आज़ादी से लटकाएँ, तो वह **उत्तर-दक्षिण** दिशा में रुकता है। जो सिरा उत्तर की ओर होता है, वह उसका उत्तरी ध्रुव है। **दिक्सूचक (कंपास)** दिशाएँ बताने के लिए एक छोटी चुंबकीय सुई का प्रयोग करता है।"
+            },
+            {
+              "type": "text",
+              "title": "आकर्षण और प्रतिकर्षण",
+              "text": "**समान ध्रुव प्रतिकर्षित करते हैं** (दूर धकेलते हैं): N और N, या S और S।\n\n**असमान ध्रुव आकर्षित करते हैं** (पास खींचते हैं): N और S।"
+            },
+            {
+              "type": "example",
+              "problem": "एक पेंसिल पर दो छल्ले वाले चुंबक डाले गए हैं। ऊपर वाला चुंबक नीचे वाले को छुए बिना हवा में टिका है। क्यों?",
+              "steps": [
+                "चुंबक एक-दूसरे को नहीं छूते, इसलिए कोई चीज़ ऊपर वाले को ऊपर धकेल रही है।",
+                "आमने-सामने वाले सिरे समान ध्रुव होने चाहिए।",
+                "समान ध्रुव प्रतिकर्षित करते हैं, इसलिए ऊपर वाला चुंबक ऊपर धकेला जाता है।"
+              ],
+              "answer": "आमने-सामने के ध्रुव समान हैं, और समान ध्रुव एक-दूसरे को प्रतिकर्षित करते हैं।"
+            },
+            {
+              "type": "tip",
+              "text": "चुंबक को फ़ोन और बैंक कार्ड से दूर रखो। छड़ चुंबकों को जोड़ों में रखो, असमान ध्रुव साथ-साथ और बीच में लकड़ी का टुकड़ा।"
+            },
+            {
+              "type": "activity",
+              "title": "दिक्सूचक बनाओ",
+              "text": "एक सिलाई की सुई को चुंबक के एक ध्रुव पर एक ही दिशा में लगभग 30 बार रगड़ो। सुई को पानी के कटोरे में तैरते एक छोटे पत्ते पर रखो। वह किस ओर मुड़ती है?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ध्रुव",
+              "meaning": "चुंबक का वह सिरा जहाँ खिंचाव सबसे ज़्यादा हो"
+            },
+            {
+              "term": "प्रतिकर्षण",
+              "meaning": "दूर धकेलना"
+            },
+            {
+              "term": "दिक्सूचक",
+              "meaning": "चुंबकीय सुई वाला यंत्र जो दिशाएँ बताता है"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "ચુંબકના ધ્રુવોનાં નામ કહેવાં",
+            "ધ્રુવો વચ્ચે આકર્ષણ અને અપાકર્ષણ સમજાવવું",
+            "હોકાયંત્ર કેવી રીતે કામ કરે છે તે સમજાવવું"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "દરેક ચુંબકને બે છેડા હોય છે જ્યાં તેનું ખેંચાણ સૌથી વધુ હોય છે. તે તેના **ધ્રુવ** છે: **ઉત્તર ધ્રુવ (N)** અને **દક્ષિણ ધ્રુવ (S)**.\n\nચુંબકમાં હંમેશાં બંને ધ્રુવ હોય છે. જો ચુંબક તૂટી જાય, તો દરેક ટુકડામાં પણ N અને S ધ્રુવ હોય છે."
+            },
+            {
+              "type": "text",
+              "title": "ચુંબક ઉત્તર-દક્ષિણ બતાવે છે",
+              "text": "જો લંબચોરસ ચુંબકને દોરાથી મુક્ત રીતે લટકાવીએ, તો તે **ઉત્તર-દક્ષિણ** દિશામાં સ્થિર થાય છે. જે છેડો ઉત્તર તરફ હોય તે તેનો ઉત્તર ધ્રુવ છે. **હોકાયંત્ર** દિશાઓ બતાવવા એક નાની ચુંબકીય સોયનો ઉપયોગ કરે છે."
+            },
+            {
+              "type": "text",
+              "title": "આકર્ષણ અને અપાકર્ષણ",
+              "text": "**સમાન ધ્રુવો અપાકર્ષે છે** (દૂર ધકેલે છે): N અને N, કે S અને S.\n\n**અસમાન ધ્રુવો આકર્ષે છે** (પાસે ખેંચે છે): N અને S."
+            },
+            {
+              "type": "example",
+              "problem": "એક પેન્સિલ પર બે રિંગ ચુંબક પરોવ્યાં છે. ઉપરનું ચુંબક નીચેનાને અડક્યા વગર હવામાં ટકેલું છે. કેમ?",
+              "steps": [
+                "ચુંબક એકબીજાને અડકતાં નથી, તેથી કંઈક ઉપરનાને ઉપર ધકેલે છે.",
+                "સામસામેના છેડા સમાન ધ્રુવ હોવા જોઈએ.",
+                "સમાન ધ્રુવો અપાકર્ષે છે, તેથી ઉપરનું ચુંબક ઉપર ધકેલાય છે."
+              ],
+              "answer": "સામસામેના ધ્રુવો સમાન છે, અને સમાન ધ્રુવો એકબીજાને અપાકર્ષે છે."
+            },
+            {
+              "type": "tip",
+              "text": "ચુંબકને ફોન અને બેંક કાર્ડથી દૂર રાખો. લંબચોરસ ચુંબકોને જોડીમાં રાખો, અસમાન ધ્રુવો બાજુબાજુમાં અને વચ્ચે લાકડાનો ટુકડો."
+            },
+            {
+              "type": "activity",
+              "title": "હોકાયંત્ર બનાવો",
+              "text": "એક સીવવાની સોયને ચુંબકના એક ધ્રુવ પર એક જ દિશામાં આશરે 30 વાર ઘસો. સોયને પાણીના વાટકામાં તરતા એક નાના પાંદડા પર મૂકો. તે કઈ બાજુ ફરે છે?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ધ્રુવ",
+              "meaning": "ચુંબકનો એ છેડો જ્યાં ખેંચાણ સૌથી વધુ હોય"
+            },
+            {
+              "term": "અપાકર્ષણ",
+              "meaning": "દૂર ધકેલવું"
+            },
+            {
+              "term": "હોકાયંત્ર",
+              "meaning": "ચુંબકીય સોયવાળું સાધન જે દિશાઓ બતાવે છે"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "n-near-s",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The N pole of one magnet is brought near the S pole of another. What happens?",
+              "options": [
+                {
+                  "text": "They attract",
+                  "correct": true
+                },
+                {
+                  "text": "They repel",
+                  "correct": false
+                },
+                {
+                  "text": "Nothing happens",
+                  "correct": false
+                }
+              ],
+              "explanation": "N and S are unlike poles, and unlike poles attract."
+            },
+            "hi": {
+              "stem": "एक चुंबक का N ध्रुव दूसरे चुंबक के S ध्रुव के पास लाया जाता है। क्या होता है?",
+              "options": [
+                {
+                  "text": "वे आकर्षित करते हैं",
+                  "correct": true
+                },
+                {
+                  "text": "वे प्रतिकर्षित करते हैं",
+                  "correct": false
+                },
+                {
+                  "text": "कुछ नहीं होता",
+                  "correct": false
+                }
+              ],
+              "explanation": "N और S असमान ध्रुव हैं, और असमान ध्रुव आकर्षित करते हैं।"
+            },
+            "gu": {
+              "stem": "એક ચુંબકનો N ધ્રુવ બીજા ચુંબકના S ધ્રુવ પાસે લવાય છે. શું થાય છે?",
+              "options": [
+                {
+                  "text": "તે આકર્ષે છે",
+                  "correct": true
+                },
+                {
+                  "text": "તે અપાકર્ષે છે",
+                  "correct": false
+                },
+                {
+                  "text": "કંઈ થતું નથી",
+                  "correct": false
+                }
+              ],
+              "explanation": "N અને S અસમાન ધ્રુવો છે, અને અસમાન ધ્રુવો આકર્ષે છે."
+            }
+          }
+        },
+        {
+          "id": "hanging-direction",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "In which direction does a freely hanging bar magnet come to rest?",
+              "options": [
+                {
+                  "text": "North–south",
+                  "correct": true
+                },
+                {
+                  "text": "East–west",
+                  "correct": false
+                },
+                {
+                  "text": "Up–down",
+                  "correct": false
+                }
+              ],
+              "explanation": "A freely hanging magnet always settles in the north–south direction."
+            },
+            "hi": {
+              "stem": "आज़ादी से लटका छड़ चुंबक किस दिशा में रुकता है?",
+              "options": [
+                {
+                  "text": "उत्तर-दक्षिण",
+                  "correct": true
+                },
+                {
+                  "text": "पूर्व-पश्चिम",
+                  "correct": false
+                },
+                {
+                  "text": "ऊपर-नीचे",
+                  "correct": false
+                }
+              ],
+              "explanation": "आज़ादी से लटका चुंबक हमेशा उत्तर-दक्षिण दिशा में रुकता है।"
+            },
+            "gu": {
+              "stem": "મુક્ત રીતે લટકાવેલું લંબચોરસ ચુંબક કઈ દિશામાં સ્થિર થાય છે?",
+              "options": [
+                {
+                  "text": "ઉત્તર-દક્ષિણ",
+                  "correct": true
+                },
+                {
+                  "text": "પૂર્વ-પશ્ચિમ",
+                  "correct": false
+                },
+                {
+                  "text": "ઉપર-નીચે",
+                  "correct": false
+                }
+              ],
+              "explanation": "મુક્ત રીતે લટકાવેલું ચુંબક હંમેશાં ઉત્તર-દક્ષિણ દિશામાં સ્થિર થાય છે."
+            }
+          }
+        },
+        {
+          "id": "broken-magnet",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A bar magnet breaks into two pieces. What does each piece have?",
+              "options": [
+                {
+                  "text": "Both an N pole and an S pole",
+                  "correct": true
+                },
+                {
+                  "text": "Only an N pole",
+                  "correct": false
+                },
+                {
+                  "text": "No poles",
+                  "correct": false
+                }
+              ],
+              "explanation": "Every magnet, however small, has both poles."
+            },
+            "hi": {
+              "stem": "एक छड़ चुंबक दो टुकड़ों में टूट जाता है। हर टुकड़े में क्या होता है?",
+              "options": [
+                {
+                  "text": "N और S, दोनों ध्रुव",
+                  "correct": true
+                },
+                {
+                  "text": "सिर्फ़ N ध्रुव",
+                  "correct": false
+                },
+                {
+                  "text": "कोई ध्रुव नहीं",
+                  "correct": false
+                }
+              ],
+              "explanation": "हर चुंबक में, चाहे कितना भी छोटा हो, दोनों ध्रुव होते हैं।"
+            },
+            "gu": {
+              "stem": "એક લંબચોરસ ચુંબક બે ટુકડામાં તૂટી જાય છે. દરેક ટુકડામાં શું હોય છે?",
+              "options": [
+                {
+                  "text": "N અને S, બંને ધ્રુવ",
+                  "correct": true
+                },
+                {
+                  "text": "ફક્ત N ધ્રુવ",
+                  "correct": false
+                },
+                {
+                  "text": "એકેય ધ્રુવ નહીં",
+                  "correct": false
+                }
+              ],
+              "explanation": "દરેક ચુંબકમાં, ભલે ગમે તેટલું નાનું હોય, બંને ધ્રુવ હોય છે."
+            }
+          }
+        },
+        {
+          "id": "like-poles",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Like poles ___ each other.",
+              "answer": "repel",
+              "accept": ["push away", "push"],
+              "explanation": "Two N poles or two S poles push each other away: they repel."
+            },
+            "hi": {
+              "stem": "समान ध्रुवों के बीच ___ होता है।",
+              "answer": "प्रतिकर्षण",
+              "accept": ["विकर्षण"],
+              "explanation": "दो N ध्रुव या दो S ध्रुव एक-दूसरे को दूर धकेलते हैं: यह प्रतिकर्षण है।"
+            },
+            "gu": {
+              "stem": "સમાન ધ્રુવો વચ્ચે ___ થાય છે.",
+              "answer": "અપાકર્ષણ",
+              "explanation": "બે N ધ્રુવ કે બે S ધ્રુવ એકબીજાને દૂર ધકેલે છે: આ અપાકર્ષણ છે."
+            }
+          }
+        },
+        {
+          "id": "directions-device",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Which device uses a magnet to find directions?",
+              "options": [
+                {
+                  "text": "Compass",
+                  "correct": true
+                },
+                {
+                  "text": "Thermometer",
+                  "correct": false
+                },
+                {
+                  "text": "Clock",
+                  "correct": false
+                }
+              ],
+              "explanation": "A compass has a magnetic needle that points north–south."
+            },
+            "hi": {
+              "stem": "कौन-सा यंत्र दिशाएँ जानने के लिए चुंबक का प्रयोग करता है?",
+              "options": [
+                {
+                  "text": "दिक्सूचक",
+                  "correct": true
+                },
+                {
+                  "text": "थर्मामीटर",
+                  "correct": false
+                },
+                {
+                  "text": "घड़ी",
+                  "correct": false
+                }
+              ],
+              "explanation": "दिक्सूचक में एक चुंबकीय सुई होती है जो उत्तर-दक्षिण दिखाती है।"
+            },
+            "gu": {
+              "stem": "કયું સાધન દિશાઓ જાણવા ચુંબકનો ઉપયોગ કરે છે?",
+              "options": [
+                {
+                  "text": "હોકાયંત્ર",
+                  "correct": true
+                },
+                {
+                  "text": "થર્મોમીટર",
+                  "correct": false
+                },
+                {
+                  "text": "ઘડિયાળ",
+                  "correct": false
+                }
+              ],
+              "explanation": "હોકાયંત્રમાં ચુંબકીય સોય હોય છે જે ઉત્તર-દક્ષિણ બતાવે છે."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

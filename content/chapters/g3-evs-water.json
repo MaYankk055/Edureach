@@ -1,0 +1,888 @@
+{
+  "key": "g3-evs-water",
+  "board": "CBSE",
+  "grade": 3,
+  "subject": "evs",
+  "number": 1,
+  "title": {
+    "en": "Water",
+    "hi": "पानी",
+    "gu": "પાણી"
+  },
+  "ncert_ref": "Our Wondrous World (Class 3): learning outcomes on water in our lives",
+  "source": "ncert-our-wondrous-world",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "concepts": [
+    {
+      "slug": "g3-evs-sources-of-water",
+      "title": {
+        "en": "Where water comes from",
+        "hi": "पानी कहाँ से आता है",
+        "gu": "પાણી ક્યાંથી આવે છે"
+      },
+      "est_minutes": 6,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Name sources of water",
+            "Explain that rain fills rivers, lakes and ground water"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We need water every day to drink, cook, wash and grow food. Water comes from different **sources**."
+            },
+            {
+              "type": "text",
+              "title": "Sources of water",
+              "text": "**Rain** is the main source of fresh water.\n\nRain water collects in **rivers**, **lakes** and **ponds**.\n\nSome rain water soaks into the ground. We take it out using **wells**, **hand pumps** and **borewells**.\n\nIn many towns, water reaches homes through **taps**. It is pumped from rivers, lakes or dams."
+            },
+            {
+              "type": "example",
+              "problem": "Meera's village has no taps. Her family gets water from a hand pump. Where does the hand pump water come from?",
+              "steps": [
+                "A hand pump pulls water up from under the ground.",
+                "This ground water came from rain that soaked into the soil."
+              ],
+              "answer": "It comes from ground water, which is filled up by rain."
+            },
+            {
+              "type": "tip",
+              "text": "Sea water is very salty, so we cannot drink it directly."
+            },
+            {
+              "type": "activity",
+              "title": "Ask at home",
+              "text": "Ask an elder at home: where does our water come from? Has this changed since they were young? Draw the path the water takes to reach your home."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "source",
+              "meaning": "the place something comes from"
+            },
+            {
+              "term": "ground water",
+              "meaning": "water stored under the ground"
+            },
+            {
+              "term": "well",
+              "meaning": "a deep hole dug to reach ground water"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "पानी के स्रोतों के नाम बताना",
+            "समझाना कि बारिश नदियों, झीलों और भूमिगत जल को भरती है"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "हमें रोज़ पीने, खाना पकाने, धोने और फ़सल उगाने के लिए पानी चाहिए। पानी अलग-अलग **स्रोतों** से आता है।"
+            },
+            {
+              "type": "text",
+              "title": "पानी के स्रोत",
+              "text": "**बारिश** मीठे पानी का मुख्य स्रोत है।\n\nबारिश का पानी **नदियों**, **झीलों** और **तालाबों** में इकट्ठा होता है।\n\nबारिश का कुछ पानी ज़मीन में समा जाता है। हम इसे **कुओं**, **हैंडपंपों** और **बोरवेल** से निकालते हैं।\n\nकई शहरों में पानी **नलों** से घरों तक पहुँचता है। इसे नदियों, झीलों या बाँधों से पंप करके लाया जाता है।"
+            },
+            {
+              "type": "example",
+              "problem": "मीरा के गाँव में नल नहीं हैं। उसका परिवार हैंडपंप से पानी लेता है। हैंडपंप का पानी कहाँ से आता है?",
+              "steps": [
+                "हैंडपंप ज़मीन के नीचे से पानी ऊपर खींचता है।",
+                "यह भूमिगत जल बारिश से आया है जो मिट्टी में समा गई थी।"
+              ],
+              "answer": "यह भूमिगत जल से आता है, जिसे बारिश भरती है।"
+            },
+            {
+              "type": "tip",
+              "text": "समुद्र का पानी बहुत खारा होता है, इसलिए हम उसे सीधे नहीं पी सकते।"
+            },
+            {
+              "type": "activity",
+              "title": "घर पर पूछो",
+              "text": "घर के किसी बड़े से पूछो: हमारा पानी कहाँ से आता है? क्या उनके बचपन से अब तक यह बदला है? पानी तुम्हारे घर तक जिस रास्ते से आता है, उसका चित्र बनाओ।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "स्रोत",
+              "meaning": "वह जगह जहाँ से कोई चीज़ आती है"
+            },
+            {
+              "term": "भूमिगत जल",
+              "meaning": "ज़मीन के नीचे जमा पानी"
+            },
+            {
+              "term": "कुआँ",
+              "meaning": "भूमिगत जल तक पहुँचने के लिए खोदा गया गहरा गड्ढा"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["પાણીના સ્ત્રોતોનાં નામ કહેવાં", "સમજાવવું કે વરસાદ નદીઓ, તળાવો અને ભૂગર્ભ જળ ભરે છે"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "આપણને રોજ પીવા, રાંધવા, ધોવા અને પાક ઉગાડવા પાણી જોઈએ. પાણી જુદા જુદા **સ્ત્રોતો**માંથી આવે છે."
+            },
+            {
+              "type": "text",
+              "title": "પાણીના સ્ત્રોતો",
+              "text": "**વરસાદ** મીઠા પાણીનો મુખ્ય સ્ત્રોત છે.\n\nવરસાદનું પાણી **નદીઓ**, **સરોવરો** અને **તળાવો**માં ભેગું થાય છે.\n\nવરસાદનું થોડું પાણી જમીનમાં ઊતરી જાય છે. આપણે તેને **કૂવા**, **હેન્ડપંપ** અને **બોરવેલ**થી કાઢીએ છીએ.\n\nઘણાં શહેરોમાં પાણી **નળ** દ્વારા ઘરો સુધી પહોંચે છે. તેને નદીઓ, સરોવરો કે બંધમાંથી પંપ કરીને લવાય છે."
+            },
+            {
+              "type": "example",
+              "problem": "મીરાના ગામમાં નળ નથી. તેનો પરિવાર હેન્ડપંપમાંથી પાણી લે છે. હેન્ડપંપનું પાણી ક્યાંથી આવે છે?",
+              "steps": [
+                "હેન્ડપંપ જમીનની નીચેથી પાણી ઉપર ખેંચે છે.",
+                "આ ભૂગર્ભ જળ વરસાદમાંથી આવ્યું છે જે માટીમાં ઊતરી ગયું હતું."
+              ],
+              "answer": "તે ભૂગર્ભ જળમાંથી આવે છે, જેને વરસાદ ભરે છે."
+            },
+            {
+              "type": "tip",
+              "text": "દરિયાનું પાણી ખૂબ ખારું હોય છે, તેથી આપણે તેને સીધું પી શકતા નથી."
+            },
+            {
+              "type": "activity",
+              "title": "ઘરે પૂછો",
+              "text": "ઘરના કોઈ વડીલને પૂછો: આપણું પાણી ક્યાંથી આવે છે? તેમના બાળપણથી અત્યાર સુધીમાં શું આ બદલાયું છે? પાણી તમારા ઘર સુધી જે રસ્તે આવે છે તેનું ચિત્ર દોરો."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "સ્ત્રોત",
+              "meaning": "જે જગ્યાએથી કોઈ વસ્તુ આવે છે"
+            },
+            {
+              "term": "ભૂગર્ભ જળ",
+              "meaning": "જમીનની નીચે ભરાયેલું પાણી"
+            },
+            {
+              "term": "કૂવો",
+              "meaning": "ભૂગર્ભ જળ સુધી પહોંચવા ખોદેલો ઊંડો ખાડો"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "main-source",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What is the main source of fresh water?",
+              "options": [
+                {
+                  "text": "Rain",
+                  "correct": true
+                },
+                {
+                  "text": "The sea",
+                  "correct": false
+                },
+                {
+                  "text": "Milk",
+                  "correct": false
+                }
+              ],
+              "explanation": "Rain fills rivers, lakes, ponds and ground water."
+            },
+            "hi": {
+              "stem": "मीठे पानी का मुख्य स्रोत क्या है?",
+              "options": [
+                {
+                  "text": "बारिश",
+                  "correct": true
+                },
+                {
+                  "text": "समुद्र",
+                  "correct": false
+                },
+                {
+                  "text": "दूध",
+                  "correct": false
+                }
+              ],
+              "explanation": "बारिश नदियों, झीलों, तालाबों और भूमिगत जल को भरती है।"
+            },
+            "gu": {
+              "stem": "મીઠા પાણીનો મુખ્ય સ્ત્રોત શું છે?",
+              "options": [
+                {
+                  "text": "વરસાદ",
+                  "correct": true
+                },
+                {
+                  "text": "દરિયો",
+                  "correct": false
+                },
+                {
+                  "text": "દૂધ",
+                  "correct": false
+                }
+              ],
+              "explanation": "વરસાદ નદીઓ, સરોવરો, તળાવો અને ભૂગર્ભ જળ ભરે છે."
+            }
+          }
+        },
+        {
+          "id": "hand-pump",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Where does a hand pump take water from?",
+              "options": [
+                {
+                  "text": "Under the ground",
+                  "correct": true
+                },
+                {
+                  "text": "The sky",
+                  "correct": false
+                },
+                {
+                  "text": "The sea",
+                  "correct": false
+                }
+              ],
+              "explanation": "A hand pump pulls up ground water from under the ground."
+            },
+            "hi": {
+              "stem": "हैंडपंप पानी कहाँ से लेता है?",
+              "options": [
+                {
+                  "text": "ज़मीन के नीचे से",
+                  "correct": true
+                },
+                {
+                  "text": "आसमान से",
+                  "correct": false
+                },
+                {
+                  "text": "समुद्र से",
+                  "correct": false
+                }
+              ],
+              "explanation": "हैंडपंप ज़मीन के नीचे से भूमिगत जल ऊपर खींचता है।"
+            },
+            "gu": {
+              "stem": "હેન્ડપંપ પાણી ક્યાંથી લે છે?",
+              "options": [
+                {
+                  "text": "જમીનની નીચેથી",
+                  "correct": true
+                },
+                {
+                  "text": "આકાશમાંથી",
+                  "correct": false
+                },
+                {
+                  "text": "દરિયામાંથી",
+                  "correct": false
+                }
+              ],
+              "explanation": "હેન્ડપંપ જમીનની નીચેથી ભૂગર્ભ જળ ઉપર ખેંચે છે."
+            }
+          }
+        },
+        {
+          "id": "sea-water",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Why can't we drink sea water directly?",
+              "options": [
+                {
+                  "text": "It is too salty",
+                  "correct": true
+                },
+                {
+                  "text": "It is too cold",
+                  "correct": false
+                },
+                {
+                  "text": "It is blue",
+                  "correct": false
+                }
+              ],
+              "explanation": "Sea water has a lot of salt in it, which is harmful to drink."
+            },
+            "hi": {
+              "stem": "हम समुद्र का पानी सीधे क्यों नहीं पी सकते?",
+              "options": [
+                {
+                  "text": "वह बहुत खारा होता है",
+                  "correct": true
+                },
+                {
+                  "text": "वह बहुत ठंडा होता है",
+                  "correct": false
+                },
+                {
+                  "text": "वह नीला होता है",
+                  "correct": false
+                }
+              ],
+              "explanation": "समुद्र के पानी में बहुत नमक होता है, जिसे पीना हानिकारक है।"
+            },
+            "gu": {
+              "stem": "આપણે દરિયાનું પાણી સીધું કેમ પી શકતા નથી?",
+              "options": [
+                {
+                  "text": "તે ખૂબ ખારું હોય છે",
+                  "correct": true
+                },
+                {
+                  "text": "તે ખૂબ ઠંડું હોય છે",
+                  "correct": false
+                },
+                {
+                  "text": "તે ભૂરું હોય છે",
+                  "correct": false
+                }
+              ],
+              "explanation": "દરિયાના પાણીમાં ઘણું મીઠું હોય છે, જે પીવું નુકસાનકારક છે."
+            }
+          }
+        },
+        {
+          "id": "ground-water",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Water stored under the ground is called ___ water.",
+              "answer": "ground",
+              "accept": ["groundwater", "underground"],
+              "explanation": "Rain water that soaks into the soil and stays there is ground water."
+            },
+            "hi": {
+              "stem": "ज़मीन के नीचे जमा पानी को ___ जल कहते हैं।",
+              "answer": "भूमिगत",
+              "accept": ["भू"],
+              "explanation": "बारिश का जो पानी मिट्टी में समाकर वहीं रहता है, उसे भूमिगत जल कहते हैं।"
+            },
+            "gu": {
+              "stem": "જમીનની નીચે ભરાયેલા પાણીને ___ જળ કહે છે.",
+              "answer": "ભૂગર્ભ",
+              "explanation": "વરસાદનું જે પાણી માટીમાં ઊતરીને ત્યાં રહે છે તેને ભૂગર્ભ જળ કહે છે."
+            }
+          }
+        },
+        {
+          "id": "not-source",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Which of these is NOT a source of water?",
+              "options": [
+                {
+                  "text": "River",
+                  "correct": false
+                },
+                {
+                  "text": "Well",
+                  "correct": false
+                },
+                {
+                  "text": "Stone",
+                  "correct": true
+                }
+              ],
+              "explanation": "Rivers and wells give us water. A stone does not."
+            },
+            "hi": {
+              "stem": "इनमें से कौन पानी का स्रोत नहीं है?",
+              "options": [
+                {
+                  "text": "नदी",
+                  "correct": false
+                },
+                {
+                  "text": "कुआँ",
+                  "correct": false
+                },
+                {
+                  "text": "पत्थर",
+                  "correct": true
+                }
+              ],
+              "explanation": "नदी और कुएँ से हमें पानी मिलता है। पत्थर से नहीं।"
+            },
+            "gu": {
+              "stem": "આમાંથી કયો પાણીનો સ્ત્રોત નથી?",
+              "options": [
+                {
+                  "text": "નદી",
+                  "correct": false
+                },
+                {
+                  "text": "કૂવો",
+                  "correct": false
+                },
+                {
+                  "text": "પથ્થર",
+                  "correct": true
+                }
+              ],
+              "explanation": "નદી અને કૂવામાંથી આપણને પાણી મળે છે. પથ્થરમાંથી નહીં."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "g3-evs-saving-water",
+      "title": {
+        "en": "Saving water",
+        "hi": "पानी बचाना",
+        "gu": "પાણી બચાવવું"
+      },
+      "est_minutes": 6,
+      "prerequisites": ["g3-evs-sources-of-water"],
+      "lesson": {
+        "en": {
+          "objectives": ["Explain why we should save water", "List ways to save and reuse water"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Clean water is precious. In many places people walk a long way to fetch it. When we waste water, there is less for everyone."
+            },
+            {
+              "type": "text",
+              "title": "Ways to save water",
+              "text": "**Turn off the tap** while brushing your teeth.\n\n**Use a bucket** instead of a running pipe to wash vehicles.\n\n**Fix leaking taps** quickly.\n\n**Reuse water**: water used to wash vegetables can water plants.\n\n**Collect rain water** in tanks or pits."
+            },
+            {
+              "type": "example",
+              "problem": "A tap drips one drop every second. Does that waste a lot of water?",
+              "steps": [
+                "One drop seems very small.",
+                "But the tap drips all day and all night.",
+                "In one day, a dripping tap can waste many buckets of water."
+              ],
+              "answer": "Yes. A dripping tap wastes a lot of water, so it should be fixed quickly."
+            },
+            {
+              "type": "tip",
+              "text": "**Rain water harvesting** means collecting rain water from roofs and storing it, or letting it soak into the ground to fill up ground water."
+            },
+            {
+              "type": "activity",
+              "title": "Water count",
+              "text": "For one day, count how many buckets or mugs of water your family uses. Think of one way to use less water tomorrow."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "waste",
+              "meaning": "use more than needed, or throw away something useful"
+            },
+            {
+              "term": "reuse",
+              "meaning": "use something again"
+            },
+            {
+              "term": "rain water harvesting",
+              "meaning": "collecting and storing rain water"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "समझाना कि हमें पानी क्यों बचाना चाहिए",
+            "पानी बचाने और दोबारा उपयोग करने के तरीक़े बताना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "साफ़ पानी बहुत क़ीमती है। कई जगहों पर लोग पानी लाने के लिए दूर तक चलते हैं। जब हम पानी बर्बाद करते हैं, तो सबके लिए कम पानी बचता है।"
+            },
+            {
+              "type": "text",
+              "title": "पानी बचाने के तरीक़े",
+              "text": "दाँत साफ़ करते समय **नल बंद रखो**।\n\nगाड़ी धोने के लिए चलते पाइप के बजाय **बाल्टी का प्रयोग करो**।\n\n**रिसते नल** जल्दी ठीक करवाओ।\n\n**पानी दोबारा इस्तेमाल करो**: सब्ज़ियाँ धोने का पानी पौधों में डाला जा सकता है।\n\n**बारिश का पानी** टंकियों या गड्ढों में इकट्ठा करो।"
+            },
+            {
+              "type": "example",
+              "problem": "एक नल से हर सेकंड एक बूँद टपकती है। क्या इससे बहुत पानी बर्बाद होता है?",
+              "steps": [
+                "एक बूँद बहुत छोटी लगती है।",
+                "पर नल दिन-रात टपकता रहता है।",
+                "एक दिन में टपकता नल कई बाल्टी पानी बर्बाद कर सकता है।"
+              ],
+              "answer": "हाँ। टपकता नल बहुत पानी बर्बाद करता है, इसलिए उसे जल्दी ठीक करवाना चाहिए।"
+            },
+            {
+              "type": "tip",
+              "text": "**वर्षा जल संचयन** का अर्थ है छतों से बारिश का पानी इकट्ठा करके रखना, या उसे ज़मीन में समाने देना ताकि भूमिगत जल भरे।"
+            },
+            {
+              "type": "activity",
+              "title": "पानी की गिनती",
+              "text": "एक दिन के लिए गिनो कि तुम्हारा परिवार कितनी बाल्टी या मग पानी इस्तेमाल करता है। कल कम पानी इस्तेमाल करने का एक तरीक़ा सोचो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "बर्बाद करना",
+              "meaning": "ज़रूरत से ज़्यादा इस्तेमाल करना या काम की चीज़ फेंक देना"
+            },
+            {
+              "term": "दोबारा उपयोग",
+              "meaning": "किसी चीज़ को फिर से काम में लेना"
+            },
+            {
+              "term": "वर्षा जल संचयन",
+              "meaning": "बारिश का पानी इकट्ठा करके रखना"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "આપણે પાણી કેમ બચાવવું જોઈએ તે સમજાવવું",
+            "પાણી બચાવવાની અને ફરી વાપરવાની રીતો કહેવી"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "સ્વચ્છ પાણી ખૂબ કીમતી છે. ઘણી જગ્યાએ લોકો પાણી લાવવા દૂર સુધી ચાલે છે. જ્યારે આપણે પાણી બગાડીએ છીએ, ત્યારે બધા માટે ઓછું પાણી બચે છે."
+            },
+            {
+              "type": "text",
+              "title": "પાણી બચાવવાની રીતો",
+              "text": "દાંત સાફ કરતી વખતે **નળ બંધ રાખો**.\n\nવાહન ધોવા ચાલુ પાઇપને બદલે **ડોલ વાપરો**.\n\n**ગળતા નળ** જલદી રિપેર કરાવો.\n\n**પાણી ફરી વાપરો**: શાકભાજી ધોવાનું પાણી છોડને પાઈ શકાય.\n\n**વરસાદનું પાણી** ટાંકીઓ કે ખાડામાં ભેગું કરો."
+            },
+            {
+              "type": "example",
+              "problem": "એક નળમાંથી દર સેકંડે એક ટીપું ટપકે છે. શું તેનાથી ઘણું પાણી બગડે છે?",
+              "steps": [
+                "એક ટીપું ખૂબ નાનું લાગે છે.",
+                "પણ નળ આખો દિવસ અને આખી રાત ટપકતો રહે છે.",
+                "એક દિવસમાં ટપકતો નળ ઘણી ડોલ પાણી બગાડી શકે છે."
+              ],
+              "answer": "હા. ટપકતો નળ ઘણું પાણી બગાડે છે, તેથી તેને જલદી રિપેર કરાવવો જોઈએ."
+            },
+            {
+              "type": "tip",
+              "text": "**વરસાદી પાણીનો સંગ્રહ** એટલે છાપરાં પરથી વરસાદનું પાણી ભેગું કરીને રાખવું, કે તેને જમીનમાં ઊતરવા દેવું જેથી ભૂગર્ભ જળ ભરાય."
+            },
+            {
+              "type": "activity",
+              "title": "પાણીની ગણતરી",
+              "text": "એક દિવસ માટે ગણો કે તમારો પરિવાર કેટલી ડોલ કે ડબલાં પાણી વાપરે છે. કાલે ઓછું પાણી વાપરવાની એક રીત વિચારો."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "બગાડવું",
+              "meaning": "જરૂર કરતાં વધુ વાપરવું કે કામની વસ્તુ ફેંકી દેવી"
+            },
+            {
+              "term": "ફરી વાપરવું",
+              "meaning": "કોઈ વસ્તુને ફરીથી કામમાં લેવી"
+            },
+            {
+              "term": "વરસાદી પાણીનો સંગ્રહ",
+              "meaning": "વરસાદનું પાણી ભેગું કરીને રાખવું"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "brushing-tap",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What should you do with the tap while brushing your teeth?",
+              "options": [
+                {
+                  "text": "Keep the tap running",
+                  "correct": false
+                },
+                {
+                  "text": "Turn the tap off",
+                  "correct": true
+                },
+                {
+                  "text": "Fill a big tub",
+                  "correct": false
+                }
+              ],
+              "explanation": "Turning the tap off while brushing saves many litres of water."
+            },
+            "hi": {
+              "stem": "दाँत साफ़ करते समय नल का क्या करना चाहिए?",
+              "options": [
+                {
+                  "text": "नल चलता रहने दो",
+                  "correct": false
+                },
+                {
+                  "text": "नल बंद कर दो",
+                  "correct": true
+                },
+                {
+                  "text": "एक बड़ा टब भरो",
+                  "correct": false
+                }
+              ],
+              "explanation": "दाँत साफ़ करते समय नल बंद करने से कई लीटर पानी बचता है।"
+            },
+            "gu": {
+              "stem": "દાંત સાફ કરતી વખતે નળનું શું કરવું જોઈએ?",
+              "options": [
+                {
+                  "text": "નળ ચાલુ રહેવા દો",
+                  "correct": false
+                },
+                {
+                  "text": "નળ બંધ કરો",
+                  "correct": true
+                },
+                {
+                  "text": "એક મોટું ટબ ભરો",
+                  "correct": false
+                }
+              ],
+              "explanation": "દાંત સાફ કરતી વખતે નળ બંધ કરવાથી ઘણા લિટર પાણી બચે છે."
+            }
+          }
+        },
+        {
+          "id": "reuse-way",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which of these is a way to reuse water?",
+              "options": [
+                {
+                  "text": "Water plants with water used to wash vegetables",
+                  "correct": true
+                },
+                {
+                  "text": "Let the tap run",
+                  "correct": false
+                },
+                {
+                  "text": "Throw used water on the road",
+                  "correct": false
+                }
+              ],
+              "explanation": "Water that washed vegetables is still good for plants, so using it again saves fresh water."
+            },
+            "hi": {
+              "stem": "इनमें से पानी को दोबारा इस्तेमाल करने का तरीक़ा कौन-सा है?",
+              "options": [
+                {
+                  "text": "सब्ज़ियाँ धोने के पानी से पौधों को पानी देना",
+                  "correct": true
+                },
+                {
+                  "text": "नल चलता रहने देना",
+                  "correct": false
+                },
+                {
+                  "text": "इस्तेमाल किया पानी सड़क पर फेंकना",
+                  "correct": false
+                }
+              ],
+              "explanation": "सब्ज़ियाँ धोने का पानी पौधों के लिए ठीक है, इसलिए इसे दोबारा इस्तेमाल करने से साफ़ पानी बचता है।"
+            },
+            "gu": {
+              "stem": "આમાંથી પાણી ફરી વાપરવાની રીત કઈ છે?",
+              "options": [
+                {
+                  "text": "શાકભાજી ધોવાના પાણીથી છોડને પાણી પાવું",
+                  "correct": true
+                },
+                {
+                  "text": "નળ ચાલુ રહેવા દેવો",
+                  "correct": false
+                },
+                {
+                  "text": "વાપરેલું પાણી રસ્તા પર ફેંકવું",
+                  "correct": false
+                }
+              ],
+              "explanation": "શાકભાજી ધોવાનું પાણી છોડ માટે સારું છે, તેથી તેને ફરી વાપરવાથી સ્વચ્છ પાણી બચે છે."
+            }
+          }
+        },
+        {
+          "id": "harvesting",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Collecting rain water from roofs and storing it is called…",
+              "options": [
+                {
+                  "text": "Rain water harvesting",
+                  "correct": true
+                },
+                {
+                  "text": "Boiling",
+                  "correct": false
+                },
+                {
+                  "text": "Flooding",
+                  "correct": false
+                }
+              ],
+              "explanation": "Rain water harvesting collects rain water so it can be used later."
+            },
+            "hi": {
+              "stem": "छतों से बारिश का पानी इकट्ठा करके रखने को क्या कहते हैं?",
+              "options": [
+                {
+                  "text": "वर्षा जल संचयन",
+                  "correct": true
+                },
+                {
+                  "text": "उबालना",
+                  "correct": false
+                },
+                {
+                  "text": "बाढ़",
+                  "correct": false
+                }
+              ],
+              "explanation": "वर्षा जल संचयन में बारिश का पानी इकट्ठा किया जाता है ताकि बाद में काम आए।"
+            },
+            "gu": {
+              "stem": "છાપરાં પરથી વરસાદનું પાણી ભેગું કરીને રાખવાને શું કહે છે?",
+              "options": [
+                {
+                  "text": "વરસાદી પાણીનો સંગ્રહ",
+                  "correct": true
+                },
+                {
+                  "text": "ઉકાળવું",
+                  "correct": false
+                },
+                {
+                  "text": "પૂર",
+                  "correct": false
+                }
+              ],
+              "explanation": "વરસાદી પાણીના સંગ્રહમાં વરસાદનું પાણી ભેગું કરાય છે જેથી પછી કામ આવે."
+            }
+          }
+        },
+        {
+          "id": "fix-tap",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "A leaking tap should be ___ quickly.",
+              "answer": "fixed",
+              "accept": ["repaired", "mended", "fix", "repair"],
+              "explanation": "A leaking tap wastes water all day, so it should be fixed quickly."
+            },
+            "hi": {
+              "stem": "रिसते नल को जल्दी ___ करवाना चाहिए।",
+              "answer": "ठीक",
+              "accept": ["मरम्मत"],
+              "explanation": "रिसता नल दिन भर पानी बर्बाद करता है, इसलिए उसे जल्दी ठीक करवाना चाहिए।"
+            },
+            "gu": {
+              "stem": "ગળતો નળ જલદી ___ કરાવવો જોઈએ.",
+              "answer": "રિપેર",
+              "accept": ["ઠીક", "સમારકામ", "સરખો"],
+              "explanation": "ગળતો નળ આખો દિવસ પાણી બગાડે છે, તેથી તેને જલદી રિપેર કરાવવો જોઈએ."
+            }
+          }
+        },
+        {
+          "id": "why-save",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Why should we save water?",
+              "options": [
+                {
+                  "text": "Clean water is limited and precious",
+                  "correct": true
+                },
+                {
+                  "text": "Water is free, so it does not matter",
+                  "correct": false
+                },
+                {
+                  "text": "Water never runs out",
+                  "correct": false
+                }
+              ],
+              "explanation": "There is only a limited amount of clean water, and everyone needs it."
+            },
+            "hi": {
+              "stem": "हमें पानी क्यों बचाना चाहिए?",
+              "options": [
+                {
+                  "text": "साफ़ पानी सीमित और क़ीमती है",
+                  "correct": true
+                },
+                {
+                  "text": "पानी मुफ़्त है, इसलिए कोई फ़र्क़ नहीं पड़ता",
+                  "correct": false
+                },
+                {
+                  "text": "पानी कभी ख़त्म नहीं होता",
+                  "correct": false
+                }
+              ],
+              "explanation": "साफ़ पानी सीमित मात्रा में है, और सबको इसकी ज़रूरत है।"
+            },
+            "gu": {
+              "stem": "આપણે પાણી કેમ બચાવવું જોઈએ?",
+              "options": [
+                {
+                  "text": "સ્વચ્છ પાણી મર્યાદિત અને કીમતી છે",
+                  "correct": true
+                },
+                {
+                  "text": "પાણી મફત છે, તેથી કોઈ ફરક નથી પડતો",
+                  "correct": false
+                },
+                {
+                  "text": "પાણી ક્યારેય ખૂટતું નથી",
+                  "correct": false
+                }
+              ],
+              "explanation": "સ્વચ્છ પાણી મર્યાદિત માત્રામાં છે, અને બધાને તેની જરૂર છે."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

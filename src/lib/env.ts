@@ -11,7 +11,11 @@ const serverSchema = z.object({
   ANTHROPIC_API_KEY: z.string().optional(),
   AI_MODEL_TEXT: z.string().default("gemini-flash-lite-latest"),
   AI_MODEL_VISION: z.string().default("gemini-flash-latest"),
+  /** Tried when the configured Gemini models are busy (the "-latest" aliases often are). */
+  AI_MODEL_FALLBACK: z.string().default("gemini-3.5-flash-lite"),
   AI_DAILY_LIMIT: z.coerce.number().int().min(0).max(1000).default(30),
+  /** Where the daily AI allowance is counted: Postgres (default with a service key) or memory (dev). */
+  AI_LIMITER: z.enum(["postgres", "memory"]).optional(),
   EMBEDDINGS_PROVIDER: z.enum(["none", "gemini"]).default("none"),
   SUPABASE_SERVICE_ROLE_KEY: z.string().optional(),
   UPSTASH_REDIS_REST_URL: z.url().optional(),

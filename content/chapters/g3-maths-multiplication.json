@@ -1,0 +1,841 @@
+{
+  "key": "g3-maths-multiplication",
+  "board": "CBSE",
+  "grade": 3,
+  "subject": "maths",
+  "number": 1,
+  "title": {
+    "en": "Multiplication",
+    "hi": "गुणा",
+    "gu": "ગુણાકાર"
+  },
+  "ncert_ref": "Maths Mela (Class 3): equal groups and multiplication",
+  "source": "ncert-maths-mela",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "concepts": [
+    {
+      "slug": "g3-maths-equal-groups",
+      "title": {
+        "en": "Equal groups and multiplication",
+        "hi": "बराबर समूह और गुणा",
+        "gu": "સરખાં જૂથ અને ગુણાકાર"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Recognise equal groups", "Write repeated addition as multiplication"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "When groups have the **same number** of things, they are **equal groups**. We can find the total by **repeated addition** or by **multiplication**.\n\n3 groups of 4 is 4 + 4 + 4 = 12. We write this as 3 × 4 = 12."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [4, 4, 4],
+                "shape": "dot"
+              },
+              "alt": "Three groups with four dots in each group",
+              "caption": "3 groups of 4 = 4 + 4 + 4 = 12"
+            },
+            {
+              "type": "example",
+              "problem": "There are 5 plates. Each plate has 2 rotis. How many rotis are there?",
+              "steps": [
+                "Each plate has the same number of rotis, so these are equal groups.",
+                "Add 2 five times: 2 + 2 + 2 + 2 + 2 = 10.",
+                "As multiplication: 5 × 2 = 10."
+              ],
+              "answer": "There are 10 rotis."
+            },
+            {
+              "type": "tip",
+              "text": "The sign × is read as \"times\". 3 × 4 means 3 groups of 4."
+            },
+            {
+              "type": "activity",
+              "title": "Make groups",
+              "text": "Use bangles, spoons or small stones. Make 4 groups of 3. Count them all. Write it as an addition and as a multiplication."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "equal groups",
+              "meaning": "groups with the same number of things"
+            },
+            {
+              "term": "repeated addition",
+              "meaning": "adding the same number again and again"
+            },
+            {
+              "term": "multiply",
+              "meaning": "find the total of equal groups quickly"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["बराबर समूह पहचानना", "बार-बार जोड़ को गुणा के रूप में लिखना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "जब समूहों में चीज़ों की **संख्या बराबर** होती है, तो वे **बराबर समूह** कहलाते हैं। कुल संख्या हम **बार-बार जोड़कर** या **गुणा** करके निकाल सकते हैं।\n\n4 के 3 समूह यानी 4 + 4 + 4 = 12। इसे हम 3 × 4 = 12 लिखते हैं।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [4, 4, 4],
+                "shape": "dot"
+              },
+              "alt": "तीन समूह, हर समूह में चार बिंदु",
+              "caption": "4 के 3 समूह = 4 + 4 + 4 = 12"
+            },
+            {
+              "type": "example",
+              "problem": "5 थालियाँ हैं। हर थाली में 2 रोटियाँ हैं। कुल कितनी रोटियाँ हैं?",
+              "steps": [
+                "हर थाली में रोटियों की संख्या बराबर है, इसलिए ये बराबर समूह हैं।",
+                "2 को पाँच बार जोड़ो: 2 + 2 + 2 + 2 + 2 = 10।",
+                "गुणा के रूप में: 5 × 2 = 10।"
+              ],
+              "answer": "कुल 10 रोटियाँ हैं।"
+            },
+            {
+              "type": "tip",
+              "text": "चिह्न × को \"गुणा\" पढ़ते हैं। 3 × 4 का अर्थ है 4 के 3 समूह।"
+            },
+            {
+              "type": "activity",
+              "title": "समूह बनाओ",
+              "text": "चूड़ियाँ, चम्मच या छोटे पत्थर लो। 3-3 के 4 समूह बनाओ। सबको गिनो। इसे जोड़ और गुणा, दोनों रूपों में लिखो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "बराबर समूह",
+              "meaning": "ऐसे समूह जिनमें चीज़ों की संख्या एक जैसी हो"
+            },
+            {
+              "term": "बार-बार जोड़",
+              "meaning": "एक ही संख्या को बार-बार जोड़ना"
+            },
+            {
+              "term": "गुणा करना",
+              "meaning": "बराबर समूहों का कुल जल्दी निकालना"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["સરખાં જૂથ ઓળખવાં", "વારંવાર સરવાળાને ગુણાકાર તરીકે લખવો"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "જ્યારે જૂથોમાં વસ્તુઓની **સંખ્યા સરખી** હોય, ત્યારે તે **સરખાં જૂથ** કહેવાય. કુલ સંખ્યા આપણે **વારંવાર સરવાળો** કરીને કે **ગુણાકાર** કરીને શોધી શકીએ.\n\n4 નાં 3 જૂથ એટલે 4 + 4 + 4 = 12. તેને આપણે 3 × 4 = 12 લખીએ છીએ."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [4, 4, 4],
+                "shape": "dot"
+              },
+              "alt": "ત્રણ જૂથ, દરેક જૂથમાં ચાર ટપકાં",
+              "caption": "4 નાં 3 જૂથ = 4 + 4 + 4 = 12"
+            },
+            {
+              "type": "example",
+              "problem": "5 થાળી છે. દરેક થાળીમાં 2 રોટલી છે. કુલ કેટલી રોટલી છે?",
+              "steps": [
+                "દરેક થાળીમાં રોટલીની સંખ્યા સરખી છે, તેથી આ સરખાં જૂથ છે.",
+                "2 ને પાંચ વાર ઉમેરો: 2 + 2 + 2 + 2 + 2 = 10.",
+                "ગુણાકાર તરીકે: 5 × 2 = 10."
+              ],
+              "answer": "કુલ 10 રોટલી છે."
+            },
+            {
+              "type": "tip",
+              "text": "ચિહ્ન × ને \"ગુણ્યા\" વંચાય છે. 3 × 4 નો અર્થ છે 4 નાં 3 જૂથ."
+            },
+            {
+              "type": "activity",
+              "title": "જૂથ બનાવો",
+              "text": "બંગડીઓ, ચમચી કે નાના પથ્થર લો. 3-3 નાં 4 જૂથ બનાવો. બધું ગણો. તેને સરવાળા અને ગુણાકાર, બંને રીતે લખો."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "સરખાં જૂથ",
+              "meaning": "એવાં જૂથ જેમાં વસ્તુઓની સંખ્યા સરખી હોય"
+            },
+            {
+              "term": "વારંવાર સરવાળો",
+              "meaning": "એક જ સંખ્યા ફરી ફરી ઉમેરવી"
+            },
+            {
+              "term": "ગુણાકાર કરવો",
+              "meaning": "સરખાં જૂથોનો કુલ ઝડપથી શોધવો"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "three-fives",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which addition shows 3 groups of 5?",
+              "options": [
+                {
+                  "text": "5 + 5 + 5",
+                  "correct": true
+                },
+                {
+                  "text": "3 + 5",
+                  "correct": false
+                },
+                {
+                  "text": "5 + 3 + 5",
+                  "correct": false
+                }
+              ],
+              "explanation": "3 groups of 5 means adding 5 three times: 5 + 5 + 5 = 15."
+            },
+            "hi": {
+              "stem": "कौन-सा जोड़ 5 के 3 समूह दिखाता है?",
+              "options": [
+                {
+                  "text": "5 + 5 + 5",
+                  "correct": true
+                },
+                {
+                  "text": "3 + 5",
+                  "correct": false
+                },
+                {
+                  "text": "5 + 3 + 5",
+                  "correct": false
+                }
+              ],
+              "explanation": "5 के 3 समूह का अर्थ है 5 को तीन बार जोड़ना: 5 + 5 + 5 = 15।"
+            },
+            "gu": {
+              "stem": "કયો સરવાળો 5 નાં 3 જૂથ બતાવે છે?",
+              "options": [
+                {
+                  "text": "5 + 5 + 5",
+                  "correct": true
+                },
+                {
+                  "text": "3 + 5",
+                  "correct": false
+                },
+                {
+                  "text": "5 + 3 + 5",
+                  "correct": false
+                }
+              ],
+              "explanation": "5 નાં 3 જૂથ એટલે 5 ને ત્રણ વાર ઉમેરવા: 5 + 5 + 5 = 15."
+            }
+          }
+        },
+        {
+          "id": "five-fours",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "4 + 4 + 4 + 4 + 4 = ___ × 4",
+              "answer": "5",
+              "hint": "Count how many 4s there are.",
+              "explanation": "4 is added five times, so it is 5 × 4."
+            },
+            "hi": {
+              "stem": "4 + 4 + 4 + 4 + 4 = ___ × 4",
+              "answer": "5",
+              "hint": "गिनो कि कितनी बार 4 है।",
+              "explanation": "4 को पाँच बार जोड़ा गया है, इसलिए यह 5 × 4 है।"
+            },
+            "gu": {
+              "stem": "4 + 4 + 4 + 4 + 4 = ___ × 4",
+              "answer": "5",
+              "hint": "ગણો કે કેટલી વાર 4 છે.",
+              "explanation": "4 પાંચ વાર ઉમેર્યા છે, તેથી તે 5 × 4 છે."
+            }
+          }
+        },
+        {
+          "id": "bicycle-wheels",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "There are 6 bicycles. Each bicycle has 2 wheels. How many wheels are there?",
+              "options": [
+                {
+                  "text": "8",
+                  "correct": false
+                },
+                {
+                  "text": "12",
+                  "correct": true
+                },
+                {
+                  "text": "10",
+                  "correct": false
+                }
+              ],
+              "explanation": "6 groups of 2: 6 × 2 = 12 wheels."
+            },
+            "hi": {
+              "stem": "6 साइकिलें हैं। हर साइकिल के 2 पहिये हैं। कुल कितने पहिये हैं?",
+              "options": [
+                {
+                  "text": "8",
+                  "correct": false
+                },
+                {
+                  "text": "12",
+                  "correct": true
+                },
+                {
+                  "text": "10",
+                  "correct": false
+                }
+              ],
+              "explanation": "2 के 6 समूह: 6 × 2 = 12 पहिये।"
+            },
+            "gu": {
+              "stem": "6 સાઇકલ છે. દરેક સાઇકલને 2 પૈડાં છે. કુલ કેટલાં પૈડાં છે?",
+              "options": [
+                {
+                  "text": "8",
+                  "correct": false
+                },
+                {
+                  "text": "12",
+                  "correct": true
+                },
+                {
+                  "text": "10",
+                  "correct": false
+                }
+              ],
+              "explanation": "2 નાં 6 જૂથ: 6 × 2 = 12 પૈડાં."
+            }
+          }
+        },
+        {
+          "id": "3-times-4",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "3 × 4 = ___",
+              "answer": "12",
+              "explanation": "3 groups of 4: 4 + 4 + 4 = 12."
+            },
+            "hi": {
+              "stem": "3 × 4 = ___",
+              "answer": "12",
+              "explanation": "4 के 3 समूह: 4 + 4 + 4 = 12।"
+            },
+            "gu": {
+              "stem": "3 × 4 = ___",
+              "answer": "12",
+              "explanation": "4 નાં 3 જૂથ: 4 + 4 + 4 = 12."
+            }
+          }
+        },
+        {
+          "id": "not-equal",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Groups of 3, 4 and 5 sweets. Are these equal groups?",
+              "options": [
+                {
+                  "text": "Yes",
+                  "correct": false
+                },
+                {
+                  "text": "No, the groups have different numbers",
+                  "correct": true
+                }
+              ],
+              "explanation": "Equal groups must have the same number. 3, 4 and 5 are different, so they are not equal groups."
+            },
+            "hi": {
+              "stem": "3, 4 और 5 मिठाइयों के समूह। क्या ये बराबर समूह हैं?",
+              "options": [
+                {
+                  "text": "हाँ",
+                  "correct": false
+                },
+                {
+                  "text": "नहीं, समूहों में अलग-अलग संख्याएँ हैं",
+                  "correct": true
+                }
+              ],
+              "explanation": "बराबर समूहों में संख्या एक जैसी होनी चाहिए। 3, 4 और 5 अलग हैं, इसलिए ये बराबर समूह नहीं हैं।"
+            },
+            "gu": {
+              "stem": "3, 4 અને 5 મીઠાઈનાં જૂથ. શું આ સરખાં જૂથ છે?",
+              "options": [
+                {
+                  "text": "હા",
+                  "correct": false
+                },
+                {
+                  "text": "ના, જૂથોમાં જુદી જુદી સંખ્યાઓ છે",
+                  "correct": true
+                }
+              ],
+              "explanation": "સરખાં જૂથમાં સંખ્યા એકસરખી હોવી જોઈએ. 3, 4 અને 5 જુદાં છે, તેથી આ સરખાં જૂથ નથી."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "g3-maths-tables-2-5-10",
+      "title": {
+        "en": "Tables of 2, 5 and 10",
+        "hi": "2, 5 और 10 के पहाड़े",
+        "gu": "2, 5 અને 10 ના ઘડિયા"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g3-maths-equal-groups"],
+      "lesson": {
+        "en": {
+          "objectives": ["Say the tables of 2, 5 and 10", "Use patterns to check answers"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **multiplication table** lists the answers when we multiply a number by 1, 2, 3 and so on. The tables of 2, 5 and 10 have easy patterns."
+            },
+            {
+              "type": "text",
+              "title": "Patterns",
+              "text": "**Table of 2**: 2, 4, 6, 8, 10, 12 … The answers are always even numbers.\n\n**Table of 5**: 5, 10, 15, 20, 25 … The answers always end in 5 or 0.\n\n**Table of 10**: 10, 20, 30, 40 … The answers always end in 0."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 0,
+                "to": 30,
+                "marks": [0, 5, 10, 15, 20],
+                "jumps": [
+                  {
+                    "from": 0,
+                    "to": 5
+                  },
+                  {
+                    "from": 5,
+                    "to": 10
+                  },
+                  {
+                    "from": 10,
+                    "to": 15
+                  },
+                  {
+                    "from": 15,
+                    "to": 20
+                  }
+                ]
+              },
+              "alt": "A number line from 0 to 30 with four jumps of 5, landing on 5, 10, 15 and 20",
+              "caption": "4 jumps of 5 reach 20, so 4 × 5 = 20."
+            },
+            {
+              "type": "example",
+              "problem": "A packet has 10 biscuits. How many biscuits are there in 7 packets?",
+              "steps": ["Count in tens: 10, 20, 30, 40, 50, 60, 70.", "So 7 × 10 = 70."],
+              "answer": "There are 70 biscuits."
+            },
+            {
+              "type": "tip",
+              "text": "To multiply a number by 10, write a 0 after it: 6 × 10 = 60."
+            },
+            {
+              "type": "activity",
+              "title": "Count in fives",
+              "text": "Ask your family to hold up one hand each. Count all the fingers in fives: 5, 10, 15, 20 … How many fingers are there?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "table",
+              "meaning": "a list of a number multiplied by 1, 2, 3 and so on"
+            },
+            {
+              "term": "even number",
+              "meaning": "a number that ends in 0, 2, 4, 6 or 8"
+            },
+            {
+              "term": "pattern",
+              "meaning": "something that repeats in a regular way"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["2, 5 और 10 के पहाड़े बोलना", "पैटर्न से उत्तर जाँचना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**पहाड़ा** किसी संख्या को 1, 2, 3 आदि से गुणा करने पर मिलने वाले उत्तरों की सूची है। 2, 5 और 10 के पहाड़ों में आसान पैटर्न होते हैं।"
+            },
+            {
+              "type": "text",
+              "title": "पैटर्न",
+              "text": "**2 का पहाड़ा**: 2, 4, 6, 8, 10, 12 … उत्तर हमेशा सम संख्याएँ होते हैं।\n\n**5 का पहाड़ा**: 5, 10, 15, 20, 25 … उत्तरों के अंत में हमेशा 5 या 0 होता है।\n\n**10 का पहाड़ा**: 10, 20, 30, 40 … उत्तरों के अंत में हमेशा 0 होता है।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 0,
+                "to": 30,
+                "marks": [0, 5, 10, 15, 20],
+                "jumps": [
+                  {
+                    "from": 0,
+                    "to": 5
+                  },
+                  {
+                    "from": 5,
+                    "to": 10
+                  },
+                  {
+                    "from": 10,
+                    "to": 15
+                  },
+                  {
+                    "from": 15,
+                    "to": 20
+                  }
+                ]
+              },
+              "alt": "0 से 30 तक की संख्या रेखा पर 5-5 की चार छलाँगें, जो 5, 10, 15 और 20 पर पहुँचती हैं",
+              "caption": "5 की 4 छलाँगें 20 तक पहुँचती हैं, इसलिए 4 × 5 = 20।"
+            },
+            {
+              "type": "example",
+              "problem": "एक पैकेट में 10 बिस्कुट हैं। 7 पैकेटों में कितने बिस्कुट हैं?",
+              "steps": ["दस-दस करके गिनो: 10, 20, 30, 40, 50, 60, 70।", "इसलिए 7 × 10 = 70।"],
+              "answer": "70 बिस्कुट हैं।"
+            },
+            {
+              "type": "tip",
+              "text": "किसी संख्या को 10 से गुणा करने के लिए उसके बाद 0 लिख दो: 6 × 10 = 60।"
+            },
+            {
+              "type": "activity",
+              "title": "पाँच-पाँच गिनो",
+              "text": "परिवार के हर सदस्य से एक हाथ ऊपर करने को कहो। सारी उँगलियाँ पाँच-पाँच करके गिनो: 5, 10, 15, 20 … कुल कितनी उँगलियाँ हैं?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "पहाड़ा",
+              "meaning": "किसी संख्या को 1, 2, 3 आदि से गुणा करने की सूची"
+            },
+            {
+              "term": "सम संख्या",
+              "meaning": "ऐसी संख्या जिसके अंत में 0, 2, 4, 6 या 8 हो"
+            },
+            {
+              "term": "पैटर्न",
+              "meaning": "कोई चीज़ जो नियमित रूप से दोहराई जाती है"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["2, 5 અને 10 ના ઘડિયા બોલવા", "ભાત (પેટર્ન) વડે જવાબ ચકાસવા"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**ઘડિયો** એટલે કોઈ સંખ્યાને 1, 2, 3 વગેરે વડે ગુણવાથી મળતા જવાબોની યાદી. 2, 5 અને 10 ના ઘડિયામાં સરળ ભાત હોય છે."
+            },
+            {
+              "type": "text",
+              "title": "ભાત",
+              "text": "**2 નો ઘડિયો**: 2, 4, 6, 8, 10, 12 … જવાબ હંમેશાં બેકી સંખ્યા હોય છે.\n\n**5 નો ઘડિયો**: 5, 10, 15, 20, 25 … જવાબને છેડે હંમેશાં 5 કે 0 હોય છે.\n\n**10 નો ઘડિયો**: 10, 20, 30, 40 … જવાબને છેડે હંમેશાં 0 હોય છે."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 0,
+                "to": 30,
+                "marks": [0, 5, 10, 15, 20],
+                "jumps": [
+                  {
+                    "from": 0,
+                    "to": 5
+                  },
+                  {
+                    "from": 5,
+                    "to": 10
+                  },
+                  {
+                    "from": 10,
+                    "to": 15
+                  },
+                  {
+                    "from": 15,
+                    "to": 20
+                  }
+                ]
+              },
+              "alt": "0 થી 30 સુધીની સંખ્યારેખા પર 5-5 ના ચાર કૂદકા, જે 5, 10, 15 અને 20 પર પહોંચે છે",
+              "caption": "5 ના 4 કૂદકા 20 સુધી પહોંચે છે, તેથી 4 × 5 = 20."
+            },
+            {
+              "type": "example",
+              "problem": "એક પેકેટમાં 10 બિસ્કિટ છે. 7 પેકેટમાં કેટલાં બિસ્કિટ છે?",
+              "steps": ["દસ-દસ ગણો: 10, 20, 30, 40, 50, 60, 70.", "તેથી 7 × 10 = 70."],
+              "answer": "70 બિસ્કિટ છે."
+            },
+            {
+              "type": "tip",
+              "text": "કોઈ સંખ્યાને 10 વડે ગુણવા તેની પાછળ 0 લખો: 6 × 10 = 60."
+            },
+            {
+              "type": "activity",
+              "title": "પાંચ-પાંચ ગણો",
+              "text": "પરિવારના દરેક સભ્યને એક હાથ ઊંચો કરવા કહો. બધી આંગળીઓ પાંચ-પાંચ કરીને ગણો: 5, 10, 15, 20 … કુલ કેટલી આંગળીઓ છે?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ઘડિયો",
+              "meaning": "કોઈ સંખ્યાને 1, 2, 3 વગેરે વડે ગુણવાની યાદી"
+            },
+            {
+              "term": "બેકી સંખ્યા",
+              "meaning": "એવી સંખ્યા જેને છેડે 0, 2, 4, 6 કે 8 હોય"
+            },
+            {
+              "term": "ભાત",
+              "meaning": "કોઈ વસ્તુ જે નિયમિત રીતે ફરી ફરી આવે"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "6-times-5",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "6 × 5 = ___",
+              "answer": "30",
+              "hint": "Count in fives.",
+              "explanation": "Count in fives six times: 5, 10, 15, 20, 25, 30."
+            },
+            "hi": {
+              "stem": "6 × 5 = ___",
+              "answer": "30",
+              "hint": "पाँच-पाँच गिनो।",
+              "explanation": "पाँच-पाँच करके छह बार गिनो: 5, 10, 15, 20, 25, 30।"
+            },
+            "gu": {
+              "stem": "6 × 5 = ___",
+              "answer": "30",
+              "hint": "પાંચ-પાંચ ગણો.",
+              "explanation": "પાંચ-પાંચ કરીને છ વાર ગણો: 5, 10, 15, 20, 25, 30."
+            }
+          }
+        },
+        {
+          "id": "in-table-5",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which number is in the table of 5?",
+              "options": [
+                {
+                  "text": "23",
+                  "correct": false
+                },
+                {
+                  "text": "35",
+                  "correct": true
+                },
+                {
+                  "text": "41",
+                  "correct": false
+                }
+              ],
+              "explanation": "Numbers in the table of 5 end in 5 or 0. Only 35 does: 7 × 5 = 35."
+            },
+            "hi": {
+              "stem": "कौन-सी संख्या 5 के पहाड़े में है?",
+              "options": [
+                {
+                  "text": "23",
+                  "correct": false
+                },
+                {
+                  "text": "35",
+                  "correct": true
+                },
+                {
+                  "text": "41",
+                  "correct": false
+                }
+              ],
+              "explanation": "5 के पहाड़े की संख्याओं के अंत में 5 या 0 होता है। सिर्फ़ 35 ऐसी है: 7 × 5 = 35।"
+            },
+            "gu": {
+              "stem": "કઈ સંખ્યા 5 ના ઘડિયામાં છે?",
+              "options": [
+                {
+                  "text": "23",
+                  "correct": false
+                },
+                {
+                  "text": "35",
+                  "correct": true
+                },
+                {
+                  "text": "41",
+                  "correct": false
+                }
+              ],
+              "explanation": "5 ના ઘડિયાની સંખ્યાઓને છેડે 5 કે 0 હોય છે. ફક્ત 35 એવી છે: 7 × 5 = 35."
+            }
+          }
+        },
+        {
+          "id": "9-times-10",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "9 × 10 = ___",
+              "answer": "90",
+              "explanation": "To multiply by 10, write a 0 after the number: 90."
+            },
+            "hi": {
+              "stem": "9 × 10 = ___",
+              "answer": "90",
+              "explanation": "10 से गुणा करने के लिए संख्या के बाद 0 लिखो: 90।"
+            },
+            "gu": {
+              "stem": "9 × 10 = ___",
+              "answer": "90",
+              "explanation": "10 વડે ગુણવા સંખ્યા પાછળ 0 લખો: 90."
+            }
+          }
+        },
+        {
+          "id": "not-in-table-2",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Which number is NOT in the table of 2?",
+              "options": [
+                {
+                  "text": "14",
+                  "correct": false
+                },
+                {
+                  "text": "17",
+                  "correct": true
+                },
+                {
+                  "text": "20",
+                  "correct": false
+                }
+              ],
+              "explanation": "The table of 2 has only even numbers. 17 ends in 7, so it is not even."
+            },
+            "hi": {
+              "stem": "कौन-सी संख्या 2 के पहाड़े में नहीं है?",
+              "options": [
+                {
+                  "text": "14",
+                  "correct": false
+                },
+                {
+                  "text": "17",
+                  "correct": true
+                },
+                {
+                  "text": "20",
+                  "correct": false
+                }
+              ],
+              "explanation": "2 के पहाड़े में सिर्फ़ सम संख्याएँ होती हैं। 17 के अंत में 7 है, इसलिए यह सम नहीं है।"
+            },
+            "gu": {
+              "stem": "કઈ સંખ્યા 2 ના ઘડિયામાં નથી?",
+              "options": [
+                {
+                  "text": "14",
+                  "correct": false
+                },
+                {
+                  "text": "17",
+                  "correct": true
+                },
+                {
+                  "text": "20",
+                  "correct": false
+                }
+              ],
+              "explanation": "2 ના ઘડિયામાં ફક્ત બેકી સંખ્યાઓ હોય છે. 17 ને છેડે 7 છે, તેથી તે બેકી નથી."
+            }
+          }
+        },
+        {
+          "id": "8-times-2",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "8 × 2 = ___",
+              "answer": "16",
+              "explanation": "Count in twos eight times: 2, 4, 6, 8, 10, 12, 14, 16."
+            },
+            "hi": {
+              "stem": "8 × 2 = ___",
+              "answer": "16",
+              "explanation": "दो-दो करके आठ बार गिनो: 2, 4, 6, 8, 10, 12, 14, 16।"
+            },
+            "gu": {
+              "stem": "8 × 2 = ___",
+              "answer": "16",
+              "explanation": "બે-બે કરીને આઠ વાર ગણો: 2, 4, 6, 8, 10, 12, 14, 16."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

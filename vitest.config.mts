@@ -12,6 +12,8 @@ export default defineConfig({
       provider: "v8",
       include: ["src/lib/**"],
       reporter: ["text", "html"],
+      // Phase 3 exit criterion: the learning engine keeps at least 90 % line coverage.
+      thresholds: { "src/lib/engine/**": { lines: 90 } },
     },
   },
 });

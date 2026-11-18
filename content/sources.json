@@ -1,0 +1,56 @@
+[
+  {
+    "key": "ncf-foundational-stage-2022",
+    "title": "National Curriculum Framework for Foundational Stage 2022 (NCERT)",
+    "url": "https://ncert.nic.in/pdf/focus-group/NCF-FS_2022EN.pdf",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to the NCF-FS 2022 learning goals for Classes 1-2 (NCERT). Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-18"
+  },
+  {
+    "key": "ncert-joyful-mathematics",
+    "title": "Joyful Mathematics, Classes 1-2 (NCERT, 2023)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Joyful Mathematics. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-18"
+  },
+  {
+    "key": "ncert-maths-mela",
+    "title": "Maths Mela, Classes 3-5 (NCERT, 2024-25)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Maths Mela. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-18"
+  },
+  {
+    "key": "ncert-our-wondrous-world",
+    "title": "Our Wondrous World, Classes 3-5 (NCERT, 2024-25)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Our Wondrous World (EVS). Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-18"
+  },
+  {
+    "key": "ncert-ganita-prakash",
+    "title": "Ganita Prakash, Classes 6-8 (NCERT, 2024-25)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Ganita Prakash. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-18"
+  },
+  {
+    "key": "ncert-curiosity",
+    "title": "Curiosity (Science), Classes 6-8 (NCERT, 2024-25)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Curiosity. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-18"
+  }
+]

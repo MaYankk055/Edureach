@@ -1,22 +1,20 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { useActiveProfile } from "@/components/providers";
+import { useAiUsage } from "@/lib/ai/client";
 
-/** Default fair-use limit; the server value (AI_DAILY_LIMIT) replaces this in Phase 4. */
+/** Default fair-use limit until the server reports AI_DAILY_LIMIT with the first answer. */
 export const DEFAULT_AI_DAILY_LIMIT = 30;
 
 /**
  * Fair-use meter for AI requests. Everything is free; the meter explains the daily limit
- * instead of upselling. `used` is 0 until the AI tools exist (Phase 4).
+ * instead of upselling. Values come from the server's last answer, stored on the device.
  */
-export function UsageMeter({
-  used = 0,
-  limit = DEFAULT_AI_DAILY_LIMIT,
-}: {
-  used?: number;
-  limit?: number;
-}) {
+export function UsageMeter() {
   const t = useTranslations("usage");
+  const profile = useActiveProfile();
+  const { used, limit } = useAiUsage(profile?.id, DEFAULT_AI_DAILY_LIMIT);
   const pct = limit > 0 ? Math.min(100, Math.round((used / limit) * 100)) : 100;
   return (
     <section

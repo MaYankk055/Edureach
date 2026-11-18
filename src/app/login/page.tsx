@@ -13,7 +13,6 @@ import {
   Users,
   WifiOff,
 } from "lucide-react";
-import { z } from "zod";
 import { LanguagePicker } from "@/components/language-picker";
 import { useActiveProfile } from "@/components/providers";
 import { Button } from "@/components/ui/button";
@@ -26,8 +25,10 @@ import { cn } from "@/lib/utils";
 import { useApp } from "@/stores/app";
 
 type Tab = "google" | "email" | "phone";
-const emailSchema = z.email();
-const codeSchema = z.string().regex(/^\d{6}$/);
+// Plain checks instead of Zod: this is the first screen, and Zod would add ~30 KB to it.
+// Supabase validates the address again before sending the code.
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+const CODE_RE = /^\d{6}$/;
 
 /** Google's "G" mark, used as Google's sign-in branding guidelines require. */
 function GoogleMark() {
@@ -111,7 +112,7 @@ export default function LoginPage() {
     e.preventDefault();
     if (!ready() || !supabase) return;
     const value = email.trim();
-    if (!emailSchema.safeParse(value).success) return setError(t("error"));
+    if (!EMAIL_RE.test(value)) return setError(t("error"));
     setBusy(true);
     const { error } = await supabase.auth.signInWithOtp({
       email: value,
@@ -125,7 +126,7 @@ export default function LoginPage() {
   const verify = async (e: FormEvent) => {
     e.preventDefault();
     setError(null);
-    if (!codeSchema.safeParse(code).success) return setError(t("badCode"));
+    if (!CODE_RE.test(code)) return setError(t("badCode"));
     if (!supabase || !sentTo) return;
     setBusy(true);
     const { error } = await supabase.auth.verifyOtp({ email: sentTo, token: code, type: "email" });

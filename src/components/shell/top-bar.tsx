@@ -8,6 +8,7 @@ import { Avatar } from "@/components/ui/avatar";
 import { LogoMark, Wordmark } from "@/components/ui/logo";
 import type { LocalProfile } from "@/lib/db";
 import { LOCALES, LOCALE_NAMES, isLocale } from "@/lib/i18n/config";
+import { useLearner } from "@/lib/learning/learner";
 import { updateProfile } from "@/lib/profiles/service";
 import { useOnline } from "@/lib/use-online";
 import { cn } from "@/lib/utils";
@@ -27,9 +28,10 @@ export function TopBar({
 }) {
   const t = useTranslations();
   const online = useOnline();
-  // Streak and XP come from the learning engine (Phase 3).
-  const streak = 0;
-  const xp = 0;
+  // Streak and XP from the learning engine, recomputed from this learner's log on the device.
+  const learner = useLearner(profile.id);
+  const streak = learner?.streak.current ?? 0;
+  const xp = learner?.xp ?? 0;
 
   return (
     <header className="border-line bg-card sticky top-0 z-20 flex h-16 items-center gap-2 border-b-[1.5px] px-3 lg:h-[68px] lg:gap-3 lg:px-5">

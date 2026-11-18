@@ -1,0 +1,825 @@
+{
+  "key": "g2-maths-place-value",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "maths",
+  "number": 1,
+  "title": {
+    "en": "Tens and ones",
+    "hi": "दहाई और इकाई",
+    "gu": "દશક અને એકમ"
+  },
+  "ncert_ref": "Joyful Mathematics (Class 2): place value and addition of two-digit numbers",
+  "source": "ncert-joyful-mathematics",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "concepts": [
+    {
+      "slug": "g2-maths-tens-and-ones",
+      "title": {
+        "en": "Tens and ones",
+        "hi": "दहाई और इकाई",
+        "gu": "દશક અને એકમ"
+      },
+      "est_minutes": 6,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Group things in tens and ones",
+            "Read a two-digit number as tens and ones"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "When we have many things, we make bundles of ten. A bundle of 10 is called **one ten**. Loose things that are not in a bundle are called **ones**.\n\nThe number 34 means **3 tens and 4 ones**."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [10, 10, 10, 4],
+                "shape": "square"
+              },
+              "alt": "Three groups of ten squares and four single squares",
+              "caption": "3 tens and 4 ones make 34."
+            },
+            {
+              "type": "example",
+              "problem": "Kabir has 2 bundles of 10 sticks and 5 loose sticks. How many sticks does he have?",
+              "steps": [
+                "2 bundles of ten make 20.",
+                "5 loose sticks are 5 ones.",
+                "20 and 5 make 25."
+              ],
+              "answer": "Kabir has 25 sticks."
+            },
+            {
+              "type": "tip",
+              "text": "In a two-digit number, the left digit tells the tens and the right digit tells the ones. In 52, the 5 means 5 tens and the 2 means 2 ones."
+            },
+            {
+              "type": "activity",
+              "title": "Make bundles",
+              "text": "Collect 30 to 40 small sticks or matchsticks. Tie them in bundles of 10 with a thread. Count the bundles and the loose sticks. Write the number."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ten",
+              "meaning": "a group of 10 ones"
+            },
+            {
+              "term": "ones",
+              "meaning": "single things not in a group of ten"
+            },
+            {
+              "term": "digit",
+              "meaning": "one of the signs 0 to 9 used to write numbers"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "चीज़ों को दहाई और इकाई में बाँटना",
+            "दो अंकों की संख्या को दहाई और इकाई के रूप में पढ़ना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "जब हमारे पास बहुत सारी चीज़ें होती हैं, तो हम दस-दस के बंडल बनाते हैं। 10 के एक बंडल को **एक दहाई** कहते हैं। जो चीज़ें बंडल में नहीं हैं, उन्हें **इकाई** कहते हैं।\n\nसंख्या 34 का अर्थ है **3 दहाई और 4 इकाई**।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [10, 10, 10, 4],
+                "shape": "square"
+              },
+              "alt": "दस-दस वर्गों के तीन समूह और चार अलग वर्ग",
+              "caption": "3 दहाई और 4 इकाई मिलकर 34 बनाते हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "कबीर के पास 10 तीलियों के 2 बंडल और 5 अलग तीलियाँ हैं। उसके पास कितनी तीलियाँ हैं?",
+              "steps": [
+                "दस के 2 बंडल 20 बनाते हैं।",
+                "5 अलग तीलियाँ 5 इकाई हैं।",
+                "20 और 5 मिलकर 25 होते हैं।"
+              ],
+              "answer": "कबीर के पास 25 तीलियाँ हैं।"
+            },
+            {
+              "type": "tip",
+              "text": "दो अंकों की संख्या में बायाँ अंक दहाई बताता है और दायाँ अंक इकाई बताता है। 52 में 5 का अर्थ 5 दहाई और 2 का अर्थ 2 इकाई है।"
+            },
+            {
+              "type": "activity",
+              "title": "बंडल बनाओ",
+              "text": "30 से 40 छोटी डंडियाँ या तीलियाँ इकट्ठा करो। धागे से 10-10 के बंडल बाँधो। बंडल और अलग तीलियाँ गिनो। संख्या लिखो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "दहाई",
+              "meaning": "10 इकाइयों का एक समूह"
+            },
+            {
+              "term": "इकाई",
+              "meaning": "अकेली चीज़ें जो दस के समूह में नहीं हैं"
+            },
+            {
+              "term": "अंक",
+              "meaning": "0 से 9 तक के चिह्न जिनसे संख्याएँ लिखते हैं"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["વસ્તુઓને દશક અને એકમમાં વહેંચવી", "બે અંકની સંખ્યાને દશક અને એકમ તરીકે વાંચવી"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "જ્યારે આપણી પાસે ઘણી વસ્તુઓ હોય, ત્યારે આપણે દસ-દસના બંડલ બનાવીએ છીએ. 10 ના એક બંડલને **એક દશક** કહે છે. જે વસ્તુઓ બંડલમાં નથી તેને **એકમ** કહે છે.\n\nસંખ્યા 34 નો અર્થ છે **3 દશક અને 4 એકમ**."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [10, 10, 10, 4],
+                "shape": "square"
+              },
+              "alt": "દસ-દસ ચોરસના ત્રણ જૂથ અને ચાર છૂટા ચોરસ",
+              "caption": "3 દશક અને 4 એકમ મળીને 34 બને છે."
+            },
+            {
+              "type": "example",
+              "problem": "કબીર પાસે 10 સળીઓના 2 બંડલ અને 5 છૂટી સળીઓ છે. તેની પાસે કેટલી સળીઓ છે?",
+              "steps": ["દસના 2 બંડલ 20 બનાવે છે.", "5 છૂટી સળીઓ 5 એકમ છે.", "20 અને 5 મળીને 25 થાય છે."],
+              "answer": "કબીર પાસે 25 સળીઓ છે."
+            },
+            {
+              "type": "tip",
+              "text": "બે અંકની સંખ્યામાં ડાબો અંક દશક બતાવે છે અને જમણો અંક એકમ બતાવે છે. 52 માં 5 નો અર્થ 5 દશક અને 2 નો અર્થ 2 એકમ છે."
+            },
+            {
+              "type": "activity",
+              "title": "બંડલ બનાવો",
+              "text": "30 થી 40 નાની સળીઓ કે દીવાસળીઓ ભેગી કરો. દોરાથી 10-10 ના બંડલ બાંધો. બંડલ અને છૂટી સળીઓ ગણો. સંખ્યા લખો."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "દશક",
+              "meaning": "10 એકમનું એક જૂથ"
+            },
+            {
+              "term": "એકમ",
+              "meaning": "છૂટી વસ્તુઓ જે દસના જૂથમાં નથી"
+            },
+            {
+              "term": "અંક",
+              "meaning": "0 થી 9 સુધીનાં ચિહ્નો જેનાથી સંખ્યાઓ લખાય છે"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "tens-in-47",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "How many tens are there in 47?",
+              "options": [
+                {
+                  "text": "4",
+                  "correct": true
+                },
+                {
+                  "text": "7",
+                  "correct": false
+                },
+                {
+                  "text": "47",
+                  "correct": false
+                }
+              ],
+              "explanation": "47 is 4 tens and 7 ones. So there are 4 tens."
+            },
+            "hi": {
+              "stem": "47 में कितनी दहाई हैं?",
+              "options": [
+                {
+                  "text": "4",
+                  "correct": true
+                },
+                {
+                  "text": "7",
+                  "correct": false
+                },
+                {
+                  "text": "47",
+                  "correct": false
+                }
+              ],
+              "explanation": "47 में 4 दहाई और 7 इकाई हैं। इसलिए 4 दहाई हैं।"
+            },
+            "gu": {
+              "stem": "47 માં કેટલા દશક છે?",
+              "options": [
+                {
+                  "text": "4",
+                  "correct": true
+                },
+                {
+                  "text": "7",
+                  "correct": false
+                },
+                {
+                  "text": "47",
+                  "correct": false
+                }
+              ],
+              "explanation": "47 માં 4 દશક અને 7 એકમ છે. તેથી 4 દશક છે."
+            }
+          }
+        },
+        {
+          "id": "make-52",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "5 tens and 2 ones make ___.",
+              "answer": "52",
+              "hint": "5 tens are 50.",
+              "explanation": "5 tens are 50. 50 and 2 make 52."
+            },
+            "hi": {
+              "stem": "5 दहाई और 2 इकाई मिलकर ___ बनाते हैं।",
+              "answer": "52",
+              "hint": "5 दहाई = 50",
+              "explanation": "5 दहाई 50 होती हैं। 50 और 2 मिलकर 52 होते हैं।"
+            },
+            "gu": {
+              "stem": "5 દશક અને 2 એકમ મળીને ___ બને છે.",
+              "answer": "52",
+              "hint": "5 દશક = 50",
+              "explanation": "5 દશક એટલે 50. 50 અને 2 મળીને 52 થાય છે."
+            }
+          }
+        },
+        {
+          "id": "digit-3-in-63",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "In the number 63, what does the digit 3 mean?",
+              "options": [
+                {
+                  "text": "3 tens",
+                  "correct": false
+                },
+                {
+                  "text": "3 ones",
+                  "correct": true
+                },
+                {
+                  "text": "30 tens",
+                  "correct": false
+                }
+              ],
+              "explanation": "The right digit shows ones. In 63, the 3 means 3 ones."
+            },
+            "hi": {
+              "stem": "संख्या 63 में अंक 3 का क्या अर्थ है?",
+              "options": [
+                {
+                  "text": "3 दहाई",
+                  "correct": false
+                },
+                {
+                  "text": "3 इकाई",
+                  "correct": true
+                },
+                {
+                  "text": "30 दहाई",
+                  "correct": false
+                }
+              ],
+              "explanation": "दायाँ अंक इकाई बताता है। 63 में 3 का अर्थ 3 इकाई है।"
+            },
+            "gu": {
+              "stem": "સંખ્યા 63 માં અંક 3 નો શો અર્થ છે?",
+              "options": [
+                {
+                  "text": "3 દશક",
+                  "correct": false
+                },
+                {
+                  "text": "3 એકમ",
+                  "correct": true
+                },
+                {
+                  "text": "30 દશક",
+                  "correct": false
+                }
+              ],
+              "explanation": "જમણો અંક એકમ બતાવે છે. 63 માં 3 નો અર્થ 3 એકમ છે."
+            }
+          }
+        },
+        {
+          "id": "tens-in-80",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "80 = ___ tens",
+              "answer": "8",
+              "explanation": "Each ten is 10. Eight tens make 80."
+            },
+            "hi": {
+              "stem": "80 = ___ दहाई",
+              "answer": "8",
+              "explanation": "हर दहाई 10 है। आठ दहाई मिलकर 80 बनाती हैं।"
+            },
+            "gu": {
+              "stem": "80 = ___ દશક",
+              "answer": "8",
+              "explanation": "દરેક દશક 10 છે. આઠ દશક મળીને 80 બને છે."
+            }
+          }
+        },
+        {
+          "id": "one-ten-nine-ones",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "Which number has 1 ten and 9 ones?",
+              "options": [
+                {
+                  "text": "91",
+                  "correct": false
+                },
+                {
+                  "text": "19",
+                  "correct": true
+                },
+                {
+                  "text": "10",
+                  "correct": false
+                }
+              ],
+              "explanation": "1 ten is 10. 10 and 9 make 19."
+            },
+            "hi": {
+              "stem": "किस संख्या में 1 दहाई और 9 इकाई हैं?",
+              "options": [
+                {
+                  "text": "91",
+                  "correct": false
+                },
+                {
+                  "text": "19",
+                  "correct": true
+                },
+                {
+                  "text": "10",
+                  "correct": false
+                }
+              ],
+              "explanation": "1 दहाई 10 है। 10 और 9 मिलकर 19 होते हैं।"
+            },
+            "gu": {
+              "stem": "કઈ સંખ્યામાં 1 દશક અને 9 એકમ છે?",
+              "options": [
+                {
+                  "text": "91",
+                  "correct": false
+                },
+                {
+                  "text": "19",
+                  "correct": true
+                },
+                {
+                  "text": "10",
+                  "correct": false
+                }
+              ],
+              "explanation": "1 દશક એટલે 10. 10 અને 9 મળીને 19 થાય છે."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "g2-maths-adding-two-digit",
+      "title": {
+        "en": "Adding two-digit numbers",
+        "hi": "दो अंकों की संख्याओं का जोड़",
+        "gu": "બે અંકની સંખ્યાઓનો સરવાળો"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g2-maths-tens-and-ones"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Add two-digit numbers without carrying",
+            "Add the ones first, then the tens"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "To add two-digit numbers, write them one below the other. Keep **ones under ones** and **tens under tens**.\n\nFirst add the **ones**. Then add the **tens**."
+            },
+            {
+              "type": "example",
+              "title": "Kites for Uttarayan",
+              "problem": "A shop sold 23 kites in the morning and 14 kites in the evening. How many kites did it sell in all?",
+              "steps": [
+                "Write 23 and 14 one below the other.",
+                "Add the ones: 3 + 4 = 7.",
+                "Add the tens: 2 tens + 1 ten = 3 tens.",
+                "3 tens and 7 ones make 37."
+              ],
+              "answer": "The shop sold 37 kites."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 20,
+                "to": 40,
+                "marks": [23, 33, 37],
+                "jumps": [
+                  {
+                    "from": 23,
+                    "to": 33
+                  },
+                  {
+                    "from": 33,
+                    "to": 37
+                  }
+                ]
+              },
+              "alt": "A number line from 20 to 40. A jump from 23 to 33 adds one ten. A jump from 33 to 37 adds four ones.",
+              "caption": "23 + 10 = 33, then 33 + 4 = 37."
+            },
+            {
+              "type": "tip",
+              "text": "Always keep the ones under the ones and the tens under the tens. Mixing them up gives a wrong answer."
+            },
+            {
+              "type": "activity",
+              "title": "Shop sums",
+              "text": "Ask someone at home for two small prices from a shop, such as 12 rupees and 25 rupees. Add them using tens and ones. Check with them."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "add",
+              "meaning": "put numbers together to find how many in all"
+            },
+            {
+              "term": "sum",
+              "meaning": "the answer when we add"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": ["बिना हासिल के दो अंकों की संख्याएँ जोड़ना", "पहले इकाई, फिर दहाई जोड़ना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "दो अंकों की संख्याएँ जोड़ने के लिए उन्हें एक के नीचे एक लिखो। **इकाई के नीचे इकाई** और **दहाई के नीचे दहाई** रखो।\n\nपहले **इकाई** जोड़ो। फिर **दहाई** जोड़ो।"
+            },
+            {
+              "type": "example",
+              "title": "उत्तरायण की पतंगें",
+              "problem": "एक दुकान ने सुबह 23 पतंगें और शाम को 14 पतंगें बेचीं। कुल कितनी पतंगें बिकीं?",
+              "steps": [
+                "23 और 14 को एक के नीचे एक लिखो।",
+                "इकाई जोड़ो: 3 + 4 = 7।",
+                "दहाई जोड़ो: 2 दहाई + 1 दहाई = 3 दहाई।",
+                "3 दहाई और 7 इकाई मिलकर 37 होते हैं।"
+              ],
+              "answer": "दुकान ने 37 पतंगें बेचीं।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 20,
+                "to": 40,
+                "marks": [23, 33, 37],
+                "jumps": [
+                  {
+                    "from": 23,
+                    "to": 33
+                  },
+                  {
+                    "from": 33,
+                    "to": 37
+                  }
+                ]
+              },
+              "alt": "20 से 40 तक की संख्या रेखा। 23 से 33 तक की छलाँग एक दहाई जोड़ती है। 33 से 37 तक की छलाँग चार इकाई जोड़ती है।",
+              "caption": "23 + 10 = 33, फिर 33 + 4 = 37।"
+            },
+            {
+              "type": "tip",
+              "text": "इकाई को हमेशा इकाई के नीचे और दहाई को दहाई के नीचे रखो। इन्हें मिला देने से उत्तर ग़लत हो जाता है।"
+            },
+            {
+              "type": "activity",
+              "title": "दुकान का जोड़",
+              "text": "घर पर किसी से दुकान की दो छोटी क़ीमतें पूछो, जैसे 12 रुपये और 25 रुपये। दहाई और इकाई से इन्हें जोड़ो। उनसे जाँच करवाओ।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "जोड़ना",
+              "meaning": "कुल कितने हैं, यह जानने के लिए संख्याएँ मिलाना"
+            },
+            {
+              "term": "योग",
+              "meaning": "जोड़ने पर मिलने वाला उत्तर"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": ["વદ્દી વગર બે અંકની સંખ્યાઓનો સરવાળો કરવો", "પહેલાં એકમ, પછી દશક ઉમેરવા"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "બે અંકની સંખ્યાઓનો સરવાળો કરવા તેમને એકની નીચે એક લખો. **એકમ નીચે એકમ** અને **દશક નીચે દશક** રાખો.\n\nપહેલાં **એકમ** ઉમેરો. પછી **દશક** ઉમેરો."
+            },
+            {
+              "type": "example",
+              "title": "ઉત્તરાયણના પતંગ",
+              "problem": "એક દુકાને સવારે 23 પતંગ અને સાંજે 14 પતંગ વેચ્યા. કુલ કેટલા પતંગ વેચાયા?",
+              "steps": [
+                "23 અને 14 ને એકની નીચે એક લખો.",
+                "એકમ ઉમેરો: 3 + 4 = 7.",
+                "દશક ઉમેરો: 2 દશક + 1 દશક = 3 દશક.",
+                "3 દશક અને 7 એકમ મળીને 37 થાય છે."
+              ],
+              "answer": "દુકાને 37 પતંગ વેચ્યા."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 20,
+                "to": 40,
+                "marks": [23, 33, 37],
+                "jumps": [
+                  {
+                    "from": 23,
+                    "to": 33
+                  },
+                  {
+                    "from": 33,
+                    "to": 37
+                  }
+                ]
+              },
+              "alt": "20 થી 40 સુધીની સંખ્યારેખા. 23 થી 33 સુધીનો કૂદકો એક દશક ઉમેરે છે. 33 થી 37 સુધીનો કૂદકો ચાર એકમ ઉમેરે છે.",
+              "caption": "23 + 10 = 33, પછી 33 + 4 = 37."
+            },
+            {
+              "type": "tip",
+              "text": "એકમને હંમેશાં એકમ નીચે અને દશકને દશક નીચે રાખો. તેને ભેળવી દેવાથી જવાબ ખોટો આવે છે."
+            },
+            {
+              "type": "activity",
+              "title": "દુકાનનો સરવાળો",
+              "text": "ઘરે કોઈને દુકાનની બે નાની કિંમતો પૂછો, જેમ કે 12 રૂપિયા અને 25 રૂપિયા. દશક અને એકમથી તેનો સરવાળો કરો. તેમની પાસે ચકાસણી કરાવો."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "સરવાળો કરવો",
+              "meaning": "કુલ કેટલા છે તે જાણવા સંખ્યાઓ ભેગી કરવી"
+            },
+            {
+              "term": "સરવાળો",
+              "meaning": "ઉમેરવાથી મળતો જવાબ"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "21-plus-15",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "21 + 15 = ___",
+              "answer": "36",
+              "hint": "Add the ones first.",
+              "explanation": "Ones: 1 + 5 = 6. Tens: 2 + 1 = 3. The answer is 36."
+            },
+            "hi": {
+              "stem": "21 + 15 = ___",
+              "answer": "36",
+              "hint": "पहले इकाई जोड़ो।",
+              "explanation": "इकाई: 1 + 5 = 6। दहाई: 2 + 1 = 3। उत्तर 36 है।"
+            },
+            "gu": {
+              "stem": "21 + 15 = ___",
+              "answer": "36",
+              "hint": "પહેલાં એકમ ઉમેરો.",
+              "explanation": "એકમ: 1 + 5 = 6. દશક: 2 + 1 = 3. જવાબ 36 છે."
+            }
+          }
+        },
+        {
+          "id": "add-first",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "To find 34 + 52, what do we add first?",
+              "options": [
+                {
+                  "text": "The ones: 4 + 2",
+                  "correct": true
+                },
+                {
+                  "text": "The tens: 3 + 5",
+                  "correct": false
+                },
+                {
+                  "text": "34 + 34",
+                  "correct": false
+                }
+              ],
+              "explanation": "We add the ones first: 4 + 2 = 6. Then the tens: 3 + 5 = 8. So 34 + 52 = 86."
+            },
+            "hi": {
+              "stem": "34 + 52 निकालने के लिए हम पहले क्या जोड़ते हैं?",
+              "options": [
+                {
+                  "text": "इकाई: 4 + 2",
+                  "correct": true
+                },
+                {
+                  "text": "दहाई: 3 + 5",
+                  "correct": false
+                },
+                {
+                  "text": "34 + 34",
+                  "correct": false
+                }
+              ],
+              "explanation": "हम पहले इकाई जोड़ते हैं: 4 + 2 = 6। फिर दहाई: 3 + 5 = 8। इसलिए 34 + 52 = 86।"
+            },
+            "gu": {
+              "stem": "34 + 52 શોધવા આપણે પહેલાં શું ઉમેરીએ છીએ?",
+              "options": [
+                {
+                  "text": "એકમ: 4 + 2",
+                  "correct": true
+                },
+                {
+                  "text": "દશક: 3 + 5",
+                  "correct": false
+                },
+                {
+                  "text": "34 + 34",
+                  "correct": false
+                }
+              ],
+              "explanation": "આપણે પહેલાં એકમ ઉમેરીએ છીએ: 4 + 2 = 6. પછી દશક: 3 + 5 = 8. તેથી 34 + 52 = 86."
+            }
+          }
+        },
+        {
+          "id": "rupees-70",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Priya has 40 rupees. Her grandmother gives her 30 rupees. Now she has ___ rupees.",
+              "answer": "70",
+              "explanation": "40 + 30: 4 tens + 3 tens = 7 tens = 70 rupees."
+            },
+            "hi": {
+              "stem": "प्रिया के पास 40 रुपये हैं। उसकी दादी उसे 30 रुपये देती हैं। अब उसके पास ___ रुपये हैं।",
+              "answer": "70",
+              "explanation": "40 + 30: 4 दहाई + 3 दहाई = 7 दहाई = 70 रुपये।"
+            },
+            "gu": {
+              "stem": "પ્રિયા પાસે 40 રૂપિયા છે. તેનાં દાદી તેને 30 રૂપિયા આપે છે. હવે તેની પાસે ___ રૂપિયા છે.",
+              "answer": "70",
+              "explanation": "40 + 30: 4 દશક + 3 દશક = 7 દશક = 70 રૂપિયા."
+            }
+          }
+        },
+        {
+          "id": "62-plus-25",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "62 + 25 = ?",
+              "options": [
+                {
+                  "text": "87",
+                  "correct": true
+                },
+                {
+                  "text": "78",
+                  "correct": false
+                },
+                {
+                  "text": "97",
+                  "correct": false
+                }
+              ],
+              "explanation": "Ones: 2 + 5 = 7. Tens: 6 + 2 = 8. So the sum is 87."
+            },
+            "hi": {
+              "stem": "62 + 25 = ?",
+              "options": [
+                {
+                  "text": "87",
+                  "correct": true
+                },
+                {
+                  "text": "78",
+                  "correct": false
+                },
+                {
+                  "text": "97",
+                  "correct": false
+                }
+              ],
+              "explanation": "इकाई: 2 + 5 = 7। दहाई: 6 + 2 = 8। इसलिए योग 87 है।"
+            },
+            "gu": {
+              "stem": "62 + 25 = ?",
+              "options": [
+                {
+                  "text": "87",
+                  "correct": true
+                },
+                {
+                  "text": "78",
+                  "correct": false
+                },
+                {
+                  "text": "97",
+                  "correct": false
+                }
+              ],
+              "explanation": "એકમ: 2 + 5 = 7. દશક: 6 + 2 = 8. તેથી સરવાળો 87 છે."
+            }
+          }
+        },
+        {
+          "id": "13-plus-13",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": false,
+          "body": {
+            "en": {
+              "stem": "13 + 13 = ___",
+              "answer": "26",
+              "explanation": "Ones: 3 + 3 = 6. Tens: 1 + 1 = 2. The answer is 26."
+            },
+            "hi": {
+              "stem": "13 + 13 = ___",
+              "answer": "26",
+              "explanation": "इकाई: 3 + 3 = 6। दहाई: 1 + 1 = 2। उत्तर 26 है।"
+            },
+            "gu": {
+              "stem": "13 + 13 = ___",
+              "answer": "26",
+              "explanation": "એકમ: 3 + 3 = 6. દશક: 1 + 1 = 2. જવાબ 26 છે."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
