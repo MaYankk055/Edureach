@@ -1,0 +1,307 @@
+{
+  "key": "g6-english-pronouns",
+  "board": "CBSE",
+  "grade": 6,
+  "subject": "english",
+  "number": 1,
+  "title": { "en": "Pronouns", "hi": "सर्वनाम (अंग्रेज़ी)", "gu": "સર્વનામ (અંગ્રેજી)" },
+  "ncert_ref": "NCERT English (Class 6) learning outcome: uses pronouns correctly",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g6-english-subject-object-pronouns",
+      "title": { "en": "Pronouns", "hi": "सर्वनाम (अंग्रेज़ी)", "gu": "સર્વનામ (અંગ્રેજી)" },
+      "est_minutes": 8,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Use pronouns in place of nouns",
+            "Choose between subject and object pronouns"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **pronoun** takes the place of a noun so we don't repeat it.\n\n\"Asha is late because **Asha** missed the bus\" becomes \"Asha is late because **she** missed the bus.\""
+            },
+            {
+              "type": "text",
+              "title": "Subject and object",
+              "text": "**Subject pronouns** do the action: I, you, he, she, it, we, they.\n**Object pronouns** receive it: me, you, him, her, it, us, them.\n\n**She** called **him**. **They** helped **us**."
+            },
+            {
+              "type": "example",
+              "problem": "Choose: \"Please give the book to (I / me).\"",
+              "steps": [
+                "The pronoun comes after the verb and \"to\", so it receives the action.",
+                "Use the object pronoun."
+              ],
+              "answer": "Please give the book to me."
+            },
+            {
+              "type": "tip",
+              "text": "In pairs, take the other person away to check: \"Ravi and (I/me) went\" → \"I went\", so \"Ravi and I went\"."
+            }
+          ],
+          "key_terms": [
+            { "term": "pronoun", "meaning": "a word used instead of a noun" },
+            { "term": "subject pronoun", "meaning": "I, he, she, we, they: does the action" },
+            { "term": "object pronoun", "meaning": "me, him, her, us, them: receives the action" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "noun की जगह pronoun का प्रयोग करना",
+            "subject और object pronoun में से सही चुनना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Pronoun** (सर्वनाम) noun की जगह आता है ताकि उसे बार-बार न दोहराना पड़े।\n\n\"Asha is late because **Asha** missed the bus\" बन जाता है \"Asha is late because **she** missed the bus.\""
+            },
+            {
+              "type": "text",
+              "title": "Subject और object",
+              "text": "**Subject pronoun** काम करते हैं: I, you, he, she, it, we, they।\n**Object pronoun** पर काम होता है: me, you, him, her, it, us, them।\n\n**She** called **him**. **They** helped **us**."
+            },
+            {
+              "type": "example",
+              "problem": "सही चुनो: \"Please give the book to (I / me).\"",
+              "steps": [
+                "pronoun क्रिया और \"to\" के बाद आया है, इसलिए उस पर काम हो रहा है।",
+                "object pronoun लगाओ।"
+              ],
+              "answer": "Please give the book to me."
+            },
+            {
+              "type": "tip",
+              "text": "जोड़ी में दूसरे व्यक्ति को हटाकर जाँचो: \"Ravi and (I/me) went\" → \"I went\", इसलिए \"Ravi and I went\"।"
+            }
+          ],
+          "key_terms": [
+            { "term": "pronoun (सर्वनाम)", "meaning": "noun की जगह आने वाला शब्द" },
+            { "term": "subject pronoun", "meaning": "I, he, she, we, they: काम करने वाला" },
+            { "term": "object pronoun", "meaning": "me, him, her, us, them: जिस पर काम हो" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "noun ની જગ્યાએ pronoun વાપરવું",
+            "subject અને object pronoun માંથી સાચું પસંદ કરવું"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Pronoun** (સર્વનામ) noun ની જગ્યાએ આવે છે જેથી તેને વારંવાર ન દોહરાવવું પડે.\n\n\"Asha is late because **Asha** missed the bus\" બને છે \"Asha is late because **she** missed the bus.\""
+            },
+            {
+              "type": "text",
+              "title": "Subject અને object",
+              "text": "**Subject pronoun** ક્રિયા કરે છે: I, you, he, she, it, we, they.\n**Object pronoun** પર ક્રિયા થાય છે: me, you, him, her, it, us, them.\n\n**She** called **him**. **They** helped **us**."
+            },
+            {
+              "type": "example",
+              "problem": "સાચું પસંદ કરો: \"Please give the book to (I / me).\"",
+              "steps": [
+                "pronoun ક્રિયાપદ અને \"to\" પછી આવ્યું છે, તેથી તેના પર ક્રિયા થાય છે.",
+                "object pronoun વાપરો."
+              ],
+              "answer": "Please give the book to me."
+            },
+            {
+              "type": "tip",
+              "text": "જોડીમાં બીજી વ્યક્તિને કાઢીને ચકાસો: \"Ravi and (I/me) went\" → \"I went\", તેથી \"Ravi and I went\"."
+            }
+          ],
+          "key_terms": [
+            { "term": "pronoun (સર્વનામ)", "meaning": "noun ની જગ્યાએ આવતો શબ્દ" },
+            { "term": "subject pronoun", "meaning": "I, he, she, we, they: ક્રિયા કરનાર" },
+            { "term": "object pronoun", "meaning": "me, him, her, us, them: જેના પર ક્રિયા થાય" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "replace-noun",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "\"The dog wagged ___ tail.\" Choose the pronoun for the dog.",
+              "options": [
+                { "text": "his", "correct": false },
+                { "text": "its", "correct": true },
+                { "text": "their", "correct": false }
+              ],
+              "explanation": "For an animal or thing we usually use it / its."
+            },
+            "hi": {
+              "stem": "\"The dog wagged ___ tail.\" कुत्ते के लिए pronoun चुनो।",
+              "options": [
+                { "text": "his", "correct": false },
+                { "text": "its", "correct": true },
+                { "text": "their", "correct": false }
+              ],
+              "explanation": "जानवर या चीज़ के लिए आमतौर पर it / its लगता है।"
+            },
+            "gu": {
+              "stem": "\"The dog wagged ___ tail.\" કૂતરા માટે pronoun પસંદ કરો.",
+              "options": [
+                { "text": "his", "correct": false },
+                { "text": "its", "correct": true },
+                { "text": "their", "correct": false }
+              ],
+              "explanation": "પ્રાણી કે વસ્તુ માટે સામાન્ય રીતે it / its વપરાય છે."
+            }
+          }
+        },
+        {
+          "id": "object-pronoun",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The teacher praised ___.",
+              "options": [
+                { "text": "we", "correct": false },
+                { "text": "they", "correct": false },
+                { "text": "them", "correct": true }
+              ],
+              "hint": "It receives the action.",
+              "explanation": "After the verb praised, use the object pronoun them."
+            },
+            "hi": {
+              "stem": "The teacher praised ___.",
+              "options": [
+                { "text": "we", "correct": false },
+                { "text": "they", "correct": false },
+                { "text": "them", "correct": true }
+              ],
+              "hint": "उस पर काम हो रहा है।",
+              "explanation": "praised क्रिया के बाद object pronoun them लगेगा।"
+            },
+            "gu": {
+              "stem": "The teacher praised ___.",
+              "options": [
+                { "text": "we", "correct": false },
+                { "text": "they", "correct": false },
+                { "text": "them", "correct": true }
+              ],
+              "hint": "તેના પર ક્રિયા થાય છે.",
+              "explanation": "praised ક્રિયાપદ પછી object pronoun them આવશે."
+            }
+          }
+        },
+        {
+          "id": "ravi-and-i",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Choose the correct sentence.",
+              "options": [
+                { "text": "Ravi and I went to the market.", "correct": true },
+                { "text": "Ravi and me went to the market.", "correct": false },
+                { "text": "Me and Ravi went to the market.", "correct": false }
+              ],
+              "hint": "Remove Ravi and check.",
+              "explanation": "\"I went\" is correct, so \"Ravi and I went\"."
+            },
+            "hi": {
+              "stem": "सही वाक्य चुनो।",
+              "options": [
+                { "text": "Ravi and I went to the market.", "correct": true },
+                { "text": "Ravi and me went to the market.", "correct": false },
+                { "text": "Me and Ravi went to the market.", "correct": false }
+              ],
+              "hint": "Ravi को हटाकर जाँचो।",
+              "explanation": "\"I went\" सही है, इसलिए \"Ravi and I went\"।"
+            },
+            "gu": {
+              "stem": "સાચું વાક્ય પસંદ કરો.",
+              "options": [
+                { "text": "Ravi and I went to the market.", "correct": true },
+                { "text": "Ravi and me went to the market.", "correct": false },
+                { "text": "Me and Ravi went to the market.", "correct": false }
+              ],
+              "hint": "Ravi ને કાઢીને ચકાસો.",
+              "explanation": "\"I went\" સાચું છે, તેથી \"Ravi and I went\"."
+            }
+          }
+        },
+        {
+          "id": "she-pronoun",
+          "type": "fill",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "Meena likes music. ___ plays the flute.",
+              "answer": "She",
+              "explanation": "Meena is one girl, the subject: She."
+            },
+            "hi": {
+              "stem": "Meena likes music. ___ plays the flute.",
+              "answer": "She",
+              "explanation": "Meena एक लड़की है और subject है: She।"
+            },
+            "gu": {
+              "stem": "Meena likes music. ___ plays the flute.",
+              "answer": "She",
+              "explanation": "Meena એક છોકરી છે અને subject છે: She."
+            }
+          }
+        },
+        {
+          "id": "us-pronoun",
+          "type": "fill",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "Our grandmother told ___ a story.",
+              "answer": "us",
+              "explanation": "The story was told to us: object pronoun."
+            },
+            "hi": {
+              "stem": "Our grandmother told ___ a story.",
+              "answer": "us",
+              "explanation": "कहानी हमें सुनाई गई: object pronoun us।"
+            },
+            "gu": {
+              "stem": "Our grandmother told ___ a story.",
+              "answer": "us",
+              "explanation": "વાર્તા અમને કહેવાઈ: object pronoun us."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "51b93b8f9eeb19b9",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "cab6a6133d50afab",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "640ceba04f9c8c35",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "key": "g10-english-active-passive",
+  "board": "CBSE",
+  "grade": 10,
+  "subject": "english",
+  "number": 1,
+  "title": {
+    "en": "Active and passive voice",
+    "hi": "कर्तृवाच्य और कर्मवाच्य (अंग्रेज़ी)",
+    "gu": "કર્તરિ અને કર્મણિ પ્રયોગ (અંગ્રેજી)"
+  },
+  "ncert_ref": "NCERT English (Class 10) grammar: active and passive voice",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g10-english-voice",
+      "title": {
+        "en": "Active and passive voice",
+        "hi": "कर्तृवाच्य और कर्मवाच्य (अंग्रेज़ी)",
+        "gu": "કર્તરિ અને કર્મણિ પ્રયોગ (અંગ્રેજી)"
+      },
+      "est_minutes": 10,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Tell active from passive sentences",
+            "Change simple present and simple past sentences to the passive"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "In the **active voice** the subject does the action: \"Ravi **wrote** the letter.\"\nIn the **passive voice** the subject receives the action: \"The letter **was written** by Ravi.\"\n\nThe passive is useful when the doer is unknown or not important: \"The bridge **was built** in 1990.\""
+            },
+            {
+              "type": "text",
+              "title": "How to form it",
+              "text": "Passive = a form of **be** + the **past participle** (written, made, cleaned, seen).\n\nSimple present: is/am/are + participle: \"Rice **is grown** in Punjab.\"\nSimple past: was/were + participle: \"The windows **were cleaned**.\""
+            },
+            {
+              "type": "example",
+              "problem": "Change to passive: \"The cat chased the mouse.\"",
+              "steps": [
+                "Object of the active sentence (the mouse) becomes the subject.",
+                "Simple past, singular subject → was + chased.",
+                "Add \"by the cat\"."
+              ],
+              "answer": "The mouse was chased by the cat."
+            },
+            {
+              "type": "tip",
+              "text": "Keep the tense the same. Only the form of be shows the tense: is/are (present), was/were (past)."
+            }
+          ],
+          "key_terms": [
+            { "term": "active voice", "meaning": "the subject does the action" },
+            { "term": "passive voice", "meaning": "the subject receives the action" },
+            {
+              "term": "past participle",
+              "meaning": "the verb form used in the passive: written, made, seen"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "कर्तृवाच्य और कर्मवाच्य वाक्य पहचानना",
+            "simple present और simple past वाक्यों को passive में बदलना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Active voice** (कर्तृवाच्य) में कर्ता काम करता है: \"Ravi **wrote** the letter.\"\n**Passive voice** (कर्मवाच्य) में कर्ता पर काम होता है: \"The letter **was written** by Ravi.\"\n\nPassive तब उपयोगी है जब काम करने वाला पता न हो या ज़रूरी न हो: \"The bridge **was built** in 1990.\""
+            },
+            {
+              "type": "text",
+              "title": "कैसे बनाएँ",
+              "text": "Passive = **be** का एक रूप + **past participle** (written, made, cleaned, seen)।\n\nSimple present: is/am/are + participle: \"Rice **is grown** in Punjab.\"\nSimple past: was/were + participle: \"The windows **were cleaned**.\""
+            },
+            {
+              "type": "example",
+              "problem": "Passive में बदलो: \"The cat chased the mouse.\"",
+              "steps": [
+                "Active वाक्य का कर्म (the mouse) कर्ता बन जाता है।",
+                "Simple past, एकवचन कर्ता → was + chased।",
+                "\"by the cat\" जोड़ो।"
+              ],
+              "answer": "The mouse was chased by the cat."
+            },
+            {
+              "type": "tip",
+              "text": "काल वही रखो। केवल be का रूप काल बताता है: is/are (वर्तमान), was/were (भूत)।"
+            }
+          ],
+          "key_terms": [
+            { "term": "active voice (कर्तृवाच्य)", "meaning": "कर्ता काम करता है" },
+            { "term": "passive voice (कर्मवाच्य)", "meaning": "कर्ता पर काम होता है" },
+            {
+              "term": "past participle",
+              "meaning": "passive में आने वाला क्रिया रूप: written, made, seen"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "કર્તરિ અને કર્મણિ વાક્યો ઓળખવાં",
+            "simple present અને simple past વાક્યોને passive માં ફેરવવાં"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Active voice** (કર્તરિ પ્રયોગ) માં કર્તા ક્રિયા કરે છે: \"Ravi **wrote** the letter.\"\n**Passive voice** (કર્મણિ પ્રયોગ) માં કર્તા પર ક્રિયા થાય છે: \"The letter **was written** by Ravi.\"\n\nPassive ત્યારે ઉપયોગી છે જ્યારે ક્રિયા કરનાર ખબર ન હોય કે મહત્ત્વનો ન હોય: \"The bridge **was built** in 1990.\""
+            },
+            {
+              "type": "text",
+              "title": "કેવી રીતે બનાવવું",
+              "text": "Passive = **be** નું એક રૂપ + **past participle** (written, made, cleaned, seen).\n\nSimple present: is/am/are + participle: \"Rice **is grown** in Punjab.\"\nSimple past: was/were + participle: \"The windows **were cleaned**.\""
+            },
+            {
+              "type": "example",
+              "problem": "Passive માં ફેરવો: \"The cat chased the mouse.\"",
+              "steps": [
+                "Active વાક્યનું કર્મ (the mouse) કર્તા બને છે.",
+                "Simple past, એકવચન કર્તા → was + chased.",
+                "\"by the cat\" ઉમેરો."
+              ],
+              "answer": "The mouse was chased by the cat."
+            },
+            {
+              "type": "tip",
+              "text": "કાળ એ જ રાખો. ફક્ત be નું રૂપ કાળ બતાવે છે: is/are (વર્તમાન), was/were (ભૂત)."
+            }
+          ],
+          "key_terms": [
+            { "term": "active voice (કર્તરિ)", "meaning": "કર્તા ક્રિયા કરે છે" },
+            { "term": "passive voice (કર્મણિ)", "meaning": "કર્તા પર ક્રિયા થાય છે" },
+            {
+              "term": "past participle",
+              "meaning": "passive માં આવતું ક્રિયાપદ રૂપ: written, made, seen"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "which-passive",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which sentence is in the passive voice?",
+              "options": [
+                { "text": "Meena sings a song.", "correct": false },
+                { "text": "The song is sung by Meena.", "correct": true },
+                { "text": "Meena is singing.", "correct": false }
+              ],
+              "explanation": "The subject (the song) receives the action, and the verb is is + sung."
+            },
+            "hi": {
+              "stem": "कौन-सा वाक्य passive voice में है?",
+              "options": [
+                { "text": "Meena sings a song.", "correct": false },
+                { "text": "The song is sung by Meena.", "correct": true },
+                { "text": "Meena is singing.", "correct": false }
+              ],
+              "explanation": "कर्ता (the song) पर काम होता है, और क्रिया is + sung है।"
+            },
+            "gu": {
+              "stem": "કયું વાક્ય passive voice માં છે?",
+              "options": [
+                { "text": "Meena sings a song.", "correct": false },
+                { "text": "The song is sung by Meena.", "correct": true },
+                { "text": "Meena is singing.", "correct": false }
+              ],
+              "explanation": "કર્તા (the song) પર ક્રિયા થાય છે, અને ક્રિયાપદ is + sung છે."
+            }
+          }
+        },
+        {
+          "id": "was-written",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Active: Premchand wrote this story. Passive: This story ___ written by Premchand.",
+              "answer": "was",
+              "hint": "Simple past, singular.",
+              "explanation": "Simple past passive with a singular subject: was written."
+            },
+            "hi": {
+              "stem": "Active: Premchand wrote this story. Passive: This story ___ written by Premchand.",
+              "answer": "was",
+              "hint": "Simple past, एकवचन।",
+              "explanation": "एकवचन कर्ता के साथ simple past passive: was written।"
+            },
+            "gu": {
+              "stem": "Active: Premchand wrote this story. Passive: This story ___ written by Premchand.",
+              "answer": "was",
+              "hint": "Simple past, એકવચન.",
+              "explanation": "એકવચન કર્તા સાથે simple past passive: was written."
+            }
+          }
+        },
+        {
+          "id": "are-made",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Active: They make toys in this factory. Passive: Toys ___ in this factory.",
+              "options": [
+                { "text": "was made", "correct": false },
+                { "text": "is made", "correct": false },
+                { "text": "are made", "correct": true }
+              ],
+              "explanation": "Simple present, plural subject (toys): are made."
+            },
+            "hi": {
+              "stem": "Active: They make toys in this factory. Passive: Toys ___ in this factory.",
+              "options": [
+                { "text": "was made", "correct": false },
+                { "text": "is made", "correct": false },
+                { "text": "are made", "correct": true }
+              ],
+              "explanation": "Simple present, बहुवचन कर्ता (toys): are made।"
+            },
+            "gu": {
+              "stem": "Active: They make toys in this factory. Passive: Toys ___ in this factory.",
+              "options": [
+                { "text": "was made", "correct": false },
+                { "text": "is made", "correct": false },
+                { "text": "are made", "correct": true }
+              ],
+              "explanation": "Simple present, બહુવચન કર્તા (toys): are made."
+            }
+          }
+        },
+        {
+          "id": "participle-see",
+          "type": "fill",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "The thief was ___ by a neighbour. (see)",
+              "answer": "seen",
+              "explanation": "The past participle of see is seen."
+            },
+            "hi": {
+              "stem": "The thief was ___ by a neighbour. (see)",
+              "answer": "seen",
+              "explanation": "see का past participle seen है।"
+            },
+            "gu": {
+              "stem": "The thief was ___ by a neighbour. (see)",
+              "answer": "seen",
+              "explanation": "see નું past participle seen છે."
+            }
+          }
+        },
+        {
+          "id": "why-passive",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "\"My phone was stolen.\" Why is the passive used here?",
+              "options": [
+                { "text": "The doer is not known", "correct": true },
+                { "text": "The phone did the action", "correct": false },
+                { "text": "It is the future tense", "correct": false }
+              ],
+              "explanation": "We don't know who stole it, so the passive puts the focus on the phone."
+            },
+            "hi": {
+              "stem": "\"My phone was stolen.\" यहाँ passive क्यों है?",
+              "options": [
+                { "text": "काम करने वाला पता नहीं है", "correct": true },
+                { "text": "फ़ोन ने काम किया", "correct": false },
+                { "text": "यह भविष्यकाल है", "correct": false }
+              ],
+              "explanation": "हमें नहीं पता किसने चुराया, इसलिए passive से ध्यान फ़ोन पर रहता है।"
+            },
+            "gu": {
+              "stem": "\"My phone was stolen.\" અહીં passive કેમ છે?",
+              "options": [
+                { "text": "ક્રિયા કરનાર ખબર નથી", "correct": true },
+                { "text": "ફોને ક્રિયા કરી", "correct": false },
+                { "text": "આ ભવિષ્યકાળ છે", "correct": false }
+              ],
+              "explanation": "કોણે ચોર્યો તે ખબર નથી, તેથી passive થી ધ્યાન ફોન પર રહે છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "c7da4d628c35d47d",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "1dc96f05acce1364",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "551deca5c58bcb2e",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

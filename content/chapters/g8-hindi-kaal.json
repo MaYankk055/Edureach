@@ -1,0 +1,313 @@
+{
+  "key": "g8-hindi-kaal",
+  "board": "CBSE",
+  "grade": 8,
+  "subject": "hindi",
+  "number": 1,
+  "title": { "en": "Tenses in Hindi (काल)", "hi": "काल", "gu": "હિન્દીમાં કાળ (काल)" },
+  "ncert_ref": "NCERT Hindi (Class 8) grammar: काल (tense)",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g8-hindi-tense-kinds",
+      "title": { "en": "Tenses in Hindi (काल)", "hi": "काल", "gu": "હિન્દીમાં કાળ (काल)" },
+      "est_minutes": 8,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Tell भूतकाल, वर्तमान काल and भविष्यत् काल apart",
+            "Change a sentence from one tense to another"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**काल** (kaal) shows when an action happens.\n\n**भूतकाल** (past): राम ने खाना **खाया**। वह स्कूल **गया था**।\n**वर्तमान काल** (present): राम खाना **खाता है**। वह **पढ़ रही है**।\n**भविष्यत् काल** (future): राम खाना **खाएगा**। हम कल **जाएँगे**।"
+            },
+            {
+              "type": "text",
+              "title": "Clues in the verb",
+              "text": "Endings help: **-ता है / -ती है / -ते हैं / रहा है** → present; **-आ / -ई / -ए, था / थी / थे** → past; **-एगा / -एगी / -एँगे** → future."
+            },
+            {
+              "type": "example",
+              "problem": "Change to भविष्यत् काल: \"मैं पत्र लिखता हूँ।\"",
+              "steps": ["लिखता हूँ is present.", "Future for मैं (masculine): लिखूँगा."],
+              "answer": "मैं पत्र लिखूँगा।"
+            },
+            {
+              "type": "tip",
+              "text": "Words like कल (yesterday / tomorrow — check the verb!), परसों, अभी, आजकल also give clues, but the verb ending decides the tense."
+            }
+          ],
+          "key_terms": [
+            { "term": "भूतकाल", "meaning": "past tense" },
+            { "term": "वर्तमान काल", "meaning": "present tense" },
+            { "term": "भविष्यत् काल", "meaning": "future tense" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "भूतकाल, वर्तमान काल और भविष्यत् काल में अंतर करना",
+            "वाक्य को एक काल से दूसरे काल में बदलना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "क्रिया के जिस रूप से काम के होने का समय पता चले, उसे **काल** कहते हैं।\n\n**भूतकाल**: राम ने खाना **खाया**। वह स्कूल **गया था**।\n**वर्तमान काल**: राम खाना **खाता है**। वह **पढ़ रही है**।\n**भविष्यत् काल**: राम खाना **खाएगा**। हम कल **जाएँगे**।"
+            },
+            {
+              "type": "text",
+              "title": "क्रिया में संकेत",
+              "text": "क्रिया के अंत से पहचानो: **-ता है / -ती है / -ते हैं / रहा है** → वर्तमान; **-आ / -ई / -ए, था / थी / थे** → भूत; **-एगा / -एगी / -एँगे** → भविष्यत्।"
+            },
+            {
+              "type": "example",
+              "problem": "भविष्यत् काल में बदलो: \"मैं पत्र लिखता हूँ।\"",
+              "steps": ["लिखता हूँ वर्तमान काल है।", "मैं (पुल्लिंग) के लिए भविष्यत्: लिखूँगा।"],
+              "answer": "मैं पत्र लिखूँगा।"
+            },
+            {
+              "type": "tip",
+              "text": "कल (बीता हुआ या आने वाला — क्रिया देखो!), परसों, अभी, आजकल जैसे शब्द भी संकेत देते हैं, पर काल क्रिया के अंत से ही तय होता है।"
+            }
+          ],
+          "key_terms": [
+            { "term": "भूतकाल", "meaning": "बीता हुआ समय" },
+            { "term": "वर्तमान काल", "meaning": "चल रहा समय" },
+            { "term": "भविष्यत् काल", "meaning": "आने वाला समय" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "भूतकाल, वर्तमान काल અને भविष्यत् काल વચ્ચે તફાવત કરવો",
+            "વાક્યને એક કાળમાંથી બીજા કાળમાં ફેરવવું"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "ક્રિયાના જે રૂપથી કામ થવાનો સમય ખબર પડે, તેને હિન્દીમાં **काल** (કાળ) કહે છે.\n\n**भूतकाल** (ભૂતકાળ): राम ने खाना **खाया**। वह स्कूल **गया था**।\n**वर्तमान काल** (વર્તમાનકાળ): राम खाना **खाता है**। वह **पढ़ रही है**।\n**भविष्यत् काल** (ભવિષ્યકાળ): राम खाना **खाएगा**। हम कल **जाएँगे**।"
+            },
+            {
+              "type": "text",
+              "title": "ક્રિયાપદમાં સંકેત",
+              "text": "ક્રિયાપદના અંતથી ઓળખો: **-ता है / -ती है / -ते हैं / रहा है** → વર્તમાન; **-आ / -ई / -ए, था / थी / थे** → ભૂત; **-एगा / -एगी / -एँगे** → ભવિષ્ય."
+            },
+            {
+              "type": "example",
+              "problem": "भविष्यत् काल માં ફેરવો: \"मैं पत्र लिखता हूँ।\"",
+              "steps": ["लिखता हूँ વર્તમાનકાળ છે.", "मैं (પુંલિંગ) માટે ભવિષ્ય: लिखूँगा."],
+              "answer": "मैं पत्र लिखूँगा।"
+            },
+            {
+              "type": "tip",
+              "text": "कल (ગઈ કાલ કે આવતી કાલ — ક્રિયાપદ જુઓ!), परसों, अभी, आजकल જેવા શબ્દો પણ સંકેત આપે છે, પણ કાળ ક્રિયાપદના અંતથી જ નક્કી થાય છે."
+            }
+          ],
+          "key_terms": [
+            { "term": "भूतकाल (ભૂતકાળ)", "meaning": "વીતેલો સમય" },
+            { "term": "वर्तमान काल (વર્તમાનકાળ)", "meaning": "ચાલુ સમય" },
+            { "term": "भविष्यत् काल (ભવિષ્યકાળ)", "meaning": "આવનારો સમય" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "which-kaal",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "\"बच्चे मैदान में खेल रहे हैं।\" is in…",
+              "options": [
+                { "text": "वर्तमान काल", "correct": true },
+                { "text": "भूतकाल", "correct": false },
+                { "text": "भविष्यत् काल", "correct": false }
+              ],
+              "explanation": "खेल रहे हैं — happening now: वर्तमान काल."
+            },
+            "hi": {
+              "stem": "\"बच्चे मैदान में खेल रहे हैं।\" किस काल में है?",
+              "options": [
+                { "text": "वर्तमान काल", "correct": true },
+                { "text": "भूतकाल", "correct": false },
+                { "text": "भविष्यत् काल", "correct": false }
+              ],
+              "explanation": "खेल रहे हैं — अभी हो रहा है: वर्तमान काल।"
+            },
+            "gu": {
+              "stem": "\"बच्चे मैदान में खेल रहे हैं।\" કયા કાળમાં છે?",
+              "options": [
+                { "text": "वर्तमान काल", "correct": true },
+                { "text": "भूतकाल", "correct": false },
+                { "text": "भविष्यत् काल", "correct": false }
+              ],
+              "explanation": "खेल रहे हैं — અત્યારે થાય છે: वर्तमान काल."
+            }
+          }
+        },
+        {
+          "id": "bhoot",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which sentence is in भूतकाल?",
+              "options": [
+                { "text": "वह गाना गाएगी।", "correct": false },
+                { "text": "वह गाना गा चुकी थी।", "correct": true },
+                { "text": "वह गाना गाती है।", "correct": false }
+              ],
+              "explanation": "गा चुकी थी shows a finished past action."
+            },
+            "hi": {
+              "stem": "कौन-सा वाक्य भूतकाल में है?",
+              "options": [
+                { "text": "वह गाना गाएगी।", "correct": false },
+                { "text": "वह गाना गा चुकी थी।", "correct": true },
+                { "text": "वह गाना गाती है।", "correct": false }
+              ],
+              "explanation": "गा चुकी थी बीते समय में पूरा हुआ काम बताता है।"
+            },
+            "gu": {
+              "stem": "કયું વાક્ય भूतकाल માં છે?",
+              "options": [
+                { "text": "वह गाना गाएगी।", "correct": false },
+                { "text": "वह गाना गा चुकी थी।", "correct": true },
+                { "text": "वह गाना गाती है।", "correct": false }
+              ],
+              "explanation": "गा चुकी थी ભૂતકાળમાં પૂરું થયેલું કામ બતાવે છે."
+            }
+          }
+        },
+        {
+          "id": "future-jana",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Future of \"हम मेला जाते हैं।\": हम मेला ___।",
+              "answer": "जाएँगे",
+              "accept": ["जायेंगे", "जाएंगे"],
+              "hint": "Plural future ending: -एँगे.",
+              "explanation": "हम takes -एँगे: हम मेला जाएँगे।"
+            },
+            "hi": {
+              "stem": "\"हम मेला जाते हैं।\" का भविष्यत् काल: हम मेला ___।",
+              "answer": "जाएँगे",
+              "accept": ["जायेंगे", "जाएंगे"],
+              "hint": "बहुवचन भविष्यत् का अंत: -एँगे।",
+              "explanation": "हम के साथ -एँगे: हम मेला जाएँगे।"
+            },
+            "gu": {
+              "stem": "\"हम मेला जाते हैं।\" નો भविष्यत् काल: हम मेला ___।",
+              "answer": "जाएँगे",
+              "accept": ["जायेंगे", "जाएंगे"],
+              "hint": "બહુવચન ભવિષ્યનો અંત: -एँगे.",
+              "explanation": "हम સાથે -एँगे: हम मेला जाएँगे।"
+            }
+          }
+        },
+        {
+          "id": "kal-clue",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "\"मैं कल दिल्ली गया था।\" Here कल means…",
+              "options": [
+                { "text": "tomorrow", "correct": false },
+                { "text": "today", "correct": false },
+                { "text": "yesterday", "correct": true }
+              ],
+              "hint": "Look at the verb.",
+              "explanation": "गया था is past, so कल here means yesterday."
+            },
+            "hi": {
+              "stem": "\"मैं कल दिल्ली गया था।\" यहाँ कल का अर्थ है…",
+              "options": [
+                { "text": "आने वाला कल", "correct": false },
+                { "text": "आज", "correct": false },
+                { "text": "बीता हुआ कल", "correct": true }
+              ],
+              "hint": "क्रिया देखो।",
+              "explanation": "गया था भूतकाल है, इसलिए यहाँ कल बीता हुआ कल है।"
+            },
+            "gu": {
+              "stem": "\"मैं कल दिल्ली गया था।\" અહીં कल નો અર્થ છે…",
+              "options": [
+                { "text": "આવતી કાલ", "correct": false },
+                { "text": "આજ", "correct": false },
+                { "text": "ગઈ કાલ", "correct": true }
+              ],
+              "hint": "ક્રિયાપદ જુઓ.",
+              "explanation": "गया था ભૂતકાળ છે, તેથી અહીં कल એટલે ગઈ કાલ."
+            }
+          }
+        },
+        {
+          "id": "future-sentence",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "Which sentence is in भविष्यत् काल?",
+              "options": [
+                { "text": "दादी कहानी सुनाएँगी।", "correct": true },
+                { "text": "दादी कहानी सुना रही हैं।", "correct": false },
+                { "text": "दादी ने कहानी सुनाई।", "correct": false }
+              ],
+              "explanation": "सुनाएँगी has the future ending."
+            },
+            "hi": {
+              "stem": "कौन-सा वाक्य भविष्यत् काल में है?",
+              "options": [
+                { "text": "दादी कहानी सुनाएँगी।", "correct": true },
+                { "text": "दादी कहानी सुना रही हैं।", "correct": false },
+                { "text": "दादी ने कहानी सुनाई।", "correct": false }
+              ],
+              "explanation": "सुनाएँगी में भविष्यत् का अंत है।"
+            },
+            "gu": {
+              "stem": "કયું વાક્ય भविष्यत् काल માં છે?",
+              "options": [
+                { "text": "दादी कहानी सुनाएँगी।", "correct": true },
+                { "text": "दादी कहानी सुना रही हैं।", "correct": false },
+                { "text": "दादी ने कहानी सुनाई।", "correct": false }
+              ],
+              "explanation": "सुनाएँगी માં ભવિષ્યનો અંત છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "f39a1b650664564b",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "af1b655926130719",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "53be6826139364e1",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

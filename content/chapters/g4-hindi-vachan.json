@@ -1,0 +1,287 @@
+{
+  "key": "g4-hindi-vachan",
+  "board": "CBSE",
+  "grade": 4,
+  "subject": "hindi",
+  "number": 1,
+  "title": { "en": "Singular and plural in Hindi (वचन)", "hi": "वचन", "gu": "હિન્દીમાં વચન (वचन)" },
+  "ncert_ref": "NCERT Hindi (Class 4) learning outcome: uses singular and plural forms (वचन)",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g4-hindi-ekvachan-bahuvachan",
+      "title": {
+        "en": "Singular and plural in Hindi (वचन)",
+        "hi": "वचन",
+        "gu": "હિન્દીમાં વચન (वचन)"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Tell एकवचन from बहुवचन", "Make plurals of common Hindi nouns"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**वचन** (vachan) tells whether a word means one or many. **एकवचन** = one; **बहुवचन** = more than one."
+            },
+            {
+              "type": "text",
+              "title": "Rules",
+              "text": "Words ending in **आ** usually change to **ए**: लड़का → लड़के, कमरा → कमरे, केला → केले.\n\nWords ending in **ई** or **इ** add **इयाँ**: लड़की → लड़कियाँ, नदी → नदियाँ.\n\nMany other words add **एँ**: किताब → किताबें, बात → बातें.\n\nWords ending in **इया** add **ँ**: चिड़िया → चिड़ियाँ, गुड़िया → गुड़ियाँ."
+            },
+            {
+              "type": "example",
+              "problem": "Make the बहुवचन of कपड़ा.",
+              "steps": ["कपड़ा ends in आ.", "आ → ए."],
+              "answer": "कपड़े"
+            },
+            {
+              "type": "tip",
+              "text": "Some words stay the same: एक घर, दो घर; एक आदमी, चार आदमी. The number word shows that there are many."
+            }
+          ],
+          "key_terms": [
+            { "term": "एकवचन", "meaning": "one" },
+            { "term": "बहुवचन", "meaning": "more than one" }
+          ]
+        },
+        "hi": {
+          "objectives": ["एकवचन और बहुवचन पहचानना", "आम हिंदी शब्दों के बहुवचन बनाना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**वचन** बताता है कि शब्द एक का बोध कराता है या अनेक का। **एकवचन** = एक; **बहुवचन** = एक से अधिक।"
+            },
+            {
+              "type": "text",
+              "title": "नियम",
+              "text": "**आ** पर ख़त्म होने वाले शब्द आमतौर पर **ए** में बदलते हैं: लड़का → लड़के, कमरा → कमरे, केला → केले।\n\n**ई** या **इ** पर ख़त्म होने वाले शब्दों में **इयाँ** लगता है: लड़की → लड़कियाँ, नदी → नदियाँ।\n\nकई दूसरे शब्दों में **एँ** लगता है: किताब → किताबें, बात → बातें।\n\n**इया** पर ख़त्म होने वाले शब्दों में **ँ** लगता है: चिड़िया → चिड़ियाँ, गुड़िया → गुड़ियाँ।"
+            },
+            {
+              "type": "example",
+              "problem": "कपड़ा का बहुवचन बनाओ।",
+              "steps": ["कपड़ा आ पर ख़त्म होता है।", "आ → ए।"],
+              "answer": "कपड़े"
+            },
+            {
+              "type": "tip",
+              "text": "कुछ शब्द वैसे ही रहते हैं: एक घर, दो घर; एक आदमी, चार आदमी। संख्या वाला शब्द बताता है कि अनेक हैं।"
+            }
+          ],
+          "key_terms": [
+            { "term": "एकवचन", "meaning": "एक" },
+            { "term": "बहुवचन", "meaning": "एक से अधिक" }
+          ]
+        },
+        "gu": {
+          "objectives": ["એકવચન અને બહુવચન ઓળખવાં", "સામાન્ય હિન્દી શબ્દોનાં બહુવચન બનાવવાં"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**वचन** (વચન) બતાવે છે કે શબ્દ એકનો અર્થ આપે છે કે અનેકનો. **एकवचन** = એક; **बहुवचन** = એકથી વધુ."
+            },
+            {
+              "type": "text",
+              "title": "નિયમો",
+              "text": "**आ** થી પૂરા થતા શબ્દો સામાન્ય રીતે **ए** માં બદલાય છે: लड़का → लड़के, कमरा → कमरे, केला → केले.\n\n**ई** કે **इ** થી પૂરા થતા શબ્દોમાં **इयाँ** લાગે છે: लड़की → लड़कियाँ, नदी → नदियाँ.\n\nબીજા ઘણા શબ્દોમાં **एँ** લાગે છે: किताब → किताबें, बात → बातें.\n\n**इया** થી પૂરા થતા શબ્દોમાં **ँ** લાગે છે: चिड़िया → चिड़ियाँ, गुड़िया → गुड़ियाँ."
+            },
+            {
+              "type": "example",
+              "problem": "कपड़ा નું બહુવચન બનાવો.",
+              "steps": ["कपड़ा એ आ થી પૂરો થાય છે.", "आ → ए."],
+              "answer": "कपड़े"
+            },
+            {
+              "type": "tip",
+              "text": "કેટલાક શબ્દો એવા જ રહે છે: एक घर, दो घर; एक आदमी, चार आदमी. સંખ્યાવાળો શબ્દ બતાવે છે કે અનેક છે."
+            }
+          ],
+          "key_terms": [
+            { "term": "एकवचन", "meaning": "એક" },
+            { "term": "बहुवचन", "meaning": "એકથી વધુ" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "ladka",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "बहुवचन of लड़का: ___",
+              "answer": "लड़के",
+              "hint": "आ → ए",
+              "explanation": "लड़का ends in आ, so लड़के."
+            },
+            "hi": {
+              "stem": "लड़का का बहुवचन: ___",
+              "answer": "लड़के",
+              "hint": "आ → ए",
+              "explanation": "लड़का आ पर ख़त्म होता है, इसलिए लड़के।"
+            },
+            "gu": {
+              "stem": "लड़का નું બહુવચન: ___",
+              "answer": "लड़के",
+              "hint": "आ → ए",
+              "explanation": "लड़का એ आ થી પૂરો થાય છે, તેથી लड़के."
+            }
+          }
+        },
+        {
+          "id": "nadi",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "बहुवचन of नदी:",
+              "options": [
+                { "text": "नदीएँ", "correct": false },
+                { "text": "नदियाँ", "correct": true },
+                { "text": "नदिए", "correct": false }
+              ],
+              "explanation": "Words ending in ई take इयाँ: नदियाँ."
+            },
+            "hi": {
+              "stem": "नदी का बहुवचन:",
+              "options": [
+                { "text": "नदीएँ", "correct": false },
+                { "text": "नदियाँ", "correct": true },
+                { "text": "नदिए", "correct": false }
+              ],
+              "explanation": "ई पर ख़त्म होने वाले शब्दों में इयाँ लगता है: नदियाँ।"
+            },
+            "gu": {
+              "stem": "नदी નું બહુવચન:",
+              "options": [
+                { "text": "नदीएँ", "correct": false },
+                { "text": "नदियाँ", "correct": true },
+                { "text": "नदिए", "correct": false }
+              ],
+              "explanation": "ई થી પૂરા થતા શબ્દોમાં इयाँ લાગે છે: नदियाँ."
+            }
+          }
+        },
+        {
+          "id": "kitab",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "बहुवचन of किताब: ___",
+              "answer": "किताबें",
+              "explanation": "किताब → किताबें."
+            },
+            "hi": {
+              "stem": "किताब का बहुवचन: ___",
+              "answer": "किताबें",
+              "explanation": "किताब → किताबें।"
+            },
+            "gu": {
+              "stem": "किताब નું બહુવચન: ___",
+              "answer": "किताबें",
+              "explanation": "किताब → किताबें."
+            }
+          }
+        },
+        {
+          "id": "chidiya",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "बहुवचन of चिड़िया:",
+              "options": [
+                { "text": "चिड़ियाँ", "correct": true },
+                { "text": "चिड़ियें", "correct": false },
+                { "text": "चिड़िये", "correct": false }
+              ],
+              "explanation": "इया words add ँ: चिड़ियाँ."
+            },
+            "hi": {
+              "stem": "चिड़िया का बहुवचन:",
+              "options": [
+                { "text": "चिड़ियाँ", "correct": true },
+                { "text": "चिड़ियें", "correct": false },
+                { "text": "चिड़िये", "correct": false }
+              ],
+              "explanation": "इया वाले शब्दों में ँ लगता है: चिड़ियाँ।"
+            },
+            "gu": {
+              "stem": "चिड़िया નું બહુવચન:",
+              "options": [
+                { "text": "चिड़ियाँ", "correct": true },
+                { "text": "चिड़ियें", "correct": false },
+                { "text": "चिड़िये", "correct": false }
+              ],
+              "explanation": "इया વાળા શબ્દોમાં ँ લાગે છે: चिड़ियाँ."
+            }
+          }
+        },
+        {
+          "id": "ekvachan",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "Which word is एकवचन?",
+              "options": [
+                { "text": "केले", "correct": false },
+                { "text": "बातें", "correct": false },
+                { "text": "कमरा", "correct": true }
+              ],
+              "explanation": "कमरा means one room."
+            },
+            "hi": {
+              "stem": "कौन-सा शब्द एकवचन है?",
+              "options": [
+                { "text": "केले", "correct": false },
+                { "text": "बातें", "correct": false },
+                { "text": "कमरा", "correct": true }
+              ],
+              "explanation": "कमरा एक कमरे का बोध कराता है।"
+            },
+            "gu": {
+              "stem": "કયો શબ્દ એકવચન છે?",
+              "options": [
+                { "text": "केले", "correct": false },
+                { "text": "बातें", "correct": false },
+                { "text": "कमरा", "correct": true }
+              ],
+              "explanation": "कमरा એક ઓરડાનો અર્થ આપે છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "c391a2b79305cdb0",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "441fff1a403ce939",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "55c87a71d9f6e0df",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

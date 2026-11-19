@@ -1,0 +1,306 @@
+{
+  "key": "g9-english-subject-verb-agreement",
+  "board": "CBSE",
+  "grade": 9,
+  "subject": "english",
+  "number": 1,
+  "title": {
+    "en": "Subject–verb agreement",
+    "hi": "कर्ता और क्रिया का मेल (अंग्रेज़ी)",
+    "gu": "કર્તા અને ક્રિયાપદનો મેળ (અંગ્રેજી)"
+  },
+  "ncert_ref": "NCERT English (Class 9) grammar: subject-verb concord",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g9-english-concord",
+      "title": {
+        "en": "Subject–verb agreement",
+        "hi": "कर्ता और क्रिया का मेल (अंग्रेज़ी)",
+        "gu": "કર્તા અને ક્રિયાપદનો મેળ (અંગ્રેજી)"
+      },
+      "est_minutes": 9,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Match a verb to a singular or plural subject",
+            "Handle tricky subjects (each, either/or, with)"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The verb must **agree** with its subject in number. A singular subject takes a singular verb; a plural subject takes a plural verb.\n\nThe boy **plays**. The boys **play**. She **has** a bicycle. They **have** bicycles."
+            },
+            {
+              "type": "text",
+              "title": "Tricky subjects",
+              "text": "**Each, every, everyone, nobody** are singular: \"Each of the students **has** a book.\"\n\nWith **either…or / neither…nor**, the verb agrees with the nearer subject: \"Neither the teacher nor the students **were** late.\"\n\nPhrases like **along with, as well as** do not change the subject: \"The captain, along with his players, **is** here.\""
+            },
+            {
+              "type": "example",
+              "problem": "Choose: \"The bunch of flowers (is / are) on the table.\"",
+              "steps": [
+                "The subject is bunch (one bunch); of flowers just describes it.",
+                "Singular subject → singular verb."
+              ],
+              "answer": "The bunch of flowers is on the table."
+            },
+            {
+              "type": "tip",
+              "text": "Find the real subject first. Cover up phrases starting with of, with, along with, and read the sentence again."
+            }
+          ],
+          "key_terms": [
+            { "term": "subject", "meaning": "who or what the sentence is about" },
+            { "term": "agreement (concord)", "meaning": "the verb matching the subject in number" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "क्रिया को एकवचन या बहुवचन कर्ता से मिलाना",
+            "कठिन कर्ताओं (each, either/or, with) को सँभालना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "क्रिया को वचन में अपने कर्ता (subject) से **मेल** खाना चाहिए। एकवचन कर्ता के साथ एकवचन क्रिया और बहुवचन कर्ता के साथ बहुवचन क्रिया।\n\nThe boy **plays**. The boys **play**. She **has** a bicycle. They **have** bicycles."
+            },
+            {
+              "type": "text",
+              "title": "कठिन कर्ता",
+              "text": "**Each, every, everyone, nobody** एकवचन हैं: \"Each of the students **has** a book.\"\n\n**either…or / neither…nor** में क्रिया पास वाले कर्ता से मेल खाती है: \"Neither the teacher nor the students **were** late.\"\n\n**along with, as well as** जैसे वाक्यांश कर्ता नहीं बदलते: \"The captain, along with his players, **is** here.\""
+            },
+            {
+              "type": "example",
+              "problem": "चुनो: \"The bunch of flowers (is / are) on the table.\"",
+              "steps": [
+                "कर्ता bunch है (एक गुच्छा); of flowers केवल उसका वर्णन करता है।",
+                "एकवचन कर्ता → एकवचन क्रिया।"
+              ],
+              "answer": "The bunch of flowers is on the table."
+            },
+            {
+              "type": "tip",
+              "text": "पहले असली कर्ता ढूँढो। of, with, along with से शुरू होने वाले वाक्यांशों को ढककर वाक्य फिर पढ़ो।"
+            }
+          ],
+          "key_terms": [
+            { "term": "subject (कर्ता)", "meaning": "वाक्य किसके बारे में है" },
+            { "term": "agreement (मेल)", "meaning": "क्रिया का वचन में कर्ता से मेल" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "ક્રિયાપદને એકવચન કે બહુવચન કર્તા સાથે મેળવવું",
+            "અઘરા કર્તાઓ (each, either/or, with) સંભાળવા"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "ક્રિયાપદ વચનમાં તેના કર્તા (subject) સાથે **મેળ** ખાવું જોઈએ. એકવચન કર્તા સાથે એકવચન ક્રિયાપદ અને બહુવચન કર્તા સાથે બહુવચન ક્રિયાપદ.\n\nThe boy **plays**. The boys **play**. She **has** a bicycle. They **have** bicycles."
+            },
+            {
+              "type": "text",
+              "title": "અઘરા કર્તા",
+              "text": "**Each, every, everyone, nobody** એકવચન છે: \"Each of the students **has** a book.\"\n\n**either…or / neither…nor** માં ક્રિયાપદ નજીકના કર્તા સાથે મેળ ખાય છે: \"Neither the teacher nor the students **were** late.\"\n\n**along with, as well as** જેવા શબ્દસમૂહો કર્તા બદલતા નથી: \"The captain, along with his players, **is** here.\""
+            },
+            {
+              "type": "example",
+              "problem": "પસંદ કરો: \"The bunch of flowers (is / are) on the table.\"",
+              "steps": [
+                "કર્તા bunch છે (એક ગુચ્છો); of flowers ફક્ત તેનું વર્ણન કરે છે.",
+                "એકવચન કર્તા → એકવચન ક્રિયાપદ."
+              ],
+              "answer": "The bunch of flowers is on the table."
+            },
+            {
+              "type": "tip",
+              "text": "પહેલાં સાચો કર્તા શોધો. of, with, along with થી શરૂ થતા શબ્દસમૂહોને ઢાંકીને વાક્ય ફરી વાંચો."
+            }
+          ],
+          "key_terms": [
+            { "term": "subject (કર્તા)", "meaning": "વાક્ય કોના વિશે છે" },
+            { "term": "agreement (મેળ)", "meaning": "ક્રિયાપદનો વચનમાં કર્તા સાથે મેળ" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "plays",
+          "type": "fill",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "My sister ___ the sitar. (play)",
+              "answer": "plays",
+              "explanation": "My sister is singular: plays."
+            },
+            "hi": {
+              "stem": "My sister ___ the sitar. (play)",
+              "answer": "plays",
+              "explanation": "My sister एकवचन है: plays।"
+            },
+            "gu": {
+              "stem": "My sister ___ the sitar. (play)",
+              "answer": "plays",
+              "explanation": "My sister એકવચન છે: plays."
+            }
+          }
+        },
+        {
+          "id": "each-has",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Each of the players ___ a jersey.",
+              "options": [
+                { "text": "has", "correct": true },
+                { "text": "have", "correct": false }
+              ],
+              "hint": "Each is singular.",
+              "explanation": "Each takes a singular verb: has."
+            },
+            "hi": {
+              "stem": "Each of the players ___ a jersey.",
+              "options": [
+                { "text": "has", "correct": true },
+                { "text": "have", "correct": false }
+              ],
+              "hint": "Each एकवचन है।",
+              "explanation": "Each के साथ एकवचन क्रिया: has।"
+            },
+            "gu": {
+              "stem": "Each of the players ___ a jersey.",
+              "options": [
+                { "text": "has", "correct": true },
+                { "text": "have", "correct": false }
+              ],
+              "hint": "Each એકવચન છે.",
+              "explanation": "Each સાથે એકવચન ક્રિયાપદ: has."
+            }
+          }
+        },
+        {
+          "id": "neither-nor",
+          "type": "mcq",
+          "difficulty": 0.6,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Neither Ravi nor his friends ___ ready.",
+              "options": [
+                { "text": "is", "correct": false },
+                { "text": "are", "correct": true },
+                { "text": "was", "correct": false }
+              ],
+              "hint": "Look at the nearer subject.",
+              "explanation": "The nearer subject is friends (plural), so are."
+            },
+            "hi": {
+              "stem": "Neither Ravi nor his friends ___ ready.",
+              "options": [
+                { "text": "is", "correct": false },
+                { "text": "are", "correct": true },
+                { "text": "was", "correct": false }
+              ],
+              "hint": "पास वाला कर्ता देखो।",
+              "explanation": "पास वाला कर्ता friends (बहुवचन) है, इसलिए are।"
+            },
+            "gu": {
+              "stem": "Neither Ravi nor his friends ___ ready.",
+              "options": [
+                { "text": "is", "correct": false },
+                { "text": "are", "correct": true },
+                { "text": "was", "correct": false }
+              ],
+              "hint": "નજીકનો કર્તા જુઓ.",
+              "explanation": "નજીકનો કર્તા friends (બહુવચન) છે, તેથી are."
+            }
+          }
+        },
+        {
+          "id": "along-with",
+          "type": "mcq",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "The teacher, along with the students, ___ going on a trip.",
+              "options": [
+                { "text": "is", "correct": true },
+                { "text": "are", "correct": false }
+              ],
+              "explanation": "along with does not change the subject: The teacher is."
+            },
+            "hi": {
+              "stem": "The teacher, along with the students, ___ going on a trip.",
+              "options": [
+                { "text": "is", "correct": true },
+                { "text": "are", "correct": false }
+              ],
+              "explanation": "along with कर्ता नहीं बदलता: The teacher is।"
+            },
+            "gu": {
+              "stem": "The teacher, along with the students, ___ going on a trip.",
+              "options": [
+                { "text": "is", "correct": true },
+                { "text": "are", "correct": false }
+              ],
+              "explanation": "along with કર્તા બદલતું નથી: The teacher is."
+            }
+          }
+        },
+        {
+          "id": "they-have",
+          "type": "fill",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "They ___ finished their homework. (has / have)",
+              "answer": "have",
+              "explanation": "They is plural: have."
+            },
+            "hi": {
+              "stem": "They ___ finished their homework. (has / have)",
+              "answer": "have",
+              "explanation": "They बहुवचन है: have।"
+            },
+            "gu": {
+              "stem": "They ___ finished their homework. (has / have)",
+              "answer": "have",
+              "explanation": "They બહુવચન છે: have."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "815116185ea0a2f8",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "db13bb7110059369",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "de4c55c6f0a64d8c",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "key": "g11-economics-central-tendency",
+  "board": "CBSE",
+  "grade": 11,
+  "subject": "economics",
+  "number": 1,
+  "title": {
+    "en": "Mean, median and mode",
+    "hi": "माध्य, माध्यिका और बहुलक",
+    "gu": "મધ્યક, મધ્યસ્થ અને બહુલક"
+  },
+  "ncert_ref": "Statistics for Economics (Class 11), Measures of Central Tendency",
+  "source": "ncert-economics-11-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g11-econ-mean-median-mode",
+      "title": {
+        "en": "Mean, median and mode",
+        "hi": "माध्य, माध्यिका और बहुलक",
+        "gu": "મધ્યક, મધ્યસ્થ અને બહુલક"
+      },
+      "est_minutes": 10,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Calculate the mean",
+            "Find the median",
+            "Find the mode, and choose the right average"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **measure of central tendency** gives one value that represents a whole set of data.\n\n**Mean** (arithmetic mean) = sum of values ÷ number of values."
+            },
+            {
+              "type": "text",
+              "title": "Median and mode",
+              "text": "**Median** is the middle value when the data are arranged in order. With an even number of values, it is the mean of the two middle ones.\n\n**Mode** is the value that occurs most often."
+            },
+            {
+              "type": "example",
+              "problem": "Daily wages (₹): 300, 400, 400, 500, 1400. Find the mean, median and mode.",
+              "steps": [
+                "Mean = (300 + 400 + 400 + 500 + 1400) ÷ 5 = 3000 ÷ 5 = 600.",
+                "In order, the middle (3rd) value is 400: median = 400.",
+                "400 occurs twice: mode = 400."
+              ],
+              "answer": "Mean ₹600, median ₹400, mode ₹400"
+            },
+            {
+              "type": "text",
+              "title": "Which average?",
+              "text": "In the example, one large wage (₹1400) pulls the mean up to ₹600, though most workers earn ₹400 or less. The **median is not affected by extreme values**, so it often describes incomes better. The mode suits the most common size, for example of shoes sold."
+            }
+          ],
+          "key_terms": [
+            { "term": "mean", "meaning": "sum of values ÷ number of values" },
+            { "term": "median", "meaning": "the middle value of ordered data" },
+            { "term": "mode", "meaning": "the most frequent value" }
+          ]
+        },
+        "hi": {
+          "objectives": ["माध्य निकालना", "माध्यिका ज्ञात करना", "बहुलक ज्ञात करना और सही औसत चुनना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**केंद्रीय प्रवृत्ति का माप** एक ऐसा मान देता है जो पूरे आँकड़ों का प्रतिनिधित्व करे।\n\n**माध्य** (समांतर माध्य) = मानों का योग ÷ मानों की संख्या।"
+            },
+            {
+              "type": "text",
+              "title": "माध्यिका और बहुलक",
+              "text": "**माध्यिका** आँकड़ों को क्रम में रखने पर बीच का मान है। मानों की संख्या सम हो तो बीच के दो मानों का माध्य लेते हैं।\n\n**बहुलक** वह मान है जो सबसे ज़्यादा बार आए।"
+            },
+            {
+              "type": "example",
+              "problem": "दैनिक मज़दूरी (₹): 300, 400, 400, 500, 1400। माध्य, माध्यिका और बहुलक निकालो।",
+              "steps": [
+                "माध्य = (300 + 400 + 400 + 500 + 1400) ÷ 5 = 3000 ÷ 5 = 600।",
+                "क्रम में बीच का (तीसरा) मान 400 है: माध्यिका = 400।",
+                "400 दो बार आता है: बहुलक = 400।"
+              ],
+              "answer": "माध्य ₹600, माध्यिका ₹400, बहुलक ₹400"
+            },
+            {
+              "type": "text",
+              "title": "कौन-सा औसत?",
+              "text": "उदाहरण में एक बड़ी मज़दूरी (₹1400) माध्य को ₹600 तक खींच देती है, जबकि ज़्यादातर मज़दूर ₹400 या कम कमाते हैं। **माध्यिका पर चरम मानों का असर नहीं पड़ता**, इसलिए आय के लिए यह अक्सर बेहतर है। बहुलक सबसे आम आकार के लिए उपयुक्त है, जैसे बिकने वाले जूतों का नाप।"
+            }
+          ],
+          "key_terms": [
+            { "term": "माध्य", "meaning": "मानों का योग ÷ मानों की संख्या" },
+            { "term": "माध्यिका", "meaning": "क्रमबद्ध आँकड़ों का बीच का मान" },
+            { "term": "बहुलक", "meaning": "सबसे ज़्यादा बार आने वाला मान" }
+          ]
+        },
+        "gu": {
+          "objectives": ["મધ્યક શોધવો", "મધ્યસ્થ શોધવો", "બહુલક શોધવો અને યોગ્ય સરેરાશ પસંદ કરવી"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**મધ્યવર્તી વલણનું માપ** એવું એક મૂલ્ય આપે છે જે આખી માહિતીનું પ્રતિનિધિત્વ કરે.\n\n**મધ્યક** (સમાંતર મધ્યક) = મૂલ્યોનો સરવાળો ÷ મૂલ્યોની સંખ્યા."
+            },
+            {
+              "type": "text",
+              "title": "મધ્યસ્થ અને બહુલક",
+              "text": "**મધ્યસ્થ** એ માહિતીને ક્રમમાં ગોઠવતાં વચ્ચેનું મૂલ્ય છે. મૂલ્યોની સંખ્યા બેકી હોય તો વચ્ચેનાં બે મૂલ્યોનો મધ્યક લેવાય.\n\n**બહુલક** એ મૂલ્ય છે જે સૌથી વધુ વખત આવે."
+            },
+            {
+              "type": "example",
+              "problem": "દૈનિક મજૂરી (₹): 300, 400, 400, 500, 1400. મધ્યક, મધ્યસ્થ અને બહુલક શોધો.",
+              "steps": [
+                "મધ્યક = (300 + 400 + 400 + 500 + 1400) ÷ 5 = 3000 ÷ 5 = 600.",
+                "ક્રમમાં વચ્ચેનું (ત્રીજું) મૂલ્ય 400 છે: મધ્યસ્થ = 400.",
+                "400 બે વાર આવે છે: બહુલક = 400."
+              ],
+              "answer": "મધ્યક ₹600, મધ્યસ્થ ₹400, બહુલક ₹400"
+            },
+            {
+              "type": "text",
+              "title": "કઈ સરેરાશ?",
+              "text": "ઉદાહરણમાં એક મોટી મજૂરી (₹1400) મધ્યકને ₹600 સુધી ખેંચી જાય છે, જ્યારે મોટા ભાગના મજૂરો ₹400 કે ઓછું કમાય છે. **મધ્યસ્થ પર અંતિમ મૂલ્યોની અસર થતી નથી**, તેથી આવક માટે તે ઘણી વાર વધુ સારો છે. બહુલક સૌથી સામાન્ય માપ માટે યોગ્ય છે, જેમ કે વેચાતાં જૂતાંનું માપ."
+            }
+          ],
+          "key_terms": [
+            { "term": "મધ્યક", "meaning": "મૂલ્યોનો સરવાળો ÷ મૂલ્યોની સંખ્યા" },
+            { "term": "મધ્યસ્થ", "meaning": "ક્રમમાં ગોઠવેલી માહિતીનું વચ્ચેનું મૂલ્ય" },
+            { "term": "બહુલક", "meaning": "સૌથી વધુ વખત આવતું મૂલ્ય" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "mean",
+          "type": "fill",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Mean of 4, 6, 8, 10, 12 = ___",
+              "answer": "8",
+              "explanation": "Sum = 40; 40 ÷ 5 = 8."
+            },
+            "hi": {
+              "stem": "4, 6, 8, 10, 12 का माध्य = ___",
+              "answer": "8",
+              "explanation": "योग = 40; 40 ÷ 5 = 8।"
+            },
+            "gu": {
+              "stem": "4, 6, 8, 10, 12 નો મધ્યક = ___",
+              "answer": "8",
+              "explanation": "સરવાળો = 40; 40 ÷ 5 = 8."
+            }
+          }
+        },
+        {
+          "id": "median-even",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Median of 3, 5, 7, 9 = ___",
+              "answer": "6",
+              "hint": "Even number of values.",
+              "explanation": "The middle two are 5 and 7: (5 + 7) ÷ 2 = 6."
+            },
+            "hi": {
+              "stem": "3, 5, 7, 9 की माध्यिका = ___",
+              "answer": "6",
+              "hint": "मानों की संख्या सम है।",
+              "explanation": "बीच के दो मान 5 और 7 हैं: (5 + 7) ÷ 2 = 6।"
+            },
+            "gu": {
+              "stem": "3, 5, 7, 9 નો મધ્યસ્થ = ___",
+              "answer": "6",
+              "hint": "મૂલ્યોની સંખ્યા બેકી છે.",
+              "explanation": "વચ્ચેનાં બે મૂલ્યો 5 અને 7 છે: (5 + 7) ÷ 2 = 6."
+            }
+          }
+        },
+        {
+          "id": "extreme",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which average is NOT affected by a few very large values?",
+              "options": [
+                { "text": "Mean", "correct": false },
+                { "text": "Median", "correct": true }
+              ],
+              "explanation": "The median depends only on the middle position, not on how large the extreme values are."
+            },
+            "hi": {
+              "stem": "कौन-सा औसत कुछ बहुत बड़े मानों से प्रभावित नहीं होता?",
+              "options": [
+                { "text": "माध्य", "correct": false },
+                { "text": "माध्यिका", "correct": true }
+              ],
+              "explanation": "माध्यिका केवल बीच की स्थिति पर निर्भर है, चरम मानों के आकार पर नहीं।"
+            },
+            "gu": {
+              "stem": "કઈ સરેરાશ થોડાં બહુ મોટાં મૂલ્યોથી અસર પામતી નથી?",
+              "options": [
+                { "text": "મધ્યક", "correct": false },
+                { "text": "મધ્યસ્થ", "correct": true }
+              ],
+              "explanation": "મધ્યસ્થ ફક્ત વચ્ચેના સ્થાન પર આધાર રાખે છે, અંતિમ મૂલ્યોના કદ પર નહીં."
+            }
+          }
+        },
+        {
+          "id": "mode",
+          "type": "fill",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "Shoe sizes sold: 6, 7, 7, 8, 7, 9, 6. Mode = ___",
+              "answer": "7",
+              "explanation": "7 appears three times, more than any other size."
+            },
+            "hi": {
+              "stem": "बिके जूतों के नाप: 6, 7, 7, 8, 7, 9, 6। बहुलक = ___",
+              "answer": "7",
+              "explanation": "7 तीन बार आता है, किसी भी दूसरे नाप से ज़्यादा।"
+            },
+            "gu": {
+              "stem": "વેચાયેલાં જૂતાંનાં માપ: 6, 7, 7, 8, 7, 9, 6. બહુલક = ___",
+              "answer": "7",
+              "explanation": "7 ત્રણ વાર આવે છે, બીજા કોઈ માપ કરતાં વધુ."
+            }
+          }
+        },
+        {
+          "id": "median-odd",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "Median of 12, 3, 9, 15, 6 is…",
+              "options": [
+                { "text": "12", "correct": false },
+                { "text": "3", "correct": false },
+                { "text": "9", "correct": true }
+              ],
+              "hint": "Arrange in order first.",
+              "explanation": "In order: 3, 6, 9, 12, 15. The middle value is 9."
+            },
+            "hi": {
+              "stem": "12, 3, 9, 15, 6 की माध्यिका है…",
+              "options": [
+                { "text": "12", "correct": false },
+                { "text": "3", "correct": false },
+                { "text": "9", "correct": true }
+              ],
+              "hint": "पहले क्रम में रखो।",
+              "explanation": "क्रम में: 3, 6, 9, 12, 15। बीच का मान 9 है।"
+            },
+            "gu": {
+              "stem": "12, 3, 9, 15, 6 નો મધ્યસ્થ છે…",
+              "options": [
+                { "text": "12", "correct": false },
+                { "text": "3", "correct": false },
+                { "text": "9", "correct": true }
+              ],
+              "hint": "પહેલાં ક્રમમાં ગોઠવો.",
+              "explanation": "ક્રમમાં: 3, 6, 9, 12, 15. વચ્ચેનું મૂલ્ય 9 છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "8635bc4b48fd5701",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "86ddb0b338982513",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "a5826a8544191ea2",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

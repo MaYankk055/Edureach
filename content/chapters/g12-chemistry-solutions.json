@@ -1,0 +1,305 @@
+{
+  "key": "g12-chemistry-solutions",
+  "board": "CBSE",
+  "grade": 12,
+  "subject": "chemistry",
+  "number": 1,
+  "title": { "en": "Solutions: concentration", "hi": "विलयन: सांद्रता", "gu": "દ્રાવણ: સાંદ્રતા" },
+  "ncert_ref": "Chemistry Part 1 (Class 12), Solutions: expressing concentration",
+  "source": "ncert-chemistry-11-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g12-chem-molarity-molality",
+      "title": { "en": "Solutions: concentration", "hi": "विलयन: सांद्रता", "gu": "દ્રાવણ: સાંદ્રતા" },
+      "est_minutes": 12,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Calculate molarity",
+            "Calculate molality",
+            "Know which one changes with temperature"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **solution** has a **solute** dissolved in a **solvent**. **Concentration** tells how much solute there is.\n\n**Molarity (M)** = moles of solute ÷ **volume of solution in litres**. Unit: mol/L."
+            },
+            {
+              "type": "text",
+              "title": "Molality",
+              "text": "**Molality (m)** = moles of solute ÷ **mass of solvent in kg**. Unit: mol/kg.\n\nVolume changes with temperature (liquids expand when heated), but mass does not. So **molarity changes with temperature, molality does not**."
+            },
+            {
+              "type": "example",
+              "problem": "4 g of NaOH (40 g/mol) is dissolved to make 500 mL of solution. Find the molarity.",
+              "steps": ["Moles = 4 ÷ 40 = 0.1 mol.", "Volume = 500 mL = 0.5 L.", "M = 0.1 ÷ 0.5."],
+              "answer": "0.2 M"
+            },
+            {
+              "type": "example",
+              "problem": "0.5 mol of glucose is dissolved in 250 g of water. Find the molality.",
+              "steps": ["Mass of solvent = 250 g = 0.25 kg.", "m = 0.5 ÷ 0.25."],
+              "answer": "2 mol/kg"
+            },
+            {
+              "type": "tip",
+              "text": "Molarity: litres of **solution**. Molality: kilograms of **solvent**. Convert mL → L and g → kg first."
+            }
+          ],
+          "key_terms": [
+            { "term": "molarity", "meaning": "moles of solute per litre of solution" },
+            { "term": "molality", "meaning": "moles of solute per kg of solvent" },
+            { "term": "solute", "meaning": "the substance dissolved" }
+          ]
+        },
+        "hi": {
+          "objectives": ["मोलरता निकालना", "मोललता निकालना", "जानना कि ताप से कौन-सी बदलती है"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**विलयन** में **विलायक** में घुला **विलेय** होता है। **सांद्रता** बताती है कि विलेय कितना है।\n\n**मोलरता (M)** = विलेय के मोल ÷ **लीटर में विलयन का आयतन**। मात्रक: mol/L।"
+            },
+            {
+              "type": "text",
+              "title": "मोललता",
+              "text": "**मोललता (m)** = विलेय के मोल ÷ **kg में विलायक का द्रव्यमान**। मात्रक: mol/kg।\n\nताप से आयतन बदलता है (गर्म करने पर द्रव फैलते हैं), पर द्रव्यमान नहीं। इसलिए **मोलरता ताप से बदलती है, मोललता नहीं**।"
+            },
+            {
+              "type": "example",
+              "problem": "4 g NaOH (40 g/mol) घोलकर 500 mL विलयन बनाया गया। मोलरता निकालो।",
+              "steps": ["मोल = 4 ÷ 40 = 0.1 mol।", "आयतन = 500 mL = 0.5 L।", "M = 0.1 ÷ 0.5।"],
+              "answer": "0.2 M"
+            },
+            {
+              "type": "example",
+              "problem": "0.5 mol ग्लूकोज़ 250 g पानी में घोला गया। मोललता निकालो।",
+              "steps": ["विलायक का द्रव्यमान = 250 g = 0.25 kg।", "m = 0.5 ÷ 0.25।"],
+              "answer": "2 mol/kg"
+            },
+            {
+              "type": "tip",
+              "text": "मोलरता: **विलयन** के लीटर। मोललता: **विलायक** के किलोग्राम। पहले mL → L और g → kg बदलो।"
+            }
+          ],
+          "key_terms": [
+            { "term": "मोलरता", "meaning": "प्रति लीटर विलयन में विलेय के मोल" },
+            { "term": "मोललता", "meaning": "प्रति kg विलायक में विलेय के मोल" },
+            { "term": "विलेय", "meaning": "घुलने वाला पदार्थ" }
+          ]
+        },
+        "gu": {
+          "objectives": ["મોલારિટી શોધવી", "મોલાલિટી શોધવી", "તાપમાનથી કઈ બદલાય છે તે જાણવું"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**દ્રાવણ** માં **દ્રાવક** માં ઓગળેલો **દ્રાવ્ય** હોય છે. **સાંદ્રતા** બતાવે છે કે દ્રાવ્ય કેટલો છે.\n\n**મોલારિટી (M)** = દ્રાવ્યના મોલ ÷ **લિટરમાં દ્રાવણનું કદ**. એકમ: mol/L."
+            },
+            {
+              "type": "text",
+              "title": "મોલાલિટી",
+              "text": "**મોલાલિટી (m)** = દ્રાવ્યના મોલ ÷ **kg માં દ્રાવકનું દળ**. એકમ: mol/kg.\n\nતાપમાનથી કદ બદલાય છે (ગરમ કરતાં પ્રવાહી ફેલાય છે), પણ દળ નહીં. તેથી **મોલારિટી તાપમાનથી બદલાય છે, મોલાલિટી નહીં**."
+            },
+            {
+              "type": "example",
+              "problem": "4 g NaOH (40 g/mol) ઓગાળીને 500 mL દ્રાવણ બનાવ્યું. મોલારિટી શોધો.",
+              "steps": ["મોલ = 4 ÷ 40 = 0.1 mol.", "કદ = 500 mL = 0.5 L.", "M = 0.1 ÷ 0.5."],
+              "answer": "0.2 M"
+            },
+            {
+              "type": "example",
+              "problem": "0.5 mol ગ્લુકોઝ 250 g પાણીમાં ઓગાળ્યો. મોલાલિટી શોધો.",
+              "steps": ["દ્રાવકનું દળ = 250 g = 0.25 kg.", "m = 0.5 ÷ 0.25."],
+              "answer": "2 mol/kg"
+            },
+            {
+              "type": "tip",
+              "text": "મોલારિટી: **દ્રાવણ** ના લિટર. મોલાલિટી: **દ્રાવક** ના કિલોગ્રામ. પહેલાં mL → L અને g → kg ફેરવો."
+            }
+          ],
+          "key_terms": [
+            { "term": "મોલારિટી", "meaning": "દર લિટર દ્રાવણમાં દ્રાવ્યના મોલ" },
+            { "term": "મોલાલિટી", "meaning": "દર kg દ્રાવકમાં દ્રાવ્યના મોલ" },
+            { "term": "દ્રાવ્ય", "meaning": "ઓગળતો પદાર્થ" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "molarity",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "0.4 mol of a solute is dissolved to make 2 L of solution. Molarity = ___ M",
+              "answer": "0.2",
+              "accept": [".2"],
+              "hint": "M = mol ÷ L",
+              "explanation": "0.4 ÷ 2 = 0.2 M."
+            },
+            "hi": {
+              "stem": "0.4 mol विलेय घोलकर 2 L विलयन बनाया गया। मोलरता = ___ M",
+              "answer": "0.2",
+              "accept": [".2"],
+              "hint": "M = mol ÷ L",
+              "explanation": "0.4 ÷ 2 = 0.2 M।"
+            },
+            "gu": {
+              "stem": "0.4 mol દ્રાવ્ય ઓગાળીને 2 L દ્રાવણ બનાવ્યું. મોલારિટી = ___ M",
+              "answer": "0.2",
+              "accept": [".2"],
+              "hint": "M = mol ÷ L",
+              "explanation": "0.4 ÷ 2 = 0.2 M."
+            }
+          }
+        },
+        {
+          "id": "molality",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "1 mol of urea is dissolved in 500 g of water. Molality = ___ mol/kg",
+              "answer": "2",
+              "hint": "500 g = 0.5 kg",
+              "explanation": "1 ÷ 0.5 = 2 mol/kg."
+            },
+            "hi": {
+              "stem": "1 mol यूरिया 500 g पानी में घोला गया। मोललता = ___ mol/kg",
+              "answer": "2",
+              "hint": "500 g = 0.5 kg",
+              "explanation": "1 ÷ 0.5 = 2 mol/kg।"
+            },
+            "gu": {
+              "stem": "1 mol યુરિયા 500 g પાણીમાં ઓગાળ્યો. મોલાલિટી = ___ mol/kg",
+              "answer": "2",
+              "hint": "500 g = 0.5 kg",
+              "explanation": "1 ÷ 0.5 = 2 mol/kg."
+            }
+          }
+        },
+        {
+          "id": "temp",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which concentration does NOT change with temperature?",
+              "options": [
+                { "text": "Molarity", "correct": false },
+                { "text": "Molality", "correct": true }
+              ],
+              "explanation": "Molality uses mass, which doesn't change with temperature."
+            },
+            "hi": {
+              "stem": "कौन-सी सांद्रता ताप से नहीं बदलती?",
+              "options": [
+                { "text": "मोलरता", "correct": false },
+                { "text": "मोललता", "correct": true }
+              ],
+              "explanation": "मोललता द्रव्यमान पर आधारित है, जो ताप से नहीं बदलता।"
+            },
+            "gu": {
+              "stem": "કઈ સાંદ્રતા તાપમાનથી બદલાતી નથી?",
+              "options": [
+                { "text": "મોલારિટી", "correct": false },
+                { "text": "મોલાલિટી", "correct": true }
+              ],
+              "explanation": "મોલાલિટી દળ પર આધારિત છે, જે તાપમાનથી બદલાતું નથી."
+            }
+          }
+        },
+        {
+          "id": "molarity-units",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "Molarity uses the…",
+              "options": [
+                { "text": "volume of the solution", "correct": true },
+                { "text": "mass of the solvent", "correct": false },
+                { "text": "mass of the solute only", "correct": false }
+              ],
+              "explanation": "Molarity = moles of solute ÷ litres of solution."
+            },
+            "hi": {
+              "stem": "मोलरता में प्रयोग होता है…",
+              "options": [
+                { "text": "विलयन का आयतन", "correct": true },
+                { "text": "विलायक का द्रव्यमान", "correct": false },
+                { "text": "केवल विलेय का द्रव्यमान", "correct": false }
+              ],
+              "explanation": "मोलरता = विलेय के मोल ÷ विलयन के लीटर।"
+            },
+            "gu": {
+              "stem": "મોલારિટીમાં વપરાય છે…",
+              "options": [
+                { "text": "દ્રાવણનું કદ", "correct": true },
+                { "text": "દ્રાવકનું દળ", "correct": false },
+                { "text": "ફક્ત દ્રાવ્યનું દળ", "correct": false }
+              ],
+              "explanation": "મોલારિટી = દ્રાવ્યના મોલ ÷ દ્રાવણના લિટર."
+            }
+          }
+        },
+        {
+          "id": "naoh-molarity",
+          "type": "fill",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "8 g of NaOH (40 g/mol) is dissolved to make 250 mL of solution. Molarity = ___ M",
+              "answer": "0.8",
+              "accept": [".8"],
+              "hint": "Find moles, convert mL to L.",
+              "explanation": "8 ÷ 40 = 0.2 mol; 250 mL = 0.25 L; 0.2 ÷ 0.25 = 0.8 M."
+            },
+            "hi": {
+              "stem": "8 g NaOH (40 g/mol) घोलकर 250 mL विलयन बनाया गया। मोलरता = ___ M",
+              "answer": "0.8",
+              "accept": [".8"],
+              "hint": "मोल निकालो, mL को L में बदलो।",
+              "explanation": "8 ÷ 40 = 0.2 mol; 250 mL = 0.25 L; 0.2 ÷ 0.25 = 0.8 M।"
+            },
+            "gu": {
+              "stem": "8 g NaOH (40 g/mol) ઓગાળીને 250 mL દ્રાવણ બનાવ્યું. મોલારિટી = ___ M",
+              "answer": "0.8",
+              "accept": [".8"],
+              "hint": "મોલ શોધો, mL ને L માં ફેરવો.",
+              "explanation": "8 ÷ 40 = 0.2 mol; 250 mL = 0.25 L; 0.2 ÷ 0.25 = 0.8 M."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "4865a6b3d2ff6310",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "8e97cc18b6c76dbd",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "b122418a93fe154b",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

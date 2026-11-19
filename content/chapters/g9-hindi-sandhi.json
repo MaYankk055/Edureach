@@ -1,0 +1,301 @@
+{
+  "key": "g9-hindi-sandhi",
+  "board": "CBSE",
+  "grade": 9,
+  "subject": "hindi",
+  "number": 1,
+  "title": { "en": "Vowel sandhi (स्वर संधि)", "hi": "स्वर संधि", "gu": "સ્વર સંધિ (हिन्दी)" },
+  "ncert_ref": "NCERT Hindi (Class 9) grammar: संधि — दीर्घ and गुण संधि",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g9-hindi-deergh-gun-sandhi",
+      "title": { "en": "Vowel sandhi (स्वर संधि)", "hi": "स्वर संधि", "gu": "સ્વર સંધિ (हिन्दी)" },
+      "est_minutes": 10,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Know what संधि is", "Join words with दीर्घ संधि", "Join words with गुण संधि"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**संधि** (sandhi) is the joining of two sounds where two words meet, which changes the sound. In **स्वर संधि** two vowels join."
+            },
+            {
+              "type": "text",
+              "title": "दीर्घ संधि",
+              "text": "Two similar vowels join into the long vowel:\n\nअ/आ + अ/आ = **आ**: विद्या + आलय = **विद्यालय**, हिम + आलय = **हिमालय**\nइ/ई + इ/ई = **ई**: रवि + इंद्र = **रवींद्र**\nउ/ऊ + उ/ऊ = **ऊ**: भानु + उदय = **भानूदय**"
+            },
+            {
+              "type": "text",
+              "title": "गुण संधि",
+              "text": "अ/आ + इ/ई = **ए**: देव + इंद्र = **देवेंद्र**, महा + ईश = **महेश**\nअ/आ + उ/ऊ = **ओ**: सूर्य + उदय = **सूर्योदय**, महा + उत्सव = **महोत्सव**"
+            },
+            {
+              "type": "example",
+              "problem": "Split (संधि-विच्छेद) सूर्योदय.",
+              "steps": ["ओ comes from अ + उ (गुण संधि).", "सूर्य + उदय."],
+              "answer": "सूर्य + उदय"
+            },
+            {
+              "type": "tip",
+              "text": "To split a word, find the long or changed vowel at the join (आ, ई, ऊ, ए, ओ) and ask which two vowels made it."
+            }
+          ],
+          "key_terms": [
+            { "term": "संधि", "meaning": "the joining of sounds where two words meet" },
+            { "term": "दीर्घ संधि", "meaning": "two similar vowels become one long vowel" },
+            { "term": "गुण संधि", "meaning": "अ/आ + इ/ई = ए; अ/आ + उ/ऊ = ओ" }
+          ]
+        },
+        "hi": {
+          "objectives": ["संधि क्या है, यह जानना", "दीर्घ संधि से शब्द जोड़ना", "गुण संधि से शब्द जोड़ना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "दो वर्णों के मेल से होने वाले परिवर्तन को **संधि** कहते हैं। **स्वर संधि** में दो स्वर मिलते हैं।"
+            },
+            {
+              "type": "text",
+              "title": "दीर्घ संधि",
+              "text": "दो सजातीय स्वर मिलकर दीर्घ स्वर बन जाते हैं:\n\nअ/आ + अ/आ = **आ**: विद्या + आलय = **विद्यालय**, हिम + आलय = **हिमालय**\nइ/ई + इ/ई = **ई**: रवि + इंद्र = **रवींद्र**\nउ/ऊ + उ/ऊ = **ऊ**: भानु + उदय = **भानूदय**"
+            },
+            {
+              "type": "text",
+              "title": "गुण संधि",
+              "text": "अ/आ + इ/ई = **ए**: देव + इंद्र = **देवेंद्र**, महा + ईश = **महेश**\nअ/आ + उ/ऊ = **ओ**: सूर्य + उदय = **सूर्योदय**, महा + उत्सव = **महोत्सव**"
+            },
+            {
+              "type": "example",
+              "problem": "सूर्योदय का संधि-विच्छेद करो।",
+              "steps": ["ओ, अ + उ से बनता है (गुण संधि)।", "सूर्य + उदय।"],
+              "answer": "सूर्य + उदय"
+            },
+            {
+              "type": "tip",
+              "text": "संधि-विच्छेद के लिए जोड़ पर आया दीर्घ या बदला हुआ स्वर (आ, ई, ऊ, ए, ओ) ढूँढो और सोचो कि वह किन दो स्वरों से बना।"
+            }
+          ],
+          "key_terms": [
+            { "term": "संधि", "meaning": "दो वर्णों के मेल से होने वाला परिवर्तन" },
+            { "term": "दीर्घ संधि", "meaning": "दो सजातीय स्वर मिलकर दीर्घ स्वर" },
+            { "term": "गुण संधि", "meaning": "अ/आ + इ/ई = ए; अ/आ + उ/ऊ = ओ" }
+          ]
+        },
+        "gu": {
+          "objectives": ["संधि શું છે તે જાણવું", "दीर्घ संधि થી શબ્દો જોડવા", "गुण संधि થી શબ્દો જોડવા"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "બે વર્ણોના મેળથી થતા ફેરફારને **संधि** (સંધિ) કહે છે. **स्वर संधि** માં બે સ્વર મળે છે."
+            },
+            {
+              "type": "text",
+              "title": "दीर्घ संधि",
+              "text": "બે સજાતીય સ્વર મળીને દીર્ઘ સ્વર બને છે:\n\nअ/आ + अ/आ = **आ**: विद्या + आलय = **विद्यालय**, हिम + आलय = **हिमालय**\nइ/ई + इ/ई = **ई**: रवि + इंद्र = **रवींद्र**\nउ/ऊ + उ/ऊ = **ऊ**: भानु + उदय = **भानूदय**"
+            },
+            {
+              "type": "text",
+              "title": "गुण संधि",
+              "text": "अ/आ + इ/ई = **ए**: देव + इंद्र = **देवेंद्र**, महा + ईश = **महेश**\nअ/आ + उ/ऊ = **ओ**: सूर्य + उदय = **सूर्योदय**, महा + उत्सव = **महोत्सव**"
+            },
+            {
+              "type": "example",
+              "problem": "सूर्योदय નો સંધિ-વિચ્છેદ કરો.",
+              "steps": ["ओ એ अ + उ થી બને છે (गुण संधि).", "सूर्य + उदय."],
+              "answer": "सूर्य + उदय"
+            },
+            {
+              "type": "tip",
+              "text": "સંધિ-વિચ્છેદ માટે જોડાણ પર આવેલો દીર્ઘ કે બદલાયેલો સ્વર (आ, ई, ऊ, ए, ओ) શોધો અને વિચારો કે તે કયા બે સ્વરોથી બન્યો."
+            }
+          ],
+          "key_terms": [
+            { "term": "संधि (સંધિ)", "meaning": "બે વર્ણોના મેળથી થતો ફેરફાર" },
+            { "term": "दीर्घ संधि", "meaning": "બે સજાતીય સ્વર મળીને દીર્ઘ સ્વર" },
+            { "term": "गुण संधि", "meaning": "अ/आ + इ/ई = ए; अ/आ + उ/ऊ = ओ" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "vidyalaya",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "विद्या + आलय = ___",
+              "answer": "विद्यालय",
+              "explanation": "आ + आ = आ (दीर्घ संधि): विद्यालय."
+            },
+            "hi": {
+              "stem": "विद्या + आलय = ___",
+              "answer": "विद्यालय",
+              "explanation": "आ + आ = आ (दीर्घ संधि): विद्यालय।"
+            },
+            "gu": {
+              "stem": "विद्या + आलय = ___",
+              "answer": "विद्यालय",
+              "explanation": "आ + आ = आ (दीर्घ संधि): विद्यालय."
+            }
+          }
+        },
+        {
+          "id": "devendra-type",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "देव + इंद्र = देवेंद्र is which संधि?",
+              "options": [
+                { "text": "दीर्घ संधि", "correct": false },
+                { "text": "गुण संधि", "correct": true }
+              ],
+              "hint": "अ + इ = ?",
+              "explanation": "अ + इ = ए, which is गुण संधि."
+            },
+            "hi": {
+              "stem": "देव + इंद्र = देवेंद्र में कौन-सी संधि है?",
+              "options": [
+                { "text": "दीर्घ संधि", "correct": false },
+                { "text": "गुण संधि", "correct": true }
+              ],
+              "hint": "अ + इ = ?",
+              "explanation": "अ + इ = ए, यह गुण संधि है।"
+            },
+            "gu": {
+              "stem": "देव + इंद्र = देवेंद्र માં કઈ સંધિ છે?",
+              "options": [
+                { "text": "दीर्घ संधि", "correct": false },
+                { "text": "गुण संधि", "correct": true }
+              ],
+              "hint": "अ + इ = ?",
+              "explanation": "अ + इ = ए, આ गुण संधि છે."
+            }
+          }
+        },
+        {
+          "id": "split-himalaya",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "संधि-विच्छेद of हिमालय:",
+              "options": [
+                { "text": "हिम + आलय", "correct": true },
+                { "text": "हिमा + लय", "correct": false },
+                { "text": "हिम + अलय", "correct": false }
+              ],
+              "explanation": "हिम + आलय: अ + आ = आ."
+            },
+            "hi": {
+              "stem": "हिमालय का संधि-विच्छेद:",
+              "options": [
+                { "text": "हिम + आलय", "correct": true },
+                { "text": "हिमा + लय", "correct": false },
+                { "text": "हिम + अलय", "correct": false }
+              ],
+              "explanation": "हिम + आलय: अ + आ = आ।"
+            },
+            "gu": {
+              "stem": "हिमालय નો સંધિ-વિચ્છેદ:",
+              "options": [
+                { "text": "हिम + आलय", "correct": true },
+                { "text": "हिमा + लय", "correct": false },
+                { "text": "हिम + अलय", "correct": false }
+              ],
+              "explanation": "हिम + आलय: अ + आ = आ."
+            }
+          }
+        },
+        {
+          "id": "mahotsav",
+          "type": "fill",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "महा + उत्सव = ___",
+              "answer": "महोत्सव",
+              "hint": "आ + उ = ओ",
+              "explanation": "आ + उ = ओ (गुण संधि): महोत्सव."
+            },
+            "hi": {
+              "stem": "महा + उत्सव = ___",
+              "answer": "महोत्सव",
+              "hint": "आ + उ = ओ",
+              "explanation": "आ + उ = ओ (गुण संधि): महोत्सव।"
+            },
+            "gu": {
+              "stem": "महा + उत्सव = ___",
+              "answer": "महोत्सव",
+              "hint": "आ + उ = ओ",
+              "explanation": "आ + उ = ओ (गुण संधि): महोत्सव."
+            }
+          }
+        },
+        {
+          "id": "ravindra",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "रवि + इंद्र = ?",
+              "options": [
+                { "text": "रवेंद्र", "correct": false },
+                { "text": "रविंद्र", "correct": false },
+                { "text": "रवींद्र", "correct": true }
+              ],
+              "explanation": "इ + इ = ई (दीर्घ संधि): रवींद्र."
+            },
+            "hi": {
+              "stem": "रवि + इंद्र = ?",
+              "options": [
+                { "text": "रवेंद्र", "correct": false },
+                { "text": "रविंद्र", "correct": false },
+                { "text": "रवींद्र", "correct": true }
+              ],
+              "explanation": "इ + इ = ई (दीर्घ संधि): रवींद्र।"
+            },
+            "gu": {
+              "stem": "रवि + इंद्र = ?",
+              "options": [
+                { "text": "रवेंद्र", "correct": false },
+                { "text": "रविंद्र", "correct": false },
+                { "text": "रवींद्र", "correct": true }
+              ],
+              "explanation": "इ + इ = ई (दीर्घ संधि): रवींद्र."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "957bf771e4295a94",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "8ccdedb2751de3e4",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "cdda65166c9f5b9e",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

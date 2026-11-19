@@ -1,0 +1,327 @@
+{
+  "key": "g6-social-science-globe",
+  "board": "CBSE",
+  "grade": 6,
+  "subject": "social_science",
+  "number": 1,
+  "title": {
+    "en": "The globe: latitudes and longitudes",
+    "hi": "ग्लोब: अक्षांश और देशांतर",
+    "gu": "ગોળો: અક્ષાંશ અને રેખાંશ"
+  },
+  "ncert_ref": "NCERT Social Science (Class 6), Geography: locating places on the Earth",
+  "source": "ncert-social-science-6-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g6-sst-latitude-longitude",
+      "title": {
+        "en": "The globe: latitudes and longitudes",
+        "hi": "ग्लोब: अक्षांश और देशांतर",
+        "gu": "ગોળો: અક્ષાંશ અને રેખાંશ"
+      },
+      "est_minutes": 10,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Name the important lines of latitude",
+            "Know what the Prime Meridian is",
+            "Work out time from longitude"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A globe is a small model of the Earth. Imaginary lines on it help us find places.\n\n**Latitudes** (parallels) run east–west. The **Equator** is 0°. Latitudes go up to 90° North (North Pole) and 90° South (South Pole).\n\nImportant parallels: **Tropic of Cancer** 23½° N, **Tropic of Capricorn** 23½° S, **Arctic Circle** 66½° N, **Antarctic Circle** 66½° S."
+            },
+            {
+              "type": "text",
+              "title": "Longitudes",
+              "text": "**Longitudes** (meridians) run from pole to pole. The **Prime Meridian**, 0°, passes through Greenwich near London. There are 180° East and 180° West."
+            },
+            {
+              "type": "text",
+              "title": "Longitude and time",
+              "text": "The Earth turns 360° in 24 hours, so it turns **15° every hour**, or 1° every 4 minutes. Places to the east see the sun first, so their time is ahead.\n\nIndia's Standard Time is set by the 82½° E meridian, so it is 5 hours 30 minutes ahead of Greenwich time."
+            },
+            {
+              "type": "example",
+              "problem": "When it is 12 noon at Greenwich (0°), what time is it at 30° E?",
+              "steps": ["30° ÷ 15° per hour = 2 hours.", "East is ahead, so add 2 hours."],
+              "answer": "2 p.m."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "latitude",
+              "meaning": "an imaginary east–west line measuring distance north or south of the Equator"
+            },
+            {
+              "term": "longitude",
+              "meaning": "an imaginary pole-to-pole line measuring distance east or west of the Prime Meridian"
+            },
+            { "term": "Prime Meridian", "meaning": "the 0° longitude through Greenwich" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "महत्वपूर्ण अक्षांश रेखाओं के नाम जानना",
+            "प्रमुख याम्योत्तर क्या है, यह जानना",
+            "देशांतर से समय निकालना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "ग्लोब पृथ्वी का छोटा मॉडल है। इस पर बनी काल्पनिक रेखाएँ स्थान ढूँढने में मदद करती हैं।\n\n**अक्षांश** (समांतर रेखाएँ) पूर्व-पश्चिम दिशा में होती हैं। **विषुवत् वृत्त** 0° है। अक्षांश 90° उत्तर (उत्तरी ध्रुव) और 90° दक्षिण (दक्षिणी ध्रुव) तक जाते हैं।\n\nमहत्वपूर्ण अक्षांश: **कर्क रेखा** 23½° उ., **मकर रेखा** 23½° द., **आर्कटिक वृत्त** 66½° उ., **अंटार्कटिक वृत्त** 66½° द.।"
+            },
+            {
+              "type": "text",
+              "title": "देशांतर",
+              "text": "**देशांतर** (याम्योत्तर) एक ध्रुव से दूसरे ध्रुव तक जाते हैं। **प्रमुख याम्योत्तर** 0° है, जो लंदन के पास ग्रीनविच से गुज़रता है। 180° पूर्व और 180° पश्चिम देशांतर होते हैं।"
+            },
+            {
+              "type": "text",
+              "title": "देशांतर और समय",
+              "text": "पृथ्वी 24 घंटे में 360° घूमती है, इसलिए **हर घंटे 15°**, या हर 4 मिनट में 1° घूमती है। पूर्व के स्थान सूरज पहले देखते हैं, इसलिए उनका समय आगे होता है।\n\nभारत का मानक समय 82½° पू. याम्योत्तर से तय होता है, इसलिए यह ग्रीनविच समय से 5 घंटे 30 मिनट आगे है।"
+            },
+            {
+              "type": "example",
+              "problem": "जब ग्रीनविच (0°) में दोपहर 12 बजे हों, तब 30° पू. पर क्या समय होगा?",
+              "steps": ["30° ÷ 15° प्रति घंटा = 2 घंटे।", "पूर्व में समय आगे होता है, इसलिए 2 घंटे जोड़ो।"],
+              "answer": "दोपहर 2 बजे"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "अक्षांश",
+              "meaning": "विषुवत् वृत्त से उत्तर या दक्षिण की दूरी बताने वाली काल्पनिक पूर्व-पश्चिम रेखा"
+            },
+            {
+              "term": "देशांतर",
+              "meaning": "प्रमुख याम्योत्तर से पूर्व या पश्चिम की दूरी बताने वाली ध्रुव से ध्रुव तक की रेखा"
+            },
+            { "term": "प्रमुख याम्योत्तर", "meaning": "ग्रीनविच से गुज़रने वाला 0° देशांतर" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "મહત્ત્વની અક્ષાંશ રેખાઓનાં નામ જાણવાં",
+            "મુખ્ય રેખાંશ શું છે તે જાણવું",
+            "રેખાંશ પરથી સમય શોધવો"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "ગોળો પૃથ્વીનું નાનું મૉડલ છે. તેના પરની કાલ્પનિક રેખાઓ સ્થળ શોધવામાં મદદ કરે છે.\n\n**અક્ષાંશ** (સમાંતર રેખાઓ) પૂર્વ-પશ્ચિમ દિશામાં હોય છે. **વિષુવવૃત્ત** 0° છે. અક્ષાંશ 90° ઉત્તર (ઉત્તર ધ્રુવ) અને 90° દક્ષિણ (દક્ષિણ ધ્રુવ) સુધી જાય છે.\n\nમહત્ત્વના અક્ષાંશ: **કર્કવૃત્ત** 23½° ઉ., **મકરવૃત્ત** 23½° દ., **આર્કટિક વૃત્ત** 66½° ઉ., **એન્ટાર્કટિક વૃત્ત** 66½° દ."
+            },
+            {
+              "type": "text",
+              "title": "રેખાંશ",
+              "text": "**રેખાંશ** (મધ્યાહ્ન રેખાઓ) એક ધ્રુવથી બીજા ધ્રુવ સુધી જાય છે. **મુખ્ય રેખાંશ** 0° છે, જે લંડન પાસેના ગ્રીનવિચમાંથી પસાર થાય છે. 180° પૂર્વ અને 180° પશ્ચિમ રેખાંશ હોય છે."
+            },
+            {
+              "type": "text",
+              "title": "રેખાંશ અને સમય",
+              "text": "પૃથ્વી 24 કલાકમાં 360° ફરે છે, તેથી **દર કલાકે 15°**, અથવા દર 4 મિનિટે 1° ફરે છે. પૂર્વનાં સ્થળો સૂર્ય પહેલાં જુએ છે, તેથી તેમનો સમય આગળ હોય છે.\n\nભારતનો પ્રમાણ સમય 82½° પૂ. રેખાંશ પરથી નક્કી થાય છે, તેથી તે ગ્રીનવિચ સમય કરતાં 5 કલાક 30 મિનિટ આગળ છે."
+            },
+            {
+              "type": "example",
+              "problem": "જ્યારે ગ્રીનવિચ (0°) માં બપોરે 12 વાગ્યા હોય, ત્યારે 30° પૂ. પર કેટલા વાગ્યા હશે?",
+              "steps": ["30° ÷ 15° પ્રતિ કલાક = 2 કલાક.", "પૂર્વમાં સમય આગળ હોય છે, તેથી 2 કલાક ઉમેરો."],
+              "answer": "બપોરે 2 વાગ્યે"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "અક્ષાંશ",
+              "meaning": "વિષુવવૃત્તથી ઉત્તર કે દક્ષિણનું અંતર બતાવતી કાલ્પનિક પૂર્વ-પશ્ચિમ રેખા"
+            },
+            { "term": "રેખાંશ", "meaning": "મુખ્ય રેખાંશથી પૂર્વ કે પશ્ચિમનું અંતર બતાવતી ધ્રુવથી ધ્રુવ સુધીની રેખા" },
+            { "term": "મુખ્ય રેખાંશ", "meaning": "ગ્રીનવિચમાંથી પસાર થતો 0° રેખાંશ" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "equator-deg",
+          "type": "fill",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The Equator is at ___° latitude.",
+              "answer": "0",
+              "explanation": "The Equator is the 0° line of latitude."
+            },
+            "hi": {
+              "stem": "विषुवत् वृत्त ___° अक्षांश पर है।",
+              "answer": "0",
+              "explanation": "विषुवत् वृत्त 0° अक्षांश रेखा है।"
+            },
+            "gu": {
+              "stem": "વિષુવવૃત્ત ___° અક્ષાંશ પર છે.",
+              "answer": "0",
+              "explanation": "વિષુવવૃત્ત 0° અક્ષાંશ રેખા છે."
+            }
+          }
+        },
+        {
+          "id": "tropic-cancer",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The Tropic of Cancer is at…",
+              "options": [
+                { "text": "23½° S", "correct": false },
+                { "text": "23½° N", "correct": true },
+                { "text": "66½° N", "correct": false }
+              ],
+              "explanation": "Tropic of Cancer: 23½° North. (23½° S is the Tropic of Capricorn.)"
+            },
+            "hi": {
+              "stem": "कर्क रेखा स्थित है…",
+              "options": [
+                { "text": "23½° द.", "correct": false },
+                { "text": "23½° उ.", "correct": true },
+                { "text": "66½° उ.", "correct": false }
+              ],
+              "explanation": "कर्क रेखा: 23½° उत्तर। (23½° द. मकर रेखा है।)"
+            },
+            "gu": {
+              "stem": "કર્કવૃત્ત આવેલું છે…",
+              "options": [
+                { "text": "23½° દ.", "correct": false },
+                { "text": "23½° ઉ.", "correct": true },
+                { "text": "66½° ઉ.", "correct": false }
+              ],
+              "explanation": "કર્કવૃત્ત: 23½° ઉત્તર. (23½° દ. મકરવૃત્ત છે.)"
+            }
+          }
+        },
+        {
+          "id": "deg-per-hour",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The Earth turns ___° of longitude every hour.",
+              "answer": "15",
+              "hint": "360° in 24 hours.",
+              "explanation": "360 ÷ 24 = 15° per hour."
+            },
+            "hi": {
+              "stem": "पृथ्वी हर घंटे ___° देशांतर घूमती है।",
+              "answer": "15",
+              "hint": "24 घंटे में 360°।",
+              "explanation": "360 ÷ 24 = 15° प्रति घंटा।"
+            },
+            "gu": {
+              "stem": "પૃથ્વી દર કલાકે ___° રેખાંશ ફરે છે.",
+              "answer": "15",
+              "hint": "24 કલાકમાં 360°.",
+              "explanation": "360 ÷ 24 = 15° પ્રતિ કલાક."
+            }
+          }
+        },
+        {
+          "id": "prime-meridian",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "The Prime Meridian passes through…",
+              "options": [
+                { "text": "Greenwich", "correct": true },
+                { "text": "New Delhi", "correct": false },
+                { "text": "the North Pole only", "correct": false }
+              ],
+              "explanation": "The 0° meridian passes through Greenwich, near London."
+            },
+            "hi": {
+              "stem": "प्रमुख याम्योत्तर गुज़रता है…",
+              "options": [
+                { "text": "ग्रीनविच से", "correct": true },
+                { "text": "नई दिल्ली से", "correct": false },
+                { "text": "केवल उत्तरी ध्रुव से", "correct": false }
+              ],
+              "explanation": "0° याम्योत्तर लंदन के पास ग्रीनविच से गुज़रता है।"
+            },
+            "gu": {
+              "stem": "મુખ્ય રેખાંશ પસાર થાય છે…",
+              "options": [
+                { "text": "ગ્રીનવિચમાંથી", "correct": true },
+                { "text": "નવી દિલ્હીમાંથી", "correct": false },
+                { "text": "ફક્ત ઉત્તર ધ્રુવમાંથી", "correct": false }
+              ],
+              "explanation": "0° રેખાંશ લંડન પાસેના ગ્રીનવિચમાંથી પસાર થાય છે."
+            }
+          }
+        },
+        {
+          "id": "ist",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "Indian Standard Time is ahead of Greenwich time by…",
+              "options": [
+                { "text": "3 hours", "correct": false },
+                { "text": "4 hours 30 minutes", "correct": false },
+                { "text": "5 hours 30 minutes", "correct": true }
+              ],
+              "hint": "82½ ÷ 15 = ?",
+              "explanation": "82½° ÷ 15° = 5½ hours: 5 hours 30 minutes ahead."
+            },
+            "hi": {
+              "stem": "भारतीय मानक समय ग्रीनविच समय से कितना आगे है?",
+              "options": [
+                { "text": "3 घंटे", "correct": false },
+                { "text": "4 घंटे 30 मिनट", "correct": false },
+                { "text": "5 घंटे 30 मिनट", "correct": true }
+              ],
+              "hint": "82½ ÷ 15 = ?",
+              "explanation": "82½° ÷ 15° = 5½ घंटे: 5 घंटे 30 मिनट आगे।"
+            },
+            "gu": {
+              "stem": "ભારતીય પ્રમાણ સમય ગ્રીનવિચ સમય કરતાં કેટલો આગળ છે?",
+              "options": [
+                { "text": "3 કલાક", "correct": false },
+                { "text": "4 કલાક 30 મિનિટ", "correct": false },
+                { "text": "5 કલાક 30 મિનિટ", "correct": true }
+              ],
+              "hint": "82½ ÷ 15 = ?",
+              "explanation": "82½° ÷ 15° = 5½ કલાક: 5 કલાક 30 મિનિટ આગળ."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "e926859809aa6037",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "bc3297c73a2e7f41",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "b18402834443aef7",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

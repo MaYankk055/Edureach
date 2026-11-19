@@ -1,0 +1,319 @@
+{
+  "key": "g10-hindi-muhavare",
+  "board": "CBSE",
+  "grade": 10,
+  "subject": "hindi",
+  "number": 1,
+  "title": { "en": "Hindi idioms (मुहावरे)", "hi": "मुहावरे", "gu": "હિન્દી રૂઢિપ્રયોગ (मुहावरे)" },
+  "ncert_ref": "NCERT Hindi (Class 10) grammar: मुहावरे and their use in sentences",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g10-hindi-idioms",
+      "title": { "en": "Hindi idioms (मुहावरे)", "hi": "मुहावरे", "gu": "હિન્દી રૂઢિપ્રયોગ (मुहावरे)" },
+      "est_minutes": 9,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Know what a मुहावरा is",
+            "Learn the meaning of common मुहावरे",
+            "Use them in sentences"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **मुहावरा** (muhavara) is a phrase whose meaning is different from the meanings of its words. \"आँखों का तारा\" does not mean a star in the eyes; it means someone very dear."
+            },
+            {
+              "type": "text",
+              "title": "Common मुहावरे",
+              "text": "**नौ दो ग्यारह होना** — to run away\n**आँखों का तारा** — very dear\n**ईद का चाँद होना** — to be seen very rarely\n**दाँतों तले उँगली दबाना** — to be amazed\n**नाक में दम करना** — to trouble a lot\n**हाथ पीले करना** — to get (a daughter) married\n**आसमान सिर पर उठाना** — to make a lot of noise"
+            },
+            {
+              "type": "example",
+              "problem": "Use \"नौ दो ग्यारह होना\" in a sentence.",
+              "steps": ["The meaning is to run away.", "Make a sentence where someone runs off."],
+              "answer": "पुलिस को देखते ही चोर नौ दो ग्यारह हो गया।"
+            },
+            {
+              "type": "tip",
+              "text": "A मुहावरा changes with the sentence: हो गया, हो गई, हो गए. A लोकोक्ति (proverb) is a full saying and does not change."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "मुहावरा",
+              "meaning": "a phrase with a special meaning different from its words"
+            },
+            { "term": "लोकोक्ति", "meaning": "a proverb: a complete saying" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "मुहावरा क्या है, यह जानना",
+            "आम मुहावरों के अर्थ जानना",
+            "वाक्यों में उनका प्रयोग करना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**मुहावरा** ऐसा वाक्यांश है जिसका अर्थ उसके शब्दों के सामान्य अर्थ से अलग होता है। \"आँखों का तारा\" का अर्थ आँखों में तारा नहीं, बल्कि बहुत प्यारा है।"
+            },
+            {
+              "type": "text",
+              "title": "आम मुहावरे",
+              "text": "**नौ दो ग्यारह होना** — भाग जाना\n**आँखों का तारा** — बहुत प्यारा\n**ईद का चाँद होना** — बहुत दिनों बाद दिखाई देना\n**दाँतों तले उँगली दबाना** — हैरान होना\n**नाक में दम करना** — बहुत परेशान करना\n**हाथ पीले करना** — (बेटी का) विवाह करना\n**आसमान सिर पर उठाना** — बहुत शोर करना"
+            },
+            {
+              "type": "example",
+              "problem": "\"नौ दो ग्यारह होना\" का वाक्य में प्रयोग करो।",
+              "steps": ["अर्थ है भाग जाना।", "ऐसा वाक्य बनाओ जिसमें कोई भाग जाए।"],
+              "answer": "पुलिस को देखते ही चोर नौ दो ग्यारह हो गया।"
+            },
+            {
+              "type": "tip",
+              "text": "मुहावरा वाक्य के अनुसार बदलता है: हो गया, हो गई, हो गए। लोकोक्ति एक पूरा कथन होती है और नहीं बदलती।"
+            }
+          ],
+          "key_terms": [
+            { "term": "मुहावरा", "meaning": "विशेष अर्थ वाला वाक्यांश" },
+            { "term": "लोकोक्ति", "meaning": "पूरा कथन, कहावत" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "मुहावरा શું છે તે જાણવું",
+            "સામાન્ય मुहावरों ના અર્થ જાણવા",
+            "વાક્યોમાં તેમનો ઉપયોગ કરવો"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**मुहावरा** (રૂઢિપ્રયોગ) એવો શબ્દસમૂહ છે જેનો અર્થ તેના શબ્દોના સામાન્ય અર્થથી જુદો હોય છે. \"आँखों का तारा\" નો અર્થ આંખોમાં તારો નહીં, પણ ખૂબ વહાલું છે."
+            },
+            {
+              "type": "text",
+              "title": "સામાન્ય मुहावरे",
+              "text": "**नौ दो ग्यारह होना** — ભાગી જવું\n**आँखों का तारा** — ખૂબ વહાલું\n**ईद का चाँद होना** — ઘણા દિવસે દેખાવું\n**दाँतों तले उँगली दबाना** — નવાઈ પામવું\n**नाक में दम करना** — ખૂબ હેરાન કરવું\n**हाथ पीले करना** — (દીકરીનાં) લગ્ન કરવાં\n**आसमान सिर पर उठाना** — ખૂબ ઘોંઘાટ કરવો"
+            },
+            {
+              "type": "example",
+              "problem": "\"नौ दो ग्यारह होना\" નો વાક્યમાં ઉપયોગ કરો.",
+              "steps": ["અર્થ છે ભાગી જવું.", "એવું વાક્ય બનાવો જેમાં કોઈ ભાગી જાય."],
+              "answer": "पुलिस को देखते ही चोर नौ दो ग्यारह हो गया।"
+            },
+            {
+              "type": "tip",
+              "text": "मुहावरा વાક્ય પ્રમાણે બદલાય છે: हो गया, हो गई, हो गए. लोकोक्ति (કહેવત) એક પૂરું કથન હોય છે અને બદલાતી નથી."
+            }
+          ],
+          "key_terms": [
+            { "term": "मुहावरा (રૂઢિપ્રયોગ)", "meaning": "ખાસ અર્થવાળો શબ્દસમૂહ" },
+            { "term": "लोकोक्ति (કહેવત)", "meaning": "પૂરું કથન" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "nau-do",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "नौ दो ग्यारह होना means…",
+              "options": [
+                { "text": "to run away", "correct": true },
+                { "text": "to count", "correct": false },
+                { "text": "to be amazed", "correct": false }
+              ],
+              "explanation": "नौ दो ग्यारह होना = to run away."
+            },
+            "hi": {
+              "stem": "नौ दो ग्यारह होना का अर्थ है…",
+              "options": [
+                { "text": "भाग जाना", "correct": true },
+                { "text": "गिनती करना", "correct": false },
+                { "text": "हैरान होना", "correct": false }
+              ],
+              "explanation": "नौ दो ग्यारह होना = भाग जाना।"
+            },
+            "gu": {
+              "stem": "नौ दो ग्यारह होना નો અર્થ છે…",
+              "options": [
+                { "text": "ભાગી જવું", "correct": true },
+                { "text": "ગણતરી કરવી", "correct": false },
+                { "text": "નવાઈ પામવું", "correct": false }
+              ],
+              "explanation": "नौ दो ग्यारह होना = ભાગી જવું."
+            }
+          }
+        },
+        {
+          "id": "eid-chand",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "\"तुम तो ईद का चाँद हो गए हो!\" means you…",
+              "options": [
+                { "text": "have become famous", "correct": false },
+                { "text": "are very happy", "correct": false },
+                { "text": "are seen very rarely", "correct": true }
+              ],
+              "explanation": "ईद का चाँद होना = to be seen very rarely."
+            },
+            "hi": {
+              "stem": "\"तुम तो ईद का चाँद हो गए हो!\" का अर्थ है तुम…",
+              "options": [
+                { "text": "मशहूर हो गए हो", "correct": false },
+                { "text": "बहुत ख़ुश हो", "correct": false },
+                { "text": "बहुत दिनों बाद दिखाई देते हो", "correct": true }
+              ],
+              "explanation": "ईद का चाँद होना = बहुत दिनों बाद दिखाई देना।"
+            },
+            "gu": {
+              "stem": "\"तुम तो ईद का चाँद हो गए हो!\" નો અર્થ છે તમે…",
+              "options": [
+                { "text": "પ્રખ્યાત થઈ ગયા છો", "correct": false },
+                { "text": "ખૂબ ખુશ છો", "correct": false },
+                { "text": "ઘણા દિવસે દેખાઓ છો", "correct": true }
+              ],
+              "explanation": "ईद का चाँद होना = ઘણા દિવસે દેખાવું."
+            }
+          }
+        },
+        {
+          "id": "aankhon-ka-tara",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which मुहावरा means \"very dear\"?",
+              "options": [
+                { "text": "नाक में दम करना", "correct": false },
+                { "text": "आँखों का तारा", "correct": true },
+                { "text": "हाथ पीले करना", "correct": false }
+              ],
+              "explanation": "आँखों का तारा = very dear."
+            },
+            "hi": {
+              "stem": "किस मुहावरे का अर्थ \"बहुत प्यारा\" है?",
+              "options": [
+                { "text": "नाक में दम करना", "correct": false },
+                { "text": "आँखों का तारा", "correct": true },
+                { "text": "हाथ पीले करना", "correct": false }
+              ],
+              "explanation": "आँखों का तारा = बहुत प्यारा।"
+            },
+            "gu": {
+              "stem": "કયા मुहावरे નો અર્થ \"ખૂબ વહાલું\" છે?",
+              "options": [
+                { "text": "नाक में दम करना", "correct": false },
+                { "text": "आँखों का तारा", "correct": true },
+                { "text": "हाथ पीले करना", "correct": false }
+              ],
+              "explanation": "आँखों का तारा = ખૂબ વહાલું."
+            }
+          }
+        },
+        {
+          "id": "daanton-tale",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "जादूगर का खेल देखकर सबने ___",
+              "options": [
+                { "text": "दाँतों तले उँगली दबा ली", "correct": true },
+                { "text": "हाथ पीले कर दिए", "correct": false },
+                { "text": "नौ दो ग्यारह कर दिए", "correct": false }
+              ],
+              "explanation": "Everyone was amazed: दाँतों तले उँगली दबाना."
+            },
+            "hi": {
+              "stem": "जादूगर का खेल देखकर सबने ___",
+              "options": [
+                { "text": "दाँतों तले उँगली दबा ली", "correct": true },
+                { "text": "हाथ पीले कर दिए", "correct": false },
+                { "text": "नौ दो ग्यारह कर दिए", "correct": false }
+              ],
+              "explanation": "सब हैरान हुए: दाँतों तले उँगली दबाना।"
+            },
+            "gu": {
+              "stem": "जादूगर का खेल देखकर सबने ___",
+              "options": [
+                { "text": "दाँतों तले उँगली दबा ली", "correct": true },
+                { "text": "हाथ पीले कर दिए", "correct": false },
+                { "text": "नौ दो ग्यारह कर दिए", "correct": false }
+              ],
+              "explanation": "બધા નવાઈ પામ્યા: दाँतों तले उँगली दबाना."
+            }
+          }
+        },
+        {
+          "id": "naak-mein-dam",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "नाक में दम करना means…",
+              "options": [
+                { "text": "to smell something", "correct": false },
+                { "text": "to trouble a lot", "correct": true },
+                { "text": "to breathe deeply", "correct": false }
+              ],
+              "explanation": "नाक में दम करना = to trouble someone a lot."
+            },
+            "hi": {
+              "stem": "नाक में दम करना का अर्थ है…",
+              "options": [
+                { "text": "कुछ सूँघना", "correct": false },
+                { "text": "बहुत परेशान करना", "correct": true },
+                { "text": "गहरी साँस लेना", "correct": false }
+              ],
+              "explanation": "नाक में दम करना = बहुत परेशान करना।"
+            },
+            "gu": {
+              "stem": "नाक में दम करना નો અર્થ છે…",
+              "options": [
+                { "text": "કંઈક સૂંઘવું", "correct": false },
+                { "text": "ખૂબ હેરાન કરવું", "correct": true },
+                { "text": "ઊંડો શ્વાસ લેવો", "correct": false }
+              ],
+              "explanation": "नाक में दम करना = ખૂબ હેરાન કરવું."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "4e03382bc84018a0",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "3ed5e371e2aff18a",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "b28a372b32de1bba",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

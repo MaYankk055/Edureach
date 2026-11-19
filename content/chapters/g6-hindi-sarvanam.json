@@ -1,0 +1,296 @@
+{
+  "key": "g6-hindi-sarvanam",
+  "board": "CBSE",
+  "grade": 6,
+  "subject": "hindi",
+  "number": 1,
+  "title": { "en": "Pronouns in Hindi (सर्वनाम)", "hi": "सर्वनाम", "gu": "હિન્દીમાં સર્વનામ (सर्वनाम)" },
+  "ncert_ref": "NCERT Hindi (Class 6) grammar: सर्वनाम and its kinds",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g6-hindi-pronoun-kinds",
+      "title": {
+        "en": "Pronouns in Hindi (सर्वनाम)",
+        "hi": "सर्वनाम",
+        "gu": "હિન્દીમાં સર્વનામ (सर्वनाम)"
+      },
+      "est_minutes": 8,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Use सर्वनाम in place of संज्ञा", "Know the main kinds of सर्वनाम"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **सर्वनाम** (sarvanam) is used in place of a noun so it isn't repeated: \"राधा आई। **वह** गाना गाएगी।\"\n\nCommon सर्वनाम: मैं, हम, तुम, आप, वह, वे, यह, ये, कोई, कुछ, कौन, क्या."
+            },
+            {
+              "type": "text",
+              "title": "Kinds",
+              "text": "**पुरुषवाचक** (personal): मैं, तुम, आप, वह.\n**निश्चयवाचक** (pointing out something definite): यह, वह — \"**यह** मेरी किताब है।\"\n**अनिश्चयवाचक** (not definite): कोई, कुछ — \"दरवाज़े पर **कोई** है।\"\n**प्रश्नवाचक** (asking): कौन, क्या — \"**कौन** आया?\"\n**निजवाचक** (oneself): अपने-आप, ख़ुद — \"मैं **ख़ुद** करूँगा।\""
+            },
+            {
+              "type": "example",
+              "problem": "Which kind of सर्वनाम is कुछ in \"दूध में कुछ गिर गया।\"?",
+              "steps": [
+                "We don't know what fell.",
+                "A सर्वनाम for something not definite is अनिश्चयवाचक."
+              ],
+              "answer": "अनिश्चयवाचक"
+            },
+            { "type": "tip", "text": "कौन is used for people, क्या for things: कौन आया? क्या गिरा?" }
+          ],
+          "key_terms": [
+            { "term": "सर्वनाम", "meaning": "a word used in place of a noun" },
+            { "term": "प्रश्नवाचक", "meaning": "a pronoun that asks: कौन, क्या" }
+          ]
+        },
+        "hi": {
+          "objectives": ["संज्ञा की जगह सर्वनाम का प्रयोग करना", "सर्वनाम के मुख्य भेद जानना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "संज्ञा के स्थान पर आने वाले शब्द को **सर्वनाम** कहते हैं, ताकि संज्ञा बार-बार न दोहराई जाए: \"राधा आई। **वह** गाना गाएगी।\"\n\nआम सर्वनाम: मैं, हम, तुम, आप, वह, वे, यह, ये, कोई, कुछ, कौन, क्या।"
+            },
+            {
+              "type": "text",
+              "title": "भेद",
+              "text": "**पुरुषवाचक**: मैं, तुम, आप, वह।\n**निश्चयवाचक** (किसी निश्चित वस्तु की ओर संकेत): यह, वह — \"**यह** मेरी किताब है।\"\n**अनिश्चयवाचक** (निश्चित न हो): कोई, कुछ — \"दरवाज़े पर **कोई** है।\"\n**प्रश्नवाचक** (प्रश्न पूछने के लिए): कौन, क्या — \"**कौन** आया?\"\n**निजवाचक** (स्वयं के लिए): अपने-आप, ख़ुद — \"मैं **ख़ुद** करूँगा।\""
+            },
+            {
+              "type": "example",
+              "problem": "\"दूध में कुछ गिर गया।\" में कुछ किस प्रकार का सर्वनाम है?",
+              "steps": [
+                "हमें पता नहीं कि क्या गिरा।",
+                "अनिश्चित वस्तु के लिए आने वाला सर्वनाम अनिश्चयवाचक है।"
+              ],
+              "answer": "अनिश्चयवाचक"
+            },
+            {
+              "type": "tip",
+              "text": "कौन व्यक्तियों के लिए और क्या वस्तुओं के लिए आता है: कौन आया? क्या गिरा?"
+            }
+          ],
+          "key_terms": [
+            { "term": "सर्वनाम", "meaning": "संज्ञा के स्थान पर आने वाला शब्द" },
+            { "term": "प्रश्नवाचक", "meaning": "प्रश्न पूछने वाला सर्वनाम: कौन, क्या" }
+          ]
+        },
+        "gu": {
+          "objectives": ["સંજ્ઞાની જગ્યાએ सर्वनाम વાપરવું", "सर्वनाम ના મુખ્ય પ્રકાર જાણવા"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "સંજ્ઞાની જગ્યાએ આવતા શબ્દને હિન્દીમાં **सर्वनाम** (સર્વનામ) કહે છે, જેથી સંજ્ઞા વારંવાર ન દોહરાય: \"राधा आई। **वह** गाना गाएगी।\"\n\nસામાન્ય सर्वनाम: मैं, हम, तुम, आप, वह, वे, यह, ये, कोई, कुछ, कौन, क्या."
+            },
+            {
+              "type": "text",
+              "title": "પ્રકાર",
+              "text": "**पुरुषवाचक** (પુરુષવાચક): मैं, तुम, आप, वह.\n**निश्चयवाचक** (ચોક્કસ વસ્તુ તરફ સંકેત): यह, वह — \"**यह** मेरी किताब है।\"\n**अनिश्चयवाचक** (ચોક્કસ નહીં): कोई, कुछ — \"दरवाज़े पर **कोई** है।\"\n**प्रश्नवाचक** (પ્રશ્ન પૂછવા): कौन, क्या — \"**कौन** आया?\"\n**निजवाचक** (પોતાના માટે): अपने-आप, ख़ुद — \"मैं **ख़ुद** करूँगा।\""
+            },
+            {
+              "type": "example",
+              "problem": "\"दूध में कुछ गिर गया।\" માં कुछ કયા પ્રકારનું સર્વનામ છે?",
+              "steps": ["શું પડ્યું તે ખબર નથી.", "અનિશ્ચિત વસ્તુ માટેનું સર્વનામ अनिश्चयवाचक છે."],
+              "answer": "अनिश्चयवाचक"
+            },
+            { "type": "tip", "text": "कौन વ્યક્તિઓ માટે અને क्या વસ્તુઓ માટે વપરાય છે: कौन आया? क्या गिरा?" }
+          ],
+          "key_terms": [
+            { "term": "सर्वनाम (સર્વનામ)", "meaning": "સંજ્ઞાની જગ્યાએ આવતો શબ્દ" },
+            { "term": "प्रश्नवाचक", "meaning": "પ્રશ્ન પૂછતું સર્વનામ: कौन, क्या" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "vah",
+          "type": "fill",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "\"राधा आई। ___ गाना गाएगी।\" (pronoun for राधा)",
+              "answer": "वह",
+              "explanation": "वह replaces राधा."
+            },
+            "hi": {
+              "stem": "\"राधा आई। ___ गाना गाएगी।\" (राधा के लिए सर्वनाम)",
+              "answer": "वह",
+              "explanation": "वह, राधा के स्थान पर आया है।"
+            },
+            "gu": {
+              "stem": "\"राधा आई। ___ गाना गाएगी।\" (राधा માટે સર્વનામ)",
+              "answer": "वह",
+              "explanation": "वह એ राधा ની જગ્યાએ આવ્યું છે."
+            }
+          }
+        },
+        {
+          "id": "prashnavachak",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which is a प्रश्नवाचक सर्वनाम?",
+              "options": [
+                { "text": "कोई", "correct": false },
+                { "text": "कौन", "correct": true },
+                { "text": "ख़ुद", "correct": false }
+              ],
+              "explanation": "कौन asks a question."
+            },
+            "hi": {
+              "stem": "प्रश्नवाचक सर्वनाम कौन-सा है?",
+              "options": [
+                { "text": "कोई", "correct": false },
+                { "text": "कौन", "correct": true },
+                { "text": "ख़ुद", "correct": false }
+              ],
+              "explanation": "कौन से प्रश्न पूछा जाता है।"
+            },
+            "gu": {
+              "stem": "प्रश्नवाचक सर्वनाम કયું છે?",
+              "options": [
+                { "text": "कोई", "correct": false },
+                { "text": "कौन", "correct": true },
+                { "text": "ख़ुद", "correct": false }
+              ],
+              "explanation": "कौन વડે પ્રશ્ન પુછાય છે."
+            }
+          }
+        },
+        {
+          "id": "nijvachak",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "\"मैं अपना काम ख़ुद करता हूँ।\" ख़ुद is…",
+              "options": [
+                { "text": "पुरुषवाचक", "correct": false },
+                { "text": "प्रश्नवाचक", "correct": false },
+                { "text": "निजवाचक", "correct": true }
+              ],
+              "explanation": "ख़ुद refers to oneself: निजवाचक."
+            },
+            "hi": {
+              "stem": "\"मैं अपना काम ख़ुद करता हूँ।\" ख़ुद है…",
+              "options": [
+                { "text": "पुरुषवाचक", "correct": false },
+                { "text": "प्रश्नवाचक", "correct": false },
+                { "text": "निजवाचक", "correct": true }
+              ],
+              "explanation": "ख़ुद स्वयं के लिए आया है: निजवाचक।"
+            },
+            "gu": {
+              "stem": "\"मैं अपना काम ख़ुद करता हूँ।\" ख़ुद છે…",
+              "options": [
+                { "text": "पुरुषवाचक", "correct": false },
+                { "text": "प्रश्नवाचक", "correct": false },
+                { "text": "निजवाचक", "correct": true }
+              ],
+              "explanation": "ख़ुद પોતાના માટે આવ્યું છે: निजवाचक."
+            }
+          }
+        },
+        {
+          "id": "koi",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "\"बाहर कोई खड़ा है।\" कोई is…",
+              "options": [
+                { "text": "अनिश्चयवाचक", "correct": true },
+                { "text": "निश्चयवाचक", "correct": false },
+                { "text": "प्रश्नवाचक", "correct": false }
+              ],
+              "explanation": "We don't know who it is: अनिश्चयवाचक."
+            },
+            "hi": {
+              "stem": "\"बाहर कोई खड़ा है।\" कोई है…",
+              "options": [
+                { "text": "अनिश्चयवाचक", "correct": true },
+                { "text": "निश्चयवाचक", "correct": false },
+                { "text": "प्रश्नवाचक", "correct": false }
+              ],
+              "explanation": "पता नहीं कौन है: अनिश्चयवाचक।"
+            },
+            "gu": {
+              "stem": "\"बाहर कोई खड़ा है।\" कोई છે…",
+              "options": [
+                { "text": "अनिश्चयवाचक", "correct": true },
+                { "text": "निश्चयवाचक", "correct": false },
+                { "text": "प्रश्नवाचक", "correct": false }
+              ],
+              "explanation": "કોણ છે તે ખબર નથી: अनिश्चयवाचक."
+            }
+          }
+        },
+        {
+          "id": "kya-things",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "\"मेज़ पर ___ रखा है?\" (asking about a thing)",
+              "options": [
+                { "text": "कौन", "correct": false },
+                { "text": "क्या", "correct": true },
+                { "text": "कोई", "correct": false }
+              ],
+              "explanation": "For things we ask with क्या."
+            },
+            "hi": {
+              "stem": "\"मेज़ पर ___ रखा है?\" (वस्तु के बारे में पूछना)",
+              "options": [
+                { "text": "कौन", "correct": false },
+                { "text": "क्या", "correct": true },
+                { "text": "कोई", "correct": false }
+              ],
+              "explanation": "वस्तुओं के लिए क्या से पूछते हैं।"
+            },
+            "gu": {
+              "stem": "\"मेज़ पर ___ रखा है?\" (વસ્તુ વિશે પૂછવું)",
+              "options": [
+                { "text": "कौन", "correct": false },
+                { "text": "क्या", "correct": true },
+                { "text": "कोई", "correct": false }
+              ],
+              "explanation": "વસ્તુઓ માટે क्या થી પૂછીએ છીએ."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "42f86affd861ae24",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "66802cb99997867e",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "fc847aa14278f410",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

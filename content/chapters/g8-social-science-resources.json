@@ -1,0 +1,337 @@
+{
+  "key": "g8-social-science-resources",
+  "board": "CBSE",
+  "grade": 8,
+  "subject": "social_science",
+  "number": 1,
+  "title": { "en": "Resources", "hi": "संसाधन", "gu": "સંસાધનો" },
+  "ncert_ref": "NCERT Social Science (Class 8), Geography: resources and their conservation",
+  "source": "ncert-social-science-6-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g8-sst-resource-types",
+      "title": { "en": "Resources", "hi": "संसाधन", "gu": "સંસાધનો" },
+      "est_minutes": 9,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Classify resources",
+            "Tell renewable from non-renewable resources",
+            "Explain sustainable development"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Anything that meets our needs and has value is a **resource**: water, soil, trees, a bicycle, a skilled teacher.\n\n**Natural resources** come from nature: air, water, soil, minerals.\n**Human-made resources** are made by people from natural ones: buildings, roads, machines.\n**Human resources** are people themselves, with their knowledge and skills."
+            },
+            {
+              "type": "text",
+              "title": "Renewable or not",
+              "text": "**Renewable** resources are replaced quickly by nature: sunlight, wind, water (if used carefully), forests (if replanted).\n**Non-renewable** resources have a limited stock and take millions of years to form: coal, petroleum, natural gas, minerals."
+            },
+            {
+              "type": "text",
+              "title": "For the future",
+              "text": "**Sustainable development** means using resources carefully so that our needs are met and enough is left for future generations. Reduce, reuse, recycle."
+            },
+            {
+              "type": "example",
+              "problem": "Is coal renewable or non-renewable?",
+              "steps": [
+                "Coal forms from plants buried for millions of years.",
+                "Once used, it cannot be replaced in our lifetime."
+              ],
+              "answer": "Non-renewable"
+            }
+          ],
+          "key_terms": [
+            { "term": "resource", "meaning": "anything that is useful and has value" },
+            { "term": "renewable resource", "meaning": "one that nature replaces quickly" },
+            {
+              "term": "sustainable development",
+              "meaning": "meeting today's needs while saving resources for the future"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "संसाधनों का वर्गीकरण करना",
+            "नवीकरणीय और अनवीकरणीय संसाधनों में अंतर करना",
+            "सतत पोषणीय विकास समझाना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "जो चीज़ हमारी ज़रूरत पूरी करे और जिसका मूल्य हो, वह **संसाधन** है: पानी, मिट्टी, पेड़, साइकिल, एक कुशल शिक्षक।\n\n**प्राकृतिक संसाधन** प्रकृति से मिलते हैं: हवा, पानी, मिट्टी, खनिज।\n**मानव-निर्मित संसाधन** लोग प्राकृतिक संसाधनों से बनाते हैं: इमारतें, सड़कें, मशीनें।\n**मानव संसाधन** स्वयं लोग हैं, अपने ज्ञान और कौशल के साथ।"
+            },
+            {
+              "type": "text",
+              "title": "नवीकरणीय या नहीं",
+              "text": "**नवीकरणीय** संसाधन प्रकृति जल्दी फिर से भर देती है: धूप, पवन, पानी (सावधानी से प्रयोग करें तो), वन (फिर से लगाए जाएँ तो)।\n**अनवीकरणीय** संसाधनों का भंडार सीमित है और उन्हें बनने में लाखों वर्ष लगते हैं: कोयला, पेट्रोलियम, प्राकृतिक गैस, खनिज।"
+            },
+            {
+              "type": "text",
+              "title": "भविष्य के लिए",
+              "text": "**सतत पोषणीय विकास** का अर्थ है संसाधनों का सावधानी से प्रयोग, ताकि हमारी ज़रूरतें पूरी हों और आने वाली पीढ़ियों के लिए भी बचे। कम प्रयोग, फिर से प्रयोग, पुनर्चक्रण।"
+            },
+            {
+              "type": "example",
+              "problem": "कोयला नवीकरणीय है या अनवीकरणीय?",
+              "steps": [
+                "कोयला लाखों वर्षों तक दबे पौधों से बनता है।",
+                "एक बार प्रयोग होने पर हमारे जीवनकाल में फिर नहीं बन सकता।"
+              ],
+              "answer": "अनवीकरणीय"
+            }
+          ],
+          "key_terms": [
+            { "term": "संसाधन", "meaning": "जो उपयोगी हो और जिसका मूल्य हो" },
+            { "term": "नवीकरणीय संसाधन", "meaning": "जिसे प्रकृति जल्दी फिर से भर दे" },
+            {
+              "term": "सतत पोषणीय विकास",
+              "meaning": "आज की ज़रूरतें पूरी करते हुए भविष्य के लिए संसाधन बचाना"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "સંસાધનોનું વર્ગીકરણ કરવું",
+            "પુનઃપ્રાપ્ય અને અપુનઃપ્રાપ્ય સંસાધનો વચ્ચે તફાવત કરવો",
+            "ટકાઉ વિકાસ સમજાવવો"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "જે વસ્તુ આપણી જરૂરિયાત પૂરી કરે અને જેનું મૂલ્ય હોય, તે **સંસાધન** છે: પાણી, જમીન, વૃક્ષો, સાઇકલ, એક કુશળ શિક્ષક.\n\n**કુદરતી સંસાધનો** કુદરતમાંથી મળે છે: હવા, પાણી, જમીન, ખનિજો.\n**માનવસર્જિત સંસાધનો** લોકો કુદરતી સંસાધનોમાંથી બનાવે છે: ઇમારતો, રસ્તા, યંત્રો.\n**માનવ સંસાધન** એ પોતે લોકો છે, તેમના જ્ઞાન અને કૌશલ્ય સાથે."
+            },
+            {
+              "type": "text",
+              "title": "પુનઃપ્રાપ્ય કે નહીં",
+              "text": "**પુનઃપ્રાપ્ય** સંસાધનો કુદરત ઝડપથી ફરી ભરી દે છે: સૂર્યપ્રકાશ, પવન, પાણી (કાળજીથી વાપરીએ તો), જંગલો (ફરી વાવીએ તો).\n**અપુનઃપ્રાપ્ય** સંસાધનોનો જથ્થો મર્યાદિત છે અને તેમને બનતાં લાખો વર્ષ લાગે છે: કોલસો, પેટ્રોલિયમ, કુદરતી વાયુ, ખનિજો."
+            },
+            {
+              "type": "text",
+              "title": "ભવિષ્ય માટે",
+              "text": "**ટકાઉ વિકાસ** એટલે સંસાધનોનો કાળજીપૂર્વક ઉપયોગ, જેથી આપણી જરૂરિયાતો પૂરી થાય અને ભાવિ પેઢીઓ માટે પણ બચે. ઓછો ઉપયોગ, ફરી ઉપયોગ, પુનઃચક્રણ."
+            },
+            {
+              "type": "example",
+              "problem": "કોલસો પુનઃપ્રાપ્ય છે કે અપુનઃપ્રાપ્ય?",
+              "steps": [
+                "કોલસો લાખો વર્ષ સુધી દટાયેલી વનસ્પતિમાંથી બને છે.",
+                "એક વાર વપરાયા પછી આપણા જીવનકાળમાં ફરી બની શકતો નથી."
+              ],
+              "answer": "અપુનઃપ્રાપ્ય"
+            }
+          ],
+          "key_terms": [
+            { "term": "સંસાધન", "meaning": "જે ઉપયોગી હોય અને જેનું મૂલ્ય હોય" },
+            { "term": "પુનઃપ્રાપ્ય સંસાધન", "meaning": "જેને કુદરત ઝડપથી ફરી ભરી દે" },
+            { "term": "ટકાઉ વિકાસ", "meaning": "આજની જરૂરિયાતો પૂરી કરતાં ભવિષ્ય માટે સંસાધનો બચાવવાં" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "renewable",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which is a renewable resource?",
+              "options": [
+                { "text": "Petroleum", "correct": false },
+                { "text": "Sunlight", "correct": true },
+                { "text": "Coal", "correct": false }
+              ],
+              "explanation": "Sunlight is replaced every day by nature."
+            },
+            "hi": {
+              "stem": "कौन-सा नवीकरणीय संसाधन है?",
+              "options": [
+                { "text": "पेट्रोलियम", "correct": false },
+                { "text": "धूप", "correct": true },
+                { "text": "कोयला", "correct": false }
+              ],
+              "explanation": "धूप प्रकृति हर दिन फिर से देती है।"
+            },
+            "gu": {
+              "stem": "કયું પુનઃપ્રાપ્ય સંસાધન છે?",
+              "options": [
+                { "text": "પેટ્રોલિયમ", "correct": false },
+                { "text": "સૂર્યપ્રકાશ", "correct": true },
+                { "text": "કોલસો", "correct": false }
+              ],
+              "explanation": "સૂર્યપ્રકાશ કુદરત દરરોજ ફરી આપે છે."
+            }
+          }
+        },
+        {
+          "id": "human-made",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A bridge is a…",
+              "options": [
+                { "text": "natural resource", "correct": false },
+                { "text": "human resource", "correct": false },
+                { "text": "human-made resource", "correct": true }
+              ],
+              "explanation": "People build bridges from natural materials: human-made."
+            },
+            "hi": {
+              "stem": "पुल एक…",
+              "options": [
+                { "text": "प्राकृतिक संसाधन है", "correct": false },
+                { "text": "मानव संसाधन है", "correct": false },
+                { "text": "मानव-निर्मित संसाधन है", "correct": true }
+              ],
+              "explanation": "लोग प्राकृतिक सामग्री से पुल बनाते हैं: मानव-निर्मित।"
+            },
+            "gu": {
+              "stem": "પુલ એક…",
+              "options": [
+                { "text": "કુદરતી સંસાધન છે", "correct": false },
+                { "text": "માનવ સંસાધન છે", "correct": false },
+                { "text": "માનવસર્જિત સંસાધન છે", "correct": true }
+              ],
+              "explanation": "લોકો કુદરતી સામગ્રીમાંથી પુલ બનાવે છે: માનવસર્જિત."
+            }
+          }
+        },
+        {
+          "id": "sustainable",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Sustainable development means…",
+              "options": [
+                { "text": "using resources so that some are left for the future", "correct": true },
+                { "text": "using all resources as fast as possible", "correct": false },
+                { "text": "never using any resources", "correct": false }
+              ],
+              "explanation": "We meet our needs while saving resources for future generations."
+            },
+            "hi": {
+              "stem": "सतत पोषणीय विकास का अर्थ है…",
+              "options": [
+                { "text": "संसाधनों का ऐसा प्रयोग कि भविष्य के लिए भी बचें", "correct": true },
+                { "text": "सभी संसाधनों का जल्दी से जल्दी प्रयोग", "correct": false },
+                { "text": "कभी कोई संसाधन प्रयोग न करना", "correct": false }
+              ],
+              "explanation": "हम अपनी ज़रूरतें पूरी करते हुए आने वाली पीढ़ियों के लिए संसाधन बचाते हैं।"
+            },
+            "gu": {
+              "stem": "ટકાઉ વિકાસ એટલે…",
+              "options": [
+                { "text": "સંસાધનોનો એવો ઉપયોગ કે ભવિષ્ય માટે પણ બચે", "correct": true },
+                { "text": "બધાં સંસાધનોનો શક્ય તેટલો ઝડપી ઉપયોગ", "correct": false },
+                { "text": "ક્યારેય કોઈ સંસાધન ન વાપરવું", "correct": false }
+              ],
+              "explanation": "આપણે આપણી જરૂરિયાતો પૂરી કરતાં ભાવિ પેઢીઓ માટે સંસાધનો બચાવીએ છીએ."
+            }
+          }
+        },
+        {
+          "id": "human-resource",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "A skilled doctor is an example of a…",
+              "options": [
+                { "text": "natural resource", "correct": false },
+                { "text": "human resource", "correct": true },
+                { "text": "non-renewable resource", "correct": false }
+              ],
+              "explanation": "People and their skills are human resources."
+            },
+            "hi": {
+              "stem": "एक कुशल डॉक्टर किसका उदाहरण है?",
+              "options": [
+                { "text": "प्राकृतिक संसाधन", "correct": false },
+                { "text": "मानव संसाधन", "correct": true },
+                { "text": "अनवीकरणीय संसाधन", "correct": false }
+              ],
+              "explanation": "लोग और उनका कौशल मानव संसाधन हैं।"
+            },
+            "gu": {
+              "stem": "એક કુશળ ડૉક્ટર શેનું ઉદાહરણ છે?",
+              "options": [
+                { "text": "કુદરતી સંસાધન", "correct": false },
+                { "text": "માનવ સંસાધન", "correct": true },
+                { "text": "અપુનઃપ્રાપ્ય સંસાધન", "correct": false }
+              ],
+              "explanation": "લોકો અને તેમનું કૌશલ્ય માનવ સંસાધન છે."
+            }
+          }
+        },
+        {
+          "id": "non-renewable",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "Which is non-renewable?",
+              "options": [
+                { "text": "Natural gas", "correct": true },
+                { "text": "Wind", "correct": false },
+                { "text": "Water in rivers", "correct": false }
+              ],
+              "explanation": "Natural gas takes millions of years to form."
+            },
+            "hi": {
+              "stem": "कौन-सा अनवीकरणीय है?",
+              "options": [
+                { "text": "प्राकृतिक गैस", "correct": true },
+                { "text": "पवन", "correct": false },
+                { "text": "नदियों का पानी", "correct": false }
+              ],
+              "explanation": "प्राकृतिक गैस को बनने में लाखों वर्ष लगते हैं।"
+            },
+            "gu": {
+              "stem": "કયું અપુનઃપ્રાપ્ય છે?",
+              "options": [
+                { "text": "કુદરતી વાયુ", "correct": true },
+                { "text": "પવન", "correct": false },
+                { "text": "નદીઓનું પાણી", "correct": false }
+              ],
+              "explanation": "કુદરતી વાયુને બનતાં લાખો વર્ષ લાગે છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "b212d0d4cddc7c26",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "88d2a4d74141bbdf",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "01b68b9a7eafc128",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

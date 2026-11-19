@@ -1,0 +1,294 @@
+{
+  "key": "g8-english-articles",
+  "board": "CBSE",
+  "grade": 8,
+  "subject": "english",
+  "number": 1,
+  "title": {
+    "en": "Articles: a, an and the",
+    "hi": "आर्टिकल: a, an और the (अंग्रेज़ी)",
+    "gu": "આર્ટિકલ: a, an અને the (અંગ્રેજી)"
+  },
+  "ncert_ref": "NCERT English (Class 8) learning outcome: uses determiners and articles correctly",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g8-english-a-an-the",
+      "title": {
+        "en": "Articles: a, an and the",
+        "hi": "आर्टिकल: a, an और the (अंग्रेज़ी)",
+        "gu": "આર્ટિકલ: a, an અને the (અંગ્રેજી)"
+      },
+      "est_minutes": 8,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Choose between a and an by sound", "Use the for something specific"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**a** and **an** mean \"one\" and are used with singular nouns that are not specific: a pen, an apple.\n\nUse **an** before a vowel **sound** and **a** before a consonant **sound**."
+            },
+            {
+              "type": "text",
+              "title": "Sound, not spelling",
+              "text": "It is the sound, not the letter, that matters:\n\n**an** hour (h is silent), **an** honest man\n**a** university (sounds like \"you\"), **a** one-rupee coin (sounds like \"won\")"
+            },
+            {
+              "type": "text",
+              "title": "The",
+              "text": "Use **the** for something specific or already known: \"I saw a dog. **The** dog was barking.\" Also: the sun, the moon, the Ganga, the Himalayas."
+            },
+            {
+              "type": "example",
+              "problem": "Fill in: \"She is ___ engineer.\"",
+              "steps": ["engineer starts with a vowel sound \"e\".", "Use an."],
+              "answer": "She is an engineer."
+            }
+          ],
+          "key_terms": [
+            { "term": "indefinite article", "meaning": "a or an: any one, not a specific one" },
+            { "term": "definite article", "meaning": "the: a specific or known one" }
+          ]
+        },
+        "hi": {
+          "objectives": ["आवाज़ के आधार पर a और an में से चुनना", "किसी ख़ास चीज़ के लिए the लगाना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**a** और **an** का अर्थ \"एक\" है और ये ऐसी एकवचन संज्ञाओं के साथ आते हैं जो कोई ख़ास न हों: a pen, an apple।\n\nस्वर की **आवाज़** से पहले **an** और व्यंजन की **आवाज़** से पहले **a** लगाओ।"
+            },
+            {
+              "type": "text",
+              "title": "आवाज़, वर्तनी नहीं",
+              "text": "अक्षर नहीं, आवाज़ मायने रखती है:\n\n**an** hour (h नहीं बोला जाता), **an** honest man\n**a** university (\"यू\" जैसी आवाज़), **a** one-rupee coin (\"वन\" जैसी आवाज़)"
+            },
+            {
+              "type": "text",
+              "title": "The",
+              "text": "किसी ख़ास या पहले से जानी हुई चीज़ के लिए **the** लगाओ: \"I saw a dog. **The** dog was barking.\" ये भी: the sun, the moon, the Ganga, the Himalayas।"
+            },
+            {
+              "type": "example",
+              "problem": "भरो: \"She is ___ engineer.\"",
+              "steps": ["engineer स्वर की आवाज़ \"ए\" से शुरू होता है।", "an लगाओ।"],
+              "answer": "She is an engineer."
+            }
+          ],
+          "key_terms": [
+            { "term": "indefinite article", "meaning": "a या an: कोई भी एक, ख़ास नहीं" },
+            { "term": "definite article", "meaning": "the: कोई ख़ास या जाना-पहचाना" }
+          ]
+        },
+        "gu": {
+          "objectives": ["અવાજના આધારે a અને an માંથી પસંદ કરવું", "કોઈ ચોક્કસ વસ્તુ માટે the વાપરવું"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**a** અને **an** નો અર્થ \"એક\" છે અને તે એવી એકવચન સંજ્ઞાઓ સાથે આવે છે જે ચોક્કસ ન હોય: a pen, an apple.\n\nસ્વરના **અવાજ** પહેલાં **an** અને વ્યંજનના **અવાજ** પહેલાં **a** વાપરો."
+            },
+            {
+              "type": "text",
+              "title": "અવાજ, જોડણી નહીં",
+              "text": "અક્ષર નહીં, અવાજ મહત્ત્વનો છે:\n\n**an** hour (h બોલાતો નથી), **an** honest man\n**a** university (\"યુ\" જેવો અવાજ), **a** one-rupee coin (\"વન\" જેવો અવાજ)"
+            },
+            {
+              "type": "text",
+              "title": "The",
+              "text": "કોઈ ચોક્કસ કે પહેલેથી જાણીતી વસ્તુ માટે **the** વાપરો: \"I saw a dog. **The** dog was barking.\" આ પણ: the sun, the moon, the Ganga, the Himalayas."
+            },
+            {
+              "type": "example",
+              "problem": "ભરો: \"She is ___ engineer.\"",
+              "steps": ["engineer સ્વરના અવાજ \"એ\" થી શરૂ થાય છે.", "an વાપરો."],
+              "answer": "She is an engineer."
+            }
+          ],
+          "key_terms": [
+            { "term": "indefinite article", "meaning": "a કે an: કોઈ પણ એક, ચોક્કસ નહીં" },
+            { "term": "definite article", "meaning": "the: કોઈ ચોક્કસ કે જાણીતું" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "an-umbrella",
+          "type": "fill",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "I need ___ umbrella.",
+              "answer": "an",
+              "explanation": "umbrella starts with a vowel sound."
+            },
+            "hi": {
+              "stem": "I need ___ umbrella.",
+              "answer": "an",
+              "explanation": "umbrella स्वर की आवाज़ से शुरू होता है।"
+            },
+            "gu": {
+              "stem": "I need ___ umbrella.",
+              "answer": "an",
+              "explanation": "umbrella સ્વરના અવાજથી શરૂ થાય છે."
+            }
+          }
+        },
+        {
+          "id": "an-hour",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "We waited for ___ hour.",
+              "options": [
+                { "text": "a", "correct": false },
+                { "text": "an", "correct": true },
+                { "text": "the", "correct": false }
+              ],
+              "hint": "Is the h pronounced?",
+              "explanation": "The h in hour is silent, so it starts with a vowel sound: an hour."
+            },
+            "hi": {
+              "stem": "We waited for ___ hour.",
+              "options": [
+                { "text": "a", "correct": false },
+                { "text": "an", "correct": true },
+                { "text": "the", "correct": false }
+              ],
+              "hint": "क्या h बोला जाता है?",
+              "explanation": "hour में h नहीं बोला जाता, इसलिए स्वर की आवाज़ से शुरू होता है: an hour।"
+            },
+            "gu": {
+              "stem": "We waited for ___ hour.",
+              "options": [
+                { "text": "a", "correct": false },
+                { "text": "an", "correct": true },
+                { "text": "the", "correct": false }
+              ],
+              "hint": "શું h બોલાય છે?",
+              "explanation": "hour માં h બોલાતો નથી, તેથી તે સ્વરના અવાજથી શરૂ થાય છે: an hour."
+            }
+          }
+        },
+        {
+          "id": "a-university",
+          "type": "mcq",
+          "difficulty": 0.6,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "He studies at ___ university.",
+              "options": [
+                { "text": "a", "correct": true },
+                { "text": "an", "correct": false }
+              ],
+              "hint": "Say the word aloud.",
+              "explanation": "university begins with a \"yoo\" (consonant) sound, so a university."
+            },
+            "hi": {
+              "stem": "He studies at ___ university.",
+              "options": [
+                { "text": "a", "correct": true },
+                { "text": "an", "correct": false }
+              ],
+              "hint": "शब्द ज़ोर से बोलो।",
+              "explanation": "university \"यू\" (व्यंजन) की आवाज़ से शुरू होता है, इसलिए a university।"
+            },
+            "gu": {
+              "stem": "He studies at ___ university.",
+              "options": [
+                { "text": "a", "correct": true },
+                { "text": "an", "correct": false }
+              ],
+              "hint": "શબ્દ મોટેથી બોલો.",
+              "explanation": "university \"યુ\" (વ્યંજન) ના અવાજથી શરૂ થાય છે, તેથી a university."
+            }
+          }
+        },
+        {
+          "id": "the-sun",
+          "type": "fill",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "___ sun rises in the east.",
+              "answer": "The",
+              "explanation": "There is only one sun, so we use the."
+            },
+            "hi": {
+              "stem": "___ sun rises in the east.",
+              "answer": "The",
+              "explanation": "सूरज एक ही है, इसलिए the लगता है।"
+            },
+            "gu": {
+              "stem": "___ sun rises in the east.",
+              "answer": "The",
+              "explanation": "સૂર્ય એક જ છે, તેથી the વપરાય છે."
+            }
+          }
+        },
+        {
+          "id": "specific-the",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "\"I bought a pen. ___ pen writes well.\"",
+              "options": [
+                { "text": "A", "correct": false },
+                { "text": "An", "correct": false },
+                { "text": "The", "correct": true }
+              ],
+              "explanation": "The pen is now known (the one I bought), so use The."
+            },
+            "hi": {
+              "stem": "\"I bought a pen. ___ pen writes well.\"",
+              "options": [
+                { "text": "A", "correct": false },
+                { "text": "An", "correct": false },
+                { "text": "The", "correct": true }
+              ],
+              "explanation": "अब पेन जाना-पहचाना है (जो मैंने ख़रीदा), इसलिए The लगेगा।"
+            },
+            "gu": {
+              "stem": "\"I bought a pen. ___ pen writes well.\"",
+              "options": [
+                { "text": "A", "correct": false },
+                { "text": "An", "correct": false },
+                { "text": "The", "correct": true }
+              ],
+              "explanation": "હવે પેન જાણીતી છે (જે મેં ખરીદી), તેથી The આવશે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "5fd6f234a1caea9d",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "cf185829cf74487c",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "459defcbe2774ceb",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

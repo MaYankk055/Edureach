@@ -1,0 +1,290 @@
+{
+  "key": "g3-english-singular-plural",
+  "board": "CBSE",
+  "grade": 3,
+  "subject": "english",
+  "number": 1,
+  "title": { "en": "One and many", "hi": "एकवचन और बहुवचन (अंग्रेज़ी)", "gu": "એકવચન અને બહુવચન (અંગ્રેજી)" },
+  "ncert_ref": "NCERT English (Class 3) learning outcome: uses singular and plural forms",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g3-english-plurals",
+      "title": {
+        "en": "One and many",
+        "hi": "एकवचन और बहुवचन (अंग्रेज़ी)",
+        "gu": "એકવચન અને બહુવચન (અંગ્રેજી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Make plurals with -s and -es", "Learn a few special plurals"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Singular** means one; **plural** means more than one. Most words add **-s**: one cat → two cats, one book → many books."
+            },
+            {
+              "type": "text",
+              "title": "Adding -es",
+              "text": "Words ending in s, x, ch or sh add **-es**: bus → buses, box → boxes, bench → benches, dish → dishes."
+            },
+            {
+              "type": "text",
+              "title": "Special words",
+              "text": "Some words change: man → men, woman → women, child → children, foot → feet, tooth → teeth, mouse → mice."
+            },
+            {
+              "type": "example",
+              "problem": "Write the plural of \"fox\".",
+              "steps": ["fox ends in x.", "Add -es."],
+              "answer": "foxes"
+            },
+            {
+              "type": "tip",
+              "text": "Say the word aloud. If you hear an extra sound (box-es), the word usually takes -es."
+            }
+          ],
+          "key_terms": [
+            { "term": "singular", "meaning": "one" },
+            { "term": "plural", "meaning": "more than one" }
+          ]
+        },
+        "hi": {
+          "objectives": ["-s और -es लगाकर बहुवचन बनाना", "कुछ ख़ास बहुवचन सीखना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Singular** (एकवचन) का अर्थ है एक; **plural** (बहुवचन) का अर्थ है एक से ज़्यादा। ज़्यादातर शब्दों में **-s** जुड़ता है: one cat → two cats, one book → many books।"
+            },
+            {
+              "type": "text",
+              "title": "-es लगाना",
+              "text": "जो शब्द s, x, ch या sh पर ख़त्म होते हैं, उनमें **-es** जुड़ता है: bus → buses, box → boxes, bench → benches, dish → dishes।"
+            },
+            {
+              "type": "text",
+              "title": "ख़ास शब्द",
+              "text": "कुछ शब्द बदल जाते हैं: man → men, woman → women, child → children, foot → feet, tooth → teeth, mouse → mice।"
+            },
+            {
+              "type": "example",
+              "problem": "\"fox\" का बहुवचन लिखो।",
+              "steps": ["fox, x पर ख़त्म होता है।", "-es लगाओ।"],
+              "answer": "foxes"
+            },
+            {
+              "type": "tip",
+              "text": "शब्द ज़ोर से बोलो। अगर एक अतिरिक्त आवाज़ सुनाई दे (box-es), तो आमतौर पर -es लगता है।"
+            }
+          ],
+          "key_terms": [
+            { "term": "singular (एकवचन)", "meaning": "एक" },
+            { "term": "plural (बहुवचन)", "meaning": "एक से ज़्यादा" }
+          ]
+        },
+        "gu": {
+          "objectives": ["-s અને -es ઉમેરીને બહુવચન બનાવવું", "થોડાં ખાસ બહુવચન શીખવાં"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Singular** (એકવચન) એટલે એક; **plural** (બહુવચન) એટલે એકથી વધુ. મોટા ભાગના શબ્દોમાં **-s** ઉમેરાય છે: one cat → two cats, one book → many books."
+            },
+            {
+              "type": "text",
+              "title": "-es ઉમેરવું",
+              "text": "જે શબ્દો s, x, ch કે sh થી પૂરા થાય, તેમાં **-es** ઉમેરાય છે: bus → buses, box → boxes, bench → benches, dish → dishes."
+            },
+            {
+              "type": "text",
+              "title": "ખાસ શબ્દો",
+              "text": "કેટલાક શબ્દો બદલાય છે: man → men, woman → women, child → children, foot → feet, tooth → teeth, mouse → mice."
+            },
+            {
+              "type": "example",
+              "problem": "\"fox\" નું બહુવચન લખો.",
+              "steps": ["fox એ x થી પૂરો થાય છે.", "-es ઉમેરો."],
+              "answer": "foxes"
+            },
+            {
+              "type": "tip",
+              "text": "શબ્દ મોટેથી બોલો. જો એક વધારાનો અવાજ સંભળાય (box-es), તો સામાન્ય રીતે -es લાગે છે."
+            }
+          ],
+          "key_terms": [
+            { "term": "singular (એકવચન)", "meaning": "એક" },
+            { "term": "plural (બહુવચન)", "meaning": "એકથી વધુ" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "plural-tree",
+          "type": "fill",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "one tree, two ___",
+              "answer": "trees",
+              "explanation": "Most words add -s: trees."
+            },
+            "hi": {
+              "stem": "one tree, two ___",
+              "answer": "trees",
+              "explanation": "ज़्यादातर शब्दों में -s जुड़ता है: trees।"
+            },
+            "gu": {
+              "stem": "one tree, two ___",
+              "answer": "trees",
+              "explanation": "મોટા ભાગના શબ્દોમાં -s ઉમેરાય છે: trees."
+            }
+          }
+        },
+        {
+          "id": "plural-bus",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "one bus, three ___",
+              "answer": "buses",
+              "hint": "bus ends in s.",
+              "explanation": "Words ending in s add -es: buses."
+            },
+            "hi": {
+              "stem": "one bus, three ___",
+              "answer": "buses",
+              "hint": "bus, s पर ख़त्म होता है।",
+              "explanation": "s पर ख़त्म होने वाले शब्दों में -es जुड़ता है: buses।"
+            },
+            "gu": {
+              "stem": "one bus, three ___",
+              "answer": "buses",
+              "hint": "bus એ s થી પૂરો થાય છે.",
+              "explanation": "s થી પૂરા થતા શબ્દોમાં -es ઉમેરાય છે: buses."
+            }
+          }
+        },
+        {
+          "id": "plural-child",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What is the plural of child?",
+              "options": [
+                { "text": "childs", "correct": false },
+                { "text": "childes", "correct": false },
+                { "text": "children", "correct": true }
+              ],
+              "explanation": "child is a special word: one child, many children."
+            },
+            "hi": {
+              "stem": "child का बहुवचन क्या है?",
+              "options": [
+                { "text": "childs", "correct": false },
+                { "text": "childes", "correct": false },
+                { "text": "children", "correct": true }
+              ],
+              "explanation": "child एक ख़ास शब्द है: one child, many children।"
+            },
+            "gu": {
+              "stem": "child નું બહુવચન શું છે?",
+              "options": [
+                { "text": "childs", "correct": false },
+                { "text": "childes", "correct": false },
+                { "text": "children", "correct": true }
+              ],
+              "explanation": "child એક ખાસ શબ્દ છે: one child, many children."
+            }
+          }
+        },
+        {
+          "id": "plural-foot",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "What is the plural of foot?",
+              "options": [
+                { "text": "feet", "correct": true },
+                { "text": "foots", "correct": false },
+                { "text": "footes", "correct": false }
+              ],
+              "explanation": "foot → feet, like tooth → teeth."
+            },
+            "hi": {
+              "stem": "foot का बहुवचन क्या है?",
+              "options": [
+                { "text": "feet", "correct": true },
+                { "text": "foots", "correct": false },
+                { "text": "footes", "correct": false }
+              ],
+              "explanation": "foot → feet, जैसे tooth → teeth।"
+            },
+            "gu": {
+              "stem": "foot નું બહુવચન શું છે?",
+              "options": [
+                { "text": "feet", "correct": true },
+                { "text": "foots", "correct": false },
+                { "text": "footes", "correct": false }
+              ],
+              "explanation": "foot → feet, જેમ tooth → teeth."
+            }
+          }
+        },
+        {
+          "id": "plural-dish",
+          "type": "fill",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "one dish, four ___",
+              "answer": "dishes",
+              "explanation": "dish ends in sh, so add -es."
+            },
+            "hi": {
+              "stem": "one dish, four ___",
+              "answer": "dishes",
+              "explanation": "dish, sh पर ख़त्म होता है, इसलिए -es लगाओ।"
+            },
+            "gu": {
+              "stem": "one dish, four ___",
+              "answer": "dishes",
+              "explanation": "dish એ sh થી પૂરો થાય છે, તેથી -es ઉમેરો."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "adfbccf088253eb6",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "65be3f3f41c482b4",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "6a252d5a32e2a341",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

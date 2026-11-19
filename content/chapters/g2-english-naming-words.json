@@ -1,0 +1,307 @@
+{
+  "key": "g2-english-naming-words",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "english",
+  "number": 1,
+  "title": { "en": "Naming words", "hi": "नाम वाले शब्द (अंग्रेज़ी)", "gu": "નામવાચક શબ્દો (અંગ્રેજી)" },
+  "ncert_ref": "NCERT English (Class 2) learning outcome: identifies naming words",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g2-english-nouns",
+      "title": { "en": "Naming words", "hi": "नाम वाले शब्द (अंग्रेज़ी)", "gu": "નામવાચક શબ્દો (અંગ્રેજી)" },
+      "est_minutes": 6,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Find naming words (nouns) in a sentence",
+            "Sort nouns into people, places, animals and things"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **naming word** is a word that names a person, a place, an animal or a thing. Naming words are called **nouns**.\n\nPerson: teacher, Meena. Place: school, Delhi. Animal: cow, parrot. Thing: book, ball."
+            },
+            {
+              "type": "example",
+              "problem": "Find the naming words: \"The dog sat on the mat.\"",
+              "steps": [
+                "Ask: which words name something?",
+                "dog names an animal; mat names a thing."
+              ],
+              "answer": "dog, mat"
+            },
+            {
+              "type": "tip",
+              "text": "Try putting \"a\" or \"the\" before the word. \"the cow\" makes sense, so cow is a noun. \"the run\" does not."
+            },
+            {
+              "type": "activity",
+              "title": "Naming game",
+              "text": "Look around your room. Say five naming words for things you can see."
+            }
+          ],
+          "key_terms": [
+            { "term": "noun", "meaning": "a naming word for a person, place, animal or thing" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "वाक्य में नाम वाले शब्द (noun) ढूँढना",
+            "nouns को व्यक्ति, जगह, जानवर और चीज़ में बाँटना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**नाम वाला शब्द** किसी व्यक्ति, जगह, जानवर या चीज़ का नाम बताता है। अंग्रेज़ी में इन्हें **noun** (संज्ञा) कहते हैं।\n\nव्यक्ति: teacher, Meena। जगह: school, Delhi। जानवर: cow, parrot। चीज़: book, ball।"
+            },
+            {
+              "type": "example",
+              "problem": "नाम वाले शब्द ढूँढो: \"The dog sat on the mat.\"",
+              "steps": [
+                "पूछो: कौन-से शब्द किसी का नाम बताते हैं?",
+                "dog एक जानवर का नाम है; mat एक चीज़ का नाम है।"
+              ],
+              "answer": "dog, mat"
+            },
+            {
+              "type": "tip",
+              "text": "शब्द से पहले \"a\" या \"the\" लगाकर देखो। \"the cow\" ठीक लगता है, इसलिए cow एक noun है। \"the run\" ठीक नहीं लगता।"
+            },
+            {
+              "type": "activity",
+              "title": "नाम का खेल",
+              "text": "अपने कमरे में चारों ओर देखो। जो चीज़ें दिख रही हैं, उनके पाँच अंग्रेज़ी नाम बोलो।"
+            }
+          ],
+          "key_terms": [
+            { "term": "noun (संज्ञा)", "meaning": "व्यक्ति, जगह, जानवर या चीज़ का नाम बताने वाला शब्द" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "વાક્યમાં નામવાચક શબ્દો (noun) શોધવા",
+            "nouns ને વ્યક્તિ, સ્થળ, પ્રાણી અને વસ્તુમાં વહેંચવા"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**નામવાચક શબ્દ** કોઈ વ્યક્તિ, સ્થળ, પ્રાણી કે વસ્તુનું નામ બતાવે છે. અંગ્રેજીમાં તેને **noun** (સંજ્ઞા) કહે છે.\n\nવ્યક્તિ: teacher, Meena. સ્થળ: school, Delhi. પ્રાણી: cow, parrot. વસ્તુ: book, ball."
+            },
+            {
+              "type": "example",
+              "problem": "નામવાચક શબ્દો શોધો: \"The dog sat on the mat.\"",
+              "steps": [
+                "પૂછો: કયા શબ્દો કોઈનું નામ બતાવે છે?",
+                "dog એક પ્રાણીનું નામ છે; mat એક વસ્તુનું નામ છે."
+              ],
+              "answer": "dog, mat"
+            },
+            {
+              "type": "tip",
+              "text": "શબ્દની પહેલાં \"a\" કે \"the\" મૂકીને જુઓ. \"the cow\" બરાબર લાગે છે, તેથી cow એક noun છે. \"the run\" બરાબર લાગતું નથી."
+            },
+            {
+              "type": "activity",
+              "title": "નામની રમત",
+              "text": "તમારા ઓરડામાં ચારે તરફ જુઓ. જે વસ્તુઓ દેખાય છે તેનાં પાંચ અંગ્રેજી નામ બોલો."
+            }
+          ],
+          "key_terms": [
+            { "term": "noun (સંજ્ઞા)", "meaning": "વ્યક્તિ, સ્થળ, પ્રાણી કે વસ્તુનું નામ બતાવતો શબ્દ" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "which-noun",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which word is a naming word?",
+              "options": [
+                { "text": "jump", "correct": false },
+                { "text": "school", "correct": true },
+                { "text": "happy", "correct": false }
+              ],
+              "explanation": "school names a place."
+            },
+            "hi": {
+              "stem": "कौन-सा शब्द नाम वाला शब्द है?",
+              "options": [
+                { "text": "jump", "correct": false },
+                { "text": "school", "correct": true },
+                { "text": "happy", "correct": false }
+              ],
+              "explanation": "school एक जगह का नाम है।"
+            },
+            "gu": {
+              "stem": "કયો શબ્દ નામવાચક શબ્દ છે?",
+              "options": [
+                { "text": "jump", "correct": false },
+                { "text": "school", "correct": true },
+                { "text": "happy", "correct": false }
+              ],
+              "explanation": "school એક સ્થળનું નામ છે."
+            }
+          }
+        },
+        {
+          "id": "animal-noun",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "In \"The parrot is green\", which word names an animal?",
+              "options": [
+                { "text": "parrot", "correct": true },
+                { "text": "is", "correct": false },
+                { "text": "green", "correct": false }
+              ],
+              "explanation": "parrot is the name of a bird."
+            },
+            "hi": {
+              "stem": "\"The parrot is green\" में कौन-सा शब्द जानवर का नाम है?",
+              "options": [
+                { "text": "parrot", "correct": true },
+                { "text": "is", "correct": false },
+                { "text": "green", "correct": false }
+              ],
+              "explanation": "parrot एक पक्षी का नाम है।"
+            },
+            "gu": {
+              "stem": "\"The parrot is green\" માં કયો શબ્દ પ્રાણીનું નામ છે?",
+              "options": [
+                { "text": "parrot", "correct": true },
+                { "text": "is", "correct": false },
+                { "text": "green", "correct": false }
+              ],
+              "explanation": "parrot એક પક્ષીનું નામ છે."
+            }
+          }
+        },
+        {
+          "id": "place-noun",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which naming word is a place?",
+              "options": [
+                { "text": "Meena", "correct": false },
+                { "text": "pencil", "correct": false },
+                { "text": "garden", "correct": true }
+              ],
+              "explanation": "garden is a place. Meena is a person and pencil is a thing."
+            },
+            "hi": {
+              "stem": "कौन-सा नाम वाला शब्द एक जगह है?",
+              "options": [
+                { "text": "Meena", "correct": false },
+                { "text": "pencil", "correct": false },
+                { "text": "garden", "correct": true }
+              ],
+              "explanation": "garden एक जगह है। Meena एक व्यक्ति है और pencil एक चीज़।"
+            },
+            "gu": {
+              "stem": "કયો નામવાચક શબ્દ સ્થળ છે?",
+              "options": [
+                { "text": "Meena", "correct": false },
+                { "text": "pencil", "correct": false },
+                { "text": "garden", "correct": true }
+              ],
+              "explanation": "garden એક સ્થળ છે. Meena વ્યક્તિ છે અને pencil વસ્તુ."
+            }
+          }
+        },
+        {
+          "id": "find-noun",
+          "type": "fill",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "\"Ravi has a ball.\" The naming word for a thing is ___",
+              "answer": "ball",
+              "explanation": "ball names a thing. Ravi names a person."
+            },
+            "hi": {
+              "stem": "\"Ravi has a ball.\" किसी चीज़ का नाम बताने वाला शब्द ___ है",
+              "answer": "ball",
+              "explanation": "ball एक चीज़ का नाम है। Ravi एक व्यक्ति का नाम है।"
+            },
+            "gu": {
+              "stem": "\"Ravi has a ball.\" કોઈ વસ્તુનું નામ બતાવતો શબ્દ ___ છે",
+              "answer": "ball",
+              "explanation": "ball એક વસ્તુનું નામ છે. Ravi એક વ્યક્તિનું નામ છે."
+            }
+          }
+        },
+        {
+          "id": "not-noun",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "Which word is NOT a naming word?",
+              "options": [
+                { "text": "teacher", "correct": false },
+                { "text": "cow", "correct": false },
+                { "text": "run", "correct": true }
+              ],
+              "explanation": "run is an action (doing) word, not a name."
+            },
+            "hi": {
+              "stem": "कौन-सा शब्द नाम वाला शब्द नहीं है?",
+              "options": [
+                { "text": "teacher", "correct": false },
+                { "text": "cow", "correct": false },
+                { "text": "run", "correct": true }
+              ],
+              "explanation": "run एक काम बताने वाला शब्द है, नाम नहीं।"
+            },
+            "gu": {
+              "stem": "કયો શબ્દ નામવાચક શબ્દ નથી?",
+              "options": [
+                { "text": "teacher", "correct": false },
+                { "text": "cow", "correct": false },
+                { "text": "run", "correct": true }
+              ],
+              "explanation": "run એ ક્રિયા બતાવતો શબ્દ છે, નામ નથી."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "365b154197a2c90a",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "6a000e95c35ffadc",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "fff590503398f816",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

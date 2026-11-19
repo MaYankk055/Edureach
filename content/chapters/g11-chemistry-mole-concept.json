@@ -1,0 +1,307 @@
+{
+  "key": "g11-chemistry-mole-concept",
+  "board": "CBSE",
+  "grade": 11,
+  "subject": "chemistry",
+  "number": 1,
+  "title": { "en": "The mole concept", "hi": "मोल संकल्पना", "gu": "મોલ સંકલ્પના" },
+  "ncert_ref": "Chemistry Part 1 (Class 11), Some Basic Concepts of Chemistry: the mole and molar mass",
+  "source": "ncert-chemistry-11-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g11-chem-moles-molar-mass",
+      "title": { "en": "The mole concept", "hi": "मोल संकल्पना", "gu": "મોલ સંકલ્પના" },
+      "est_minutes": 12,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Define the mole and Avogadro's number",
+            "Find molar mass",
+            "Convert between mass, moles and number of particles"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **mole** is a counting unit for very small particles, like a dozen means 12. One mole contains **6.022 × 10²³** particles (atoms, molecules or ions). This number is **Avogadro's number**, Nₐ."
+            },
+            {
+              "type": "text",
+              "title": "Molar mass",
+              "text": "The **molar mass** is the mass of one mole, in g/mol. It equals the atomic or molecular mass in grams.\n\nH = 1, C = 12, O = 16, N = 14, Na = 23.\nH₂O: 2 × 1 + 16 = **18 g/mol**. CO₂: 12 + 2 × 16 = **44 g/mol**."
+            },
+            {
+              "type": "text",
+              "title": "Two formulas",
+              "text": "**moles = mass ÷ molar mass**\n**number of particles = moles × 6.022 × 10²³**"
+            },
+            {
+              "type": "example",
+              "problem": "How many molecules are there in 36 g of water?",
+              "steps": [
+                "Moles = 36 ÷ 18 = 2 mol.",
+                "Molecules = 2 × 6.022 × 10²³ = 12.044 × 10²³."
+              ],
+              "answer": "1.2044 × 10²⁴ molecules"
+            },
+            {
+              "type": "tip",
+              "text": "Write units at every step (g, g/mol, mol). If the units cancel to what you want, the setup is right."
+            }
+          ],
+          "key_terms": [
+            { "term": "mole", "meaning": "the amount containing 6.022 × 10²³ particles" },
+            { "term": "Avogadro's number", "meaning": "6.022 × 10²³ per mole" },
+            { "term": "molar mass", "meaning": "the mass of one mole of a substance, in g/mol" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "मोल और आवोगाद्रो संख्या की परिभाषा जानना",
+            "मोलर द्रव्यमान निकालना",
+            "द्रव्यमान, मोल और कणों की संख्या में परिवर्तन करना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**मोल** बहुत छोटे कणों को गिनने की इकाई है, जैसे दर्जन का अर्थ 12 है। एक मोल में **6.022 × 10²³** कण (परमाणु, अणु या आयन) होते हैं। यह संख्या **आवोगाद्रो संख्या** Nₐ है।"
+            },
+            {
+              "type": "text",
+              "title": "मोलर द्रव्यमान",
+              "text": "**मोलर द्रव्यमान** एक मोल का द्रव्यमान है, g/mol में। यह ग्राम में परमाणु या आणविक द्रव्यमान के बराबर होता है।\n\nH = 1, C = 12, O = 16, N = 14, Na = 23।\nH₂O: 2 × 1 + 16 = **18 g/mol**। CO₂: 12 + 2 × 16 = **44 g/mol**।"
+            },
+            {
+              "type": "text",
+              "title": "दो सूत्र",
+              "text": "**मोल = द्रव्यमान ÷ मोलर द्रव्यमान**\n**कणों की संख्या = मोल × 6.022 × 10²³**"
+            },
+            {
+              "type": "example",
+              "problem": "36 g पानी में कितने अणु हैं?",
+              "steps": ["मोल = 36 ÷ 18 = 2 mol।", "अणु = 2 × 6.022 × 10²³ = 12.044 × 10²³।"],
+              "answer": "1.2044 × 10²⁴ अणु"
+            },
+            {
+              "type": "tip",
+              "text": "हर चरण में मात्रक लिखो (g, g/mol, mol)। अगर मात्रक कटकर वही बचे जो चाहिए, तो हल सही है।"
+            }
+          ],
+          "key_terms": [
+            { "term": "मोल", "meaning": "वह मात्रा जिसमें 6.022 × 10²³ कण हों" },
+            { "term": "आवोगाद्रो संख्या", "meaning": "6.022 × 10²³ प्रति मोल" },
+            { "term": "मोलर द्रव्यमान", "meaning": "किसी पदार्थ के एक मोल का द्रव्यमान, g/mol में" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "મોલ અને એવોગેડ્રો અંકની વ્યાખ્યા જાણવી",
+            "મોલર દળ શોધવું",
+            "દળ, મોલ અને કણોની સંખ્યા વચ્ચે રૂપાંતર કરવું"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**મોલ** ખૂબ નાના કણો ગણવાનો એકમ છે, જેમ ડઝન એટલે 12. એક મોલમાં **6.022 × 10²³** કણ (પરમાણુ, અણુ કે આયન) હોય છે. આ સંખ્યા **એવોગેડ્રો અંક** Nₐ છે."
+            },
+            {
+              "type": "text",
+              "title": "મોલર દળ",
+              "text": "**મોલર દળ** એ એક મોલનું દળ છે, g/mol માં. તે ગ્રામમાં પરમાણ્વીય કે આણ્વીય દળ જેટલું હોય છે.\n\nH = 1, C = 12, O = 16, N = 14, Na = 23.\nH₂O: 2 × 1 + 16 = **18 g/mol**. CO₂: 12 + 2 × 16 = **44 g/mol**."
+            },
+            {
+              "type": "text",
+              "title": "બે સૂત્રો",
+              "text": "**મોલ = દળ ÷ મોલર દળ**\n**કણોની સંખ્યા = મોલ × 6.022 × 10²³**"
+            },
+            {
+              "type": "example",
+              "problem": "36 g પાણીમાં કેટલા અણુ છે?",
+              "steps": ["મોલ = 36 ÷ 18 = 2 mol.", "અણુ = 2 × 6.022 × 10²³ = 12.044 × 10²³."],
+              "answer": "1.2044 × 10²⁴ અણુ"
+            },
+            {
+              "type": "tip",
+              "text": "દરેક પગલે એકમ લખો (g, g/mol, mol). જો એકમો કપાઈને જે જોઈએ તે જ બચે, તો ગોઠવણ સાચી છે."
+            }
+          ],
+          "key_terms": [
+            { "term": "મોલ", "meaning": "જે જથ્થામાં 6.022 × 10²³ કણ હોય" },
+            { "term": "એવોગેડ્રો અંક", "meaning": "6.022 × 10²³ પ્રતિ મોલ" },
+            { "term": "મોલર દળ", "meaning": "કોઈ પદાર્થના એક મોલનું દળ, g/mol માં" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "molar-co2",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The molar mass of CO₂ is ___ g/mol. (C = 12, O = 16)",
+              "answer": "44",
+              "explanation": "12 + 2 × 16 = 44 g/mol."
+            },
+            "hi": {
+              "stem": "CO₂ का मोलर द्रव्यमान ___ g/mol है। (C = 12, O = 16)",
+              "answer": "44",
+              "explanation": "12 + 2 × 16 = 44 g/mol।"
+            },
+            "gu": {
+              "stem": "CO₂ નું મોલર દળ ___ g/mol છે. (C = 12, O = 16)",
+              "answer": "44",
+              "explanation": "12 + 2 × 16 = 44 g/mol."
+            }
+          }
+        },
+        {
+          "id": "moles-water",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "54 g of water is ___ mol. (H₂O = 18 g/mol)",
+              "answer": "3",
+              "hint": "moles = mass ÷ molar mass",
+              "explanation": "54 ÷ 18 = 3 mol."
+            },
+            "hi": {
+              "stem": "54 g पानी ___ mol है। (H₂O = 18 g/mol)",
+              "answer": "3",
+              "hint": "मोल = द्रव्यमान ÷ मोलर द्रव्यमान",
+              "explanation": "54 ÷ 18 = 3 mol।"
+            },
+            "gu": {
+              "stem": "54 g પાણી ___ mol છે. (H₂O = 18 g/mol)",
+              "answer": "3",
+              "hint": "મોલ = દળ ÷ મોલર દળ",
+              "explanation": "54 ÷ 18 = 3 mol."
+            }
+          }
+        },
+        {
+          "id": "avogadro",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "One mole of any substance contains…",
+              "options": [
+                { "text": "6.022 × 10²² particles", "correct": false },
+                { "text": "6.022 × 10²³ particles", "correct": true },
+                { "text": "1000 particles", "correct": false }
+              ],
+              "explanation": "Avogadro's number is 6.022 × 10²³."
+            },
+            "hi": {
+              "stem": "किसी भी पदार्थ के एक मोल में होते हैं…",
+              "options": [
+                { "text": "6.022 × 10²² कण", "correct": false },
+                { "text": "6.022 × 10²³ कण", "correct": true },
+                { "text": "1000 कण", "correct": false }
+              ],
+              "explanation": "आवोगाद्रो संख्या 6.022 × 10²³ है।"
+            },
+            "gu": {
+              "stem": "કોઈ પણ પદાર્થના એક મોલમાં હોય છે…",
+              "options": [
+                { "text": "6.022 × 10²² કણ", "correct": false },
+                { "text": "6.022 × 10²³ કણ", "correct": true },
+                { "text": "1000 કણ", "correct": false }
+              ],
+              "explanation": "એવોગેડ્રો અંક 6.022 × 10²³ છે."
+            }
+          }
+        },
+        {
+          "id": "half-mole",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "How many molecules are in 0.5 mol of oxygen gas?",
+              "options": [
+                { "text": "3.011 × 10²³", "correct": true },
+                { "text": "6.022 × 10²³", "correct": false },
+                { "text": "12.044 × 10²³", "correct": false }
+              ],
+              "explanation": "0.5 × 6.022 × 10²³ = 3.011 × 10²³."
+            },
+            "hi": {
+              "stem": "0.5 mol ऑक्सीजन गैस में कितने अणु हैं?",
+              "options": [
+                { "text": "3.011 × 10²³", "correct": true },
+                { "text": "6.022 × 10²³", "correct": false },
+                { "text": "12.044 × 10²³", "correct": false }
+              ],
+              "explanation": "0.5 × 6.022 × 10²³ = 3.011 × 10²³।"
+            },
+            "gu": {
+              "stem": "0.5 mol ઑક્સિજન વાયુમાં કેટલા અણુ છે?",
+              "options": [
+                { "text": "3.011 × 10²³", "correct": true },
+                { "text": "6.022 × 10²³", "correct": false },
+                { "text": "12.044 × 10²³", "correct": false }
+              ],
+              "explanation": "0.5 × 6.022 × 10²³ = 3.011 × 10²³."
+            }
+          }
+        },
+        {
+          "id": "mass-naoh",
+          "type": "fill",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "The mass of 2 mol of NaOH is ___ g. (Na = 23, O = 16, H = 1)",
+              "answer": "80",
+              "hint": "Molar mass first.",
+              "explanation": "NaOH = 23 + 16 + 1 = 40 g/mol; 2 × 40 = 80 g."
+            },
+            "hi": {
+              "stem": "2 mol NaOH का द्रव्यमान ___ g है। (Na = 23, O = 16, H = 1)",
+              "answer": "80",
+              "hint": "पहले मोलर द्रव्यमान।",
+              "explanation": "NaOH = 23 + 16 + 1 = 40 g/mol; 2 × 40 = 80 g।"
+            },
+            "gu": {
+              "stem": "2 mol NaOH નું દળ ___ g છે. (Na = 23, O = 16, H = 1)",
+              "answer": "80",
+              "hint": "પહેલાં મોલર દળ.",
+              "explanation": "NaOH = 23 + 16 + 1 = 40 g/mol; 2 × 40 = 80 g."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "f9f89698ae8ac026",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "b8be1ea2ccd5bf3a",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "8d4e53ba44adf66a",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

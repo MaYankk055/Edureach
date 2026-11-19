@@ -1,0 +1,304 @@
+{
+  "key": "g7-social-science-air",
+  "board": "CBSE",
+  "grade": 7,
+  "subject": "social_science",
+  "number": 1,
+  "title": { "en": "Air and the atmosphere", "hi": "वायु और वायुमंडल", "gu": "હવા અને વાતાવરણ" },
+  "ncert_ref": "NCERT Social Science (Class 7), Geography: air — composition and layers of the atmosphere",
+  "source": "ncert-social-science-6-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g7-sst-atmosphere-layers",
+      "title": { "en": "Air and the atmosphere", "hi": "वायु और वायुमंडल", "gu": "હવા અને વાતાવરણ" },
+      "est_minutes": 10,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Know what air is made of",
+            "Name the layers of the atmosphere in order",
+            "Say what happens in each layer"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The Earth is wrapped in a blanket of air called the **atmosphere**. Air is mostly **nitrogen (about 78%)** and **oxygen (about 21%)**. The remaining 1% is argon, carbon dioxide, water vapour and other gases.\n\nCarbon dioxide is a small part, but it traps heat and keeps the Earth warm."
+            },
+            {
+              "type": "text",
+              "title": "Layers",
+              "text": "From the ground up:\n\n1. **Troposphere** — where we live and where all weather happens (clouds, rain, storms).\n2. **Stratosphere** — calm air, good for aeroplanes; it holds the **ozone layer**, which blocks harmful ultraviolet rays.\n3. **Mesosphere** — meteors burn up here.\n4. **Thermosphere** — the ionosphere is here; it reflects radio waves.\n5. **Exosphere** — the outermost layer, with very thin air."
+            },
+            {
+              "type": "example",
+              "problem": "Which layer protects us from the sun's ultraviolet rays?",
+              "steps": ["Ozone absorbs UV rays.", "The ozone layer is in the stratosphere."],
+              "answer": "The stratosphere"
+            },
+            {
+              "type": "tip",
+              "text": "Remember the order with \"Tall Students Make Tasty Eggs\": Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere."
+            }
+          ],
+          "key_terms": [
+            { "term": "atmosphere", "meaning": "the layer of air around the Earth" },
+            {
+              "term": "ozone layer",
+              "meaning": "a layer in the stratosphere that absorbs ultraviolet rays"
+            },
+            { "term": "troposphere", "meaning": "the lowest layer, where weather happens" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "जानना कि वायु किससे बनी है",
+            "वायुमंडल की परतों के नाम क्रम से बताना",
+            "हर परत में क्या होता है, यह बताना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "पृथ्वी हवा की एक चादर से ढकी है जिसे **वायुमंडल** कहते हैं। हवा में मुख्य रूप से **नाइट्रोजन (लगभग 78%)** और **ऑक्सीजन (लगभग 21%)** हैं। बाक़ी 1% में आर्गन, कार्बन डाइऑक्साइड, जलवाष्प और अन्य गैसें हैं।\n\nकार्बन डाइऑक्साइड बहुत थोड़ी है, पर यह गर्मी रोककर पृथ्वी को गर्म रखती है।"
+            },
+            {
+              "type": "text",
+              "title": "परतें",
+              "text": "ज़मीन से ऊपर की ओर:\n\n1. **क्षोभमंडल** — जहाँ हम रहते हैं और जहाँ सारा मौसम बनता है (बादल, वर्षा, आँधी)।\n2. **समतापमंडल** — शांत हवा, हवाई जहाज़ों के लिए अच्छी; इसमें **ओज़ोन परत** है, जो हानिकारक पराबैंगनी किरणों को रोकती है।\n3. **मध्यमंडल** — यहाँ उल्काएँ जलकर नष्ट हो जाती हैं।\n4. **बाह्य वायुमंडल (थर्मोस्फ़ीयर)** — इसमें आयनमंडल है, जो रेडियो तरंगों को परावर्तित करता है।\n5. **बहिर्मंडल** — सबसे बाहरी परत, बहुत पतली हवा के साथ।"
+            },
+            {
+              "type": "example",
+              "problem": "कौन-सी परत हमें सूरज की पराबैंगनी किरणों से बचाती है?",
+              "steps": ["ओज़ोन पराबैंगनी किरणों को सोख लेती है।", "ओज़ोन परत समतापमंडल में है।"],
+              "answer": "समतापमंडल"
+            },
+            { "type": "tip", "text": "क्रम याद रखो: क्षोभ → समताप → मध्य → थर्मो → बहिर्।" }
+          ],
+          "key_terms": [
+            { "term": "वायुमंडल", "meaning": "पृथ्वी के चारों ओर हवा की परत" },
+            { "term": "ओज़ोन परत", "meaning": "समतापमंडल की वह परत जो पराबैंगनी किरणें सोखती है" },
+            { "term": "क्षोभमंडल", "meaning": "सबसे निचली परत, जहाँ मौसम बनता है" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "હવા શેની બનેલી છે તે જાણવું",
+            "વાતાવરણનાં સ્તરોનાં નામ ક્રમમાં કહેવાં",
+            "દરેક સ્તરમાં શું થાય છે તે કહેવું"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "પૃથ્વી હવાના એક આવરણથી ઢંકાયેલી છે જેને **વાતાવરણ** કહે છે. હવામાં મુખ્યત્વે **નાઇટ્રોજન (આશરે 78%)** અને **ઑક્સિજન (આશરે 21%)** છે. બાકીના 1% માં આર્ગન, કાર્બન ડાયૉક્સાઇડ, બાષ્પ અને અન્ય વાયુઓ છે.\n\nકાર્બન ડાયૉક્સાઇડ થોડો જ છે, પણ તે ગરમી રોકીને પૃથ્વીને ગરમ રાખે છે."
+            },
+            {
+              "type": "text",
+              "title": "સ્તરો",
+              "text": "જમીનથી ઉપર તરફ:\n\n1. **ક્ષોભ-આવરણ** — જ્યાં આપણે રહીએ છીએ અને જ્યાં બધું હવામાન બને છે (વાદળ, વરસાદ, વાવાઝોડું).\n2. **સમતાપ-આવરણ** — શાંત હવા, વિમાનો માટે સારી; તેમાં **ઓઝોન સ્તર** છે, જે હાનિકારક પારજાંબલી કિરણોને રોકે છે.\n3. **મધ્યાવરણ** — અહીં ઉલ્કાઓ સળગીને નાશ પામે છે.\n4. **તાપ-આવરણ** — તેમાં આયનમંડળ છે, જે રેડિયો તરંગોનું પરાવર્તન કરે છે.\n5. **બાહ્યાવરણ** — સૌથી બહારનું સ્તર, ખૂબ પાતળી હવા સાથે."
+            },
+            {
+              "type": "example",
+              "problem": "કયું સ્તર આપણને સૂર્યનાં પારજાંબલી કિરણોથી બચાવે છે?",
+              "steps": ["ઓઝોન પારજાંબલી કિરણોનું શોષણ કરે છે.", "ઓઝોન સ્તર સમતાપ-આવરણમાં છે."],
+              "answer": "સમતાપ-આવરણ"
+            },
+            { "type": "tip", "text": "ક્રમ યાદ રાખો: ક્ષોભ → સમતાપ → મધ્ય → તાપ → બાહ્ય." }
+          ],
+          "key_terms": [
+            { "term": "વાતાવરણ", "meaning": "પૃથ્વીની આસપાસ હવાનું આવરણ" },
+            { "term": "ઓઝોન સ્તર", "meaning": "સમતાપ-આવરણનું એ સ્તર જે પારજાંબલી કિરણોનું શોષણ કરે છે" },
+            { "term": "ક્ષોભ-આવરણ", "meaning": "સૌથી નીચેનું સ્તર, જ્યાં હવામાન બને છે" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "most-gas",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which gas makes up most of the air?",
+              "options": [
+                { "text": "Nitrogen", "correct": true },
+                { "text": "Oxygen", "correct": false },
+                { "text": "Carbon dioxide", "correct": false }
+              ],
+              "explanation": "Nitrogen is about 78% of air."
+            },
+            "hi": {
+              "stem": "हवा का सबसे बड़ा भाग कौन-सी गैस है?",
+              "options": [
+                { "text": "नाइट्रोजन", "correct": true },
+                { "text": "ऑक्सीजन", "correct": false },
+                { "text": "कार्बन डाइऑक्साइड", "correct": false }
+              ],
+              "explanation": "हवा में लगभग 78% नाइट्रोजन है।"
+            },
+            "gu": {
+              "stem": "હવાનો સૌથી મોટો ભાગ કયો વાયુ છે?",
+              "options": [
+                { "text": "નાઇટ્રોજન", "correct": true },
+                { "text": "ઑક્સિજન", "correct": false },
+                { "text": "કાર્બન ડાયૉક્સાઇડ", "correct": false }
+              ],
+              "explanation": "હવામાં આશરે 78% નાઇટ્રોજન છે."
+            }
+          }
+        },
+        {
+          "id": "weather-layer",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "In which layer does almost all weather happen?",
+              "options": [
+                { "text": "Stratosphere", "correct": false },
+                { "text": "Troposphere", "correct": true },
+                { "text": "Mesosphere", "correct": false }
+              ],
+              "explanation": "Clouds, rain and storms form in the troposphere."
+            },
+            "hi": {
+              "stem": "लगभग सारा मौसम किस परत में बनता है?",
+              "options": [
+                { "text": "समतापमंडल", "correct": false },
+                { "text": "क्षोभमंडल", "correct": true },
+                { "text": "मध्यमंडल", "correct": false }
+              ],
+              "explanation": "बादल, वर्षा और आँधी क्षोभमंडल में बनते हैं।"
+            },
+            "gu": {
+              "stem": "લગભગ બધું હવામાન કયા સ્તરમાં બને છે?",
+              "options": [
+                { "text": "સમતાપ-આવરણ", "correct": false },
+                { "text": "ક્ષોભ-આવરણ", "correct": true },
+                { "text": "મધ્યાવરણ", "correct": false }
+              ],
+              "explanation": "વાદળ, વરસાદ અને વાવાઝોડું ક્ષોભ-આવરણમાં બને છે."
+            }
+          }
+        },
+        {
+          "id": "oxygen-pct",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Oxygen is about ___% of the air.",
+              "answer": "21",
+              "explanation": "Air is about 21% oxygen."
+            },
+            "hi": {
+              "stem": "हवा में लगभग ___% ऑक्सीजन है।",
+              "answer": "21",
+              "explanation": "हवा में लगभग 21% ऑक्सीजन है।"
+            },
+            "gu": {
+              "stem": "હવામાં આશરે ___% ઑક્સિજન છે.",
+              "answer": "21",
+              "explanation": "હવામાં આશરે 21% ઑક્સિજન છે."
+            }
+          }
+        },
+        {
+          "id": "meteors",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "Meteors burn up in the…",
+              "options": [
+                { "text": "troposphere", "correct": false },
+                { "text": "exosphere", "correct": false },
+                { "text": "mesosphere", "correct": true }
+              ],
+              "explanation": "Meteors burn up in the mesosphere."
+            },
+            "hi": {
+              "stem": "उल्काएँ किस परत में जल जाती हैं?",
+              "options": [
+                { "text": "क्षोभमंडल", "correct": false },
+                { "text": "बहिर्मंडल", "correct": false },
+                { "text": "मध्यमंडल", "correct": true }
+              ],
+              "explanation": "उल्काएँ मध्यमंडल में जल जाती हैं।"
+            },
+            "gu": {
+              "stem": "ઉલ્કાઓ કયા સ્તરમાં સળગી જાય છે?",
+              "options": [
+                { "text": "ક્ષોભ-આવરણ", "correct": false },
+                { "text": "બાહ્યાવરણ", "correct": false },
+                { "text": "મધ્યાવરણ", "correct": true }
+              ],
+              "explanation": "ઉલ્કાઓ મધ્યાવરણમાં સળગી જાય છે."
+            }
+          }
+        },
+        {
+          "id": "aeroplanes",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "Why is the stratosphere good for flying aeroplanes?",
+              "options": [
+                { "text": "It has calm air with almost no clouds", "correct": true },
+                { "text": "It has the most oxygen", "correct": false },
+                { "text": "It is the hottest layer", "correct": false }
+              ],
+              "explanation": "The stratosphere has almost no clouds or weather, so the air is calm."
+            },
+            "hi": {
+              "stem": "समतापमंडल हवाई जहाज़ उड़ाने के लिए अच्छा क्यों है?",
+              "options": [
+                { "text": "इसमें लगभग बिना बादलों की शांत हवा है", "correct": true },
+                { "text": "इसमें सबसे ज़्यादा ऑक्सीजन है", "correct": false },
+                { "text": "यह सबसे गर्म परत है", "correct": false }
+              ],
+              "explanation": "समतापमंडल में लगभग न बादल हैं न मौसम, इसलिए हवा शांत रहती है।"
+            },
+            "gu": {
+              "stem": "સમતાપ-આવરણ વિમાન ઉડાડવા માટે કેમ સારું છે?",
+              "options": [
+                { "text": "તેમાં લગભગ વાદળ વગરની શાંત હવા છે", "correct": true },
+                { "text": "તેમાં સૌથી વધુ ઑક્સિજન છે", "correct": false },
+                { "text": "તે સૌથી ગરમ સ્તર છે", "correct": false }
+              ],
+              "explanation": "સમતાપ-આવરણમાં લગભગ વાદળ કે હવામાન નથી, તેથી હવા શાંત રહે છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "96a7191fd2f38de4",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "39d2ac059946e69f",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "64fbb58a23979055",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

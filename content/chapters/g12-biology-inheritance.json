@@ -1,0 +1,338 @@
+{
+  "key": "g12-biology-inheritance",
+  "board": "CBSE",
+  "grade": 12,
+  "subject": "biology",
+  "number": 1,
+  "title": { "en": "Mendel's monohybrid cross", "hi": "मेंडल का एकसंकर संकरण", "gu": "મેન્ડેલનું એકસંકરણ" },
+  "ncert_ref": "Biology (Class 12), Principles of Inheritance and Variation: inheritance of one gene",
+  "source": "ncert-biology-11-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g12-bio-monohybrid-cross",
+      "title": {
+        "en": "Mendel's monohybrid cross",
+        "hi": "मेंडल का एकसंकर संकरण",
+        "gu": "મેન્ડેલનું એકસંકરણ"
+      },
+      "est_minutes": 12,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Use dominant and recessive alleles",
+            "Work out a monohybrid cross with a Punnett square",
+            "Give the F₂ phenotype and genotype ratios"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Mendel studied pea plants. **Tall** (T) is **dominant** over **dwarf** (t), which is **recessive**. A plant has two copies (alleles) of the gene:\n\nTT — tall (homozygous)\nTt — tall (heterozygous; the dominant allele shows)\ntt — dwarf"
+            },
+            {
+              "type": "text",
+              "title": "The cross",
+              "text": "Parents: TT × tt. All **F₁** plants are **Tt** and tall.\n\nSelf-cross F₁: Tt × Tt. Each parent gives T or t:\n\nTT, Tt, tT, tt\n\n**F₂ phenotype ratio** 3 tall : 1 dwarf.\n**F₂ genotype ratio** 1 TT : 2 Tt : 1 tt."
+            },
+            {
+              "type": "visual",
+              "visual": { "kind": "grid", "rows": 2, "cols": 2, "shaded": 3 },
+              "alt": "A 2 by 2 Punnett square with 3 of 4 boxes shaded",
+              "caption": "3 of the 4 boxes have at least one T: 3 tall : 1 dwarf"
+            },
+            {
+              "type": "text",
+              "title": "Test cross",
+              "text": "A **test cross** crosses a tall plant with a dwarf (tt) plant to find whether it is TT or Tt. If any dwarf offspring appear, the tall parent was Tt."
+            },
+            {
+              "type": "example",
+              "problem": "Out of 400 F₂ plants, about how many are dwarf?",
+              "steps": ["Dwarf is 1 out of 4.", "400 ÷ 4 = 100."],
+              "answer": "About 100"
+            }
+          ],
+          "key_terms": [
+            { "term": "allele", "meaning": "one form of a gene, like T or t" },
+            { "term": "dominant", "meaning": "the allele that shows when one copy is present" },
+            { "term": "phenotype", "meaning": "how the plant looks" },
+            { "term": "genotype", "meaning": "the alleles the plant carries" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "प्रभावी और अप्रभावी विकल्पियों का प्रयोग करना",
+            "पनेट वर्ग से एकसंकर संकरण हल करना",
+            "F₂ के लक्षणप्ररूप और जीनप्ररूप अनुपात बताना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "मेंडल ने मटर के पौधों का अध्ययन किया। **लंबा** (T) **बौने** (t) पर **प्रभावी** है, और बौना **अप्रभावी** है। पौधे में जीन की दो प्रतियाँ (विकल्पी) होती हैं:\n\nTT — लंबा (समयुग्मजी)\nTt — लंबा (विषमयुग्मजी; प्रभावी विकल्पी दिखता है)\ntt — बौना"
+            },
+            {
+              "type": "text",
+              "title": "संकरण",
+              "text": "जनक: TT × tt। सभी **F₁** पौधे **Tt** और लंबे होते हैं।\n\nF₁ का स्वपरागण: Tt × Tt। हर जनक T या t देता है:\n\nTT, Tt, tT, tt\n\n**F₂ लक्षणप्ररूप अनुपात** 3 लंबे : 1 बौना।\n**F₂ जीनप्ररूप अनुपात** 1 TT : 2 Tt : 1 tt।"
+            },
+            {
+              "type": "visual",
+              "visual": { "kind": "grid", "rows": 2, "cols": 2, "shaded": 3 },
+              "alt": "2 × 2 का पनेट वर्ग जिसके 4 में से 3 खाने रंगे हैं",
+              "caption": "4 में से 3 खानों में कम से कम एक T है: 3 लंबे : 1 बौना"
+            },
+            {
+              "type": "text",
+              "title": "परीक्षार्थ संकरण",
+              "text": "**परीक्षार्थ संकरण** में लंबे पौधे को बौने (tt) पौधे से संकरित करके पता करते हैं कि वह TT है या Tt। अगर कोई बौनी संतान दिखे, तो लंबा जनक Tt था।"
+            },
+            {
+              "type": "example",
+              "problem": "F₂ के 400 पौधों में लगभग कितने बौने होंगे?",
+              "steps": ["बौना 4 में से 1 है।", "400 ÷ 4 = 100।"],
+              "answer": "लगभग 100"
+            }
+          ],
+          "key_terms": [
+            { "term": "विकल्पी", "meaning": "जीन का एक रूप, जैसे T या t" },
+            { "term": "प्रभावी", "meaning": "वह विकल्पी जो एक प्रति होने पर भी दिखे" },
+            { "term": "लक्षणप्ररूप", "meaning": "पौधा कैसा दिखता है" },
+            { "term": "जीनप्ररूप", "meaning": "पौधे में कौन-से विकल्पी हैं" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "પ્રભાવી અને પ્રચ્છન્ન વૈકલ્પિક કારકોનો ઉપયોગ કરવો",
+            "પનેટ ચોરસથી એકસંકરણ ઉકેલવું",
+            "F₂ ના સ્વરૂપ પ્રકાર અને જનીન પ્રકારના ગુણોત્તર કહેવા"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "મેન્ડેલે વટાણાના છોડનો અભ્યાસ કર્યો. **ઊંચું** (T) **ઠીંગણા** (t) પર **પ્રભાવી** છે, અને ઠીંગણું **પ્રચ્છન્ન** છે. છોડમાં જનીનની બે નકલ (વૈકલ્પિક કારક) હોય છે:\n\nTT — ઊંચો (સમયુગ્મી)\nTt — ઊંચો (વિષમયુગ્મી; પ્રભાવી કારક દેખાય છે)\ntt — ઠીંગણો"
+            },
+            {
+              "type": "text",
+              "title": "સંકરણ",
+              "text": "પિતૃ: TT × tt. બધા **F₁** છોડ **Tt** અને ઊંચા હોય છે.\n\nF₁ નું સ્વફલન: Tt × Tt. દરેક પિતૃ T કે t આપે છે:\n\nTT, Tt, tT, tt\n\n**F₂ સ્વરૂપ પ્રકાર ગુણોત્તર** 3 ઊંચા : 1 ઠીંગણો.\n**F₂ જનીન પ્રકાર ગુણોત્તર** 1 TT : 2 Tt : 1 tt."
+            },
+            {
+              "type": "visual",
+              "visual": { "kind": "grid", "rows": 2, "cols": 2, "shaded": 3 },
+              "alt": "2 × 2 નો પનેટ ચોરસ જેનાં 4 માંથી 3 ખાનાં રંગેલાં છે",
+              "caption": "4 માંથી 3 ખાનાંમાં ઓછામાં ઓછો એક T છે: 3 ઊંચા : 1 ઠીંગણો"
+            },
+            {
+              "type": "text",
+              "title": "કસોટી સંકરણ",
+              "text": "**કસોટી સંકરણ** માં ઊંચા છોડનું ઠીંગણા (tt) છોડ સાથે સંકરણ કરીને જાણીએ છીએ કે તે TT છે કે Tt. જો કોઈ ઠીંગણી સંતતિ દેખાય, તો ઊંચો પિતૃ Tt હતો."
+            },
+            {
+              "type": "example",
+              "problem": "F₂ ના 400 છોડમાંથી આશરે કેટલા ઠીંગણા હશે?",
+              "steps": ["ઠીંગણો 4 માંથી 1 છે.", "400 ÷ 4 = 100."],
+              "answer": "આશરે 100"
+            }
+          ],
+          "key_terms": [
+            { "term": "વૈકલ્પિક કારક", "meaning": "જનીનનું એક રૂપ, જેમ કે T કે t" },
+            { "term": "પ્રભાવી", "meaning": "જે કારક એક નકલ હોય તોપણ દેખાય" },
+            { "term": "સ્વરૂપ પ્રકાર", "meaning": "છોડ કેવો દેખાય છે" },
+            { "term": "જનીન પ્રકાર", "meaning": "છોડમાં કયા કારકો છે" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "f1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "TT × tt gives F₁ plants that are…",
+              "options": [
+                { "text": "all tall (Tt)", "correct": true },
+                { "text": "all dwarf (tt)", "correct": false },
+                { "text": "half tall, half dwarf", "correct": false }
+              ],
+              "explanation": "Every F₁ plant gets T from one parent and t from the other: Tt, tall."
+            },
+            "hi": {
+              "stem": "TT × tt से F₁ पौधे होते हैं…",
+              "options": [
+                { "text": "सभी लंबे (Tt)", "correct": true },
+                { "text": "सभी बौने (tt)", "correct": false },
+                { "text": "आधे लंबे, आधे बौने", "correct": false }
+              ],
+              "explanation": "हर F₁ पौधे को एक जनक से T और दूसरे से t मिलता है: Tt, लंबा।"
+            },
+            "gu": {
+              "stem": "TT × tt થી F₁ છોડ થાય છે…",
+              "options": [
+                { "text": "બધા ઊંચા (Tt)", "correct": true },
+                { "text": "બધા ઠીંગણા (tt)", "correct": false },
+                { "text": "અડધા ઊંચા, અડધા ઠીંગણા", "correct": false }
+              ],
+              "explanation": "દરેક F₁ છોડને એક પિતૃ પાસેથી T અને બીજા પાસેથી t મળે છે: Tt, ઊંચો."
+            }
+          }
+        },
+        {
+          "id": "f2-pheno",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The F₂ phenotype ratio of a monohybrid cross is…",
+              "options": [
+                { "text": "1 : 2 : 1", "correct": false },
+                { "text": "9 : 3 : 3 : 1", "correct": false },
+                { "text": "3 : 1", "correct": true }
+              ],
+              "explanation": "3 tall : 1 dwarf."
+            },
+            "hi": {
+              "stem": "एकसंकर संकरण का F₂ लक्षणप्ररूप अनुपात है…",
+              "options": [
+                { "text": "1 : 2 : 1", "correct": false },
+                { "text": "9 : 3 : 3 : 1", "correct": false },
+                { "text": "3 : 1", "correct": true }
+              ],
+              "explanation": "3 लंबे : 1 बौना।"
+            },
+            "gu": {
+              "stem": "એકસંકરણનો F₂ સ્વરૂપ પ્રકાર ગુણોત્તર છે…",
+              "options": [
+                { "text": "1 : 2 : 1", "correct": false },
+                { "text": "9 : 3 : 3 : 1", "correct": false },
+                { "text": "3 : 1", "correct": true }
+              ],
+              "explanation": "3 ઊંચા : 1 ઠીંગણો."
+            }
+          }
+        },
+        {
+          "id": "f2-geno",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The F₂ genotype ratio TT : Tt : tt is…",
+              "options": [
+                { "text": "3 : 1 : 0", "correct": false },
+                { "text": "1 : 2 : 1", "correct": true },
+                { "text": "2 : 1 : 1", "correct": false }
+              ],
+              "explanation": "TT, Tt, tT, tt → 1 TT : 2 Tt : 1 tt."
+            },
+            "hi": {
+              "stem": "F₂ जीनप्ररूप अनुपात TT : Tt : tt है…",
+              "options": [
+                { "text": "3 : 1 : 0", "correct": false },
+                { "text": "1 : 2 : 1", "correct": true },
+                { "text": "2 : 1 : 1", "correct": false }
+              ],
+              "explanation": "TT, Tt, tT, tt → 1 TT : 2 Tt : 1 tt।"
+            },
+            "gu": {
+              "stem": "F₂ જનીન પ્રકાર ગુણોત્તર TT : Tt : tt છે…",
+              "options": [
+                { "text": "3 : 1 : 0", "correct": false },
+                { "text": "1 : 2 : 1", "correct": true },
+                { "text": "2 : 1 : 1", "correct": false }
+              ],
+              "explanation": "TT, Tt, tT, tt → 1 TT : 2 Tt : 1 tt."
+            }
+          }
+        },
+        {
+          "id": "dwarf-count",
+          "type": "fill",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "In an F₂ of 800 plants, about ___ will be dwarf.",
+              "answer": "200",
+              "hint": "1 in 4.",
+              "explanation": "800 ÷ 4 = 200."
+            },
+            "hi": {
+              "stem": "F₂ के 800 पौधों में लगभग ___ बौने होंगे।",
+              "answer": "200",
+              "hint": "4 में 1।",
+              "explanation": "800 ÷ 4 = 200।"
+            },
+            "gu": {
+              "stem": "F₂ ના 800 છોડમાં આશરે ___ ઠીંગણા હશે.",
+              "answer": "200",
+              "hint": "4 માં 1.",
+              "explanation": "800 ÷ 4 = 200."
+            }
+          }
+        },
+        {
+          "id": "test-cross",
+          "type": "mcq",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "A tall plant is crossed with a dwarf plant and half the offspring are dwarf. The tall plant was…",
+              "options": [
+                { "text": "Tt", "correct": true },
+                { "text": "TT", "correct": false },
+                { "text": "tt", "correct": false }
+              ],
+              "explanation": "Dwarf offspring need a t from the tall parent, so it was Tt."
+            },
+            "hi": {
+              "stem": "एक लंबे पौधे को बौने पौधे से संकरित करने पर आधी संतान बौनी होती है। लंबा पौधा था…",
+              "options": [
+                { "text": "Tt", "correct": true },
+                { "text": "TT", "correct": false },
+                { "text": "tt", "correct": false }
+              ],
+              "explanation": "बौनी संतान के लिए लंबे जनक से t चाहिए, इसलिए वह Tt था।"
+            },
+            "gu": {
+              "stem": "એક ઊંચા છોડનું ઠીંગણા છોડ સાથે સંકરણ કરતાં અડધી સંતતિ ઠીંગણી થાય છે. ઊંચો છોડ હતો…",
+              "options": [
+                { "text": "Tt", "correct": true },
+                { "text": "TT", "correct": false },
+                { "text": "tt", "correct": false }
+              ],
+              "explanation": "ઠીંગણી સંતતિ માટે ઊંચા પિતૃ પાસેથી t જોઈએ, તેથી તે Tt હતો."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "040ff6a1bdcd1967",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "15c0ec6b1d2fcee6",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "5fe10ea2b2f63988",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

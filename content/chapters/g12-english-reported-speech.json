@@ -1,0 +1,334 @@
+{
+  "key": "g12-english-reported-speech",
+  "board": "CBSE",
+  "grade": 12,
+  "subject": "english",
+  "number": 1,
+  "title": { "en": "Reported speech", "hi": "अप्रत्यक्ष कथन (अंग्रेज़ी)", "gu": "પરોક્ષ કથન (અંગ્રેજી)" },
+  "ncert_ref": "NCERT English (Class 12) grammar: reporting statements and questions",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g12-english-indirect-speech",
+      "title": { "en": "Reported speech", "hi": "अप्रत्यक्ष कथन (अंग्रेज़ी)", "gu": "પરોક્ષ કથન (અંગ્રેજી)" },
+      "est_minutes": 10,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Report statements with a past reporting verb",
+            "Shift tenses, pronouns and time words",
+            "Report questions"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Direct speech** gives the exact words: Riya said, \"I am tired.\"\n**Reported (indirect) speech** reports them: Riya said that **she was** tired.\n\nWhen the reporting verb is in the past (said, told), the tense usually moves one step back."
+            },
+            {
+              "type": "text",
+              "title": "What changes",
+              "text": "am/is → was; are → were; do/does → did; did → had done; has/have → had; will → would; can → could.\n\nPronouns and time words change too: I → he/she, now → then, today → that day, tomorrow → the next day, here → there."
+            },
+            {
+              "type": "text",
+              "title": "Questions",
+              "text": "For questions, use asked + if/whether (yes/no questions) or the question word, and put the words in statement order:\n\nHe asked, \"Are you ready?\" → He asked **if I was** ready.\nShe asked, \"Where do you live?\" → She asked **where I lived**."
+            },
+            {
+              "type": "example",
+              "problem": "Report: Arjun said, \"I will call you tomorrow.\"",
+              "steps": [
+                "will → would; I → he; you → me (if he said it to me); tomorrow → the next day."
+              ],
+              "answer": "Arjun said that he would call me the next day."
+            },
+            {
+              "type": "tip",
+              "text": "If the reporting verb is in the present (says), don't change the tense: She says, \"I am busy.\" → She says that she is busy."
+            }
+          ],
+          "key_terms": [
+            { "term": "direct speech", "meaning": "the speaker's exact words, in quotation marks" },
+            {
+              "term": "reported speech",
+              "meaning": "the speaker's words reported, usually after that"
+            },
+            { "term": "backshift", "meaning": "moving the tense one step into the past" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "भूतकाल की reporting क्रिया के साथ कथन बदलना",
+            "काल, सर्वनाम और समय-शब्द बदलना",
+            "प्रश्नों को अप्रत्यक्ष कथन में बदलना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Direct speech** (प्रत्यक्ष कथन) में बोले गए ठीक वही शब्द होते हैं: Riya said, \"I am tired.\"\n**Reported (indirect) speech** (अप्रत्यक्ष कथन) में उनकी बात बताई जाती है: Riya said that **she was** tired।\n\nजब reporting क्रिया भूतकाल में हो (said, told), तो काल आमतौर पर एक कदम पीछे चला जाता है।"
+            },
+            {
+              "type": "text",
+              "title": "क्या बदलता है",
+              "text": "am/is → was; are → were; do/does → did; did → had done; has/have → had; will → would; can → could।\n\nसर्वनाम और समय-शब्द भी बदलते हैं: I → he/she, now → then, today → that day, tomorrow → the next day, here → there।"
+            },
+            {
+              "type": "text",
+              "title": "प्रश्न",
+              "text": "प्रश्नों के लिए asked + if/whether (हाँ/ना वाले प्रश्न) या प्रश्नवाचक शब्द लगाओ, और शब्दों को कथन के क्रम में रखो:\n\nHe asked, \"Are you ready?\" → He asked **if I was** ready.\nShe asked, \"Where do you live?\" → She asked **where I lived**."
+            },
+            {
+              "type": "example",
+              "problem": "अप्रत्यक्ष कथन में बदलो: Arjun said, \"I will call you tomorrow.\"",
+              "steps": [
+                "will → would; I → he; you → me (अगर उसने मुझसे कहा); tomorrow → the next day।"
+              ],
+              "answer": "Arjun said that he would call me the next day."
+            },
+            {
+              "type": "tip",
+              "text": "अगर reporting क्रिया वर्तमान में हो (says), तो काल मत बदलो: She says, \"I am busy.\" → She says that she is busy।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "direct speech (प्रत्यक्ष कथन)",
+              "meaning": "वक्ता के ठीक वही शब्द, उद्धरण चिह्नों में"
+            },
+            {
+              "term": "reported speech (अप्रत्यक्ष कथन)",
+              "meaning": "वक्ता की बात बताई गई, आमतौर पर that के बाद"
+            },
+            { "term": "backshift", "meaning": "काल को एक कदम भूत की ओर ले जाना" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "ભૂતકાળના reporting ક્રિયાપદ સાથે કથન ફેરવવું",
+            "કાળ, સર્વનામ અને સમયદર્શક શબ્દો બદલવા",
+            "પ્રશ્નોને પરોક્ષ કથનમાં ફેરવવા"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Direct speech** (પ્રત્યક્ષ કથન) માં બોલાયેલા બરાબર એ જ શબ્દો હોય છે: Riya said, \"I am tired.\"\n**Reported (indirect) speech** (પરોક્ષ કથન) માં તેમની વાત જણાવાય છે: Riya said that **she was** tired.\n\nજ્યારે reporting ક્રિયાપદ ભૂતકાળમાં હોય (said, told), ત્યારે કાળ સામાન્ય રીતે એક પગલું પાછળ જાય છે."
+            },
+            {
+              "type": "text",
+              "title": "શું બદલાય છે",
+              "text": "am/is → was; are → were; do/does → did; did → had done; has/have → had; will → would; can → could.\n\nસર્વનામ અને સમયદર્શક શબ્દો પણ બદલાય છે: I → he/she, now → then, today → that day, tomorrow → the next day, here → there."
+            },
+            {
+              "type": "text",
+              "title": "પ્રશ્નો",
+              "text": "પ્રશ્નો માટે asked + if/whether (હા/ના વાળા પ્રશ્નો) કે પ્રશ્નવાચક શબ્દ વાપરો, અને શબ્દોને વિધાનના ક્રમમાં મૂકો:\n\nHe asked, \"Are you ready?\" → He asked **if I was** ready.\nShe asked, \"Where do you live?\" → She asked **where I lived**."
+            },
+            {
+              "type": "example",
+              "problem": "પરોક્ષ કથનમાં ફેરવો: Arjun said, \"I will call you tomorrow.\"",
+              "steps": [
+                "will → would; I → he; you → me (જો તેણે મને કહ્યું હોય); tomorrow → the next day."
+              ],
+              "answer": "Arjun said that he would call me the next day."
+            },
+            {
+              "type": "tip",
+              "text": "જો reporting ક્રિયાપદ વર્તમાનમાં હોય (says), તો કાળ ન બદલો: She says, \"I am busy.\" → She says that she is busy."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "direct speech (પ્રત્યક્ષ કથન)",
+              "meaning": "વક્તાના બરાબર એ જ શબ્દો, અવતરણચિહ્નોમાં"
+            },
+            {
+              "term": "reported speech (પરોક્ષ કથન)",
+              "meaning": "વક્તાની વાત જણાવાયેલી, સામાન્ય રીતે that પછી"
+            },
+            { "term": "backshift", "meaning": "કાળને એક પગલું ભૂતકાળ તરફ લઈ જવો" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "is-was",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Meena said, \"The room is clean.\" → Meena said that the room ___ clean.",
+              "answer": "was",
+              "explanation": "Past reporting verb: is → was."
+            },
+            "hi": {
+              "stem": "Meena said, \"The room is clean.\" → Meena said that the room ___ clean.",
+              "answer": "was",
+              "explanation": "भूतकाल की reporting क्रिया: is → was।"
+            },
+            "gu": {
+              "stem": "Meena said, \"The room is clean.\" → Meena said that the room ___ clean.",
+              "answer": "was",
+              "explanation": "ભૂતકાળનું reporting ક્રિયાપદ: is → was."
+            }
+          }
+        },
+        {
+          "id": "will-would",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "He said, \"I will help you.\" → He said that he ___ help me.",
+              "options": [
+                { "text": "will", "correct": false },
+                { "text": "shall", "correct": false },
+                { "text": "would", "correct": true }
+              ],
+              "explanation": "will moves back to would."
+            },
+            "hi": {
+              "stem": "He said, \"I will help you.\" → He said that he ___ help me.",
+              "options": [
+                { "text": "will", "correct": false },
+                { "text": "shall", "correct": false },
+                { "text": "would", "correct": true }
+              ],
+              "explanation": "will पीछे जाकर would बनता है।"
+            },
+            "gu": {
+              "stem": "He said, \"I will help you.\" → He said that he ___ help me.",
+              "options": [
+                { "text": "will", "correct": false },
+                { "text": "shall", "correct": false },
+                { "text": "would", "correct": true }
+              ],
+              "explanation": "will પાછળ જઈને would બને છે."
+            }
+          }
+        },
+        {
+          "id": "report-question",
+          "type": "mcq",
+          "difficulty": 0.6,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "She asked, \"Where do you live?\" Which is the correct reported form?",
+              "options": [
+                { "text": "She asked where I lived.", "correct": true },
+                { "text": "She asked where did I live.", "correct": false },
+                { "text": "She asked where do I live.", "correct": false }
+              ],
+              "hint": "Use statement word order.",
+              "explanation": "Reported questions use statement order and backshift: where I lived."
+            },
+            "hi": {
+              "stem": "She asked, \"Where do you live?\" सही अप्रत्यक्ष रूप कौन-सा है?",
+              "options": [
+                { "text": "She asked where I lived.", "correct": true },
+                { "text": "She asked where did I live.", "correct": false },
+                { "text": "She asked where do I live.", "correct": false }
+              ],
+              "hint": "कथन वाला शब्द-क्रम रखो।",
+              "explanation": "अप्रत्यक्ष प्रश्न में कथन का क्रम और काल-परिवर्तन होता है: where I lived।"
+            },
+            "gu": {
+              "stem": "She asked, \"Where do you live?\" સાચું પરોક્ષ રૂપ કયું છે?",
+              "options": [
+                { "text": "She asked where I lived.", "correct": true },
+                { "text": "She asked where did I live.", "correct": false },
+                { "text": "She asked where do I live.", "correct": false }
+              ],
+              "hint": "વિધાનનો શબ્દક્રમ રાખો.",
+              "explanation": "પરોક્ષ પ્રશ્નમાં વિધાનનો ક્રમ અને કાળ-ફેરફાર થાય છે: where I lived."
+            }
+          }
+        },
+        {
+          "id": "tomorrow",
+          "type": "fill",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "\"tomorrow\" in direct speech usually becomes \"the next ___\" in reported speech.",
+              "answer": "day",
+              "explanation": "tomorrow → the next day."
+            },
+            "hi": {
+              "stem": "प्रत्यक्ष कथन का \"tomorrow\" अप्रत्यक्ष कथन में आमतौर पर \"the next ___\" बनता है।",
+              "answer": "day",
+              "explanation": "tomorrow → the next day।"
+            },
+            "gu": {
+              "stem": "પ્રત્યક્ષ કથનનો \"tomorrow\" પરોક્ષ કથનમાં સામાન્ય રીતે \"the next ___\" બને છે.",
+              "answer": "day",
+              "explanation": "tomorrow → the next day."
+            }
+          }
+        },
+        {
+          "id": "says-present",
+          "type": "mcq",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "She says, \"I am busy.\" → She says that she ___ busy.",
+              "options": [
+                { "text": "was", "correct": false },
+                { "text": "is", "correct": true },
+                { "text": "had been", "correct": false }
+              ],
+              "explanation": "The reporting verb says is present, so the tense does not change."
+            },
+            "hi": {
+              "stem": "She says, \"I am busy.\" → She says that she ___ busy.",
+              "options": [
+                { "text": "was", "correct": false },
+                { "text": "is", "correct": true },
+                { "text": "had been", "correct": false }
+              ],
+              "explanation": "reporting क्रिया says वर्तमान में है, इसलिए काल नहीं बदलता।"
+            },
+            "gu": {
+              "stem": "She says, \"I am busy.\" → She says that she ___ busy.",
+              "options": [
+                { "text": "was", "correct": false },
+                { "text": "is", "correct": true },
+                { "text": "had been", "correct": false }
+              ],
+              "explanation": "reporting ક્રિયાપદ says વર્તમાનમાં છે, તેથી કાળ બદલાતો નથી."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "813f20c41eb9bb74",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "8d6b0d37c4d8c4df",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "8363173a7d009305",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

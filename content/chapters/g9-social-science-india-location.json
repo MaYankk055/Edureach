@@ -1,0 +1,333 @@
+{
+  "key": "g9-social-science-india-location",
+  "board": "CBSE",
+  "grade": 9,
+  "subject": "social_science",
+  "number": 1,
+  "title": {
+    "en": "India: size and location",
+    "hi": "भारत: आकार और स्थिति",
+    "gu": "ભારત: કદ અને સ્થાન"
+  },
+  "ncert_ref": "NCERT Social Science (Class 9), Contemporary India I: India — size and location",
+  "source": "ncert-social-science-6-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g9-sst-india-lat-long",
+      "title": {
+        "en": "India: size and location",
+        "hi": "भारत: आकार और स्थिति",
+        "gu": "ભારત: કદ અને સ્થાન"
+      },
+      "est_minutes": 10,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Describe India's latitudes and longitudes",
+            "Know India's area and rank",
+            "Explain why India has one Standard Meridian"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "India lies entirely in the **Northern Hemisphere**. The mainland stretches from about **8°4′ N to 37°6′ N** latitude and **68°7′ E to 97°25′ E** longitude.\n\nThe **Tropic of Cancer (23½° N)** passes through the middle of the country, dividing it into almost two equal parts."
+            },
+            {
+              "type": "text",
+              "title": "Size",
+              "text": "India's area is about **3.28 million sq km**, about **2.4%** of the world's land. It is the **seventh largest** country in the world."
+            },
+            {
+              "type": "text",
+              "title": "Standard Meridian",
+              "text": "From west to east, longitude changes by about 30°, which is a time difference of about **2 hours** (30 ÷ 15). To avoid confusion, India uses one time for the whole country, set at the **82°30′ E** meridian, which passes near Mirzapur in Uttar Pradesh. This is **Indian Standard Time (IST)**."
+            },
+            {
+              "type": "example",
+              "problem": "The sun rises in Arunachal Pradesh about two hours before Gujarat. Why?",
+              "steps": [
+                "Arunachal Pradesh is about 30° of longitude east of Gujarat.",
+                "The Earth turns 15° per hour, so 30° takes 2 hours."
+              ],
+              "answer": "Because it is about 30° further east"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "Standard Meridian",
+              "meaning": "the longitude (82°30′ E) used to set Indian Standard Time"
+            },
+            {
+              "term": "Tropic of Cancer",
+              "meaning": "the 23½° N latitude, passing through central India"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "भारत के अक्षांश और देशांतर विस्तार का वर्णन करना",
+            "भारत का क्षेत्रफल और स्थान जानना",
+            "समझाना कि भारत में एक मानक याम्योत्तर क्यों है"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "भारत पूरी तरह **उत्तरी गोलार्ध** में है। मुख्य भूभाग लगभग **8°4′ उ. से 37°6′ उ.** अक्षांश और **68°7′ पू. से 97°25′ पू.** देशांतर तक फैला है।\n\n**कर्क रेखा (23½° उ.)** देश के बीच से गुज़रती है और इसे लगभग दो बराबर भागों में बाँटती है।"
+            },
+            {
+              "type": "text",
+              "title": "आकार",
+              "text": "भारत का क्षेत्रफल लगभग **32.8 लाख वर्ग किमी** है, जो विश्व के स्थलीय भाग का लगभग **2.4%** है। यह विश्व का **सातवाँ सबसे बड़ा** देश है।"
+            },
+            {
+              "type": "text",
+              "title": "मानक याम्योत्तर",
+              "text": "पश्चिम से पूर्व तक देशांतर लगभग 30° बदलता है, जिससे लगभग **2 घंटे** का समय अंतर होता है (30 ÷ 15)। भ्रम से बचने के लिए पूरे देश में एक ही समय माना जाता है, जो **82°30′ पू.** याम्योत्तर से तय होता है। यह उत्तर प्रदेश में मिर्ज़ापुर के पास से गुज़रता है। इसे **भारतीय मानक समय (IST)** कहते हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "अरुणाचल प्रदेश में सूरज गुजरात से लगभग दो घंटे पहले उगता है। क्यों?",
+              "steps": [
+                "अरुणाचल प्रदेश गुजरात से लगभग 30° देशांतर पूर्व में है।",
+                "पृथ्वी हर घंटे 15° घूमती है, इसलिए 30° में 2 घंटे लगते हैं।"
+              ],
+              "answer": "क्योंकि यह लगभग 30° अधिक पूर्व में है"
+            }
+          ],
+          "key_terms": [
+            { "term": "मानक याम्योत्तर", "meaning": "भारतीय मानक समय तय करने वाला देशांतर (82°30′ पू.)" },
+            { "term": "कर्क रेखा", "meaning": "23½° उ. अक्षांश, जो भारत के बीच से गुज़रता है" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "ભારતના અક્ષાંશ અને રેખાંશ વિસ્તારનું વર્ણન કરવું",
+            "ભારતનું ક્ષેત્રફળ અને ક્રમ જાણવો",
+            "સમજાવવું કે ભારતમાં એક જ પ્રમાણ રેખાંશ કેમ છે"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "ભારત સંપૂર્ણ રીતે **ઉત્તર ગોળાર્ધમાં** આવેલો છે. મુખ્ય ભૂમિ આશરે **8°4′ ઉ. થી 37°6′ ઉ.** અક્ષાંશ અને **68°7′ પૂ. થી 97°25′ પૂ.** રેખાંશ સુધી ફેલાયેલી છે.\n\n**કર્કવૃત્ત (23½° ઉ.)** દેશની વચ્ચેથી પસાર થાય છે અને તેને લગભગ બે સરખા ભાગમાં વહેંચે છે."
+            },
+            {
+              "type": "text",
+              "title": "કદ",
+              "text": "ભારતનું ક્ષેત્રફળ આશરે **32.8 લાખ ચો. કિમી** છે, જે વિશ્વના ભૂમિભાગના આશરે **2.4%** છે. તે વિશ્વનો **સાતમો સૌથી મોટો** દેશ છે."
+            },
+            {
+              "type": "text",
+              "title": "પ્રમાણ રેખાંશ",
+              "text": "પશ્ચિમથી પૂર્વ સુધી રેખાંશ આશરે 30° બદલાય છે, જેથી આશરે **2 કલાકનો** સમયનો તફાવત થાય છે (30 ÷ 15). ગૂંચવણ ટાળવા આખા દેશમાં એક જ સમય મનાય છે, જે **82°30′ પૂ.** રેખાંશ પરથી નક્કી થાય છે. તે ઉત્તર પ્રદેશના મિર્ઝાપુર પાસેથી પસાર થાય છે. તેને **ભારતીય પ્રમાણ સમય (IST)** કહે છે."
+            },
+            {
+              "type": "example",
+              "problem": "અરુણાચલ પ્રદેશમાં સૂર્ય ગુજરાત કરતાં આશરે બે કલાક વહેલો ઊગે છે. કેમ?",
+              "steps": [
+                "અરુણાચલ પ્રદેશ ગુજરાતથી આશરે 30° રેખાંશ પૂર્વમાં છે.",
+                "પૃથ્વી દર કલાકે 15° ફરે છે, તેથી 30° માં 2 કલાક લાગે છે."
+              ],
+              "answer": "કારણ કે તે આશરે 30° વધુ પૂર્વમાં છે"
+            }
+          ],
+          "key_terms": [
+            { "term": "પ્રમાણ રેખાંશ", "meaning": "ભારતીય પ્રમાણ સમય નક્કી કરતો રેખાંશ (82°30′ પૂ.)" },
+            { "term": "કર્કવૃત્ત", "meaning": "23½° ઉ. અક્ષાંશ, જે ભારતની વચ્ચેથી પસાર થાય છે" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "hemisphere",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "India lies in the…",
+              "options": [
+                { "text": "Northern Hemisphere", "correct": true },
+                { "text": "Southern Hemisphere", "correct": false },
+                { "text": "Western Hemisphere", "correct": false }
+              ],
+              "explanation": "All of India's latitudes are north of the Equator."
+            },
+            "hi": {
+              "stem": "भारत किस गोलार्ध में है?",
+              "options": [
+                { "text": "उत्तरी गोलार्ध", "correct": true },
+                { "text": "दक्षिणी गोलार्ध", "correct": false },
+                { "text": "पश्चिमी गोलार्ध", "correct": false }
+              ],
+              "explanation": "भारत के सभी अक्षांश विषुवत् वृत्त के उत्तर में हैं।"
+            },
+            "gu": {
+              "stem": "ભારત કયા ગોળાર્ધમાં છે?",
+              "options": [
+                { "text": "ઉત્તર ગોળાર્ધ", "correct": true },
+                { "text": "દક્ષિણ ગોળાર્ધ", "correct": false },
+                { "text": "પશ્ચિમ ગોળાર્ધ", "correct": false }
+              ],
+              "explanation": "ભારતના બધા અક્ષાંશ વિષુવવૃત્તની ઉત્તરે છે."
+            }
+          }
+        },
+        {
+          "id": "rank",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "By area, India is the world's…",
+              "options": [
+                { "text": "second largest country", "correct": false },
+                { "text": "fifth largest country", "correct": false },
+                { "text": "seventh largest country", "correct": true }
+              ],
+              "explanation": "India is the seventh largest country by area."
+            },
+            "hi": {
+              "stem": "क्षेत्रफल के अनुसार भारत विश्व का…",
+              "options": [
+                { "text": "दूसरा सबसे बड़ा देश है", "correct": false },
+                { "text": "पाँचवाँ सबसे बड़ा देश है", "correct": false },
+                { "text": "सातवाँ सबसे बड़ा देश है", "correct": true }
+              ],
+              "explanation": "क्षेत्रफल के अनुसार भारत सातवाँ सबसे बड़ा देश है।"
+            },
+            "gu": {
+              "stem": "ક્ષેત્રફળ પ્રમાણે ભારત વિશ્વનો…",
+              "options": [
+                { "text": "બીજો સૌથી મોટો દેશ છે", "correct": false },
+                { "text": "પાંચમો સૌથી મોટો દેશ છે", "correct": false },
+                { "text": "સાતમો સૌથી મોટો દેશ છે", "correct": true }
+              ],
+              "explanation": "ક્ષેત્રફળ પ્રમાણે ભારત સાતમો સૌથી મોટો દેશ છે."
+            }
+          }
+        },
+        {
+          "id": "tropic",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which line of latitude divides India into almost two halves?",
+              "options": [
+                { "text": "Equator", "correct": false },
+                { "text": "Tropic of Cancer", "correct": true },
+                { "text": "Tropic of Capricorn", "correct": false }
+              ],
+              "explanation": "The Tropic of Cancer (23½° N) passes through central India."
+            },
+            "hi": {
+              "stem": "कौन-सी अक्षांश रेखा भारत को लगभग दो भागों में बाँटती है?",
+              "options": [
+                { "text": "विषुवत् वृत्त", "correct": false },
+                { "text": "कर्क रेखा", "correct": true },
+                { "text": "मकर रेखा", "correct": false }
+              ],
+              "explanation": "कर्क रेखा (23½° उ.) भारत के बीच से गुज़रती है।"
+            },
+            "gu": {
+              "stem": "કઈ અક્ષાંશ રેખા ભારતને લગભગ બે ભાગમાં વહેંચે છે?",
+              "options": [
+                { "text": "વિષુવવૃત્ત", "correct": false },
+                { "text": "કર્કવૃત્ત", "correct": true },
+                { "text": "મકરવૃત્ત", "correct": false }
+              ],
+              "explanation": "કર્કવૃત્ત (23½° ઉ.) ભારતની વચ્ચેથી પસાર થાય છે."
+            }
+          }
+        },
+        {
+          "id": "time-gap",
+          "type": "fill",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "India's east–west spread of about 30° longitude means a time difference of about ___ hours.",
+              "answer": "2",
+              "hint": "15° = 1 hour",
+              "explanation": "30 ÷ 15 = 2 hours."
+            },
+            "hi": {
+              "stem": "भारत का लगभग 30° देशांतर का पूर्व-पश्चिम विस्तार लगभग ___ घंटे का समय अंतर देता है।",
+              "answer": "2",
+              "hint": "15° = 1 घंटा",
+              "explanation": "30 ÷ 15 = 2 घंटे।"
+            },
+            "gu": {
+              "stem": "ભારતનો આશરે 30° રેખાંશનો પૂર્વ-પશ્ચિમ વિસ્તાર આશરે ___ કલાકનો સમયનો તફાવત આપે છે.",
+              "answer": "2",
+              "hint": "15° = 1 કલાક",
+              "explanation": "30 ÷ 15 = 2 કલાક."
+            }
+          }
+        },
+        {
+          "id": "meridian",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "India's Standard Meridian is…",
+              "options": [
+                { "text": "82°30′ E", "correct": true },
+                { "text": "68°7′ E", "correct": false },
+                { "text": "23°30′ N", "correct": false }
+              ],
+              "explanation": "IST is set by the 82°30′ E meridian, near Mirzapur."
+            },
+            "hi": {
+              "stem": "भारत का मानक याम्योत्तर है…",
+              "options": [
+                { "text": "82°30′ पू.", "correct": true },
+                { "text": "68°7′ पू.", "correct": false },
+                { "text": "23°30′ उ.", "correct": false }
+              ],
+              "explanation": "IST, मिर्ज़ापुर के पास से गुज़रने वाले 82°30′ पू. याम्योत्तर से तय होता है।"
+            },
+            "gu": {
+              "stem": "ભારતનો પ્રમાણ રેખાંશ છે…",
+              "options": [
+                { "text": "82°30′ પૂ.", "correct": true },
+                { "text": "68°7′ પૂ.", "correct": false },
+                { "text": "23°30′ ઉ.", "correct": false }
+              ],
+              "explanation": "IST મિર્ઝાપુર પાસેથી પસાર થતા 82°30′ પૂ. રેખાંશ પરથી નક્કી થાય છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "81f520f719e1d16c",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "4cdd0d9d086bebf5",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "cdf6d408aa0d11ae",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

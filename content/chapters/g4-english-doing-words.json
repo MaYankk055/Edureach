@@ -1,0 +1,318 @@
+{
+  "key": "g4-english-doing-words",
+  "board": "CBSE",
+  "grade": 4,
+  "subject": "english",
+  "number": 1,
+  "title": {
+    "en": "Doing words",
+    "hi": "काम बताने वाले शब्द (अंग्रेज़ी)",
+    "gu": "ક્રિયા દર્શાવતા શબ્દો (અંગ્રેજી)"
+  },
+  "ncert_ref": "NCERT English (Class 4) learning outcome: identifies and uses action words",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g4-english-verbs",
+      "title": {
+        "en": "Doing words",
+        "hi": "काम बताने वाले शब्द (अंग्रेज़ी)",
+        "gu": "ક્રિયા દર્શાવતા શબ્દો (અંગ્રેજી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Find doing words (verbs)",
+            "Use is/am/are + -ing for things happening now"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **doing word** tells us what someone or something does. Doing words are called **verbs**: run, eat, write, sing, sleep."
+            },
+            {
+              "type": "example",
+              "problem": "Find the verb: \"The baby sleeps in the cradle.\"",
+              "steps": ["Ask: what does the baby do?", "The baby sleeps."],
+              "answer": "sleeps"
+            },
+            {
+              "type": "text",
+              "title": "Happening now",
+              "text": "For something happening **now**, use am, is or are with the -ing form:\n\nI **am reading**. She **is singing**. They **are playing**."
+            },
+            {
+              "type": "tip",
+              "text": "Use am with I, is with one person or thing (he, she, it, Ravi), and are with you, we, they or many."
+            },
+            {
+              "type": "activity",
+              "title": "Do and say",
+              "text": "Play \"Do and say\": one person acts (jump, clap, write) and the other says \"You are jumping!\""
+            }
+          ],
+          "key_terms": [
+            { "term": "verb", "meaning": "a doing (action) word" },
+            { "term": "-ing form", "meaning": "the verb form used with am/is/are, like playing" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "काम बताने वाले शब्द (verb) ढूँढना",
+            "अभी हो रहे काम के लिए is/am/are + -ing का प्रयोग करना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**काम बताने वाला शब्द** बताता है कि कोई क्या करता है। अंग्रेज़ी में इन्हें **verb** (क्रिया) कहते हैं: run, eat, write, sing, sleep।"
+            },
+            {
+              "type": "example",
+              "problem": "verb ढूँढो: \"The baby sleeps in the cradle.\"",
+              "steps": ["पूछो: बच्चा क्या करता है?", "बच्चा सोता है (sleeps)।"],
+              "answer": "sleeps"
+            },
+            {
+              "type": "text",
+              "title": "अभी हो रहा काम",
+              "text": "जो काम **अभी** हो रहा है, उसके लिए am, is या are के साथ -ing वाला रूप लगाओ:\n\nI **am reading**. She **is singing**. They **are playing**."
+            },
+            {
+              "type": "tip",
+              "text": "I के साथ am, एक व्यक्ति या चीज़ (he, she, it, Ravi) के साथ is, और you, we, they या कई के साथ are लगाओ।"
+            },
+            {
+              "type": "activity",
+              "title": "करो और बोलो",
+              "text": "\"करो और बोलो\" खेलो: एक व्यक्ति कोई काम करे (jump, clap, write) और दूसरा बोले \"You are jumping!\""
+            }
+          ],
+          "key_terms": [
+            { "term": "verb (क्रिया)", "meaning": "काम बताने वाला शब्द" },
+            { "term": "-ing रूप", "meaning": "am/is/are के साथ आने वाला क्रिया का रूप, जैसे playing" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "ક્રિયા દર્શાવતા શબ્દો (verb) શોધવા",
+            "અત્યારે થતા કામ માટે is/am/are + -ing નો ઉપયોગ કરવો"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**ક્રિયા દર્શાવતો શબ્દ** બતાવે છે કે કોઈ શું કરે છે. અંગ્રેજીમાં તેને **verb** (ક્રિયાપદ) કહે છે: run, eat, write, sing, sleep."
+            },
+            {
+              "type": "example",
+              "problem": "verb શોધો: \"The baby sleeps in the cradle.\"",
+              "steps": ["પૂછો: બાળક શું કરે છે?", "બાળક ઊંઘે છે (sleeps)."],
+              "answer": "sleeps"
+            },
+            {
+              "type": "text",
+              "title": "અત્યારે થતું કામ",
+              "text": "જે કામ **અત્યારે** થઈ રહ્યું છે, તેના માટે am, is કે are સાથે -ing વાળું રૂપ વાપરો:\n\nI **am reading**. She **is singing**. They **are playing**."
+            },
+            {
+              "type": "tip",
+              "text": "I સાથે am, એક વ્યક્તિ કે વસ્તુ (he, she, it, Ravi) સાથે is, અને you, we, they કે ઘણા સાથે are વાપરો."
+            },
+            {
+              "type": "activity",
+              "title": "કરો અને બોલો",
+              "text": "\"કરો અને બોલો\" રમો: એક વ્યક્તિ કોઈ કામ કરે (jump, clap, write) અને બીજી બોલે \"You are jumping!\""
+            }
+          ],
+          "key_terms": [
+            { "term": "verb (ક્રિયાપદ)", "meaning": "ક્રિયા દર્શાવતો શબ્દ" },
+            { "term": "-ing રૂપ", "meaning": "am/is/are સાથે આવતું ક્રિયાપદનું રૂપ, જેમ કે playing" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "find-verb",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which word is a doing word?",
+              "options": [
+                { "text": "table", "correct": false },
+                { "text": "swim", "correct": true },
+                { "text": "blue", "correct": false }
+              ],
+              "explanation": "swim is something you do."
+            },
+            "hi": {
+              "stem": "कौन-सा शब्द काम बताने वाला शब्द है?",
+              "options": [
+                { "text": "table", "correct": false },
+                { "text": "swim", "correct": true },
+                { "text": "blue", "correct": false }
+              ],
+              "explanation": "swim (तैरना) एक काम है।"
+            },
+            "gu": {
+              "stem": "કયો શબ્દ ક્રિયા દર્શાવે છે?",
+              "options": [
+                { "text": "table", "correct": false },
+                { "text": "swim", "correct": true },
+                { "text": "blue", "correct": false }
+              ],
+              "explanation": "swim (તરવું) એક ક્રિયા છે."
+            }
+          }
+        },
+        {
+          "id": "is-am-are",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "They ___ dancing.",
+              "options": [
+                { "text": "am", "correct": false },
+                { "text": "is", "correct": false },
+                { "text": "are", "correct": true }
+              ],
+              "hint": "Use are with they.",
+              "explanation": "They are dancing."
+            },
+            "hi": {
+              "stem": "They ___ dancing.",
+              "options": [
+                { "text": "am", "correct": false },
+                { "text": "is", "correct": false },
+                { "text": "are", "correct": true }
+              ],
+              "hint": "they के साथ are लगता है।",
+              "explanation": "They are dancing।"
+            },
+            "gu": {
+              "stem": "They ___ dancing.",
+              "options": [
+                { "text": "am", "correct": false },
+                { "text": "is", "correct": false },
+                { "text": "are", "correct": true }
+              ],
+              "hint": "they સાથે are વપરાય છે.",
+              "explanation": "They are dancing."
+            }
+          }
+        },
+        {
+          "id": "ing-form",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Sita is ___ a letter. (write)",
+              "answer": "writing",
+              "hint": "Drop the e, add -ing.",
+              "explanation": "write → writing: Sita is writing a letter."
+            },
+            "hi": {
+              "stem": "Sita is ___ a letter. (write)",
+              "answer": "writing",
+              "hint": "e हटाओ, -ing जोड़ो।",
+              "explanation": "write → writing: Sita is writing a letter।"
+            },
+            "gu": {
+              "stem": "Sita is ___ a letter. (write)",
+              "answer": "writing",
+              "hint": "e કાઢો, -ing ઉમેરો.",
+              "explanation": "write → writing: Sita is writing a letter."
+            }
+          }
+        },
+        {
+          "id": "verb-in-sentence",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "\"The cow eats grass.\" The verb is…",
+              "options": [
+                { "text": "eats", "correct": true },
+                { "text": "cow", "correct": false },
+                { "text": "grass", "correct": false }
+              ],
+              "explanation": "eats tells what the cow does."
+            },
+            "hi": {
+              "stem": "\"The cow eats grass.\" इसमें verb है…",
+              "options": [
+                { "text": "eats", "correct": true },
+                { "text": "cow", "correct": false },
+                { "text": "grass", "correct": false }
+              ],
+              "explanation": "eats बताता है कि गाय क्या करती है।"
+            },
+            "gu": {
+              "stem": "\"The cow eats grass.\" તેમાં verb છે…",
+              "options": [
+                { "text": "eats", "correct": true },
+                { "text": "cow", "correct": false },
+                { "text": "grass", "correct": false }
+              ],
+              "explanation": "eats બતાવે છે કે ગાય શું કરે છે."
+            }
+          }
+        },
+        {
+          "id": "am-with-i",
+          "type": "fill",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "I ___ reading a story.",
+              "answer": "am",
+              "explanation": "Use am with I."
+            },
+            "hi": {
+              "stem": "I ___ reading a story.",
+              "answer": "am",
+              "explanation": "I के साथ am लगता है।"
+            },
+            "gu": {
+              "stem": "I ___ reading a story.",
+              "answer": "am",
+              "explanation": "I સાથે am વપરાય છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "c1f7d1c7c29ccd31",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "fbeaa07a6a31d3be",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "c50c248469a95681",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

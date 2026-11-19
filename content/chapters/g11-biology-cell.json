@@ -1,0 +1,357 @@
+{
+  "key": "g11-biology-cell",
+  "board": "CBSE",
+  "grade": 11,
+  "subject": "biology",
+  "number": 1,
+  "title": {
+    "en": "The cell: the unit of life",
+    "hi": "कोशिका: जीवन की इकाई",
+    "gu": "કોષ: જીવનનો એકમ"
+  },
+  "ncert_ref": "Biology (Class 11), Cell: The Unit of Life",
+  "source": "ncert-biology-11-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g11-bio-cell-theory-organelles",
+      "title": {
+        "en": "The cell: the unit of life",
+        "hi": "कोशिका: जीवन की इकाई",
+        "gu": "કોષ: જીવનનો એકમ"
+      },
+      "est_minutes": 12,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "State the cell theory",
+            "Compare prokaryotic and eukaryotic cells",
+            "Match organelles with their jobs"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Cell theory**: all living things are made of cells and their products, and (as Rudolf Virchow added) **all cells come from pre-existing cells** — *omnis cellula e cellula*. Schleiden and Schwann first proposed that plants and animals are made of cells."
+            },
+            {
+              "type": "text",
+              "title": "Two kinds of cells",
+              "text": "**Prokaryotic** cells (bacteria) have **no membrane-bound nucleus** and no membrane-bound organelles; their DNA lies in the cytoplasm.\n**Eukaryotic** cells (plants, animals, fungi) have a true nucleus and membrane-bound organelles."
+            },
+            {
+              "type": "text",
+              "title": "Organelles",
+              "text": "**Nucleus** — holds DNA, controls the cell.\n**Mitochondria** — aerobic respiration, make ATP (the \"powerhouse\").\n**Ribosomes** — make proteins.\n**Chloroplasts** — photosynthesis (plants).\n**Cell wall** — rigid outer layer in plant cells (made of cellulose).\n**Golgi apparatus** — packages and sends out materials."
+            },
+            {
+              "type": "example",
+              "problem": "A cell has a cell wall, chloroplasts and a large vacuole. Is it a plant or an animal cell?",
+              "steps": [
+                "Animal cells have no cell wall and no chloroplasts.",
+                "These features belong to plant cells."
+              ],
+              "answer": "A plant cell"
+            },
+            {
+              "type": "tip",
+              "text": "Ribosomes are found in both prokaryotes and eukaryotes — they are not membrane-bound."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "cell theory",
+              "meaning": "all living things are made of cells, and all cells come from existing cells"
+            },
+            { "term": "prokaryote", "meaning": "a cell without a membrane-bound nucleus" },
+            { "term": "organelle", "meaning": "a structure inside a cell with a specific job" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "कोशिका सिद्धांत बताना",
+            "प्रोकैरियोटी और यूकैरियोटी कोशिकाओं की तुलना करना",
+            "कोशिकांगों को उनके कार्य से मिलाना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**कोशिका सिद्धांत**: सभी जीव कोशिकाओं और उनके उत्पादों से बने हैं, और (जैसा रुडॉल्फ़ विर्खो ने जोड़ा) **सभी कोशिकाएँ पहले से मौजूद कोशिकाओं से बनती हैं** — *ओमनिस सेलुला ई सेलुला*। श्लाइडेन और श्वान ने सबसे पहले बताया कि पौधे और जंतु कोशिकाओं से बने हैं।"
+            },
+            {
+              "type": "text",
+              "title": "कोशिकाओं के दो प्रकार",
+              "text": "**प्रोकैरियोटी** कोशिकाओं (जीवाणु) में **झिल्ली से घिरा केंद्रक नहीं** होता और न झिल्लीयुक्त कोशिकांग; उनका DNA कोशिकाद्रव्य में रहता है।\n**यूकैरियोटी** कोशिकाओं (पौधे, जंतु, कवक) में वास्तविक केंद्रक और झिल्लीयुक्त कोशिकांग होते हैं।"
+            },
+            {
+              "type": "text",
+              "title": "कोशिकांग",
+              "text": "**केंद्रक** — DNA रखता है, कोशिका का नियंत्रण करता है।\n**माइटोकॉन्ड्रिया** — वायवीय श्वसन, ATP बनाते हैं (\"ऊर्जा घर\")।\n**राइबोसोम** — प्रोटीन बनाते हैं।\n**हरितलवक** — प्रकाश संश्लेषण (पौधे)।\n**कोशिका भित्ति** — पादप कोशिकाओं की कठोर बाहरी परत (सेलुलोज़ से बनी)।\n**गॉल्जी उपकरण** — पदार्थों को पैक करके बाहर भेजता है।"
+            },
+            {
+              "type": "example",
+              "problem": "एक कोशिका में कोशिका भित्ति, हरितलवक और बड़ी रिक्तिका है। यह पादप कोशिका है या जंतु कोशिका?",
+              "steps": [
+                "जंतु कोशिका में न कोशिका भित्ति होती है न हरितलवक।",
+                "ये विशेषताएँ पादप कोशिका की हैं।"
+              ],
+              "answer": "पादप कोशिका"
+            },
+            {
+              "type": "tip",
+              "text": "राइबोसोम प्रोकैरियोटी और यूकैरियोटी दोनों में होते हैं — ये झिल्ली से घिरे नहीं होते।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "कोशिका सिद्धांत",
+              "meaning": "सभी जीव कोशिकाओं से बने हैं, और सभी कोशिकाएँ मौजूद कोशिकाओं से बनती हैं"
+            },
+            { "term": "प्रोकैरियोटी", "meaning": "झिल्लीयुक्त केंद्रक रहित कोशिका" },
+            { "term": "कोशिकांग", "meaning": "कोशिका के अंदर विशेष कार्य वाली संरचना" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "કોષવાદ જણાવવો",
+            "આદિકોષકેન્દ્રી અને સુકોષકેન્દ્રી કોષોની સરખામણી કરવી",
+            "અંગિકાઓને તેમના કાર્ય સાથે જોડવી"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**કોષવાદ**: બધા સજીવો કોષો અને તેમની નીપજોથી બનેલા છે, અને (રુડોલ્ફ વિર્શોએ ઉમેર્યું તેમ) **બધા કોષો પહેલેથી અસ્તિત્વ ધરાવતા કોષોમાંથી બને છે** — *ઓમ્નિસ સેલ્યુલા ઈ સેલ્યુલા*. શ્લાઇડન અને શ્વાને સૌપ્રથમ કહ્યું કે વનસ્પતિ અને પ્રાણીઓ કોષોથી બનેલાં છે."
+            },
+            {
+              "type": "text",
+              "title": "કોષોના બે પ્રકાર",
+              "text": "**આદિકોષકેન્દ્રી** (પ્રોકેરિયોટિક) કોષો (બૅક્ટેરિયા) માં **પટલથી ઘેરાયેલું કોષકેન્દ્ર નથી** હોતું અને પટલવાળી અંગિકાઓ પણ નથી; તેમનું DNA કોષરસમાં રહે છે.\n**સુકોષકેન્દ્રી** (યુકેરિયોટિક) કોષો (વનસ્પતિ, પ્રાણી, ફૂગ) માં સાચું કોષકેન્દ્ર અને પટલવાળી અંગિકાઓ હોય છે."
+            },
+            {
+              "type": "text",
+              "title": "અંગિકાઓ",
+              "text": "**કોષકેન્દ્ર** — DNA ધરાવે છે, કોષનું નિયંત્રણ કરે છે.\n**કણાભસૂત્ર** — જારક શ્વસન, ATP બનાવે છે (\"શક્તિઘર\").\n**રિબોઝોમ** — પ્રોટીન બનાવે છે.\n**હરિતકણ** — પ્રકાશસંશ્લેષણ (વનસ્પતિ).\n**કોષદીવાલ** — વનસ્પતિ કોષનું કઠણ બાહ્ય સ્તર (સેલ્યુલોઝનું બનેલું).\n**ગોલ્ગીકાય** — પદાર્થોનું પૅકિંગ કરીને બહાર મોકલે છે."
+            },
+            {
+              "type": "example",
+              "problem": "એક કોષમાં કોષદીવાલ, હરિતકણ અને મોટી રસધાની છે. તે વનસ્પતિ કોષ છે કે પ્રાણી કોષ?",
+              "steps": ["પ્રાણી કોષમાં કોષદીવાલ કે હરિતકણ હોતાં નથી.", "આ લક્ષણો વનસ્પતિ કોષનાં છે."],
+              "answer": "વનસ્પતિ કોષ"
+            },
+            {
+              "type": "tip",
+              "text": "રિબોઝોમ આદિકોષકેન્દ્રી અને સુકોષકેન્દ્રી બંનેમાં હોય છે — તે પટલથી ઘેરાયેલા નથી."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "કોષવાદ",
+              "meaning": "બધા સજીવો કોષોના બનેલા છે, અને બધા કોષો હાજર કોષોમાંથી બને છે"
+            },
+            { "term": "આદિકોષકેન્દ્રી", "meaning": "પટલવાળા કોષકેન્દ્ર વગરનો કોષ" },
+            { "term": "અંગિકા", "meaning": "કોષની અંદર ચોક્કસ કાર્ય કરતી રચના" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "powerhouse",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which organelle makes most of the cell's ATP?",
+              "options": [
+                { "text": "Ribosome", "correct": false },
+                { "text": "Mitochondrion", "correct": true },
+                { "text": "Golgi apparatus", "correct": false }
+              ],
+              "explanation": "Mitochondria carry out aerobic respiration and make ATP."
+            },
+            "hi": {
+              "stem": "कौन-सा कोशिकांग कोशिका का अधिकांश ATP बनाता है?",
+              "options": [
+                { "text": "राइबोसोम", "correct": false },
+                { "text": "माइटोकॉन्ड्रिया", "correct": true },
+                { "text": "गॉल्जी उपकरण", "correct": false }
+              ],
+              "explanation": "माइटोकॉन्ड्रिया वायवीय श्वसन करके ATP बनाते हैं।"
+            },
+            "gu": {
+              "stem": "કઈ અંગિકા કોષનું મોટા ભાગનું ATP બનાવે છે?",
+              "options": [
+                { "text": "રિબોઝોમ", "correct": false },
+                { "text": "કણાભસૂત્ર", "correct": true },
+                { "text": "ગોલ્ગીકાય", "correct": false }
+              ],
+              "explanation": "કણાભસૂત્ર જારક શ્વસન કરીને ATP બનાવે છે."
+            }
+          }
+        },
+        {
+          "id": "prokaryote",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A prokaryotic cell does NOT have…",
+              "options": [
+                { "text": "a membrane-bound nucleus", "correct": true },
+                { "text": "ribosomes", "correct": false },
+                { "text": "a cell membrane", "correct": false }
+              ],
+              "explanation": "Prokaryotes lack a nucleus bounded by a membrane; they do have ribosomes and a cell membrane."
+            },
+            "hi": {
+              "stem": "प्रोकैरियोटी कोशिका में नहीं होता…",
+              "options": [
+                { "text": "झिल्ली से घिरा केंद्रक", "correct": true },
+                { "text": "राइबोसोम", "correct": false },
+                { "text": "कोशिका झिल्ली", "correct": false }
+              ],
+              "explanation": "प्रोकैरियोटी में झिल्लीयुक्त केंद्रक नहीं होता; राइबोसोम और कोशिका झिल्ली होती हैं।"
+            },
+            "gu": {
+              "stem": "આદિકોષકેન્દ્રી કોષમાં નથી હોતું…",
+              "options": [
+                { "text": "પટલથી ઘેરાયેલું કોષકેન્દ્ર", "correct": true },
+                { "text": "રિબોઝોમ", "correct": false },
+                { "text": "કોષપટલ", "correct": false }
+              ],
+              "explanation": "આદિકોષકેન્દ્રીમાં પટલવાળું કોષકેન્દ્ર નથી; રિબોઝોમ અને કોષપટલ હોય છે."
+            }
+          }
+        },
+        {
+          "id": "virchow",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Who added that all cells arise from pre-existing cells?",
+              "options": [
+                { "text": "Robert Hooke", "correct": false },
+                { "text": "Schleiden", "correct": false },
+                { "text": "Rudolf Virchow", "correct": true }
+              ],
+              "explanation": "Virchow (1855): omnis cellula e cellula."
+            },
+            "hi": {
+              "stem": "किसने जोड़ा कि सभी कोशिकाएँ पहले से मौजूद कोशिकाओं से बनती हैं?",
+              "options": [
+                { "text": "रॉबर्ट हुक", "correct": false },
+                { "text": "श्लाइडेन", "correct": false },
+                { "text": "रुडॉल्फ़ विर्खो", "correct": true }
+              ],
+              "explanation": "विर्खो (1855): ओमनिस सेलुला ई सेलुला।"
+            },
+            "gu": {
+              "stem": "કોણે ઉમેર્યું કે બધા કોષો પહેલેથી અસ્તિત્વ ધરાવતા કોષોમાંથી બને છે?",
+              "options": [
+                { "text": "રૉબર્ટ હૂક", "correct": false },
+                { "text": "શ્લાઇડન", "correct": false },
+                { "text": "રુડોલ્ફ વિર્શો", "correct": true }
+              ],
+              "explanation": "વિર્શો (1855): ઓમ્નિસ સેલ્યુલા ઈ સેલ્યુલા."
+            }
+          }
+        },
+        {
+          "id": "ribosome-job",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "Ribosomes are the site of…",
+              "options": [
+                { "text": "protein synthesis", "correct": true },
+                { "text": "photosynthesis", "correct": false },
+                { "text": "storing DNA", "correct": false }
+              ],
+              "explanation": "Ribosomes make proteins."
+            },
+            "hi": {
+              "stem": "राइबोसोम किसका स्थान हैं?",
+              "options": [
+                { "text": "प्रोटीन संश्लेषण", "correct": true },
+                { "text": "प्रकाश संश्लेषण", "correct": false },
+                { "text": "DNA संग्रह", "correct": false }
+              ],
+              "explanation": "राइबोसोम प्रोटीन बनाते हैं।"
+            },
+            "gu": {
+              "stem": "રિબોઝોમ શેનું સ્થાન છે?",
+              "options": [
+                { "text": "પ્રોટીન સંશ્લેષણ", "correct": true },
+                { "text": "પ્રકાશસંશ્લેષણ", "correct": false },
+                { "text": "DNA સંગ્રહ", "correct": false }
+              ],
+              "explanation": "રિબોઝોમ પ્રોટીન બનાવે છે."
+            }
+          }
+        },
+        {
+          "id": "cellulose",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "The plant cell wall is mainly made of…",
+              "options": [
+                { "text": "protein", "correct": false },
+                { "text": "cellulose", "correct": true },
+                { "text": "fat", "correct": false }
+              ],
+              "explanation": "Plant cell walls are made mainly of cellulose."
+            },
+            "hi": {
+              "stem": "पादप कोशिका भित्ति मुख्य रूप से किससे बनी है?",
+              "options": [
+                { "text": "प्रोटीन", "correct": false },
+                { "text": "सेलुलोज़", "correct": true },
+                { "text": "वसा", "correct": false }
+              ],
+              "explanation": "पादप कोशिका भित्ति मुख्य रूप से सेलुलोज़ से बनी होती है।"
+            },
+            "gu": {
+              "stem": "વનસ્પતિ કોષદીવાલ મુખ્યત્વે શેની બનેલી છે?",
+              "options": [
+                { "text": "પ્રોટીન", "correct": false },
+                { "text": "સેલ્યુલોઝ", "correct": true },
+                { "text": "ચરબી", "correct": false }
+              ],
+              "explanation": "વનસ્પતિ કોષદીવાલ મુખ્યત્વે સેલ્યુલોઝની બનેલી હોય છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "ee4bdf217e20a928",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "a66f9c69614d4087",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "d94f70ed36f9f96f",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

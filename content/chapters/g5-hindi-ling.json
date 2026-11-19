@@ -1,0 +1,308 @@
+{
+  "key": "g5-hindi-ling",
+  "board": "CBSE",
+  "grade": 5,
+  "subject": "hindi",
+  "number": 1,
+  "title": { "en": "Gender in Hindi (लिंग)", "hi": "लिंग", "gu": "હિન્દીમાં લિંગ (लिंग)" },
+  "ncert_ref": "NCERT Hindi (Class 5) learning outcome: uses masculine and feminine forms (लिंग)",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g5-hindi-pulling-striling",
+      "title": { "en": "Gender in Hindi (लिंग)", "hi": "लिंग", "gu": "હિન્દીમાં લિંગ (लिंग)" },
+      "est_minutes": 8,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Tell पुल्लिंग from स्त्रीलिंग",
+            "Change words from पुल्लिंग to स्त्रीलिंग",
+            "Make the verb match the gender"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Every Hindi noun has a gender (**लिंग**): **पुल्लिंग** (masculine) or **स्त्रीलिंग** (feminine). Even things have one: किताब is स्त्रीलिंग, पेड़ is पुल्लिंग."
+            },
+            {
+              "type": "text",
+              "title": "पुल्लिंग → स्त्रीलिंग",
+              "text": "लड़का → लड़की, घोड़ा → घोड़ी, शेर → शेरनी, मोर → मोरनी, राजा → रानी, धोबी → धोबिन, बेटा → बेटी"
+            },
+            {
+              "type": "text",
+              "title": "Verbs change too",
+              "text": "The verb changes with the gender of the subject: लड़का **जाता** है; लड़की **जाती** है. गाड़ी **चली**; रथ **चला**."
+            },
+            {
+              "type": "example",
+              "problem": "Is दही पुल्लिंग or स्त्रीलिंग?",
+              "steps": [
+                "Try it in a sentence: दही खट्टा है.",
+                "The adjective ends in आ (खट्टा), which goes with पुल्लिंग."
+              ],
+              "answer": "दही is पुल्लिंग."
+            },
+            {
+              "type": "tip",
+              "text": "To find the gender of a thing, say it with है/था: \"किताब अच्छी है\" (स्त्रीलिंग), \"घर अच्छा है\" (पुल्लिंग)."
+            }
+          ],
+          "key_terms": [
+            { "term": "पुल्लिंग", "meaning": "masculine gender" },
+            { "term": "स्त्रीलिंग", "meaning": "feminine gender" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "पुल्लिंग और स्त्रीलिंग पहचानना",
+            "पुल्लिंग शब्दों को स्त्रीलिंग में बदलना",
+            "क्रिया को लिंग से मिलाना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "हिंदी की हर संज्ञा का **लिंग** होता है: **पुल्लिंग** या **स्त्रीलिंग**। चीज़ों का भी: किताब स्त्रीलिंग है, पेड़ पुल्लिंग है।"
+            },
+            {
+              "type": "text",
+              "title": "पुल्लिंग → स्त्रीलिंग",
+              "text": "लड़का → लड़की, घोड़ा → घोड़ी, शेर → शेरनी, मोर → मोरनी, राजा → रानी, धोबी → धोबिन, बेटा → बेटी"
+            },
+            {
+              "type": "text",
+              "title": "क्रिया भी बदलती है",
+              "text": "कर्ता के लिंग के साथ क्रिया बदलती है: लड़का **जाता** है; लड़की **जाती** है। गाड़ी **चली**; रथ **चला**।"
+            },
+            {
+              "type": "example",
+              "problem": "दही पुल्लिंग है या स्त्रीलिंग?",
+              "steps": [
+                "वाक्य में बोलकर देखो: दही खट्टा है।",
+                "विशेषण आ पर ख़त्म है (खट्टा), जो पुल्लिंग के साथ आता है।"
+              ],
+              "answer": "दही पुल्लिंग है।"
+            },
+            {
+              "type": "tip",
+              "text": "किसी चीज़ का लिंग जानने के लिए उसे है/था के साथ बोलो: \"किताब अच्छी है\" (स्त्रीलिंग), \"घर अच्छा है\" (पुल्लिंग)।"
+            }
+          ],
+          "key_terms": [
+            { "term": "पुल्लिंग", "meaning": "पुरुष जाति का बोध" },
+            { "term": "स्त्रीलिंग", "meaning": "स्त्री जाति का बोध" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "पुल्लिंग અને स्त्रीलिंग ઓળખવાં",
+            "पुल्लिंग શબ્દોને स्त्रीलिंग માં ફેરવવા",
+            "ક્રિયાપદને લિંગ સાથે મેળવવું"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "હિન્દીની દરેક સંજ્ઞાનું **लिंग** હોય છે: **पुल्लिंग** (પુંલિંગ) કે **स्त्रीलिंग** (સ્ત્રીલિંગ). વસ્તુઓનું પણ: किताब स्त्रीलिंग છે, पेड़ पुल्लिंग છે."
+            },
+            {
+              "type": "text",
+              "title": "पुल्लिंग → स्त्रीलिंग",
+              "text": "लड़का → लड़की, घोड़ा → घोड़ी, शेर → शेरनी, मोर → मोरनी, राजा → रानी, धोबी → धोबिन, बेटा → बेटी"
+            },
+            {
+              "type": "text",
+              "title": "ક્રિયાપદ પણ બદલાય છે",
+              "text": "કર્તાના લિંગ સાથે ક્રિયાપદ બદલાય છે: लड़का **जाता** है; लड़की **जाती** है. गाड़ी **चली**; रथ **चला**."
+            },
+            {
+              "type": "example",
+              "problem": "दही पुल्लिंग છે કે स्त्रीलिंग?",
+              "steps": [
+                "વાક્યમાં બોલીને જુઓ: दही खट्टा है.",
+                "વિશેષણ आ થી પૂરું થાય છે (खट्टा), જે पुल्लिंग સાથે આવે છે."
+              ],
+              "answer": "दही पुल्लिंग છે."
+            },
+            {
+              "type": "tip",
+              "text": "કોઈ વસ્તુનું લિંગ જાણવા તેને है/था સાથે બોલો: \"किताब अच्छी है\" (स्त्रीलिंग), \"घर अच्छा है\" (पुल्लिंग)."
+            }
+          ],
+          "key_terms": [
+            { "term": "पुल्लिंग (પુંલિંગ)", "meaning": "પુરુષ જાતિ" },
+            { "term": "स्त्रीलिंग (સ્ત્રીલિંગ)", "meaning": "સ્ત્રી જાતિ" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "ghoda",
+          "type": "fill",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "स्त्रीलिंग of घोड़ा: ___",
+              "answer": "घोड़ी",
+              "explanation": "घोड़ा → घोड़ी."
+            },
+            "hi": {
+              "stem": "घोड़ा का स्त्रीलिंग: ___",
+              "answer": "घोड़ी",
+              "explanation": "घोड़ा → घोड़ी।"
+            },
+            "gu": { "stem": "घोड़ा નું स्त्रीलिंग: ___", "answer": "घोड़ी", "explanation": "घोड़ा → घोड़ी." }
+          }
+        },
+        {
+          "id": "sher",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "स्त्रीलिंग of शेर:",
+              "options": [
+                { "text": "शेरी", "correct": false },
+                { "text": "शेरिन", "correct": false },
+                { "text": "शेरनी", "correct": true }
+              ],
+              "explanation": "शेर → शेरनी (like मोर → मोरनी)."
+            },
+            "hi": {
+              "stem": "शेर का स्त्रीलिंग:",
+              "options": [
+                { "text": "शेरी", "correct": false },
+                { "text": "शेरिन", "correct": false },
+                { "text": "शेरनी", "correct": true }
+              ],
+              "explanation": "शेर → शेरनी (जैसे मोर → मोरनी)।"
+            },
+            "gu": {
+              "stem": "शेर નું स्त्रीलिंग:",
+              "options": [
+                { "text": "शेरी", "correct": false },
+                { "text": "शेरिन", "correct": false },
+                { "text": "शेरनी", "correct": true }
+              ],
+              "explanation": "शेर → शेरनी (જેમ मोर → मोरनी)."
+            }
+          }
+        },
+        {
+          "id": "verb-gender",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "लड़की स्कूल ___ है।",
+              "options": [
+                { "text": "जाता", "correct": false },
+                { "text": "जाती", "correct": true },
+                { "text": "जाते", "correct": false }
+              ],
+              "explanation": "लड़की is स्त्रीलिंग, so जाती."
+            },
+            "hi": {
+              "stem": "लड़की स्कूल ___ है।",
+              "options": [
+                { "text": "जाता", "correct": false },
+                { "text": "जाती", "correct": true },
+                { "text": "जाते", "correct": false }
+              ],
+              "explanation": "लड़की स्त्रीलिंग है, इसलिए जाती।"
+            },
+            "gu": {
+              "stem": "लड़की स्कूल ___ है।",
+              "options": [
+                { "text": "जाता", "correct": false },
+                { "text": "जाती", "correct": true },
+                { "text": "जाते", "correct": false }
+              ],
+              "explanation": "लड़की स्त्रीलिंग છે, તેથી जाती."
+            }
+          }
+        },
+        {
+          "id": "raja",
+          "type": "fill",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "स्त्रीलिंग of राजा: ___",
+              "answer": "रानी",
+              "explanation": "राजा → रानी."
+            },
+            "hi": {
+              "stem": "राजा का स्त्रीलिंग: ___",
+              "answer": "रानी",
+              "explanation": "राजा → रानी।"
+            },
+            "gu": { "stem": "राजा નું स्त्रीलिंग: ___", "answer": "रानी", "explanation": "राजा → रानी." }
+          }
+        },
+        {
+          "id": "kitab-gender",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "किताब is…",
+              "options": [
+                { "text": "स्त्रीलिंग", "correct": true },
+                { "text": "पुल्लिंग", "correct": false }
+              ],
+              "hint": "Try: किताब अच्छी/अच्छा है.",
+              "explanation": "We say \"किताब अच्छी है\", so किताब is स्त्रीलिंग."
+            },
+            "hi": {
+              "stem": "किताब है…",
+              "options": [
+                { "text": "स्त्रीलिंग", "correct": true },
+                { "text": "पुल्लिंग", "correct": false }
+              ],
+              "hint": "बोलकर देखो: किताब अच्छी/अच्छा है।",
+              "explanation": "हम कहते हैं \"किताब अच्छी है\", इसलिए किताब स्त्रीलिंग है।"
+            },
+            "gu": {
+              "stem": "किताब છે…",
+              "options": [
+                { "text": "स्त्रीलिंग", "correct": true },
+                { "text": "पुल्लिंग", "correct": false }
+              ],
+              "hint": "બોલીને જુઓ: किताब अच्छी/अच्छा है.",
+              "explanation": "આપણે કહીએ છીએ \"किताब अच्छी है\", તેથી किताब स्त्रीलिंग છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "cd3575b44522d51f",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "fa89747c2a8be086",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "c4d679f941154cd1",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

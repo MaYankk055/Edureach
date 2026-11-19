@@ -1,0 +1,330 @@
+{
+  "key": "g11-english-present-perfect",
+  "board": "CBSE",
+  "grade": 11,
+  "subject": "english",
+  "number": 1,
+  "title": {
+    "en": "Present perfect or simple past?",
+    "hi": "Present perfect या simple past? (अंग्रेज़ी)",
+    "gu": "Present perfect કે simple past? (અંગ્રેજી)"
+  },
+  "ncert_ref": "NCERT English (Class 11) grammar: tense consistency and use of perfect tenses",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g11-english-perfect-vs-past",
+      "title": {
+        "en": "Present perfect or simple past?",
+        "hi": "Present perfect या simple past? (अंग्रेज़ी)",
+        "gu": "Present perfect કે simple past? (અંગ્રેજી)"
+      },
+      "est_minutes": 10,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Form the present perfect",
+            "Choose between present perfect and simple past",
+            "Use for and since"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The **present perfect** is have/has + past participle: \"I **have finished** my work.\" \"She **has visited** Agra.\"\n\nIt links the past with now: the time is not stated, or the result matters now."
+            },
+            {
+              "type": "text",
+              "title": "When the time is stated",
+              "text": "Use the **simple past** when a finished time is stated or clear: \"I **finished** my work **yesterday**.\" Never use the present perfect with yesterday, last week, in 2019 or ago."
+            },
+            {
+              "type": "text",
+              "title": "For and since",
+              "text": "With the present perfect, **for** gives a length of time (for two years) and **since** gives a starting point (since 2020, since Monday): \"We **have lived** here **since** 2020.\""
+            },
+            {
+              "type": "example",
+              "problem": "Correct the error: \"I have seen that film last Sunday.\"",
+              "steps": ["last Sunday is a finished time.", "Use the simple past."],
+              "answer": "I saw that film last Sunday."
+            },
+            {
+              "type": "tip",
+              "text": "Ask: does the sentence name a finished time? Yes → simple past. No, and it matters now → present perfect."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "present perfect",
+              "meaning": "have/has + past participle, linking past to now"
+            },
+            { "term": "since", "meaning": "from a point in time" },
+            { "term": "for", "meaning": "for a length of time" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "present perfect बनाना",
+            "present perfect और simple past में से चुनना",
+            "for और since का प्रयोग"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Present perfect** = have/has + past participle: \"I **have finished** my work.\" \"She **has visited** Agra.\"\n\nयह भूत को अभी से जोड़ता है: समय बताया नहीं गया, या परिणाम अभी मायने रखता है।"
+            },
+            {
+              "type": "text",
+              "title": "जब समय बताया हो",
+              "text": "जब बीता हुआ समय बताया गया हो या साफ़ हो, तब **simple past** लगाओ: \"I **finished** my work **yesterday**.\" yesterday, last week, in 2019 या ago के साथ present perfect कभी नहीं।"
+            },
+            {
+              "type": "text",
+              "title": "For और since",
+              "text": "Present perfect के साथ **for** समय की अवधि बताता है (for two years) और **since** शुरुआत का बिंदु (since 2020, since Monday): \"We **have lived** here **since** 2020.\""
+            },
+            {
+              "type": "example",
+              "problem": "ग़लती ठीक करो: \"I have seen that film last Sunday.\"",
+              "steps": ["last Sunday एक बीता हुआ समय है।", "simple past लगाओ।"],
+              "answer": "I saw that film last Sunday."
+            },
+            {
+              "type": "tip",
+              "text": "पूछो: क्या वाक्य में बीता हुआ समय बताया है? हाँ → simple past। नहीं, और अभी मायने रखता है → present perfect।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "present perfect",
+              "meaning": "have/has + past participle, भूत को अभी से जोड़ता है"
+            },
+            { "term": "since", "meaning": "किसी समय बिंदु से" },
+            { "term": "for", "meaning": "किसी अवधि तक" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "present perfect બનાવવો",
+            "present perfect અને simple past માંથી પસંદ કરવું",
+            "for અને since નો ઉપયોગ"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Present perfect** = have/has + past participle: \"I **have finished** my work.\" \"She **has visited** Agra.\"\n\nતે ભૂતકાળને અત્યાર સાથે જોડે છે: સમય કહ્યો નથી, અથવા પરિણામ અત્યારે મહત્ત્વનું છે."
+            },
+            {
+              "type": "text",
+              "title": "જ્યારે સમય કહ્યો હોય",
+              "text": "જ્યારે પૂરો થયેલો સમય કહ્યો હોય કે સ્પષ્ટ હોય, ત્યારે **simple past** વાપરો: \"I **finished** my work **yesterday**.\" yesterday, last week, in 2019 કે ago સાથે present perfect ક્યારેય નહીં."
+            },
+            {
+              "type": "text",
+              "title": "For અને since",
+              "text": "Present perfect સાથે **for** સમયગાળો બતાવે છે (for two years) અને **since** શરૂઆતનું બિંદુ (since 2020, since Monday): \"We **have lived** here **since** 2020.\""
+            },
+            {
+              "type": "example",
+              "problem": "ભૂલ સુધારો: \"I have seen that film last Sunday.\"",
+              "steps": ["last Sunday એ પૂરો થયેલો સમય છે.", "simple past વાપરો."],
+              "answer": "I saw that film last Sunday."
+            },
+            {
+              "type": "tip",
+              "text": "પૂછો: શું વાક્યમાં પૂરો થયેલો સમય કહ્યો છે? હા → simple past. ના, અને અત્યારે મહત્ત્વનું છે → present perfect."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "present perfect",
+              "meaning": "have/has + past participle, ભૂતકાળને અત્યાર સાથે જોડે છે"
+            },
+            { "term": "since", "meaning": "કોઈ સમયબિંદુથી" },
+            { "term": "for", "meaning": "કોઈ સમયગાળા સુધી" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "since-for",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "She has worked here ___ 2018.",
+              "options": [
+                { "text": "for", "correct": false },
+                { "text": "since", "correct": true },
+                { "text": "from", "correct": false }
+              ],
+              "explanation": "2018 is a starting point, so since."
+            },
+            "hi": {
+              "stem": "She has worked here ___ 2018.",
+              "options": [
+                { "text": "for", "correct": false },
+                { "text": "since", "correct": true },
+                { "text": "from", "correct": false }
+              ],
+              "explanation": "2018 शुरुआत का बिंदु है, इसलिए since।"
+            },
+            "gu": {
+              "stem": "She has worked here ___ 2018.",
+              "options": [
+                { "text": "for", "correct": false },
+                { "text": "since", "correct": true },
+                { "text": "from", "correct": false }
+              ],
+              "explanation": "2018 શરૂઆતનું બિંદુ છે, તેથી since."
+            }
+          }
+        },
+        {
+          "id": "stated-time",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Choose the correct sentence.",
+              "options": [
+                { "text": "We went to Goa in 2019.", "correct": true },
+                { "text": "We have gone to Goa in 2019.", "correct": false },
+                { "text": "We have went to Goa in 2019.", "correct": false }
+              ],
+              "hint": "A finished time is stated.",
+              "explanation": "in 2019 is a finished time, so the simple past: went."
+            },
+            "hi": {
+              "stem": "सही वाक्य चुनो।",
+              "options": [
+                { "text": "We went to Goa in 2019.", "correct": true },
+                { "text": "We have gone to Goa in 2019.", "correct": false },
+                { "text": "We have went to Goa in 2019.", "correct": false }
+              ],
+              "hint": "बीता हुआ समय बताया है।",
+              "explanation": "in 2019 बीता हुआ समय है, इसलिए simple past: went।"
+            },
+            "gu": {
+              "stem": "સાચું વાક્ય પસંદ કરો.",
+              "options": [
+                { "text": "We went to Goa in 2019.", "correct": true },
+                { "text": "We have gone to Goa in 2019.", "correct": false },
+                { "text": "We have went to Goa in 2019.", "correct": false }
+              ],
+              "hint": "પૂરો થયેલો સમય કહ્યો છે.",
+              "explanation": "in 2019 પૂરો થયેલો સમય છે, તેથી simple past: went."
+            }
+          }
+        },
+        {
+          "id": "has-lost",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Oh no! I ___ lost my keys. (have / has)",
+              "answer": "have",
+              "explanation": "I takes have: I have lost — the result matters now."
+            },
+            "hi": {
+              "stem": "Oh no! I ___ lost my keys. (have / has)",
+              "answer": "have",
+              "explanation": "I के साथ have: I have lost — परिणाम अभी मायने रखता है।"
+            },
+            "gu": {
+              "stem": "Oh no! I ___ lost my keys. (have / has)",
+              "answer": "have",
+              "explanation": "I સાથે have: I have lost — પરિણામ અત્યારે મહત્ત્વનું છે."
+            }
+          }
+        },
+        {
+          "id": "for-years",
+          "type": "fill",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "They have known each other ___ ten years.",
+              "answer": "for",
+              "explanation": "ten years is a length of time: for."
+            },
+            "hi": {
+              "stem": "They have known each other ___ ten years.",
+              "answer": "for",
+              "explanation": "ten years एक अवधि है: for।"
+            },
+            "gu": {
+              "stem": "They have known each other ___ ten years.",
+              "answer": "for",
+              "explanation": "ten years એક સમયગાળો છે: for."
+            }
+          }
+        },
+        {
+          "id": "ago",
+          "type": "mcq",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "\"He ___ the match two days ago.\"",
+              "options": [
+                { "text": "has won", "correct": false },
+                { "text": "have won", "correct": false },
+                { "text": "won", "correct": true }
+              ],
+              "explanation": "ago marks a finished time, so the simple past: won."
+            },
+            "hi": {
+              "stem": "\"He ___ the match two days ago.\"",
+              "options": [
+                { "text": "has won", "correct": false },
+                { "text": "have won", "correct": false },
+                { "text": "won", "correct": true }
+              ],
+              "explanation": "ago बीते समय का संकेत है, इसलिए simple past: won।"
+            },
+            "gu": {
+              "stem": "\"He ___ the match two days ago.\"",
+              "options": [
+                { "text": "has won", "correct": false },
+                { "text": "have won", "correct": false },
+                { "text": "won", "correct": true }
+              ],
+              "explanation": "ago પૂરા થયેલા સમયનો સંકેત છે, તેથી simple past: won."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "3a0928f55c0a93d8",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "44e54b88a3fb5476",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "ec252566840223fb",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

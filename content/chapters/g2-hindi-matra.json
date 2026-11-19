@@ -1,0 +1,264 @@
+{
+  "key": "g2-hindi-matra",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "hindi",
+  "number": 1,
+  "title": { "en": "Vowel signs (मात्राएँ)", "hi": "मात्राएँ", "gu": "હિન્દી માત્રાઓ (मात्राएँ)" },
+  "ncert_ref": "NCERT Hindi (Class 2) learning outcome: reads words with vowel signs",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g2-hindi-vowel-signs",
+      "title": { "en": "Vowel signs (मात्राएँ)", "hi": "मात्राएँ", "gu": "હિન્દી માત્રાઓ (मात्राएँ)" },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Know the sign (मात्रा) for each vowel",
+            "Read and write consonants with मात्राएँ"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "When a vowel joins a consonant, it is written as a small sign called a **मात्रा** (matra).\n\nआ → ा, इ → ि, ई → ी, उ → ु, ऊ → ू, ए → े, ऐ → ै, ओ → ो, औ → ौ\n\nअ has no मात्रा: क already says \"ka\"."
+            },
+            {
+              "type": "text",
+              "title": "With क",
+              "text": "क + ा = का, क + ि = कि, क + ी = की, क + ु = कु, क + ू = कू, क + े = के, क + ै = कै, क + ो = को, क + ौ = कौ"
+            },
+            {
+              "type": "tip",
+              "text": "The ि sign is written **before** the letter, even though it is said after it: कि, दिन, मिठाई."
+            },
+            {
+              "type": "example",
+              "problem": "Join: म + ी",
+              "steps": ["ई has the sign ी.", "म + ी = मी."],
+              "answer": "मी"
+            }
+          ],
+          "key_terms": [
+            { "term": "मात्रा (matra)", "meaning": "the sign of a vowel when it joins a consonant" }
+          ]
+        },
+        "hi": {
+          "objectives": ["हर स्वर की मात्रा जानना", "मात्रा वाले अक्षर पढ़ना और लिखना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "जब स्वर किसी व्यंजन से जुड़ता है, तो वह एक छोटे चिह्न के रूप में लिखा जाता है, जिसे **मात्रा** कहते हैं।\n\nआ → ा, इ → ि, ई → ी, उ → ु, ऊ → ू, ए → े, ऐ → ै, ओ → ो, औ → ौ\n\nअ की कोई मात्रा नहीं होती: क में अ पहले से है।"
+            },
+            {
+              "type": "text",
+              "title": "क के साथ",
+              "text": "क + ा = का, क + ि = कि, क + ी = की, क + ु = कु, क + ू = कू, क + े = के, क + ै = कै, क + ो = को, क + ौ = कौ"
+            },
+            {
+              "type": "tip",
+              "text": "ि की मात्रा अक्षर से **पहले** लिखी जाती है, जबकि बोली बाद में जाती है: कि, दिन, मिठाई।"
+            },
+            {
+              "type": "example",
+              "problem": "जोड़ो: म + ी",
+              "steps": ["ई की मात्रा ी है।", "म + ी = मी।"],
+              "answer": "मी"
+            }
+          ],
+          "key_terms": [{ "term": "मात्रा", "meaning": "व्यंजन से जुड़ने पर स्वर का चिह्न" }]
+        },
+        "gu": {
+          "objectives": ["દરેક સ્વરની માત્રા જાણવી", "માત્રાવાળા અક્ષરો વાંચવા અને લખવા"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "જ્યારે સ્વર કોઈ વ્યંજન સાથે જોડાય, ત્યારે તે નાના ચિહ્ન તરીકે લખાય છે, જેને **मात्रा** (માત્રા) કહે છે.\n\nआ → ा, इ → ि, ई → ी, उ → ु, ऊ → ू, ए → े, ऐ → ै, ओ → ो, औ → ौ\n\nअ ની કોઈ માત્રા નથી: क માં अ પહેલેથી છે."
+            },
+            {
+              "type": "text",
+              "title": "क સાથે",
+              "text": "क + ा = का, क + ि = कि, क + ी = की, क + ु = कु, क + ू = कू, क + े = के, क + ै = कै, क + ो = को, क + ौ = कौ"
+            },
+            {
+              "type": "tip",
+              "text": "ि ની માત્રા અક્ષરની **પહેલાં** લખાય છે, જોકે તે પછી બોલાય છે: कि, दिन, मिठाई."
+            },
+            {
+              "type": "example",
+              "problem": "જોડો: म + ी",
+              "steps": ["ई ની માત્રા ी છે.", "म + ी = मी."],
+              "answer": "मी"
+            }
+          ],
+          "key_terms": [{ "term": "मात्रा (માત્રા)", "meaning": "વ્યંજન સાથે જોડાય ત્યારે સ્વરનું ચિહ્ન" }]
+        }
+      },
+      "questions": [
+        {
+          "id": "ka-aa",
+          "type": "fill",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "क + ा = ___",
+              "answer": "का",
+              "explanation": "The आ sign joins क: का."
+            },
+            "hi": {
+              "stem": "क + ा = ___",
+              "answer": "का",
+              "explanation": "आ की मात्रा क से जुड़ती है: का।"
+            },
+            "gu": {
+              "stem": "क + ा = ___",
+              "answer": "का",
+              "explanation": "आ ની માત્રા क સાથે જોડાય છે: का."
+            }
+          }
+        },
+        {
+          "id": "sign-of-u",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which is the मात्रा for उ?",
+              "options": [
+                { "text": "ु", "correct": true },
+                { "text": "ू", "correct": false },
+                { "text": "ो", "correct": false }
+              ],
+              "explanation": "उ → ु (and ऊ → ू)."
+            },
+            "hi": {
+              "stem": "उ की मात्रा कौन-सी है?",
+              "options": [
+                { "text": "ु", "correct": true },
+                { "text": "ू", "correct": false },
+                { "text": "ो", "correct": false }
+              ],
+              "explanation": "उ → ु (और ऊ → ू)।"
+            },
+            "gu": {
+              "stem": "उ ની માત્રા કઈ છે?",
+              "options": [
+                { "text": "ु", "correct": true },
+                { "text": "ू", "correct": false },
+                { "text": "ो", "correct": false }
+              ],
+              "explanation": "उ → ु (અને ऊ → ू)."
+            }
+          }
+        },
+        {
+          "id": "before-letter",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which मात्रा is written before the letter?",
+              "options": [
+                { "text": "ी", "correct": false },
+                { "text": "ि", "correct": true },
+                { "text": "े", "correct": false }
+              ],
+              "explanation": "The इ sign ि is written before the letter: कि."
+            },
+            "hi": {
+              "stem": "कौन-सी मात्रा अक्षर से पहले लिखी जाती है?",
+              "options": [
+                { "text": "ी", "correct": false },
+                { "text": "ि", "correct": true },
+                { "text": "े", "correct": false }
+              ],
+              "explanation": "इ की मात्रा ि अक्षर से पहले लिखी जाती है: कि।"
+            },
+            "gu": {
+              "stem": "કઈ માત્રા અક્ષરની પહેલાં લખાય છે?",
+              "options": [
+                { "text": "ी", "correct": false },
+                { "text": "ि", "correct": true },
+                { "text": "े", "correct": false }
+              ],
+              "explanation": "इ ની માત્રા ि અક્ષરની પહેલાં લખાય છે: कि."
+            }
+          }
+        },
+        {
+          "id": "ma-o",
+          "type": "fill",
+          "difficulty": 0.4,
+          "body": {
+            "en": { "stem": "म + ो = ___", "answer": "मो", "explanation": "ओ has the sign ो: मो." },
+            "hi": { "stem": "म + ो = ___", "answer": "मो", "explanation": "ओ की मात्रा ो है: मो।" },
+            "gu": { "stem": "म + ो = ___", "answer": "मो", "explanation": "ओ ની માત્રા ो છે: मो." }
+          }
+        },
+        {
+          "id": "which-matra-in-gee",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "In the word गीत, which vowel sign joins ग?",
+              "options": [
+                { "text": "ि (इ)", "correct": false },
+                { "text": "ु (उ)", "correct": false },
+                { "text": "ी (ई)", "correct": true }
+              ],
+              "explanation": "गी has the long ई sign ी."
+            },
+            "hi": {
+              "stem": "गीत शब्द में ग के साथ कौन-सी मात्रा है?",
+              "options": [
+                { "text": "ि (इ)", "correct": false },
+                { "text": "ु (उ)", "correct": false },
+                { "text": "ी (ई)", "correct": true }
+              ],
+              "explanation": "गी में बड़ी ई की मात्रा ी है।"
+            },
+            "gu": {
+              "stem": "गीत શબ્દમાં ग સાથે કઈ માત્રા છે?",
+              "options": [
+                { "text": "ि (इ)", "correct": false },
+                { "text": "ु (उ)", "correct": false },
+                { "text": "ी (ई)", "correct": true }
+              ],
+              "explanation": "गी માં મોટી ई ની માત્રા ी છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "4d8398d6898d09b5",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "220ff24553e96854",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "d3f4e88ee2fa6bde",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

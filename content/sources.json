@@ -88,5 +88,59 @@
     "attribution": "Aligned to NCERT Physics. Original text by EduReach AI contributors.",
     "redistributable": false,
     "retrieved_on": "2026-11-19"
+  },
+  {
+    "key": "ncert-english-1-12",
+    "title": "English textbooks, Classes 1-12 (NCERT)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT English textbooks and learning outcomes. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-19"
+  },
+  {
+    "key": "ncert-hindi-1-10",
+    "title": "Hindi textbooks, Classes 1-10 (NCERT)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Hindi textbooks and learning outcomes. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-19"
+  },
+  {
+    "key": "ncert-social-science-6-10",
+    "title": "Social Science, Classes 6-10 (NCERT)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Social Science. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-19"
+  },
+  {
+    "key": "ncert-chemistry-11-12",
+    "title": "Chemistry, Classes 11-12 (NCERT)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Chemistry. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-19"
+  },
+  {
+    "key": "ncert-biology-11-12",
+    "title": "Biology, Classes 11-12 (NCERT)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Biology. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-19"
+  },
+  {
+    "key": "ncert-economics-11-12",
+    "title": "Economics, Classes 11-12 (NCERT)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Economics. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-19"
   }
 ]

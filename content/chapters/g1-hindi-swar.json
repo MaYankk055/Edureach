@@ -1,0 +1,276 @@
+{
+  "key": "g1-hindi-swar",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "hindi",
+  "number": 1,
+  "title": { "en": "Hindi vowels (स्वर)", "hi": "स्वर", "gu": "હિન્દી સ્વર (स्वर)" },
+  "ncert_ref": "NCERT Hindi (Class 1) learning outcome: recognises Devanagari vowels",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g1-hindi-vowels",
+      "title": { "en": "Hindi vowels (स्वर)", "hi": "स्वर", "gu": "હિન્દી સ્વર (स्वर)" },
+      "est_minutes": 6,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Read and say the Hindi vowels", "Find the vowel at the start of a word"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Hindi is written in the **Devanagari** script. Its vowels are called **स्वर** (swar). They can be said on their own:\n\nअ आ इ ई उ ऊ ऋ ए ऐ ओ औ\n\nThere are **11** vowels."
+            },
+            {
+              "type": "text",
+              "title": "Vowel words",
+              "text": "Many words begin with a vowel: **अ**नार (pomegranate), **आ**म (mango), **इ**मली (tamarind), **ई**ख (sugarcane), **उ**ल्लू (owl), **ए**क (one), **ओ**खली (mortar)."
+            },
+            {
+              "type": "example",
+              "problem": "Which vowel does आम start with?",
+              "steps": ["Say the word slowly: आ…म।", "The first sound is आ."],
+              "answer": "आ"
+            },
+            {
+              "type": "activity",
+              "title": "Clap and count",
+              "text": "Say the vowels in order, clapping once for each. How many claps did you make?"
+            }
+          ],
+          "key_terms": [
+            { "term": "स्वर (swar)", "meaning": "a vowel: a sound that can be said on its own" }
+          ]
+        },
+        "hi": {
+          "objectives": ["हिंदी के स्वर पढ़ना और बोलना", "शब्द की शुरुआत का स्वर पहचानना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "हिंदी **देवनागरी** लिपि में लिखी जाती है। इसके **स्वर** अपने-आप बोले जा सकते हैं:\n\nअ आ इ ई उ ऊ ऋ ए ऐ ओ औ\n\nहिंदी में **11** स्वर हैं।"
+            },
+            {
+              "type": "text",
+              "title": "स्वर वाले शब्द",
+              "text": "कई शब्द स्वर से शुरू होते हैं: **अ**नार, **आ**म, **इ**मली, **ई**ख, **उ**ल्लू, **ए**क, **ओ**खली।"
+            },
+            {
+              "type": "example",
+              "problem": "आम किस स्वर से शुरू होता है?",
+              "steps": ["शब्द धीरे-धीरे बोलो: आ…म।", "पहली आवाज़ आ है।"],
+              "answer": "आ"
+            },
+            {
+              "type": "activity",
+              "title": "ताली और गिनती",
+              "text": "स्वरों को क्रम से बोलो और हर स्वर पर एक ताली बजाओ। तुमने कितनी तालियाँ बजाईं?"
+            }
+          ],
+          "key_terms": [{ "term": "स्वर", "meaning": "वह ध्वनि जो अपने-आप बोली जा सके" }]
+        },
+        "gu": {
+          "objectives": ["હિન્દીના સ્વર વાંચવા અને બોલવા", "શબ્દની શરૂઆતનો સ્વર ઓળખવો"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "હિન્દી **દેવનાગરી** લિપિમાં લખાય છે. તેના સ્વર **स्वर** કહેવાય છે અને તે પોતાની જાતે બોલી શકાય છે:\n\nअ आ इ ई उ ऊ ऋ ए ऐ ओ औ\n\nહિન્દીમાં **11** સ્વર છે."
+            },
+            {
+              "type": "text",
+              "title": "સ્વરવાળા શબ્દો",
+              "text": "ઘણા શબ્દો સ્વરથી શરૂ થાય છે: **अ**नार (દાડમ), **आ**म (કેરી), **इ**मली (આંબલી), **ई**ख (શેરડી), **उ**ल्लू (ઘુવડ), **ए**क (એક), **ओ**खली (ખાંડણિયો)."
+            },
+            {
+              "type": "example",
+              "problem": "आम કયા સ્વરથી શરૂ થાય છે?",
+              "steps": ["શબ્દ ધીમે ધીમે બોલો: आ…म.", "પહેલો અવાજ आ છે."],
+              "answer": "आ"
+            },
+            {
+              "type": "activity",
+              "title": "તાળી અને ગણતરી",
+              "text": "સ્વરો ક્રમમાં બોલો અને દરેક સ્વરે એક તાળી પાડો. તમે કેટલી તાળીઓ પાડી?"
+            }
+          ],
+          "key_terms": [{ "term": "स्वर (સ્વર)", "meaning": "એવો અવાજ જે પોતાની જાતે બોલી શકાય" }]
+        }
+      },
+      "questions": [
+        {
+          "id": "count-swar",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Hindi has ___ vowels (स्वर).",
+              "answer": "11",
+              "explanation": "अ आ इ ई उ ऊ ऋ ए ऐ ओ औ: 11 vowels."
+            },
+            "hi": {
+              "stem": "हिंदी में ___ स्वर हैं।",
+              "answer": "11",
+              "explanation": "अ आ इ ई उ ऊ ऋ ए ऐ ओ औ: 11 स्वर।"
+            },
+            "gu": {
+              "stem": "હિન્દીમાં ___ સ્વર છે.",
+              "answer": "11",
+              "explanation": "अ आ इ ई उ ऊ ऋ ए ऐ ओ औ: 11 સ્વર."
+            }
+          }
+        },
+        {
+          "id": "imli",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which vowel does इमली start with?",
+              "options": [
+                { "text": "अ", "correct": false },
+                { "text": "इ", "correct": true },
+                { "text": "उ", "correct": false }
+              ],
+              "explanation": "इमली starts with इ."
+            },
+            "hi": {
+              "stem": "इमली किस स्वर से शुरू होती है?",
+              "options": [
+                { "text": "अ", "correct": false },
+                { "text": "इ", "correct": true },
+                { "text": "उ", "correct": false }
+              ],
+              "explanation": "इमली इ से शुरू होती है।"
+            },
+            "gu": {
+              "stem": "इमली કયા સ્વરથી શરૂ થાય છે?",
+              "options": [
+                { "text": "अ", "correct": false },
+                { "text": "इ", "correct": true },
+                { "text": "उ", "correct": false }
+              ],
+              "explanation": "इमली इ થી શરૂ થાય છે."
+            }
+          }
+        },
+        {
+          "id": "after-aa",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which vowel comes after आ?",
+              "options": [
+                { "text": "ई", "correct": false },
+                { "text": "उ", "correct": false },
+                { "text": "इ", "correct": true }
+              ],
+              "explanation": "The order is अ आ इ ई …"
+            },
+            "hi": {
+              "stem": "आ के बाद कौन-सा स्वर आता है?",
+              "options": [
+                { "text": "ई", "correct": false },
+                { "text": "उ", "correct": false },
+                { "text": "इ", "correct": true }
+              ],
+              "explanation": "क्रम है अ आ इ ई …"
+            },
+            "gu": {
+              "stem": "आ પછી કયો સ્વર આવે છે?",
+              "options": [
+                { "text": "ई", "correct": false },
+                { "text": "उ", "correct": false },
+                { "text": "इ", "correct": true }
+              ],
+              "explanation": "ક્રમ છે अ आ इ ई …"
+            }
+          }
+        },
+        {
+          "id": "ullu",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "Which word starts with उ?",
+              "options": [
+                { "text": "उल्लू", "correct": true },
+                { "text": "आम", "correct": false },
+                { "text": "एक", "correct": false }
+              ],
+              "explanation": "उल्लू starts with उ."
+            },
+            "hi": {
+              "stem": "कौन-सा शब्द उ से शुरू होता है?",
+              "options": [
+                { "text": "उल्लू", "correct": true },
+                { "text": "आम", "correct": false },
+                { "text": "एक", "correct": false }
+              ],
+              "explanation": "उल्लू, उ से शुरू होता है।"
+            },
+            "gu": {
+              "stem": "કયો શબ્દ उ થી શરૂ થાય છે?",
+              "options": [
+                { "text": "उल्लू", "correct": true },
+                { "text": "आम", "correct": false },
+                { "text": "एक", "correct": false }
+              ],
+              "explanation": "उल्लू એ उ થી શરૂ થાય છે."
+            }
+          }
+        },
+        {
+          "id": "first-swar",
+          "type": "fill",
+          "difficulty": 0.2,
+          "body": {
+            "en": {
+              "stem": "The first Hindi vowel is ___",
+              "answer": "अ",
+              "explanation": "The vowels begin with अ."
+            },
+            "hi": {
+              "stem": "हिंदी का पहला स्वर ___ है",
+              "answer": "अ",
+              "explanation": "स्वर अ से शुरू होते हैं।"
+            },
+            "gu": {
+              "stem": "હિન્દીનો પહેલો સ્વર ___ છે",
+              "answer": "अ",
+              "explanation": "સ્વર अ થી શરૂ થાય છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "c27c064a2b1e3d43",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "0954b85b6b8a46af",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "4bb73858bbcd813e",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

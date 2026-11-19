@@ -1,0 +1,297 @@
+{
+  "key": "g5-english-describing-words",
+  "board": "CBSE",
+  "grade": 5,
+  "subject": "english",
+  "number": 1,
+  "title": {
+    "en": "Describing words",
+    "hi": "विशेषता बताने वाले शब्द (अंग्रेज़ी)",
+    "gu": "વિશેષતા બતાવતા શબ્દો (અંગ્રેજી)"
+  },
+  "ncert_ref": "NCERT English (Class 5) learning outcome: uses adjectives, including comparison",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g5-english-adjectives",
+      "title": {
+        "en": "Describing words",
+        "hi": "विशेषता बताने वाले शब्द (अंग्रेज़ी)",
+        "gu": "વિશેષતા બતાવતા શબ્દો (અંગ્રેજી)"
+      },
+      "est_minutes": 8,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Find describing words (adjectives)", "Compare with -er and -est"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **describing word** tells us more about a noun: its colour, size, shape, number or feeling. These words are called **adjectives**.\n\na **red** kite, a **tall** tree, **three** mangoes, a **happy** girl."
+            },
+            {
+              "type": "example",
+              "problem": "Find the adjective: \"Meena wore a new dress.\"",
+              "steps": ["Which word tells us about the dress?", "new describes the dress."],
+              "answer": "new"
+            },
+            {
+              "type": "text",
+              "title": "Comparing",
+              "text": "To compare two things, add **-er**; to compare three or more, add **-est**:\n\ntall → taller → tallest\nsmall → smaller → smallest\nbig → bigger → biggest (the g doubles)"
+            },
+            {
+              "type": "tip",
+              "text": "Long words use more and most: beautiful → more beautiful → most beautiful. Some are special: good → better → best."
+            }
+          ],
+          "key_terms": [
+            { "term": "adjective", "meaning": "a word that describes a noun" },
+            { "term": "comparative", "meaning": "the -er form, for comparing two" },
+            { "term": "superlative", "meaning": "the -est form, for comparing three or more" }
+          ]
+        },
+        "hi": {
+          "objectives": ["विशेषता बताने वाले शब्द (adjective) ढूँढना", "-er और -est से तुलना करना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**विशेषता बताने वाला शब्द** किसी noun के बारे में और बताता है: उसका रंग, आकार, आकृति, संख्या या भावना। अंग्रेज़ी में इन्हें **adjective** (विशेषण) कहते हैं।\n\na **red** kite, a **tall** tree, **three** mangoes, a **happy** girl।"
+            },
+            {
+              "type": "example",
+              "problem": "adjective ढूँढो: \"Meena wore a new dress.\"",
+              "steps": ["कौन-सा शब्द पोशाक के बारे में बताता है?", "new पोशाक की विशेषता बताता है।"],
+              "answer": "new"
+            },
+            {
+              "type": "text",
+              "title": "तुलना",
+              "text": "दो चीज़ों की तुलना के लिए **-er** जोड़ो; तीन या ज़्यादा की तुलना के लिए **-est**:\n\ntall → taller → tallest\nsmall → smaller → smallest\nbig → bigger → biggest (g दो बार आता है)"
+            },
+            {
+              "type": "tip",
+              "text": "लंबे शब्दों के साथ more और most लगता है: beautiful → more beautiful → most beautiful। कुछ ख़ास होते हैं: good → better → best।"
+            }
+          ],
+          "key_terms": [
+            { "term": "adjective (विशेषण)", "meaning": "noun की विशेषता बताने वाला शब्द" },
+            { "term": "comparative", "meaning": "-er वाला रूप, दो की तुलना के लिए" },
+            { "term": "superlative", "meaning": "-est वाला रूप, तीन या ज़्यादा की तुलना के लिए" }
+          ]
+        },
+        "gu": {
+          "objectives": ["વિશેષતા બતાવતા શબ્દો (adjective) શોધવા", "-er અને -est થી સરખામણી કરવી"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**વિશેષતા બતાવતો શબ્દ** કોઈ noun વિશે વધુ કહે છે: તેનો રંગ, કદ, આકાર, સંખ્યા કે લાગણી. અંગ્રેજીમાં તેને **adjective** (વિશેષણ) કહે છે.\n\na **red** kite, a **tall** tree, **three** mangoes, a **happy** girl."
+            },
+            {
+              "type": "example",
+              "problem": "adjective શોધો: \"Meena wore a new dress.\"",
+              "steps": ["કયો શબ્દ ડ્રેસ વિશે કહે છે?", "new ડ્રેસની વિશેષતા બતાવે છે."],
+              "answer": "new"
+            },
+            {
+              "type": "text",
+              "title": "સરખામણી",
+              "text": "બે વસ્તુઓની સરખામણી માટે **-er** ઉમેરો; ત્રણ કે વધુની સરખામણી માટે **-est**:\n\ntall → taller → tallest\nsmall → smaller → smallest\nbig → bigger → biggest (g બે વાર આવે છે)"
+            },
+            {
+              "type": "tip",
+              "text": "લાંબા શબ્દો સાથે more અને most વપરાય છે: beautiful → more beautiful → most beautiful. કેટલાક ખાસ હોય છે: good → better → best."
+            }
+          ],
+          "key_terms": [
+            { "term": "adjective (વિશેષણ)", "meaning": "noun ની વિશેષતા બતાવતો શબ્દ" },
+            { "term": "comparative", "meaning": "-er વાળું રૂપ, બેની સરખામણી માટે" },
+            { "term": "superlative", "meaning": "-est વાળું રૂપ, ત્રણ કે વધુની સરખામણી માટે" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "find-adj",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "\"The old man sat down.\" Which word is an adjective?",
+              "options": [
+                { "text": "man", "correct": false },
+                { "text": "sat", "correct": false },
+                { "text": "old", "correct": true }
+              ],
+              "explanation": "old describes the man."
+            },
+            "hi": {
+              "stem": "\"The old man sat down.\" इसमें adjective कौन-सा है?",
+              "options": [
+                { "text": "man", "correct": false },
+                { "text": "sat", "correct": false },
+                { "text": "old", "correct": true }
+              ],
+              "explanation": "old आदमी की विशेषता बताता है।"
+            },
+            "gu": {
+              "stem": "\"The old man sat down.\" તેમાં adjective કયો છે?",
+              "options": [
+                { "text": "man", "correct": false },
+                { "text": "sat", "correct": false },
+                { "text": "old", "correct": true }
+              ],
+              "explanation": "old માણસની વિશેષતા બતાવે છે."
+            }
+          }
+        },
+        {
+          "id": "comparative",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A giraffe is ___ than a horse. (tall)",
+              "answer": "taller",
+              "hint": "Two things: add -er.",
+              "explanation": "Comparing two animals: taller."
+            },
+            "hi": {
+              "stem": "A giraffe is ___ than a horse. (tall)",
+              "answer": "taller",
+              "hint": "दो चीज़ें: -er जोड़ो।",
+              "explanation": "दो जानवरों की तुलना: taller।"
+            },
+            "gu": {
+              "stem": "A giraffe is ___ than a horse. (tall)",
+              "answer": "taller",
+              "hint": "બે વસ્તુ: -er ઉમેરો.",
+              "explanation": "બે પ્રાણીઓની સરખામણી: taller."
+            }
+          }
+        },
+        {
+          "id": "superlative-big",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The elephant is the ___ animal in the zoo. (big)",
+              "answer": "biggest",
+              "hint": "Double the g.",
+              "explanation": "big → bigger → biggest."
+            },
+            "hi": {
+              "stem": "The elephant is the ___ animal in the zoo. (big)",
+              "answer": "biggest",
+              "hint": "g दो बार लिखो।",
+              "explanation": "big → bigger → biggest।"
+            },
+            "gu": {
+              "stem": "The elephant is the ___ animal in the zoo. (big)",
+              "answer": "biggest",
+              "hint": "g બે વાર લખો.",
+              "explanation": "big → bigger → biggest."
+            }
+          }
+        },
+        {
+          "id": "good-best",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "Riya is the ___ singer in our class.",
+              "options": [
+                { "text": "goodest", "correct": false },
+                { "text": "best", "correct": true },
+                { "text": "better", "correct": false }
+              ],
+              "explanation": "good → better → best. For the whole class we use best."
+            },
+            "hi": {
+              "stem": "Riya is the ___ singer in our class.",
+              "options": [
+                { "text": "goodest", "correct": false },
+                { "text": "best", "correct": true },
+                { "text": "better", "correct": false }
+              ],
+              "explanation": "good → better → best। पूरी कक्षा के लिए best लगता है।"
+            },
+            "gu": {
+              "stem": "Riya is the ___ singer in our class.",
+              "options": [
+                { "text": "goodest", "correct": false },
+                { "text": "best", "correct": true },
+                { "text": "better", "correct": false }
+              ],
+              "explanation": "good → better → best. આખા વર્ગ માટે best વપરાય."
+            }
+          }
+        },
+        {
+          "id": "more-beautiful",
+          "type": "mcq",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "This garden is ___ than that one.",
+              "options": [
+                { "text": "more beautiful", "correct": true },
+                { "text": "beautifuller", "correct": false },
+                { "text": "most beautiful", "correct": false }
+              ],
+              "explanation": "Long adjectives use more for comparing two."
+            },
+            "hi": {
+              "stem": "This garden is ___ than that one.",
+              "options": [
+                { "text": "more beautiful", "correct": true },
+                { "text": "beautifuller", "correct": false },
+                { "text": "most beautiful", "correct": false }
+              ],
+              "explanation": "लंबे adjective में दो की तुलना के लिए more लगता है।"
+            },
+            "gu": {
+              "stem": "This garden is ___ than that one.",
+              "options": [
+                { "text": "more beautiful", "correct": true },
+                { "text": "beautifuller", "correct": false },
+                { "text": "most beautiful", "correct": false }
+              ],
+              "explanation": "લાંબા adjective માં બેની સરખામણી માટે more વપરાય છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "03bdaa1178ee319e",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "0ff99edfbb5f1be2",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "46060945684ffe1e",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}

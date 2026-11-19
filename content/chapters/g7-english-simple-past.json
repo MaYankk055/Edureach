@@ -1,0 +1,309 @@
+{
+  "key": "g7-english-simple-past",
+  "board": "CBSE",
+  "grade": 7,
+  "subject": "english",
+  "number": 1,
+  "title": {
+    "en": "The simple past tense",
+    "hi": "सामान्य भूतकाल (अंग्रेज़ी)",
+    "gu": "સાદો ભૂતકાળ (અંગ્રેજી)"
+  },
+  "ncert_ref": "NCERT English (Class 7) learning outcome: uses past tense forms correctly",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g7-english-past-tense-forms",
+      "title": {
+        "en": "The simple past tense",
+        "hi": "सामान्य भूतकाल (अंग्रेज़ी)",
+        "gu": "સાદો ભૂતકાળ (અંગ્રેજી)"
+      },
+      "est_minutes": 8,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Form the simple past of regular verbs",
+            "Use common irregular past forms",
+            "Ask questions with did"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The **simple past** tells about a finished action in the past: \"We **visited** our grandparents last week.\"\n\nMost verbs add **-ed**: walk → walked, play → played, jump → jumped. Verbs ending in e add only -d: dance → danced."
+            },
+            {
+              "type": "text",
+              "title": "Irregular verbs",
+              "text": "Many common verbs are **irregular**: go → went, eat → ate, see → saw, write → wrote, buy → bought, come → came, take → took."
+            },
+            {
+              "type": "text",
+              "title": "With did",
+              "text": "Questions and negatives use **did** + the base verb: \"**Did** you **go**?\" \"I **did not go**.\" (not \"did not went\")"
+            },
+            {
+              "type": "example",
+              "problem": "Put into the past: \"She writes a letter.\"",
+              "steps": ["write is irregular: write → wrote."],
+              "answer": "She wrote a letter."
+            },
+            {
+              "type": "tip",
+              "text": "Words like yesterday, last year, ago and in 2010 are signals for the simple past."
+            }
+          ],
+          "key_terms": [
+            { "term": "simple past", "meaning": "the tense for a finished action in the past" },
+            { "term": "irregular verb", "meaning": "a verb whose past form does not end in -ed" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "नियमित क्रियाओं का सामान्य भूतकाल बनाना",
+            "आम अनियमित भूतकाल रूप प्रयोग करना",
+            "did से प्रश्न बनाना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Simple past** (सामान्य भूतकाल) बीते समय में पूरे हुए काम के बारे में बताता है: \"We **visited** our grandparents last week.\"\n\nज़्यादातर क्रियाओं में **-ed** जुड़ता है: walk → walked, play → played, jump → jumped। e पर ख़त्म होने वाली क्रियाओं में केवल -d जुड़ता है: dance → danced।"
+            },
+            {
+              "type": "text",
+              "title": "अनियमित क्रियाएँ",
+              "text": "कई आम क्रियाएँ **अनियमित** (irregular) होती हैं: go → went, eat → ate, see → saw, write → wrote, buy → bought, come → came, take → took।"
+            },
+            {
+              "type": "text",
+              "title": "did के साथ",
+              "text": "प्रश्न और नकारात्मक वाक्यों में **did** + मूल क्रिया आती है: \"**Did** you **go**?\" \"I **did not go**.\" (\"did not went\" नहीं)"
+            },
+            {
+              "type": "example",
+              "problem": "भूतकाल में बदलो: \"She writes a letter.\"",
+              "steps": ["write अनियमित है: write → wrote।"],
+              "answer": "She wrote a letter."
+            },
+            {
+              "type": "tip",
+              "text": "yesterday, last year, ago और in 2010 जैसे शब्द simple past के संकेत हैं।"
+            }
+          ],
+          "key_terms": [
+            { "term": "simple past", "meaning": "बीते समय में पूरे हुए काम का काल" },
+            { "term": "irregular verb", "meaning": "वह क्रिया जिसका भूतकाल रूप -ed पर ख़त्म नहीं होता" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "નિયમિત ક્રિયાપદોનો સાદો ભૂતકાળ બનાવવો",
+            "સામાન્ય અનિયમિત ભૂતકાળ રૂપો વાપરવાં",
+            "did વડે પ્રશ્ન બનાવવા"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Simple past** (સાદો ભૂતકાળ) ભૂતકાળમાં પૂરા થયેલા કામ વિશે કહે છે: \"We **visited** our grandparents last week.\"\n\nમોટા ભાગનાં ક્રિયાપદોમાં **-ed** ઉમેરાય છે: walk → walked, play → played, jump → jumped. e થી પૂરાં થતાં ક્રિયાપદોમાં ફક્ત -d ઉમેરાય છે: dance → danced."
+            },
+            {
+              "type": "text",
+              "title": "અનિયમિત ક્રિયાપદો",
+              "text": "ઘણાં સામાન્ય ક્રિયાપદો **અનિયમિત** (irregular) હોય છે: go → went, eat → ate, see → saw, write → wrote, buy → bought, come → came, take → took."
+            },
+            {
+              "type": "text",
+              "title": "did સાથે",
+              "text": "પ્રશ્ન અને નકારાત્મક વાક્યોમાં **did** + મૂળ ક્રિયાપદ આવે છે: \"**Did** you **go**?\" \"I **did not go**.\" (\"did not went\" નહીં)"
+            },
+            {
+              "type": "example",
+              "problem": "ભૂતકાળમાં ફેરવો: \"She writes a letter.\"",
+              "steps": ["write અનિયમિત છે: write → wrote."],
+              "answer": "She wrote a letter."
+            },
+            {
+              "type": "tip",
+              "text": "yesterday, last year, ago અને in 2010 જેવા શબ્દો simple past ના સંકેત છે."
+            }
+          ],
+          "key_terms": [
+            { "term": "simple past", "meaning": "ભૂતકાળમાં પૂરા થયેલા કામનો કાળ" },
+            { "term": "irregular verb", "meaning": "જે ક્રિયાપદનું ભૂતકાળ રૂપ -ed થી પૂરું થતું નથી" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "past-play",
+          "type": "fill",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Yesterday we ___ cricket. (play)",
+              "answer": "played",
+              "explanation": "Regular verb: play → played."
+            },
+            "hi": {
+              "stem": "Yesterday we ___ cricket. (play)",
+              "answer": "played",
+              "explanation": "नियमित क्रिया: play → played।"
+            },
+            "gu": {
+              "stem": "Yesterday we ___ cricket. (play)",
+              "answer": "played",
+              "explanation": "નિયમિત ક્રિયાપદ: play → played."
+            }
+          }
+        },
+        {
+          "id": "past-go",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Last year my uncle ___ to Shimla. (go)",
+              "answer": "went",
+              "hint": "go is irregular.",
+              "explanation": "go → went."
+            },
+            "hi": {
+              "stem": "Last year my uncle ___ to Shimla. (go)",
+              "answer": "went",
+              "hint": "go अनियमित है।",
+              "explanation": "go → went।"
+            },
+            "gu": {
+              "stem": "Last year my uncle ___ to Shimla. (go)",
+              "answer": "went",
+              "hint": "go અનિયમિત છે.",
+              "explanation": "go → went."
+            }
+          }
+        },
+        {
+          "id": "did-not",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Choose the correct sentence.",
+              "options": [
+                { "text": "I did not saw the film.", "correct": false },
+                { "text": "I did not see the film.", "correct": true },
+                { "text": "I not saw the film.", "correct": false }
+              ],
+              "hint": "After did, use the base verb.",
+              "explanation": "did + base verb: did not see."
+            },
+            "hi": {
+              "stem": "सही वाक्य चुनो।",
+              "options": [
+                { "text": "I did not saw the film.", "correct": false },
+                { "text": "I did not see the film.", "correct": true },
+                { "text": "I not saw the film.", "correct": false }
+              ],
+              "hint": "did के बाद मूल क्रिया आती है।",
+              "explanation": "did + मूल क्रिया: did not see।"
+            },
+            "gu": {
+              "stem": "સાચું વાક્ય પસંદ કરો.",
+              "options": [
+                { "text": "I did not saw the film.", "correct": false },
+                { "text": "I did not see the film.", "correct": true },
+                { "text": "I not saw the film.", "correct": false }
+              ],
+              "hint": "did પછી મૂળ ક્રિયાપદ આવે છે.",
+              "explanation": "did + મૂળ ક્રિયાપદ: did not see."
+            }
+          }
+        },
+        {
+          "id": "past-buy",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "The past form of buy is…",
+              "options": [
+                { "text": "buyed", "correct": false },
+                { "text": "brought", "correct": false },
+                { "text": "bought", "correct": true }
+              ],
+              "explanation": "buy → bought. (brought is the past of bring.)"
+            },
+            "hi": {
+              "stem": "buy का भूतकाल रूप है…",
+              "options": [
+                { "text": "buyed", "correct": false },
+                { "text": "brought", "correct": false },
+                { "text": "bought", "correct": true }
+              ],
+              "explanation": "buy → bought। (brought, bring का भूतकाल है।)"
+            },
+            "gu": {
+              "stem": "buy નું ભૂતકાળ રૂપ છે…",
+              "options": [
+                { "text": "buyed", "correct": false },
+                { "text": "brought", "correct": false },
+                { "text": "bought", "correct": true }
+              ],
+              "explanation": "buy → bought. (brought એ bring નો ભૂતકાળ છે.)"
+            }
+          }
+        },
+        {
+          "id": "past-dance",
+          "type": "fill",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "The children ___ at the festival. (dance)",
+              "answer": "danced",
+              "explanation": "dance ends in e, so add only -d."
+            },
+            "hi": {
+              "stem": "The children ___ at the festival. (dance)",
+              "answer": "danced",
+              "explanation": "dance, e पर ख़त्म होता है, इसलिए केवल -d जोड़ो।"
+            },
+            "gu": {
+              "stem": "The children ___ at the festival. (dance)",
+              "answer": "danced",
+              "explanation": "dance એ e થી પૂરું થાય છે, તેથી ફક્ત -d ઉમેરો."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "14f2772f130e69cf",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "6f604132570df26f",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "95cb5a1527d7d15d",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: facts and calculations in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker and teacher review still advised."
+        }
+      }
+    }
+  ]
+}
