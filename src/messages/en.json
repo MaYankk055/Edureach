@@ -401,6 +401,7 @@
     "helper": "Helper",
     "localIntro": "Here is what your lessons say. Read it, then try to answer the question yourself.",
     "localNone": "I couldn't find this in your lessons yet. Try different words, or open Courses to read a lesson.",
+    "loadingLessons": "Loading your lessons…",
     "localHint": "Tip: what is the question really asking? Which line above helps?",
     "modeOffline": "You're offline, so answers come from the lessons saved on this phone.",
     "modeGuest": "AI help needs a grown-up's account. Until then, answers come from your lessons.",

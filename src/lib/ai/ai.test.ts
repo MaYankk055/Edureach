@@ -125,6 +125,31 @@ describe("handleAi", () => {
     expect(await d.limiter.peek(PROFILE)).toBe(0);
   });
 
+  it("accepts a follow-up after a long answer, shortening the earlier turns", async () => {
+    const { deps: d, provider } = deps();
+    const long = "Step. ".repeat(700); // ~4,200 characters, longer than any question may be
+    const res = await handleAi(
+      ask("", {
+        messages: [
+          { role: "user", content: "Explain fractions" },
+          { role: "assistant", content: long },
+          { role: "user", content: "And what is a prime?" },
+        ],
+      }),
+      "good",
+      d,
+    );
+    expect(res.status).toBe(200);
+    expect(provider.calls[0].messages[1].content.length).toBeLessThanOrEqual(2000);
+  });
+
+  it("still rejects a question that is too long", async () => {
+    const { deps: d, provider } = deps();
+    const res = await handleAi(ask("a".repeat(2001)), "good", d);
+    expect(res.status).toBe(400);
+    expect(provider.calls).toHaveLength(0);
+  });
+
   it("enforces the daily limit", async () => {
     const { deps: d, provider } = deps({ dailyLimit: 3 });
     for (let i = 0; i < 3; i++)

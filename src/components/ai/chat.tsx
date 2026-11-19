@@ -36,7 +36,12 @@ interface Turn {
   /** Answered on the device from lesson passages, not by the AI. */
   local?: boolean;
   refusal?: boolean;
+  /** Offline answer waiting for the lesson packs to load; holds the question to search. */
+  pendingQuestion?: string;
 }
+
+/** Longest earlier turn sent back as context; the server cuts history to this too. */
+const HISTORY_CHARS = 2000;
 
 interface ChatSummary {
   id: string;
@@ -173,6 +178,28 @@ export function Chat({
     end.current?.scrollIntoView({ block: "end" });
   }, [turns.length]);
 
+  // Answer questions asked while the lessons were still loading.
+  const index = local.index;
+  const indexDone = !local.loading;
+  useEffect(() => {
+    if (!indexDone || !turns.some((x) => x.pendingQuestion)) return;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- resolves a placeholder once
+    setTurns((all) =>
+      all.map((x) => {
+        if (!x.pendingQuestion) return x;
+        const hits = localAnswer(index, x.pendingQuestion, tool);
+        // Keep any reason shown before the placeholder ("The AI helper couldn't answer…").
+        const reason = x.content.slice(0, -t("loadingLessons").length);
+        return {
+          role: "assistant",
+          content: reason + (hits.length ? t("localIntro") : t("localNone")),
+          citations: hits,
+          local: true,
+        };
+      }),
+    );
+  }, [index, indexDone, turns, tool, t]);
+
   const openChat = async (id: string) => {
     const sb = getSupabase();
     if (!sb) return;
@@ -212,6 +239,15 @@ export function Chat({
     const next: Turn[] = [...turns, { role: "user", content: question }];
     setTurns(next);
     const offline = (): Turn => {
+      // Lessons still downloading: say so and answer once they arrive (effect below), instead
+      // of telling the learner the lesson doesn't exist.
+      if (!local.index && local.loading)
+        return {
+          role: "assistant",
+          content: t("loadingLessons"),
+          local: true,
+          pendingQuestion: question,
+        };
       const hits = localAnswer(local.index, question, tool);
       return {
         role: "assistant",
@@ -233,7 +269,10 @@ export function Chat({
       messages: next
         .filter((x) => !x.local && !x.refusal)
         .slice(-8)
-        .map((x) => ({ role: x.role, content: x.content })),
+        .map((x, i, all) => ({
+          role: x.role,
+          content: i === all.length - 1 ? x.content : x.content.slice(0, HISTORY_CHARS),
+        })),
       answerWanted: tool === "homework" ? answerWanted : undefined,
     });
     setBusy(false);

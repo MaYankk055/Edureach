@@ -51,6 +51,22 @@ test.describe("AI tools as a guest (offline versions)", () => {
     await scan(page);
   });
 
+  test("a question asked while lessons are still loading is answered once they arrive", async ({
+    page,
+  }) => {
+    // Slow network: hold the chapter packs for 3 s.
+    await page.route("**/content/chapters/**", async (route) => {
+      await new Promise((r) => setTimeout(r, 3000));
+      await route.fallback();
+    });
+    await page.goto("/tutor");
+    await page.getByRole("textbox", { name: "Your question" }).fill("What is a prime number?");
+    await page.getByRole("button", { name: "Ask" }).click();
+    await expect(page.getByText("Loading your lessons…")).toBeVisible();
+    await expect(page.getByText("Here is what your lessons say")).toBeVisible({ timeout: 10_000 });
+    await expect(page.getByText("I couldn't find this")).toHaveCount(0);
+  });
+
   test("Homework Help puts worked examples first", async ({ page }) => {
     await page.goto("/homework");
     await page.getByRole("textbox", { name: "Your question" }).fill("find all the factors of 18");

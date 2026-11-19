@@ -12,7 +12,10 @@ import { AI_TOOLS, type AiTool, type ChatTurn, type Citation, type LlmProvider }
 // Request
 // ---------------------------------------------------------------------------
 
-const MAX_TEXT = 2000;
+/** Longest question a learner can send. */
+export const MAX_TEXT = 2000;
+/** Earlier turns may be longer (AI answers run to ~900 tokens); they are cut to MAX_TEXT. */
+const MAX_HISTORY_TEXT = 20_000;
 const MAX_IMAGE_BASE64 = 1_500_000; // about 1.1 MB of JPEG
 
 export const AiRequestSchema = z.object({
@@ -22,12 +25,22 @@ export const AiRequestSchema = z.object({
   lang: z.enum(LOCALES),
   /** Last few turns, oldest first; the last one is the learner's new message. */
   messages: z
-    .array(z.object({ role: z.enum(["user", "assistant"]), content: z.string().max(MAX_TEXT) }))
+    .array(
+      z.object({ role: z.enum(["user", "assistant"]), content: z.string().max(MAX_HISTORY_TEXT) }),
+    )
     .min(1)
     .max(12)
     .refine((m) => m[m.length - 1].role === "user", {
       message: "last message must be the learner's",
-    }),
+    })
+    .refine((m) => m[m.length - 1].content.length <= MAX_TEXT, {
+      message: "question too long",
+    })
+    // Earlier turns are context only: a long saved answer is shortened, never a reason to
+    // reject the learner's next question (that used to break every follow-up in the chat).
+    .transform((m) =>
+      m.map((x, i) => (i === m.length - 1 ? x : { ...x, content: x.content.slice(0, MAX_TEXT) })),
+    ),
   /** Homework: the learner explicitly asked for the final answer. */
   answerWanted: z.boolean().default(false),
   image: z
