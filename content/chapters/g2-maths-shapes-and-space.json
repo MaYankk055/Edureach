@@ -1,0 +1,1168 @@
+{
+  "key": "g2-maths-shapes-and-space",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "maths",
+  "number": 1,
+  "title": {
+    "en": "Shapes and Space",
+    "hi": "आकार और स्थान",
+    "gu": "આકાર અને સ્થાન"
+  },
+  "ncert_ref": "Joyful Mathematics (Class 2): learning outcomes",
+  "source": "ncert-joyful-mathematics",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "en",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "Triangle: 3 sides, 3 corners. Square: 4 equal sides. Rectangle: opposite sides equal.",
+        "Cube and cuboid: 6 faces. Cylinder: 2 flat faces. Cone: 1. Sphere: none.",
+        "Straight lines do not bend; curved lines bend.",
+        "A circle has no corners and no straight sides."
+      ],
+      "glossary": [
+        {
+          "term": "side",
+          "meaning": "straight edge"
+        },
+        {
+          "term": "corner",
+          "meaning": "where sides meet"
+        },
+        {
+          "term": "face",
+          "meaning": "flat surface of a solid"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Corners of a square?",
+          "back": "4"
+        },
+        {
+          "front": "Faces of a cube?",
+          "back": "6"
+        },
+        {
+          "front": "Flat faces of a tin?",
+          "back": "2"
+        },
+        {
+          "front": "Shape of a ball?",
+          "back": "Sphere"
+        },
+        {
+          "front": "Is O straight or curved?",
+          "back": "Curved"
+        },
+        {
+          "front": "Lines in T?",
+          "back": "2"
+        },
+        {
+          "front": "Brick shape?",
+          "back": "Cuboid"
+        },
+        {
+          "front": "Sides of 3 triangles?",
+          "back": "9"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g2-maths-sides-corners",
+      "title": {
+        "en": "Sides and corners",
+        "hi": "भुजाएँ और कोने",
+        "gu": "બાજુઓ અને ખૂણા"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-flat-shapes"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Count the sides and corners of flat shapes",
+            "Tell a square from a rectangle"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A flat shape has **sides** and **corners**. A triangle has 3 sides and 3 corners. A square has 4 sides and 4 corners."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "shapes",
+                "items": ["triangle", "square", "rectangle", "circle"]
+              },
+              "alt": "A triangle, a square, a rectangle and a circle",
+              "caption": "Count the sides of each."
+            },
+            {
+              "type": "text",
+              "title": "Square or rectangle",
+              "text": "A square has 4 equal sides. A rectangle has 4 sides too. Its opposite sides are equal. Two are long, two are short."
+            },
+            {
+              "type": "example",
+              "problem": "How many corners do 2 squares have in all?",
+              "steps": ["One square has 4 corners.", "4 + 4 = 8."],
+              "answer": "8 corners",
+              "calc": [
+                {
+                  "expr": "4+4",
+                  "equals": "8"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "A shape has 3 sides. How many corners does it have?",
+              "steps": ["A 3-sided shape is a triangle.", "A triangle has 3 corners."],
+              "answer": "3 corners",
+              "no_calc": "counting, no arithmetic"
+            },
+            {
+              "type": "activity",
+              "title": "Matchstick shapes",
+              "text": "Make shapes with matchsticks. How many sticks for a triangle? For a square?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "side",
+              "meaning": "a straight edge of a shape"
+            },
+            {
+              "term": "corner",
+              "meaning": "where two sides meet"
+            },
+            {
+              "term": "rectangle",
+              "meaning": "4 sides; opposite sides equal"
+            }
+          ],
+          "common_mistakes": [
+            "Counting a corner twice.",
+            "Saying a circle has one side. A circle has a curved edge and no corners."
+          ],
+          "local_example": "A window grill often has rows of squares. Count the corners on one square: 4."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "no_calc": "counting",
+          "body": {
+            "en": {
+              "stem": "A square has ___ corners.",
+              "answer": "4",
+              "accept": ["four"],
+              "hint": "Count them.",
+              "explanation": "A square has 4 corners."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which shape has 2 long and 2 short sides?",
+              "options": [
+                {
+                  "text": "Rectangle",
+                  "correct": true
+                },
+                {
+                  "text": "Square",
+                  "correct": false
+                },
+                {
+                  "text": "Triangle",
+                  "correct": false
+                }
+              ],
+              "hint": "Like a door.",
+              "explanation": "A rectangle."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "3+3+3",
+              "equals": "9"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "3 triangles have ___ sides in all.",
+              "answer": "9",
+              "hint": "3 + 3 + 3.",
+              "explanation": "3 + 3 + 3 = 9."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A triangle has 3 corners.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Count.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which has no corners?",
+              "options": [
+                {
+                  "text": "Circle",
+                  "correct": true
+                },
+                {
+                  "text": "Square",
+                  "correct": false
+                }
+              ],
+              "hint": "Round.",
+              "explanation": "A circle has no corners."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "no_calc": "counting",
+          "body": {
+            "en": {
+              "stem": "A rectangle has ___ sides.",
+              "answer": "4",
+              "accept": ["four"],
+              "hint": "Count.",
+              "explanation": "4 sides."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "4+3",
+              "equals": "7"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A square and a triangle have ___ corners in all.",
+              "answer": "7",
+              "hint": "4 + 3.",
+              "explanation": "4 + 3 = 7."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "All 4 sides of a square are equal.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Square.",
+              "explanation": "Yes, equal sides."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "4+4",
+              "equals": "8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "How many matchsticks make 2 separate squares?",
+              "answer": "8",
+              "hint": "4 each.",
+              "explanation": "4 + 4 = 8."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "A shape has 4 sides; only opposite sides are equal. It is a…",
+              "options": [
+                {
+                  "text": "rectangle",
+                  "correct": true
+                },
+                {
+                  "text": "square",
+                  "correct": false
+                },
+                {
+                  "text": "triangle",
+                  "correct": false
+                }
+              ],
+              "hint": "Not all equal.",
+              "explanation": "A rectangle."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "3*5",
+              "equals": "15"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "5 triangles have ___ corners.",
+              "answer": "15",
+              "hint": "3 five times.",
+              "explanation": "3 + 3 + 3 + 3 + 3 = 15."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "6*4",
+              "equals": "24"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A window has 6 square panes. How many corners do the panes have in all (count each pane separately)?",
+              "answer": "24",
+              "hint": "4 for each pane.",
+              "explanation": "6 × 4 = 24."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-maths-solid-faces",
+      "title": {
+        "en": "Solid shapes and faces",
+        "hi": "ठोस आकृतियाँ और फलक",
+        "gu": "ઘન આકારો અને સપાટીઓ"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-solid-shapes"],
+      "lesson": {
+        "en": {
+          "objectives": ["Name cube, cuboid, cylinder, cone and sphere", "Count flat faces"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Solid shapes take up space.\n\nA **cube** (like a dice) has 6 square faces. A **cuboid** (like a brick) has 6 faces. A **cylinder** (like a tin) has 2 flat round faces. A **cone** has 1 flat face. A **sphere** (like a ball) has none."
+            },
+            {
+              "type": "example",
+              "problem": "How many faces does a dice have?",
+              "steps": ["Count the sides with dots.", "1 to 6 dots."],
+              "answer": "6 faces",
+              "no_calc": "counting"
+            },
+            {
+              "type": "example",
+              "problem": "How many flat faces do 2 tins have?",
+              "steps": ["A tin has 2 flat faces.", "2 + 2."],
+              "answer": "4",
+              "calc": [
+                {
+                  "expr": "2+2",
+                  "equals": "4"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Press the shape on wet sand. The print shows a flat face."
+            },
+            {
+              "type": "activity",
+              "title": "Face count",
+              "text": "Collect a box, a tin, a ball and a cone-shaped cap. Count the flat faces of each."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "face",
+              "meaning": "a flat surface of a solid"
+            },
+            {
+              "term": "cube",
+              "meaning": "6 equal square faces"
+            },
+            {
+              "term": "cylinder",
+              "meaning": "like a tin: 2 round flat faces"
+            }
+          ],
+          "common_mistakes": [
+            "Counting the curved side of a tin as flat.",
+            "Thinking a cube and a cuboid are the same. A cube's faces are all equal squares."
+          ],
+          "local_example": "A brick for building a house is a cuboid. A water pipe is a long cylinder."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A dice is a…",
+              "options": [
+                {
+                  "text": "cube",
+                  "correct": true
+                },
+                {
+                  "text": "cone",
+                  "correct": false
+                },
+                {
+                  "text": "sphere",
+                  "correct": false
+                }
+              ],
+              "hint": "6 equal faces.",
+              "explanation": "A cube."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "remember",
+          "check": true,
+          "no_calc": "counting",
+          "body": {
+            "en": {
+              "stem": "A cylinder has ___ flat faces.",
+              "answer": "2",
+              "accept": ["two"],
+              "hint": "Top and bottom.",
+              "explanation": "2 flat round faces."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which has no flat face?",
+              "options": [
+                {
+                  "text": "Sphere",
+                  "correct": true
+                },
+                {
+                  "text": "Cube",
+                  "correct": false
+                },
+                {
+                  "text": "Cylinder",
+                  "correct": false
+                }
+              ],
+              "hint": "A ball.",
+              "explanation": "A sphere."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A brick is a cuboid.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Box shape.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "An ice-cream cone is a…",
+              "options": [
+                {
+                  "text": "cone",
+                  "correct": true
+                },
+                {
+                  "text": "cube",
+                  "correct": false
+                }
+              ],
+              "hint": "Pointed.",
+              "explanation": "A cone."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "no_calc": "counting",
+          "body": {
+            "en": {
+              "stem": "A cube has ___ faces.",
+              "answer": "6",
+              "accept": ["six"],
+              "hint": "Like a dice.",
+              "explanation": "6 faces."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "6+6",
+              "equals": "12"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "2 cubes have ___ faces in all.",
+              "answer": "12",
+              "hint": "6 + 6.",
+              "explanation": "6 + 6 = 12."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "A tin can roll.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Curved side.",
+              "explanation": "It rolls on its curved side."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Name a solid shape like a ball.",
+              "answer": "sphere",
+              "accept": ["a sphere"],
+              "hint": "Round all over.",
+              "explanation": "A sphere."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which can both roll and stand flat?",
+              "options": [
+                {
+                  "text": "Cylinder",
+                  "correct": true
+                },
+                {
+                  "text": "Sphere",
+                  "correct": false
+                },
+                {
+                  "text": "Cube",
+                  "correct": false
+                }
+              ],
+              "hint": "Curved and flat.",
+              "explanation": "A cylinder."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "1+2",
+              "equals": "3"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A cone and a cylinder have ___ flat faces in all.",
+              "answer": "3",
+              "hint": "1 + 2.",
+              "explanation": "1 + 2 = 3."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which shape is best for stacking?",
+              "options": [
+                {
+                  "text": "Cuboid",
+                  "correct": true
+                },
+                {
+                  "text": "Sphere",
+                  "correct": false
+                },
+                {
+                  "text": "Cone",
+                  "correct": false
+                }
+              ],
+              "hint": "Flat faces stack.",
+              "explanation": "Cuboids stack well."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-maths-lines",
+      "title": {
+        "en": "Straight and curved lines",
+        "hi": "सीधी और घुमावदार रेखाएँ",
+        "gu": "સીધી અને વળાંકવાળી રેખાઓ"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g2-maths-sides-corners"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Tell straight lines from curved lines",
+            "Find lines in letters and shapes"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **straight line** does not bend, like the edge of a ruler. A **curved line** bends, like a rainbow."
+            },
+            {
+              "type": "example",
+              "problem": "Is the letter O made of straight or curved lines?",
+              "steps": ["Trace O with your finger.", "It bends all the way."],
+              "answer": "Curved",
+              "no_calc": "identifying lines"
+            },
+            {
+              "type": "example",
+              "problem": "How many straight lines make the letter T?",
+              "steps": ["One across the top.", "One down the middle."],
+              "answer": "2",
+              "calc": [
+                {
+                  "expr": "1+1",
+                  "equals": "2"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Use a ruler to draw straight lines. Draw curved lines by hand."
+            },
+            {
+              "type": "activity",
+              "title": "Line hunt",
+              "text": "Find 3 straight lines and 3 curved lines in your home."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "straight line",
+              "meaning": "a line that does not bend"
+            },
+            {
+              "term": "curved line",
+              "meaning": "a line that bends"
+            }
+          ],
+          "common_mistakes": ["Calling a slanting line curved. A slanting line is still straight."],
+          "local_example": "Rows in a ploughed field are straight lines. A river seen from a hill makes curved lines."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A ruler's edge is…",
+              "options": [
+                {
+                  "text": "straight",
+                  "correct": true
+                },
+                {
+                  "text": "curved",
+                  "correct": false
+                }
+              ],
+              "hint": "It does not bend.",
+              "explanation": "Straight."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which letter has only curved lines?",
+              "options": [
+                {
+                  "text": "O",
+                  "correct": true
+                },
+                {
+                  "text": "L",
+                  "correct": false
+                },
+                {
+                  "text": "T",
+                  "correct": false
+                }
+              ],
+              "hint": "Round letter.",
+              "explanation": "O."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "1+1",
+              "equals": "2"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "The letter L has ___ straight lines.",
+              "answer": "2",
+              "hint": "Down and across.",
+              "explanation": "2 lines."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "A rainbow is a curved line.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "It bends.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which is curved?",
+              "options": [
+                {
+                  "text": "A bangle",
+                  "correct": true
+                },
+                {
+                  "text": "A pencil",
+                  "correct": false
+                }
+              ],
+              "hint": "Round.",
+              "explanation": "A bangle."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "A slanting line is curved.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Does it bend?",
+              "explanation": "It is straight."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "no_calc": "counting",
+          "body": {
+            "en": {
+              "stem": "A triangle has ___ straight lines.",
+              "answer": "3",
+              "hint": "Its sides.",
+              "explanation": "3."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Is the letter C straight or curved?",
+              "answer": "curved",
+              "hint": "Trace it.",
+              "explanation": "Curved."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which letter has both straight and curved lines?",
+              "options": [
+                {
+                  "text": "D",
+                  "correct": true
+                },
+                {
+                  "text": "O",
+                  "correct": false
+                },
+                {
+                  "text": "L",
+                  "correct": false
+                }
+              ],
+              "hint": "Look at D.",
+              "explanation": "D has a straight back and a curve."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "1+3",
+              "equals": "4"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "The letter E has ___ straight lines.",
+              "answer": "4",
+              "hint": "1 down, 3 across.",
+              "explanation": "1 + 3 = 4."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which shape has no straight lines?",
+              "options": [
+                {
+                  "text": "Circle",
+                  "correct": true
+                },
+                {
+                  "text": "Square",
+                  "correct": false
+                },
+                {
+                  "text": "Triangle",
+                  "correct": false
+                }
+              ],
+              "hint": "Round.",
+              "explanation": "A circle."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "2+1",
+              "equals": "3"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "How many straight lines in the letter H?",
+              "answer": "3",
+              "hint": "Two down, one across.",
+              "explanation": "2 + 1 = 3."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

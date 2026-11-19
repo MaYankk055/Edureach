@@ -1,0 +1,1150 @@
+{
+  "key": "g2-maths-measurement",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "maths",
+  "number": 4,
+  "title": {
+    "en": "Measurement",
+    "hi": "माप",
+    "gu": "માપન"
+  },
+  "ncert_ref": "Joyful Mathematics (Class 2): learning outcomes",
+  "source": "ncert-joyful-mathematics",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "en",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "A ruler measures length in cm; start at 0.",
+        "A balance compares weights; shops use kilograms.",
+        "1 kg of cotton weighs the same as 1 kg of iron.",
+        "Liquids are measured in litres."
+      ],
+      "glossary": [
+        {
+          "term": "centimetre",
+          "meaning": "unit of length"
+        },
+        {
+          "term": "kilogram",
+          "meaning": "unit of weight"
+        },
+        {
+          "term": "litre",
+          "meaning": "unit for liquids"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Start measuring at?",
+          "back": "0"
+        },
+        {
+          "front": "Unit of a pencil's length?",
+          "back": "cm"
+        },
+        {
+          "front": "Heavier side of a balance?",
+          "back": "goes down"
+        },
+        {
+          "front": "3 kg + 4 kg?",
+          "back": "7 kg"
+        },
+        {
+          "front": "Milk is measured in?",
+          "back": "litres"
+        },
+        {
+          "front": "50 L − 20 L?",
+          "back": "30 L"
+        },
+        {
+          "front": "1 kg cotton vs 1 kg iron?",
+          "back": "same"
+        },
+        {
+          "front": "Pen 14 cm − pencil 10 cm?",
+          "back": "4 cm"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g2-maths-cm-ruler",
+      "title": {
+        "en": "Measuring in centimetres",
+        "hi": "सेंटीमीटर में नापना",
+        "gu": "સેન્ટિમીટરમાં માપવું"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-measure-handspan"],
+      "lesson": {
+        "en": {
+          "objectives": ["Measure with a ruler in centimetres (cm)", "Start measuring from 0"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Handspans are different for each person. A **ruler** is the same for everyone. It shows **centimetres** (cm)."
+            },
+            {
+              "type": "text",
+              "title": "How to measure",
+              "text": "Put the 0 mark at one end of the object. Read the number at the other end."
+            },
+            {
+              "type": "example",
+              "problem": "A pencil starts at 0 and ends at 12 on the ruler. How long is it?",
+              "steps": ["Start at 0.", "It ends at 12."],
+              "answer": "12 cm",
+              "calc": [
+                {
+                  "expr": "12-0",
+                  "equals": "12"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "An eraser is 5 cm and a sharpener is 3 cm. How much longer is the eraser?",
+              "steps": ["5 − 3."],
+              "answer": "2 cm",
+              "calc": [
+                {
+                  "expr": "5-3",
+                  "equals": "2"
+                }
+              ]
+            },
+            {
+              "type": "activity",
+              "title": "Ruler work",
+              "text": "Measure your pencil, eraser and notebook in cm. Which is longest?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "centimetre (cm)",
+              "meaning": "a small unit of length on a ruler"
+            },
+            {
+              "term": "ruler",
+              "meaning": "a straight strip marked in cm"
+            }
+          ],
+          "common_mistakes": [
+            "Starting from 1 instead of 0.",
+            "Forgetting to write cm after the number."
+          ],
+          "local_example": "A tailor measures cloth with a tape marked in centimetres, so every shirt fits."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "8-0",
+              "equals": "8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A crayon starts at 0 and ends at 8. It is ___ cm long.",
+              "answer": "8",
+              "hint": "Read the end.",
+              "explanation": "8 cm."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Where should you start measuring?",
+              "options": [
+                {
+                  "text": "At 0",
+                  "correct": true
+                },
+                {
+                  "text": "At 1",
+                  "correct": false
+                }
+              ],
+              "hint": "The first mark.",
+              "explanation": "Start at 0."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "14-10",
+              "equals": "4"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A pen is 14 cm and a pencil is 10 cm. The pen is longer by ___ cm.",
+              "answer": "4",
+              "hint": "14 − 10.",
+              "explanation": "4 cm."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "cm stands for centimetre.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Short form.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which tool measures length?",
+              "options": [
+                {
+                  "text": "Ruler",
+                  "correct": true
+                },
+                {
+                  "text": "Clock",
+                  "correct": false
+                }
+              ],
+              "hint": "Straight strip.",
+              "explanation": "A ruler."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "A ruler gives the same answer for everyone.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Same marks.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "6+6",
+              "equals": "12"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Two sticks of 6 cm each, end to end: ___ cm.",
+              "answer": "12",
+              "hint": "6 + 6.",
+              "explanation": "12 cm."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which is the best unit for a pencil's length?",
+              "options": [
+                {
+                  "text": "cm",
+                  "correct": true
+                },
+                {
+                  "text": "km",
+                  "correct": false
+                }
+              ],
+              "hint": "Small.",
+              "explanation": "cm."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "9-2",
+              "equals": "7"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A stick goes from 2 to 9 on the ruler. How long is it in cm?",
+              "answer": "7",
+              "hint": "9 − 2.",
+              "explanation": "7 cm."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "20-7",
+              "equals": "13"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A ribbon is 20 cm. You cut 7 cm. ___ cm is left.",
+              "answer": "13",
+              "hint": "20 − 7.",
+              "explanation": "13 cm."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Asha measured from 1 and got 10 cm. The real length is…",
+              "options": [
+                {
+                  "text": "9 cm",
+                  "correct": true
+                },
+                {
+                  "text": "10 cm",
+                  "correct": false
+                },
+                {
+                  "text": "11 cm",
+                  "correct": false
+                }
+              ],
+              "hint": "She started at 1.",
+              "explanation": "10 − 1 = 9 cm."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "2*3",
+              "equals": "6"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Three books are 2 cm thick each. Stacked, how thick are they?",
+              "answer": "6",
+              "hint": "2 + 2 + 2.",
+              "explanation": "6 cm."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-maths-kilogram",
+      "title": {
+        "en": "Weighing: kilograms",
+        "hi": "तौलना: किलोग्राम",
+        "gu": "વજન: કિલોગ્રામ"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-heavy-light"],
+      "lesson": {
+        "en": {
+          "objectives": ["Use a balance to compare weights", "Know the kilogram (kg)"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **balance** compares weights. The heavier side goes down.\n\nShops weigh rice and potatoes in **kilograms** (kg)."
+            },
+            {
+              "type": "example",
+              "problem": "Rice weighs 2 kg and dal weighs 1 kg. How much in all?",
+              "steps": ["Add the weights.", "2 + 1."],
+              "answer": "3 kg",
+              "calc": [
+                {
+                  "expr": "2+1",
+                  "equals": "3"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "A bag of potatoes is 5 kg. Mother uses 2 kg. How much is left?",
+              "steps": ["5 − 2."],
+              "answer": "3 kg",
+              "calc": [
+                {
+                  "expr": "5-2",
+                  "equals": "3"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "1 kg of cotton and 1 kg of iron weigh the same. The cotton just takes more space."
+            },
+            {
+              "type": "activity",
+              "title": "Hanger balance",
+              "text": "Make a hanger balance. Compare a pencil box and a water bottle."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "balance",
+              "meaning": "a tool that compares weights"
+            },
+            {
+              "term": "kilogram (kg)",
+              "meaning": "a unit for weighing"
+            }
+          ],
+          "common_mistakes": ["Thinking a big thing is always heavier.", "Writing kg as km."],
+          "local_example": "At the ration shop, the shopkeeper weighs 5 kg of wheat on a balance with a 5 kg weight on the other side."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "On a balance, the heavier side…",
+              "options": [
+                {
+                  "text": "goes down",
+                  "correct": true
+                },
+                {
+                  "text": "goes up",
+                  "correct": false
+                }
+              ],
+              "hint": "Heavy sinks.",
+              "explanation": "Goes down."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "3+4",
+              "equals": "7"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "3 kg + 4 kg = ___ kg",
+              "answer": "7",
+              "hint": "Add.",
+              "explanation": "7 kg."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "10-4",
+              "equals": "6"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "10 kg of rice; 4 kg used. ___ kg left.",
+              "answer": "6",
+              "hint": "10 − 4.",
+              "explanation": "6 kg."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "kg means kilogram.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Short form.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which is heavier?",
+              "options": [
+                {
+                  "text": "A sack of rice",
+                  "correct": true
+                },
+                {
+                  "text": "A feather",
+                  "correct": false
+                }
+              ],
+              "hint": "Lift.",
+              "explanation": "The sack."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "1 kg of cotton weighs more than 1 kg of iron.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Both 1 kg.",
+              "explanation": "They weigh the same."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "5+5",
+              "equals": "10"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Two 5 kg bags weigh ___ kg.",
+              "answer": "10",
+              "hint": "5 + 5.",
+              "explanation": "10 kg."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which do we weigh in kg?",
+              "options": [
+                {
+                  "text": "Potatoes",
+                  "correct": true
+                },
+                {
+                  "text": "A ribbon's length",
+                  "correct": false
+                }
+              ],
+              "hint": "Weight.",
+              "explanation": "Potatoes."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "2+3+1",
+              "equals": "6"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Dal 2 kg, sugar 3 kg, salt 1 kg. Total kg?",
+              "answer": "6",
+              "hint": "Add all.",
+              "explanation": "6 kg."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "20-4",
+              "equals": "16"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A 20 kg sack holds 4 kg more than a small sack. The small sack holds ___ kg.",
+              "answer": "16",
+              "hint": "20 − 4.",
+              "explanation": "16 kg."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "A balance stays level. The two sides are…",
+              "options": [
+                {
+                  "text": "equal in weight",
+                  "correct": true
+                },
+                {
+                  "text": "different",
+                  "correct": false
+                }
+              ],
+              "hint": "Level.",
+              "explanation": "Equal."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "3/1",
+              "equals": "3"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A box of 3 kg is put on a balance. How many 1 kg weights balance it?",
+              "answer": "3",
+              "hint": "3 ones.",
+              "explanation": "3 weights."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-maths-litre",
+      "title": {
+        "en": "How much it holds: litres",
+        "hi": "कितना आता है: लीटर",
+        "gu": "કેટલું સમાય: લિટર"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-maths-heavy-light"],
+      "lesson": {
+        "en": {
+          "objectives": ["Compare how much containers hold", "Know the litre (L)"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Milk and water are measured in **litres** (L). A big water bottle often holds 1 litre."
+            },
+            {
+              "type": "example",
+              "problem": "A jug holds 2 L. How much do 3 jugs hold?",
+              "steps": ["2 + 2 + 2."],
+              "answer": "6 L",
+              "calc": [
+                {
+                  "expr": "2*3",
+                  "equals": "6"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "A bucket has 10 L. 3 L is used. How much is left?",
+              "steps": ["10 − 3."],
+              "answer": "7 L",
+              "calc": [
+                {
+                  "expr": "10-3",
+                  "equals": "7"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Fill a 1 L bottle with glasses of water. Count the glasses."
+            },
+            {
+              "type": "activity",
+              "title": "Glass count",
+              "text": "How many glasses of water fill a 1 litre bottle at home?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "litre (L)",
+              "meaning": "a unit for how much a container holds"
+            }
+          ],
+          "common_mistakes": ["Thinking a tall thin glass always holds more.", "Writing L as cm."],
+          "local_example": "The milkman pours 2 litres of milk into a pot every morning."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "1+1",
+              "equals": "2"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "1 L + 1 L = ___ L",
+              "answer": "2",
+              "hint": "Add.",
+              "explanation": "2 L."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which is measured in litres?",
+              "options": [
+                {
+                  "text": "Milk",
+                  "correct": true
+                },
+                {
+                  "text": "Rice",
+                  "correct": false
+                }
+              ],
+              "hint": "Liquid.",
+              "explanation": "Milk."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "50-20",
+              "equals": "30"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A tank has 50 L. 20 L is used. ___ L left.",
+              "answer": "30",
+              "hint": "50 − 20.",
+              "explanation": "30 L."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "L means litre.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Short form.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which holds more?",
+              "options": [
+                {
+                  "text": "A bucket",
+                  "correct": true
+                },
+                {
+                  "text": "A cup",
+                  "correct": false
+                }
+              ],
+              "hint": "Bigger.",
+              "explanation": "A bucket."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "We measure a road's length in litres.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Length.",
+              "explanation": "Roads are measured in km or m."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "5+3",
+              "equals": "8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "5 L + 3 L = ___ L",
+              "answer": "8",
+              "hint": "Add.",
+              "explanation": "8 L."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "A pot holds 4 L. Two pots hold…",
+              "options": [
+                {
+                  "text": "8 L",
+                  "correct": true
+                },
+                {
+                  "text": "6 L",
+                  "correct": false
+                }
+              ],
+              "hint": "4 + 4.",
+              "explanation": "8 L."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "2*3",
+              "equals": "6"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A family drinks 2 L of milk a day. How much in 3 days?",
+              "answer": "6",
+              "hint": "2 three times.",
+              "explanation": "6 L."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "10/1",
+              "equals": "10"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A 10 L bucket is filled with 1 L mugs. You need ___ mugs.",
+              "answer": "10",
+              "hint": "10 ÷ 1.",
+              "explanation": "10 mugs."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "A tall thin glass and a short wide glass. Which holds more?",
+              "options": [
+                {
+                  "text": "Pour and check",
+                  "correct": true
+                },
+                {
+                  "text": "Always the tall one",
+                  "correct": false
+                }
+              ],
+              "hint": "Test it.",
+              "explanation": "Pour water to compare."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "20-12",
+              "equals": "8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A drum holds 20 L. It has 12 L. How many more litres to fill it?",
+              "answer": "8",
+              "hint": "20 − 12.",
+              "explanation": "8 L."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

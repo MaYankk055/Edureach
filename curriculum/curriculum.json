@@ -494,7 +494,7 @@
       "id": "35931c8a-73e3-5ef0-b57e-b77632fda209",
       "slug": "g2-maths-shapes-and-space",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g2-maths-shapes-and-space.json"
     },
     {
       "class": 2,
@@ -510,7 +510,7 @@
       "id": "08083892-c919-593c-b597-5f72b6390e2a",
       "slug": "g2-maths-numbers-up-to-100",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g2-maths-numbers-up-to-100.json"
     },
     {
       "class": 2,
@@ -542,7 +542,7 @@
       "id": "146bf378-36b9-5a6d-9cd5-e00731959859",
       "slug": "g2-maths-measurement",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g2-maths-measurement.json"
     },
     {
       "class": 2,
@@ -558,7 +558,7 @@
       "id": "147e0754-e1d3-50a1-96cb-6145f82a1d44",
       "slug": "g2-maths-patterns",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g2-maths-patterns.json"
     },
     {
       "class": 2,
@@ -574,7 +574,7 @@
       "id": "653b74d5-3a19-536f-8d2b-078fe4780ebc",
       "slug": "g2-maths-money-and-time",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g2-maths-money-and-time.json"
     },
     {
       "class": 2,

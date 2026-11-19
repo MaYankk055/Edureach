@@ -1,0 +1,1152 @@
+{
+  "key": "g2-maths-money-and-time",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "maths",
+  "number": 6,
+  "title": {
+    "en": "Money and Time",
+    "hi": "पैसे और समय",
+    "gu": "પૈસા અને સમય"
+  },
+  "ncert_ref": "Joyful Mathematics (Class 2): learning outcomes",
+  "source": "ncert-joyful-mathematics",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "en",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "Add note and coin values to get the total.",
+        "Change = money given − cost; check by adding.",
+        "Long hand on 6 means half past; the hour is the smaller number.",
+        "A year has 12 months, January to December."
+      ],
+      "glossary": [
+        {
+          "term": "total",
+          "meaning": "everything added"
+        },
+        {
+          "term": "change",
+          "meaning": "money given back"
+        },
+        {
+          "term": "half past",
+          "meaning": "30 minutes after the hour"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "₹50 + ₹20 + ₹5?",
+          "back": "₹75"
+        },
+        {
+          "front": "Change from ₹50 for ₹35?",
+          "back": "₹15"
+        },
+        {
+          "front": "Change from ₹100 for ₹62?",
+          "back": "₹38"
+        },
+        {
+          "front": "Long hand on 6?",
+          "back": "half past"
+        },
+        {
+          "front": "Months in a year?",
+          "back": "12"
+        },
+        {
+          "front": "Month after March?",
+          "back": "April"
+        },
+        {
+          "front": "₹10 notes in ₹100?",
+          "back": "10"
+        },
+        {
+          "front": "Half past 9 in digits?",
+          "back": "9:30"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g2-maths-rupees-to-100",
+      "title": {
+        "en": "Money up to ₹100",
+        "hi": "₹100 तक पैसे",
+        "gu": "₹100 સુધી પૈસા"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-coins-notes"],
+      "lesson": {
+        "en": {
+          "objectives": ["Make amounts up to ₹100 with coins and notes", "Find the total cost"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Notes come as ₹10, ₹20, ₹50 and ₹100. We add their values to get the total."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "money",
+                "items": [50, 20, 10, 5]
+              },
+              "alt": "A fifty rupee note, a twenty rupee note, a ten rupee coin and a five rupee coin",
+              "caption": "50 + 20 + 10 + 5 = ₹85"
+            },
+            {
+              "type": "example",
+              "problem": "How much is ₹50 + ₹20 + ₹10 + ₹5?",
+              "steps": ["50 + 20 = 70.", "70 + 10 = 80.", "80 + 5 = 85."],
+              "answer": "₹85",
+              "calc": [
+                {
+                  "expr": "50+20+10+5",
+                  "equals": "85"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "Make ₹30 with two notes.",
+              "steps": ["₹20 + ₹10 = ₹30."],
+              "answer": "₹20 and ₹10",
+              "calc": [
+                {
+                  "expr": "20+10",
+                  "equals": "30"
+                }
+              ]
+            },
+            {
+              "type": "activity",
+              "title": "Shop game",
+              "text": "Play shop. Price things in rupees. Pay with paper notes."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "total",
+              "meaning": "all the amounts added together"
+            },
+            {
+              "term": "rupee (₹)",
+              "meaning": "Indian money"
+            }
+          ],
+          "common_mistakes": [
+            "Counting notes instead of adding their values.",
+            "Forgetting the coins after adding the notes."
+          ],
+          "local_example": "At the weekly market, Meena buys onions for ₹30 and tomatoes for ₹20. Total: ₹50."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "10+10",
+              "equals": "20"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "₹10 + ₹10 = ₹___",
+              "answer": "20",
+              "hint": "Add.",
+              "explanation": "₹20."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "50+20+5",
+              "equals": "75"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "₹50 + ₹20 + ₹5 = ₹___",
+              "answer": "75",
+              "hint": "Add in steps.",
+              "explanation": "₹75."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which makes ₹60?",
+              "options": [
+                {
+                  "text": "₹50 + ₹10",
+                  "correct": true
+                },
+                {
+                  "text": "₹20 + ₹20",
+                  "correct": false
+                }
+              ],
+              "hint": "Add each.",
+              "explanation": "₹50 + ₹10."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "₹100 is more than ₹50.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Compare.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "20+5",
+              "equals": "25"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "₹20 + ₹5 = ₹___",
+              "answer": "25",
+              "hint": "Add.",
+              "explanation": "₹25."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which is a note?",
+              "options": [
+                {
+                  "text": "₹50",
+                  "correct": true
+                },
+                {
+                  "text": "₹1",
+                  "correct": false
+                }
+              ],
+              "hint": "Paper.",
+              "explanation": "₹50 is a note."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "50+50",
+              "equals": "100"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Two ₹50 notes make ₹___",
+              "answer": "100",
+              "hint": "50 + 50.",
+              "explanation": "₹100."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "5+20+3",
+              "equals": "28"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Pencil ₹5, notebook ₹20, eraser ₹3. Total?",
+              "answer": "28",
+              "hint": "Add all.",
+              "explanation": "₹28."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Fewest notes for ₹70?",
+              "options": [
+                {
+                  "text": "₹50 + ₹20",
+                  "correct": true
+                },
+                {
+                  "text": "₹10 seven times",
+                  "correct": false
+                }
+              ],
+              "hint": "Big notes.",
+              "explanation": "Two notes."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "20*3+10",
+              "equals": "70"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "₹20 + ₹20 + ₹20 + ₹10 = ₹___",
+              "answer": "70",
+              "hint": "Add.",
+              "explanation": "₹70."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Ravi has ₹45. Can he buy a ₹50 ball?",
+              "options": [
+                {
+                  "text": "No, ₹5 short",
+                  "correct": true
+                },
+                {
+                  "text": "Yes",
+                  "correct": false
+                }
+              ],
+              "hint": "Compare.",
+              "explanation": "No, he needs ₹5 more."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "100/10",
+              "equals": "10"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "How many ₹10 notes make ₹100?",
+              "answer": "10",
+              "hint": "Count in tens.",
+              "explanation": "10."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-maths-buying-change",
+      "title": {
+        "en": "Buying and getting change",
+        "hi": "ख़रीदना और बाक़ी पैसे",
+        "gu": "ખરીદી અને છુટ્ટા પૈસા"
+      },
+      "est_minutes": 9,
+      "prerequisites": ["g2-maths-rupees-to-100", "g2-maths-subtract-take-away"],
+      "lesson": {
+        "en": {
+          "objectives": ["Find the change after buying", "Check if you have enough money"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Change** is the money you get back. Change = money given − cost."
+            },
+            {
+              "type": "example",
+              "problem": "A toy costs ₹35. You give ₹50. How much change?",
+              "steps": ["50 − 35.", "Break a ten: 15 − 5 = 10, tens 4 − 3 = 1."],
+              "answer": "₹15",
+              "calc": [
+                {
+                  "expr": "50-35",
+                  "equals": "15"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "You have ₹40. A book is ₹45. Is it enough?",
+              "steps": ["40 is less than 45.", "45 − 40 = 5."],
+              "answer": "No, ₹5 short",
+              "calc": [
+                {
+                  "expr": "45-40",
+                  "equals": "5"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Check change by adding: cost + change = money given. 35 + 15 = 50."
+            },
+            {
+              "type": "activity",
+              "title": "Change game",
+              "text": "Pretend to buy three things with ₹100. Work out the change after each."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "change",
+              "meaning": "money given back"
+            },
+            {
+              "term": "cost",
+              "meaning": "price of a thing"
+            }
+          ],
+          "common_mistakes": [
+            "Adding the cost and the money given instead of subtracting.",
+            "Not checking whether you have enough money."
+          ],
+          "local_example": "At the bus stand, a ticket costs ₹15. Ramu pays ₹20 and gets ₹5 change."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "20-15",
+              "equals": "5"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Cost ₹15, paid ₹20. Change ₹___",
+              "answer": "5",
+              "hint": "20 − 15.",
+              "explanation": "₹5."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "50-45",
+              "equals": "5"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Cost ₹45, paid ₹50. Change ₹___",
+              "answer": "5",
+              "hint": "50 − 45.",
+              "explanation": "₹5."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "100-62",
+              "equals": "38"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Cost ₹62, paid ₹100. Change ₹___",
+              "answer": "38",
+              "hint": "100 − 62.",
+              "explanation": "₹38."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Change is the money we get back.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Definition.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "10-8",
+              "equals": "2"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Cost ₹8, paid ₹10. Change ₹___",
+              "answer": "2",
+              "hint": "10 − 8.",
+              "explanation": "₹2."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "To find change we…",
+              "options": [
+                {
+                  "text": "subtract",
+                  "correct": true
+                },
+                {
+                  "text": "add",
+                  "correct": false
+                }
+              ],
+              "hint": "Money given − cost.",
+              "explanation": "Subtract."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "50-27",
+              "equals": "23"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Cost ₹27, paid ₹50. Change ₹___",
+              "answer": "23",
+              "hint": "50 − 27.",
+              "explanation": "₹23."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "You have ₹30. Which can you buy?",
+              "options": [
+                {
+                  "text": "A ₹25 pen",
+                  "correct": true
+                },
+                {
+                  "text": "A ₹35 bag",
+                  "correct": false
+                }
+              ],
+              "hint": "Compare.",
+              "explanation": "The ₹25 pen."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "20-6*2",
+              "equals": "8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Two pencils cost ₹6 each. Paid ₹20. Change?",
+              "answer": "8",
+              "hint": "Cost 12.",
+              "explanation": "20 − 12 = ₹8."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "100-40-35",
+              "equals": "25"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Rice ₹40 and dal ₹35. Paid ₹100. Change ₹___",
+              "answer": "25",
+              "hint": "Cost 75.",
+              "explanation": "100 − 75 = ₹25."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "A ₹38 toy with ₹50 gives ₹22 change.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "50 − 38.",
+              "explanation": "Change is ₹12."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "75-60",
+              "equals": "15"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Meena has ₹60. A doll costs ₹75. How much more does she need?",
+              "answer": "15",
+              "hint": "75 − 60.",
+              "explanation": "₹15."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-maths-half-past-months",
+      "title": {
+        "en": "Half past and the months",
+        "hi": "साढ़े और महीने",
+        "gu": "સાડા અને મહિના"
+      },
+      "est_minutes": 9,
+      "prerequisites": ["g1-maths-clock-hours", "g1-maths-day-week"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Read 'o'clock' and 'half past' on a clock",
+            "Name the 12 months in order"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "When the long hand points to **6**, it is **half past**. The short hand is between two numbers."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "clock",
+                "hour": 4,
+                "minute": 30
+              },
+              "alt": "A clock showing half past four: long hand on 6, short hand between 4 and 5",
+              "caption": "Half past 4 (4:30)"
+            },
+            {
+              "type": "example",
+              "problem": "The long hand is on 6 and the short hand is between 7 and 8. What time is it?",
+              "steps": ["Long hand on 6 means half past.", "The hour is the smaller number, 7."],
+              "answer": "Half past 7",
+              "no_calc": "reading a clock"
+            },
+            {
+              "type": "text",
+              "title": "Months",
+              "text": "A year has **12 months**: January, February, March, April, May, June, July, August, September, October, November, December."
+            },
+            {
+              "type": "example",
+              "problem": "How many months are left after September?",
+              "steps": ["October, November, December.", "12 − 9."],
+              "answer": "3",
+              "calc": [
+                {
+                  "expr": "12-9",
+                  "equals": "3"
+                }
+              ]
+            },
+            {
+              "type": "activity",
+              "title": "Calendar hunt",
+              "text": "Look at a calendar. Find your birthday month and the month of Diwali this year."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "half past",
+              "meaning": "30 minutes after the hour; long hand on 6"
+            },
+            {
+              "term": "month",
+              "meaning": "one of the 12 parts of a year"
+            }
+          ],
+          "common_mistakes": [
+            "Reading the bigger number as the hour at half past.",
+            "Forgetting that a year has 12 months, not 10."
+          ],
+          "local_example": "The monsoon usually starts in June or July in much of India. Farmers plant rice in these months."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Long hand on 6 means…",
+              "options": [
+                {
+                  "text": "half past",
+                  "correct": true
+                },
+                {
+                  "text": "o'clock",
+                  "correct": false
+                }
+              ],
+              "hint": "Half way round.",
+              "explanation": "Half past."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "remember",
+          "check": true,
+          "no_calc": "counting",
+          "body": {
+            "en": {
+              "stem": "A year has ___ months.",
+              "answer": "12",
+              "accept": ["twelve"],
+              "hint": "January to December.",
+              "explanation": "12."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Short hand between 2 and 3, long hand on 6:",
+              "options": [
+                {
+                  "text": "half past 2",
+                  "correct": true
+                },
+                {
+                  "text": "half past 3",
+                  "correct": false
+                }
+              ],
+              "hint": "Smaller number.",
+              "explanation": "Half past 2."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "January is the first month.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Calendar.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Month after March?",
+              "options": [
+                {
+                  "text": "April",
+                  "correct": true
+                },
+                {
+                  "text": "May",
+                  "correct": false
+                }
+              ],
+              "hint": "Order.",
+              "explanation": "April."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "At half past, the long hand is on 12.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Half way.",
+              "explanation": "It is on 6."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "12-10",
+              "equals": "2"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Months left after October: ___",
+              "answer": "2",
+              "hint": "12 − 10.",
+              "explanation": "2."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Name the last month of the year.",
+              "answer": "December",
+              "hint": "Month 12.",
+              "explanation": "December."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Half past 9 is…",
+              "options": [
+                {
+                  "text": "9:30",
+                  "correct": true
+                },
+                {
+                  "text": "9:00",
+                  "correct": false
+                }
+              ],
+              "hint": "30 minutes.",
+              "explanation": "9:30."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "13-9",
+              "equals": "4"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "School is from 9 o'clock to half past 1. That is ___ hours and 30 minutes. (hours)",
+              "answer": "4",
+              "hint": "9 to 1 is 4 hours.",
+              "explanation": "4 hours 30 minutes."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "It is half past 5. One hour later it is…",
+              "options": [
+                {
+                  "text": "half past 6",
+                  "correct": true
+                },
+                {
+                  "text": "6 o'clock",
+                  "correct": false
+                }
+              ],
+              "hint": "Add 1 hour.",
+              "explanation": "Half past 6."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "7-4+1",
+              "equals": "4"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "How many months from April to July (counting April and July)?",
+              "answer": "4",
+              "hint": "April, May, June, July.",
+              "explanation": "4 months."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

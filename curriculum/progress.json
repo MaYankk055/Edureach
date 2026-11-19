@@ -3,9 +3,9 @@
   "updated": "2026-11-19",
   "order": "Classes 1–2, then 3–5, 6–8, 9–10, 11–12; one class + one subject per batch",
   "planned_chapters": 634,
-  "done_count": 19,
+  "done_count": 24,
   "legacy_count": 57,
-  "pending_count": 558,
+  "pending_count": 553,
   "batches": [
     {
       "batch": "Class 1 Mathematics",
@@ -17,6 +17,10 @@
     },
     {
       "batch": "Class 1 Hindi",
+      "date": "2026-11-19"
+    },
+    {
+      "batch": "Class 2 Mathematics",
       "date": "2026-11-19"
     }
   ],
@@ -245,7 +249,52 @@
       "questions": 36
     },
     {
+      "key": "g2-maths-shapes-and-space",
+      "schema_version": 2,
+      "languages": [
+        "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g2-maths-numbers-up-to-100",
+      "schema_version": 2,
+      "languages": [
+        "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
       "key": "g2-maths-addition-and-subtraction",
+      "schema_version": 2,
+      "languages": [
+        "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g2-maths-measurement",
+      "schema_version": 2,
+      "languages": [
+        "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g2-maths-patterns",
+      "schema_version": 2,
+      "languages": [
+        "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g2-maths-money-and-time",
       "schema_version": 2,
       "languages": [
         "en"
@@ -358,11 +407,6 @@
     "g2-hindi-jeev-jantu",
     "g2-hindi-khel-kood",
     "g2-hindi-hamari-duniya",
-    "g2-maths-shapes-and-space",
-    "g2-maths-numbers-up-to-100",
-    "g2-maths-measurement",
-    "g2-maths-patterns",
-    "g2-maths-money-and-time",
     "g3-english-fun-with-friends",
     "g3-english-toys-and-games",
     "g3-english-good-food",

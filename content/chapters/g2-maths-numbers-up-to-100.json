@@ -1,0 +1,1179 @@
+{
+  "key": "g2-maths-numbers-up-to-100",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "maths",
+  "number": 2,
+  "title": {
+    "en": "Numbers up to 100",
+    "hi": "100 तक की संख्याएँ",
+    "gu": "100 સુધીની સંખ્યાઓ"
+  },
+  "ncert_ref": "Joyful Mathematics (Class 2): learning outcomes",
+  "source": "ncert-joyful-mathematics",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "en",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "47 = 40 + 7: tens and ones.",
+        "The value of a digit depends on its place.",
+        "Even numbers make pairs; odd numbers leave one out. Look at the ones digit.",
+        "Adding 10 changes only the tens digit."
+      ],
+      "glossary": [
+        {
+          "term": "place value",
+          "meaning": "value by place"
+        },
+        {
+          "term": "even",
+          "meaning": "makes pairs"
+        },
+        {
+          "term": "odd",
+          "meaning": "one left over"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "63 expanded?",
+          "back": "60 + 3"
+        },
+        {
+          "front": "Value of 8 in 84?",
+          "back": "80"
+        },
+        {
+          "front": "Is 47 odd?",
+          "back": "Yes"
+        },
+        {
+          "front": "'thirty-six'?",
+          "back": "36"
+        },
+        {
+          "front": "Before 60?",
+          "back": "59"
+        },
+        {
+          "front": "44 + 10?",
+          "back": "54"
+        },
+        {
+          "front": "Pairs in 16?",
+          "back": "8"
+        },
+        {
+          "front": "Odd + 1 is?",
+          "back": "even"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g2-maths-expanded-form",
+      "title": {
+        "en": "Tens and ones: expanded form",
+        "hi": "दहाई-इकाई: विस्तारित रूप",
+        "gu": "દશક-એકમ: વિસ્તૃત રૂપ"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g2-maths-tens-and-ones"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Write a number as tens + ones (47 = 40 + 7)",
+            "Find the value of a digit"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "47 has 4 tens and 7 ones. 4 tens is 40. So 47 = 40 + 7. This is the **expanded form**."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [10, 10, 10, 10, 7],
+                "shape": "square"
+              },
+              "alt": "Four groups of ten squares and seven more",
+              "caption": "47 = 40 + 7"
+            },
+            {
+              "type": "example",
+              "problem": "Write 63 in expanded form.",
+              "steps": ["6 tens = 60.", "3 ones = 3."],
+              "answer": "63 = 60 + 3",
+              "calc": [
+                {
+                  "expr": "60+3",
+                  "equals": "63"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "What is the value of 5 in 58?",
+              "steps": ["5 is in the tens place.", "5 tens = 50."],
+              "answer": "50",
+              "calc": [
+                {
+                  "expr": "5*10",
+                  "equals": "50"
+                }
+              ]
+            },
+            {
+              "type": "activity",
+              "title": "Bundle and write",
+              "text": "Use bundles of 10 sticks. Show 72 with bundles and loose sticks. Write 72 = 70 + 2."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "place value",
+              "meaning": "the value of a digit by its place"
+            },
+            {
+              "term": "expanded form",
+              "meaning": "a number written as tens + ones"
+            }
+          ],
+          "common_mistakes": [
+            "Writing 47 = 4 + 7. The 4 means 40.",
+            "Mixing up the tens and ones places."
+          ],
+          "local_example": "A farmer has 3 full crates of 10 eggs and 5 loose eggs: 30 + 5 = 35 eggs."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "52-50",
+              "equals": "2"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "52 = 50 + ___",
+              "answer": "2",
+              "hint": "Ones.",
+              "explanation": "52 = 50 + 2."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "8*10",
+              "equals": "80"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "The value of 8 in 84 is ___",
+              "answer": "80",
+              "hint": "Tens place.",
+              "explanation": "8 tens = 80."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "70+9",
+              "equals": "79"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "70 + 9 = ___",
+              "answer": "79",
+              "hint": "Put together.",
+              "explanation": "79."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "36-6",
+              "equals": "30"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "36 = ___ + 6",
+              "answer": "30",
+              "hint": "3 tens.",
+              "explanation": "30."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "In 25, the 2 means 20.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Tens place.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "How many tens are in 90?",
+              "options": [
+                {
+                  "text": "9",
+                  "correct": true
+                },
+                {
+                  "text": "90",
+                  "correct": false
+                },
+                {
+                  "text": "0",
+                  "correct": false
+                }
+              ],
+              "hint": "90 = ? tens.",
+              "explanation": "9 tens."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "no_calc": "reading the place value",
+          "body": {
+            "en": {
+              "stem": "The value of 3 in 43 is ___",
+              "answer": "3",
+              "hint": "Ones place.",
+              "explanation": "3 ones = 3."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which is 6 tens and 4 ones?",
+              "options": [
+                {
+                  "text": "64",
+                  "correct": true
+                },
+                {
+                  "text": "46",
+                  "correct": false
+                },
+                {
+                  "text": "10",
+                  "correct": false
+                }
+              ],
+              "hint": "Tens first.",
+              "explanation": "64."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write 81 in expanded form.",
+              "answer": "80 + 1",
+              "accept": ["80+1"],
+              "hint": "Tens and ones.",
+              "explanation": "81 = 80 + 1."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "40+15",
+              "equals": "55"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "4 tens + 15 ones = ___",
+              "answer": "55",
+              "hint": "15 ones = 1 ten + 5.",
+              "explanation": "40 + 15 = 55."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which number has 0 ones?",
+              "options": [
+                {
+                  "text": "70",
+                  "correct": true
+                },
+                {
+                  "text": "17",
+                  "correct": false
+                },
+                {
+                  "text": "77",
+                  "correct": false
+                }
+              ],
+              "hint": "Ones digit 0.",
+              "explanation": "70."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "3*10+8",
+              "equals": "38"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "3 crates of 10 mangoes and 8 loose mangoes. How many mangoes?",
+              "answer": "38",
+              "hint": "30 + 8.",
+              "explanation": "38."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-maths-number-names-odd-even",
+      "title": {
+        "en": "Number names, odd and even",
+        "hi": "संख्या के नाम, सम और विषम",
+        "gu": "સંખ્યાનાં નામ, બેકી અને એકી"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g2-maths-expanded-form"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Read and write number names up to 100",
+            "Tell odd numbers from even numbers"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We write numbers in words: 21 is **twenty-one**, 45 is **forty-five**, 100 is **one hundred**."
+            },
+            {
+              "type": "text",
+              "title": "Odd and even",
+              "text": "**Even** numbers can make pairs with nothing left: 2, 4, 6, 8, 10. **Odd** numbers leave one out: 1, 3, 5, 7, 9. Look at the ones digit."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [2, 2, 2, 1],
+                "shape": "dot"
+              },
+              "alt": "Three pairs of dots and one dot left over",
+              "caption": "7 makes 3 pairs and 1 left: 7 is odd."
+            },
+            {
+              "type": "example",
+              "problem": "Is 14 odd or even?",
+              "steps": ["Ones digit is 4.", "4 is even."],
+              "answer": "Even",
+              "calc": [
+                {
+                  "expr": "14 - 2*7",
+                  "equals": "0"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "Write 63 in words.",
+              "steps": ["60 is sixty.", "3 is three."],
+              "answer": "sixty-three",
+              "no_calc": "number names"
+            },
+            {
+              "type": "activity",
+              "title": "Pair them up",
+              "text": "Make pairs with shoes, socks or bangles. Is the total odd or even?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "even",
+              "meaning": "makes pairs with none left: 2, 4, 6"
+            },
+            {
+              "term": "odd",
+              "meaning": "one is left over: 1, 3, 5"
+            }
+          ],
+          "common_mistakes": [
+            "Spelling forty as 'fourty'.",
+            "Looking at the tens digit to decide odd or even. Look at the ones."
+          ],
+          "local_example": "A shopkeeper packs bangles in pairs. 12 bangles make 6 pairs: 12 is even."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which is even?",
+              "options": [
+                {
+                  "text": "8",
+                  "correct": true
+                },
+                {
+                  "text": "7",
+                  "correct": false
+                },
+                {
+                  "text": "5",
+                  "correct": false
+                }
+              ],
+              "hint": "Pairs.",
+              "explanation": "8 is even."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "'thirty-six' is…",
+              "options": [
+                {
+                  "text": "36",
+                  "correct": true
+                },
+                {
+                  "text": "63",
+                  "correct": false
+                },
+                {
+                  "text": "306",
+                  "correct": false
+                }
+              ],
+              "hint": "Thirty first.",
+              "explanation": "36."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Is 47 odd or even?",
+              "options": [
+                {
+                  "text": "odd",
+                  "correct": true
+                },
+                {
+                  "text": "even",
+                  "correct": false
+                }
+              ],
+              "hint": "Ones digit 7.",
+              "explanation": "Odd."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "10 is even.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "5 pairs.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "'fifty' is…",
+              "options": [
+                {
+                  "text": "50",
+                  "correct": true
+                },
+                {
+                  "text": "15",
+                  "correct": false
+                }
+              ],
+              "hint": "Five tens.",
+              "explanation": "50."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "9 is even.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "One left over.",
+              "explanation": "9 is odd."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "18+2",
+              "equals": "20"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "The even number just after 18 is ___",
+              "answer": "20",
+              "hint": "Skip one.",
+              "explanation": "19 is odd; 20 is even."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write 72 in words.",
+              "answer": "seventy-two",
+              "accept": ["seventy two"],
+              "hint": "70 and 2.",
+              "explanation": "seventy-two."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which are all odd?",
+              "options": [
+                {
+                  "text": "1, 3, 5",
+                  "correct": true
+                },
+                {
+                  "text": "2, 3, 4",
+                  "correct": false
+                }
+              ],
+              "hint": "One left over.",
+              "explanation": "1, 3, 5."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "16/2",
+              "equals": "8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Number of pairs in 16 socks: ___",
+              "answer": "8",
+              "hint": "16 ÷ 2.",
+              "explanation": "8 pairs."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "An odd number plus 1 is always…",
+              "options": [
+                {
+                  "text": "even",
+                  "correct": true
+                },
+                {
+                  "text": "odd",
+                  "correct": false
+                }
+              ],
+              "hint": "Try 3 + 1.",
+              "explanation": "Even."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "50-2",
+              "equals": "48"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Biggest even number less than 50?",
+              "answer": "48",
+              "hint": "49 is odd.",
+              "explanation": "48."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-maths-before-after-between",
+      "title": {
+        "en": "Before, after, between; skip counting",
+        "hi": "पहले, बाद, बीच; छलाँग गिनती",
+        "gu": "પહેલાં, પછી, વચ્ચે; કૂદકાથી ગણતરી"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g2-maths-expanded-form"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Find numbers before, after and between",
+            "Count on in 10s from any number"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Before** means 1 less. **After** means 1 more. **Between** is in the middle.\n\nBefore 40 is 39. After 40 is 41. Between 39 and 41 is 40."
+            },
+            {
+              "type": "text",
+              "title": "Jumps of 10",
+              "text": "To add 10, the tens digit goes up by 1: 23, 33, 43, 53."
+            },
+            {
+              "type": "example",
+              "problem": "Count in tens from 17: 17, 27, …",
+              "steps": ["Add 10 each time.", "27, 37, 47."],
+              "answer": "17, 27, 37, 47",
+              "calc": [
+                {
+                  "expr": "37+10",
+                  "equals": "47"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "What comes before 60?",
+              "steps": ["1 less than 60."],
+              "answer": "59",
+              "calc": [
+                {
+                  "expr": "60-1",
+                  "equals": "59"
+                }
+              ]
+            },
+            {
+              "type": "activity",
+              "title": "100 chart",
+              "text": "On a 1–100 chart, put your finger on 6. Move down one row each time. What do you notice?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "before",
+              "meaning": "one less"
+            },
+            {
+              "term": "after",
+              "meaning": "one more"
+            },
+            {
+              "term": "between",
+              "meaning": "in the middle of two numbers"
+            }
+          ],
+          "common_mistakes": [
+            "Saying 'before 60 is 50'. Before means just 1 less: 59.",
+            "Changing the ones digit when adding 10."
+          ],
+          "local_example": "A bus stop is numbered 35. The next stop is 36 and the one before is 34."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "49+1",
+              "equals": "50"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "After 49 comes ___",
+              "answer": "50",
+              "hint": "1 more.",
+              "explanation": "50."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "79+1",
+              "equals": "80"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Between 79 and 81 is ___",
+              "answer": "80",
+              "hint": "Middle.",
+              "explanation": "80."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "44+10",
+              "equals": "54"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "24, 34, 44, ___",
+              "answer": "54",
+              "hint": "Add 10.",
+              "explanation": "54."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "30-1",
+              "equals": "29"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Before 30 comes ___",
+              "answer": "29",
+              "hint": "1 less.",
+              "explanation": "29."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "After 99 comes 100.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "1 more.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "15+1",
+              "equals": "16"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Between 15 and 17 is ___",
+              "answer": "16",
+              "hint": "Middle.",
+              "explanation": "16."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "56+10",
+              "equals": "66"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "10 more than 56 is ___",
+              "answer": "66",
+              "hint": "Tens up by 1.",
+              "explanation": "66."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "82-10",
+              "equals": "72"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "10 less than 82 is ___",
+              "answer": "72",
+              "hint": "Tens down by 1.",
+              "explanation": "72."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "When you add 10 to 37, which digit changes?",
+              "options": [
+                {
+                  "text": "tens",
+                  "correct": true
+                },
+                {
+                  "text": "ones",
+                  "correct": false
+                }
+              ],
+              "hint": "37 → 47.",
+              "explanation": "The tens digit."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "85-10",
+              "equals": "75"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Count back in tens from 95: 95, 85, ?",
+              "answer": "75",
+              "hint": "Take 10.",
+              "explanation": "75."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which number is 2 after 98?",
+              "options": [
+                {
+                  "text": "100",
+                  "correct": true
+                },
+                {
+                  "text": "99",
+                  "correct": false
+                },
+                {
+                  "text": "96",
+                  "correct": false
+                }
+              ],
+              "hint": "99, then …",
+              "explanation": "100."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "45-40-1",
+              "equals": "4"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "How many numbers are between 40 and 45?",
+              "answer": "4",
+              "hint": "41, 42, 43, 44.",
+              "explanation": "4 numbers."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}
