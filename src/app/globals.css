@@ -152,6 +152,16 @@ body {
   outline-offset: 2px;
 }
 
+/* A control inside a styled field (rounded select, text box): the field shows the focus ring,
+   following its rounded corners, instead of a square ring around the bare control inside it. */
+.focus-field:has(:is(input, select, textarea):focus-visible) {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.focus-field :is(input, select, textarea):focus-visible {
+  outline: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

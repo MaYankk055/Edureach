@@ -88,7 +88,7 @@ export function TopBar({
         {t("status.xp", { count: xp })}
       </span>
 
-      <label className="border-line bg-card hidden min-h-11 items-center gap-2 rounded-full border-[1.5px] pr-2 pl-3.5 text-[15px] font-semibold lg:inline-flex">
+      <label className="focus-field border-line bg-card hidden min-h-11 items-center gap-2 rounded-full border-[1.5px] pr-2 pl-3.5 text-[15px] font-semibold lg:inline-flex">
         <Languages aria-hidden className="size-4.5" />
         <span className="sr-only">{t("a11y.chooseLanguage")}</span>
         <select

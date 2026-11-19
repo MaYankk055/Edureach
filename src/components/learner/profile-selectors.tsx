@@ -84,18 +84,18 @@ function Select({
   return (
     <label
       className={cn(
-        "border-line bg-card focus-within:border-primary relative flex min-h-13 items-center gap-2.5 rounded-2xl border-[1.5px] px-4",
+        "focus-field border-line bg-card focus-within:border-primary hover:border-primary/60 relative flex min-h-13 cursor-pointer items-center gap-2.5 rounded-2xl border-[1.5px] px-4 transition-colors",
         className,
       )}
     >
       <span className="text-muted [&_svg]:size-5" aria-hidden>
         {icon}
       </span>
-      <span className="text-muted text-[15px]">{label}</span>
+      <span className="text-muted shrink-0 text-[0.9375rem]">{label}</span>
       <select
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="text-ink min-w-0 flex-1 cursor-pointer appearance-none bg-transparent py-3 pr-7 text-[17px] font-bold outline-none"
+        className="text-ink min-w-0 flex-1 cursor-pointer appearance-none truncate bg-transparent py-3 pr-7 text-[1.0625rem] font-bold outline-none"
       >
         {children}
       </select>

@@ -61,22 +61,26 @@ export function QuickActions({
   return (
     <ul className={cn("grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-3.5", className)}>
       {actions.map((a) => (
-        <li key={a.href + a.title}>
+        <li key={a.href + a.title} className="flex">
+          {/* Height grows with the text (larger text sizes, Hindi/Gujarati) instead of
+              overflowing; cards in one row stay the same height. */}
           <Link
             href={a.href}
             className={cn(
-              "flex h-32 flex-col justify-between rounded-[20px] border-2 p-3.5 md:h-[150px] md:p-4.5",
+              "flex min-h-36 w-full flex-col gap-3 rounded-[20px] border-2 p-4 transition-shadow hover:shadow-md md:min-h-[156px] md:p-4.5",
               a.tone,
             )}
           >
-            <span className={cn("grid size-11 place-items-center rounded-xl", a.iconTone)}>
-              <a.icon aria-hidden className="size-6" />
+            <span className={cn("grid size-10 shrink-0 place-items-center rounded-xl", a.iconTone)}>
+              <a.icon aria-hidden className="size-5.5" />
             </span>
-            <span>
-              <span className="font-display block text-[19px] leading-tight font-bold md:text-[21px]">
+            <span className="mt-auto flex min-w-0 flex-col gap-1">
+              <span className="font-display block text-[1.0625rem] leading-snug font-bold text-balance md:text-[1.1875rem]">
                 {a.title}
               </span>
-              <span className="block text-[13px]">{a.hint}</span>
+              <span className="line-clamp-2 block text-[0.8125rem] leading-snug">
+                {a.hint}
+              </span>
             </span>
           </Link>
         </li>

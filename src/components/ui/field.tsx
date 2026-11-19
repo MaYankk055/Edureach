@@ -30,7 +30,7 @@ export const Field = forwardRef<HTMLInputElement, FieldProps>(function Field(
       </label>
       <div
         className={cn(
-          "bg-card focus-within:border-primary flex min-h-13 items-center gap-2.5 rounded-xl border-[1.5px] px-3.5",
+          "focus-field bg-card focus-within:border-primary flex min-h-13 items-center gap-2.5 rounded-xl border-[1.5px] px-3.5",
           error ? "border-danger" : "border-line",
         )}
       >

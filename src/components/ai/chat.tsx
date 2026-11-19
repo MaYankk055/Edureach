@@ -474,7 +474,7 @@ export function Chat({
         <div ref={end} />
 
         <form
-          className="bg-card border-line sticky bottom-[76px] flex flex-col gap-2 rounded-2xl border-[1.5px] p-2.5 lg:bottom-4"
+          className="focus-field bg-card border-line sticky bottom-[76px] flex flex-col gap-2 rounded-2xl border-[1.5px] p-2.5 lg:bottom-4"
           onSubmit={(e) => {
             e.preventDefault();
             void send();
