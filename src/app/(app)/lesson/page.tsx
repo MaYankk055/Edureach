@@ -6,7 +6,7 @@ import { useSearchParams } from "next/navigation";
 import { ArrowLeft, ArrowRight, Award, Clock, RotateCcw, Sparkles } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useActiveProfile } from "@/components/providers";
-import { LessonView } from "@/components/content/lesson-view";
+import { LessonSources, LessonView } from "@/components/content/lesson-view";
 import { ErrorState, LoadingState } from "@/components/content/load-state";
 import { QuestionCard } from "@/components/content/question-card";
 import { Button, buttonVariants } from "@/components/ui/button";
@@ -85,6 +85,7 @@ function Lesson() {
       chapterTitle={tr(at.chapter.title, lang)}
       minutes={at.concept.estMinutes}
       ncertRef={at.chapter.ncertRef}
+      officialUrl={at.chapter.officialUrl}
       source={source}
       next={next && next.published.length ? { slug: next.slug, title: tr(next.title, lang) } : null}
     />
@@ -103,6 +104,7 @@ function Player(props: {
   chapterTitle: string;
   minutes: number;
   ncertRef: string | null;
+  officialUrl?: string;
   source?: { title: string; url: string; licence: string; attribution: string };
   next: { slug: string; title: string } | null;
 }) {
@@ -154,6 +156,14 @@ function Player(props: {
           {props.subjectName}
         </Link>
         <p className="text-muted text-sm font-semibold">{props.chapterTitle}</p>
+        {concept.status && concept.status !== "published" ? (
+          <p
+            role="note"
+            className="bg-accent-soft text-accent-ink border-accent/50 self-start rounded-full border-[1.5px] px-3 py-1 text-sm font-bold"
+          >
+            {t("betaBadge")}
+          </p>
+        ) : null}
         <h1
           ref={top}
           tabIndex={-1}
@@ -178,6 +188,7 @@ function Player(props: {
           <div lang={lang}>
             <LessonView body={concept.lesson.body} lang={lang} />
           </div>
+          <LessonSources sources={concept.sources} officialUrl={props.officialUrl} />
           <section className="border-primary bg-primary-soft flex flex-col gap-3 rounded-2xl border-[1.5px] border-dashed p-4">
             <h2 className="font-display text-xl font-bold">{t("checkTitle")}</h2>
             <p>{t("checkIntro", { count: checks.length })}</p>

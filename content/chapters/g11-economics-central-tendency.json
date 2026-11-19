@@ -3,7 +3,7 @@
   "board": "CBSE",
   "grade": 11,
   "subject": "economics",
-  "number": 1,
+  "number": 3,
   "title": {
     "en": "Mean, median and mode",
     "hi": "माध्य, माध्यिका और बहुलक",
@@ -12,7 +12,11 @@
   "ncert_ref": "Statistics for Economics (Class 11), Measures of Central Tendency",
   "source": "ncert-economics-11-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g11-econ-mean-median-mode",
@@ -57,9 +61,18 @@
             }
           ],
           "key_terms": [
-            { "term": "mean", "meaning": "sum of values ÷ number of values" },
-            { "term": "median", "meaning": "the middle value of ordered data" },
-            { "term": "mode", "meaning": "the most frequent value" }
+            {
+              "term": "mean",
+              "meaning": "sum of values ÷ number of values"
+            },
+            {
+              "term": "median",
+              "meaning": "the middle value of ordered data"
+            },
+            {
+              "term": "mode",
+              "meaning": "the most frequent value"
+            }
           ]
         },
         "hi": {
@@ -91,9 +104,18 @@
             }
           ],
           "key_terms": [
-            { "term": "माध्य", "meaning": "मानों का योग ÷ मानों की संख्या" },
-            { "term": "माध्यिका", "meaning": "क्रमबद्ध आँकड़ों का बीच का मान" },
-            { "term": "बहुलक", "meaning": "सबसे ज़्यादा बार आने वाला मान" }
+            {
+              "term": "माध्य",
+              "meaning": "मानों का योग ÷ मानों की संख्या"
+            },
+            {
+              "term": "माध्यिका",
+              "meaning": "क्रमबद्ध आँकड़ों का बीच का मान"
+            },
+            {
+              "term": "बहुलक",
+              "meaning": "सबसे ज़्यादा बार आने वाला मान"
+            }
           ]
         },
         "gu": {
@@ -125,9 +147,18 @@
             }
           ],
           "key_terms": [
-            { "term": "મધ્યક", "meaning": "મૂલ્યોનો સરવાળો ÷ મૂલ્યોની સંખ્યા" },
-            { "term": "મધ્યસ્થ", "meaning": "ક્રમમાં ગોઠવેલી માહિતીનું વચ્ચેનું મૂલ્ય" },
-            { "term": "બહુલક", "meaning": "સૌથી વધુ વખત આવતું મૂલ્ય" }
+            {
+              "term": "મધ્યક",
+              "meaning": "મૂલ્યોનો સરવાળો ÷ મૂલ્યોની સંખ્યા"
+            },
+            {
+              "term": "મધ્યસ્થ",
+              "meaning": "ક્રમમાં ગોઠવેલી માહિતીનું વચ્ચેનું મૂલ્ય"
+            },
+            {
+              "term": "બહુલક",
+              "meaning": "સૌથી વધુ વખત આવતું મૂલ્ય"
+            }
           ]
         }
       },
@@ -190,24 +221,42 @@
             "en": {
               "stem": "Which average is NOT affected by a few very large values?",
               "options": [
-                { "text": "Mean", "correct": false },
-                { "text": "Median", "correct": true }
+                {
+                  "text": "Mean",
+                  "correct": false
+                },
+                {
+                  "text": "Median",
+                  "correct": true
+                }
               ],
               "explanation": "The median depends only on the middle position, not on how large the extreme values are."
             },
             "hi": {
               "stem": "कौन-सा औसत कुछ बहुत बड़े मानों से प्रभावित नहीं होता?",
               "options": [
-                { "text": "माध्य", "correct": false },
-                { "text": "माध्यिका", "correct": true }
+                {
+                  "text": "माध्य",
+                  "correct": false
+                },
+                {
+                  "text": "माध्यिका",
+                  "correct": true
+                }
               ],
               "explanation": "माध्यिका केवल बीच की स्थिति पर निर्भर है, चरम मानों के आकार पर नहीं।"
             },
             "gu": {
               "stem": "કઈ સરેરાશ થોડાં બહુ મોટાં મૂલ્યોથી અસર પામતી નથી?",
               "options": [
-                { "text": "મધ્યક", "correct": false },
-                { "text": "મધ્યસ્થ", "correct": true }
+                {
+                  "text": "મધ્યક",
+                  "correct": false
+                },
+                {
+                  "text": "મધ્યસ્થ",
+                  "correct": true
+                }
               ],
               "explanation": "મધ્યસ્થ ફક્ત વચ્ચેના સ્થાન પર આધાર રાખે છે, અંતિમ મૂલ્યોના કદ પર નહીં."
             }
@@ -243,9 +292,18 @@
             "en": {
               "stem": "Median of 12, 3, 9, 15, 6 is…",
               "options": [
-                { "text": "12", "correct": false },
-                { "text": "3", "correct": false },
-                { "text": "9", "correct": true }
+                {
+                  "text": "12",
+                  "correct": false
+                },
+                {
+                  "text": "3",
+                  "correct": false
+                },
+                {
+                  "text": "9",
+                  "correct": true
+                }
               ],
               "hint": "Arrange in order first.",
               "explanation": "In order: 3, 6, 9, 12, 15. The middle value is 9."
@@ -253,9 +311,18 @@
             "hi": {
               "stem": "12, 3, 9, 15, 6 की माध्यिका है…",
               "options": [
-                { "text": "12", "correct": false },
-                { "text": "3", "correct": false },
-                { "text": "9", "correct": true }
+                {
+                  "text": "12",
+                  "correct": false
+                },
+                {
+                  "text": "3",
+                  "correct": false
+                },
+                {
+                  "text": "9",
+                  "correct": true
+                }
               ],
               "hint": "पहले क्रम में रखो।",
               "explanation": "क्रम में: 3, 6, 9, 12, 15। बीच का मान 9 है।"
@@ -263,9 +330,18 @@
             "gu": {
               "stem": "12, 3, 9, 15, 6 નો મધ્યસ્થ છે…",
               "options": [
-                { "text": "12", "correct": false },
-                { "text": "3", "correct": false },
-                { "text": "9", "correct": true }
+                {
+                  "text": "12",
+                  "correct": false
+                },
+                {
+                  "text": "3",
+                  "correct": false
+                },
+                {
+                  "text": "9",
+                  "correct": true
+                }
               ],
               "hint": "પહેલાં ક્રમમાં ગોઠવો.",
               "explanation": "ક્રમમાં: 3, 6, 9, 12, 15. વચ્ચેનું મૂલ્ય 9 છે."

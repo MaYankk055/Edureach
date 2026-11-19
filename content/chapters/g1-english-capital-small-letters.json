@@ -3,7 +3,7 @@
   "board": "CBSE",
   "grade": 1,
   "subject": "english",
-  "number": 1,
+  "number": 31,
   "title": {
     "en": "Capital and small letters",
     "hi": "बड़े और छोटे अक्षर (अंग्रेज़ी)",
@@ -12,7 +12,11 @@
   "ncert_ref": "NCERT English (Class 1) learning outcome: recognises capital and small letters",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g1-english-capital-small",
@@ -49,8 +53,14 @@
             }
           ],
           "key_terms": [
-            { "term": "capital letter", "meaning": "the big form of a letter, like A" },
-            { "term": "small letter", "meaning": "the little form of a letter, like a" }
+            {
+              "term": "capital letter",
+              "meaning": "the big form of a letter, like A"
+            },
+            {
+              "term": "small letter",
+              "meaning": "the little form of a letter, like a"
+            }
           ]
         },
         "hi": {
@@ -78,8 +88,14 @@
             }
           ],
           "key_terms": [
-            { "term": "बड़ा अक्षर (capital letter)", "meaning": "अक्षर का बड़ा रूप, जैसे A" },
-            { "term": "छोटा अक्षर (small letter)", "meaning": "अक्षर का छोटा रूप, जैसे a" }
+            {
+              "term": "बड़ा अक्षर (capital letter)",
+              "meaning": "अक्षर का बड़ा रूप, जैसे A"
+            },
+            {
+              "term": "छोटा अक्षर (small letter)",
+              "meaning": "अक्षर का छोटा रूप, जैसे a"
+            }
           ]
         },
         "gu": {
@@ -107,8 +123,14 @@
             }
           ],
           "key_terms": [
-            { "term": "મોટો અક્ષર (capital letter)", "meaning": "અક્ષરનું મોટું રૂપ, જેમ કે A" },
-            { "term": "નાનો અક્ષર (small letter)", "meaning": "અક્ષરનું નાનું રૂપ, જેમ કે a" }
+            {
+              "term": "મોટો અક્ષર (capital letter)",
+              "meaning": "અક્ષરનું મોટું રૂપ, જેમ કે A"
+            },
+            {
+              "term": "નાનો અક્ષર (small letter)",
+              "meaning": "અક્ષરનું નાનું રૂપ, જેમ કે a"
+            }
           ]
         }
       },
@@ -122,27 +144,54 @@
             "en": {
               "stem": "Which is the small letter for G?",
               "options": [
-                { "text": "q", "correct": false },
-                { "text": "g", "correct": true },
-                { "text": "j", "correct": false }
+                {
+                  "text": "q",
+                  "correct": false
+                },
+                {
+                  "text": "g",
+                  "correct": true
+                },
+                {
+                  "text": "j",
+                  "correct": false
+                }
               ],
               "explanation": "G and g are the two forms of the same letter."
             },
             "hi": {
               "stem": "G का छोटा अक्षर कौन-सा है?",
               "options": [
-                { "text": "q", "correct": false },
-                { "text": "g", "correct": true },
-                { "text": "j", "correct": false }
+                {
+                  "text": "q",
+                  "correct": false
+                },
+                {
+                  "text": "g",
+                  "correct": true
+                },
+                {
+                  "text": "j",
+                  "correct": false
+                }
               ],
               "explanation": "G और g एक ही अक्षर के दो रूप हैं।"
             },
             "gu": {
               "stem": "G નો નાનો અક્ષર કયો છે?",
               "options": [
-                { "text": "q", "correct": false },
-                { "text": "g", "correct": true },
-                { "text": "j", "correct": false }
+                {
+                  "text": "q",
+                  "correct": false
+                },
+                {
+                  "text": "g",
+                  "correct": true
+                },
+                {
+                  "text": "j",
+                  "correct": false
+                }
               ],
               "explanation": "G અને g એક જ અક્ષરના બે રૂપ છે."
             }
@@ -157,9 +206,18 @@
             "en": {
               "stem": "Which is the capital letter for d?",
               "options": [
-                { "text": "D", "correct": true },
-                { "text": "B", "correct": false },
-                { "text": "P", "correct": false }
+                {
+                  "text": "D",
+                  "correct": true
+                },
+                {
+                  "text": "B",
+                  "correct": false
+                },
+                {
+                  "text": "P",
+                  "correct": false
+                }
               ],
               "hint": "It is not b.",
               "explanation": "d and D are the same letter."
@@ -167,9 +225,18 @@
             "hi": {
               "stem": "d का बड़ा अक्षर कौन-सा है?",
               "options": [
-                { "text": "D", "correct": true },
-                { "text": "B", "correct": false },
-                { "text": "P", "correct": false }
+                {
+                  "text": "D",
+                  "correct": true
+                },
+                {
+                  "text": "B",
+                  "correct": false
+                },
+                {
+                  "text": "P",
+                  "correct": false
+                }
               ],
               "hint": "यह b नहीं है।",
               "explanation": "d और D एक ही अक्षर हैं।"
@@ -177,9 +244,18 @@
             "gu": {
               "stem": "d નો મોટો અક્ષર કયો છે?",
               "options": [
-                { "text": "D", "correct": true },
-                { "text": "B", "correct": false },
-                { "text": "P", "correct": false }
+                {
+                  "text": "D",
+                  "correct": true
+                },
+                {
+                  "text": "B",
+                  "correct": false
+                },
+                {
+                  "text": "P",
+                  "correct": false
+                }
               ],
               "hint": "તે b નથી.",
               "explanation": "d અને D એક જ અક્ષર છે."
@@ -195,27 +271,54 @@
             "en": {
               "stem": "Which name is written correctly?",
               "options": [
-                { "text": "ravi", "correct": false },
-                { "text": "rAVI", "correct": false },
-                { "text": "Ravi", "correct": true }
+                {
+                  "text": "ravi",
+                  "correct": false
+                },
+                {
+                  "text": "rAVI",
+                  "correct": false
+                },
+                {
+                  "text": "Ravi",
+                  "correct": true
+                }
               ],
               "explanation": "A name starts with a capital letter: Ravi."
             },
             "hi": {
               "stem": "कौन-सा नाम सही लिखा है?",
               "options": [
-                { "text": "ravi", "correct": false },
-                { "text": "rAVI", "correct": false },
-                { "text": "Ravi", "correct": true }
+                {
+                  "text": "ravi",
+                  "correct": false
+                },
+                {
+                  "text": "rAVI",
+                  "correct": false
+                },
+                {
+                  "text": "Ravi",
+                  "correct": true
+                }
               ],
               "explanation": "नाम बड़े अक्षर से शुरू होता है: Ravi।"
             },
             "gu": {
               "stem": "કયું નામ સાચું લખ્યું છે?",
               "options": [
-                { "text": "ravi", "correct": false },
-                { "text": "rAVI", "correct": false },
-                { "text": "Ravi", "correct": true }
+                {
+                  "text": "ravi",
+                  "correct": false
+                },
+                {
+                  "text": "rAVI",
+                  "correct": false
+                },
+                {
+                  "text": "Ravi",
+                  "correct": true
+                }
               ],
               "explanation": "નામ મોટા અક્ષરથી શરૂ થાય છે: Ravi."
             }
@@ -251,27 +354,54 @@
             "en": {
               "stem": "Which word starts with the letter c?",
               "options": [
-                { "text": "cat", "correct": true },
-                { "text": "bat", "correct": false },
-                { "text": "rat", "correct": false }
+                {
+                  "text": "cat",
+                  "correct": true
+                },
+                {
+                  "text": "bat",
+                  "correct": false
+                },
+                {
+                  "text": "rat",
+                  "correct": false
+                }
               ],
               "explanation": "cat starts with c."
             },
             "hi": {
               "stem": "कौन-सा शब्द c अक्षर से शुरू होता है?",
               "options": [
-                { "text": "cat", "correct": true },
-                { "text": "bat", "correct": false },
-                { "text": "rat", "correct": false }
+                {
+                  "text": "cat",
+                  "correct": true
+                },
+                {
+                  "text": "bat",
+                  "correct": false
+                },
+                {
+                  "text": "rat",
+                  "correct": false
+                }
               ],
               "explanation": "cat, c से शुरू होता है।"
             },
             "gu": {
               "stem": "કયો શબ્દ c અક્ષરથી શરૂ થાય છે?",
               "options": [
-                { "text": "cat", "correct": true },
-                { "text": "bat", "correct": false },
-                { "text": "rat", "correct": false }
+                {
+                  "text": "cat",
+                  "correct": true
+                },
+                {
+                  "text": "bat",
+                  "correct": false
+                },
+                {
+                  "text": "rat",
+                  "correct": false
+                }
               ],
               "explanation": "cat એ c થી શરૂ થાય છે."
             }

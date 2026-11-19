@@ -3,16 +3,28 @@
   "board": "CBSE",
   "grade": 2,
   "subject": "english",
-  "number": 1,
-  "title": { "en": "Naming words", "hi": "नाम वाले शब्द (अंग्रेज़ी)", "gu": "નામવાચક શબ્દો (અંગ્રેજી)" },
+  "number": 31,
+  "title": {
+    "en": "Naming words",
+    "hi": "नाम वाले शब्द (अंग्रेज़ी)",
+    "gu": "નામવાચક શબ્દો (અંગ્રેજી)"
+  },
   "ncert_ref": "NCERT English (Class 2) learning outcome: identifies naming words",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g2-english-nouns",
-      "title": { "en": "Naming words", "hi": "नाम वाले शब्द (अंग्रेज़ी)", "gu": "નામવાચક શબ્દો (અંગ્રેજી)" },
+      "title": {
+        "en": "Naming words",
+        "hi": "नाम वाले शब्द (अंग्रेज़ी)",
+        "gu": "નામવાચક શબ્દો (અંગ્રેજી)"
+      },
       "est_minutes": 6,
       "prerequisites": [],
       "lesson": {
@@ -46,7 +58,10 @@
             }
           ],
           "key_terms": [
-            { "term": "noun", "meaning": "a naming word for a person, place, animal or thing" }
+            {
+              "term": "noun",
+              "meaning": "a naming word for a person, place, animal or thing"
+            }
           ]
         },
         "hi": {
@@ -79,7 +94,10 @@
             }
           ],
           "key_terms": [
-            { "term": "noun (संज्ञा)", "meaning": "व्यक्ति, जगह, जानवर या चीज़ का नाम बताने वाला शब्द" }
+            {
+              "term": "noun (संज्ञा)",
+              "meaning": "व्यक्ति, जगह, जानवर या चीज़ का नाम बताने वाला शब्द"
+            }
           ]
         },
         "gu": {
@@ -112,7 +130,10 @@
             }
           ],
           "key_terms": [
-            { "term": "noun (સંજ્ઞા)", "meaning": "વ્યક્તિ, સ્થળ, પ્રાણી કે વસ્તુનું નામ બતાવતો શબ્દ" }
+            {
+              "term": "noun (સંજ્ઞા)",
+              "meaning": "વ્યક્તિ, સ્થળ, પ્રાણી કે વસ્તુનું નામ બતાવતો શબ્દ"
+            }
           ]
         }
       },
@@ -126,27 +147,54 @@
             "en": {
               "stem": "Which word is a naming word?",
               "options": [
-                { "text": "jump", "correct": false },
-                { "text": "school", "correct": true },
-                { "text": "happy", "correct": false }
+                {
+                  "text": "jump",
+                  "correct": false
+                },
+                {
+                  "text": "school",
+                  "correct": true
+                },
+                {
+                  "text": "happy",
+                  "correct": false
+                }
               ],
               "explanation": "school names a place."
             },
             "hi": {
               "stem": "कौन-सा शब्द नाम वाला शब्द है?",
               "options": [
-                { "text": "jump", "correct": false },
-                { "text": "school", "correct": true },
-                { "text": "happy", "correct": false }
+                {
+                  "text": "jump",
+                  "correct": false
+                },
+                {
+                  "text": "school",
+                  "correct": true
+                },
+                {
+                  "text": "happy",
+                  "correct": false
+                }
               ],
               "explanation": "school एक जगह का नाम है।"
             },
             "gu": {
               "stem": "કયો શબ્દ નામવાચક શબ્દ છે?",
               "options": [
-                { "text": "jump", "correct": false },
-                { "text": "school", "correct": true },
-                { "text": "happy", "correct": false }
+                {
+                  "text": "jump",
+                  "correct": false
+                },
+                {
+                  "text": "school",
+                  "correct": true
+                },
+                {
+                  "text": "happy",
+                  "correct": false
+                }
               ],
               "explanation": "school એક સ્થળનું નામ છે."
             }
@@ -161,27 +209,54 @@
             "en": {
               "stem": "In \"The parrot is green\", which word names an animal?",
               "options": [
-                { "text": "parrot", "correct": true },
-                { "text": "is", "correct": false },
-                { "text": "green", "correct": false }
+                {
+                  "text": "parrot",
+                  "correct": true
+                },
+                {
+                  "text": "is",
+                  "correct": false
+                },
+                {
+                  "text": "green",
+                  "correct": false
+                }
               ],
               "explanation": "parrot is the name of a bird."
             },
             "hi": {
               "stem": "\"The parrot is green\" में कौन-सा शब्द जानवर का नाम है?",
               "options": [
-                { "text": "parrot", "correct": true },
-                { "text": "is", "correct": false },
-                { "text": "green", "correct": false }
+                {
+                  "text": "parrot",
+                  "correct": true
+                },
+                {
+                  "text": "is",
+                  "correct": false
+                },
+                {
+                  "text": "green",
+                  "correct": false
+                }
               ],
               "explanation": "parrot एक पक्षी का नाम है।"
             },
             "gu": {
               "stem": "\"The parrot is green\" માં કયો શબ્દ પ્રાણીનું નામ છે?",
               "options": [
-                { "text": "parrot", "correct": true },
-                { "text": "is", "correct": false },
-                { "text": "green", "correct": false }
+                {
+                  "text": "parrot",
+                  "correct": true
+                },
+                {
+                  "text": "is",
+                  "correct": false
+                },
+                {
+                  "text": "green",
+                  "correct": false
+                }
               ],
               "explanation": "parrot એક પક્ષીનું નામ છે."
             }
@@ -196,27 +271,54 @@
             "en": {
               "stem": "Which naming word is a place?",
               "options": [
-                { "text": "Meena", "correct": false },
-                { "text": "pencil", "correct": false },
-                { "text": "garden", "correct": true }
+                {
+                  "text": "Meena",
+                  "correct": false
+                },
+                {
+                  "text": "pencil",
+                  "correct": false
+                },
+                {
+                  "text": "garden",
+                  "correct": true
+                }
               ],
               "explanation": "garden is a place. Meena is a person and pencil is a thing."
             },
             "hi": {
               "stem": "कौन-सा नाम वाला शब्द एक जगह है?",
               "options": [
-                { "text": "Meena", "correct": false },
-                { "text": "pencil", "correct": false },
-                { "text": "garden", "correct": true }
+                {
+                  "text": "Meena",
+                  "correct": false
+                },
+                {
+                  "text": "pencil",
+                  "correct": false
+                },
+                {
+                  "text": "garden",
+                  "correct": true
+                }
               ],
               "explanation": "garden एक जगह है। Meena एक व्यक्ति है और pencil एक चीज़।"
             },
             "gu": {
               "stem": "કયો નામવાચક શબ્દ સ્થળ છે?",
               "options": [
-                { "text": "Meena", "correct": false },
-                { "text": "pencil", "correct": false },
-                { "text": "garden", "correct": true }
+                {
+                  "text": "Meena",
+                  "correct": false
+                },
+                {
+                  "text": "pencil",
+                  "correct": false
+                },
+                {
+                  "text": "garden",
+                  "correct": true
+                }
               ],
               "explanation": "garden એક સ્થળ છે. Meena વ્યક્તિ છે અને pencil વસ્તુ."
             }
@@ -252,27 +354,54 @@
             "en": {
               "stem": "Which word is NOT a naming word?",
               "options": [
-                { "text": "teacher", "correct": false },
-                { "text": "cow", "correct": false },
-                { "text": "run", "correct": true }
+                {
+                  "text": "teacher",
+                  "correct": false
+                },
+                {
+                  "text": "cow",
+                  "correct": false
+                },
+                {
+                  "text": "run",
+                  "correct": true
+                }
               ],
               "explanation": "run is an action (doing) word, not a name."
             },
             "hi": {
               "stem": "कौन-सा शब्द नाम वाला शब्द नहीं है?",
               "options": [
-                { "text": "teacher", "correct": false },
-                { "text": "cow", "correct": false },
-                { "text": "run", "correct": true }
+                {
+                  "text": "teacher",
+                  "correct": false
+                },
+                {
+                  "text": "cow",
+                  "correct": false
+                },
+                {
+                  "text": "run",
+                  "correct": true
+                }
               ],
               "explanation": "run एक काम बताने वाला शब्द है, नाम नहीं।"
             },
             "gu": {
               "stem": "કયો શબ્દ નામવાચક શબ્દ નથી?",
               "options": [
-                { "text": "teacher", "correct": false },
-                { "text": "cow", "correct": false },
-                { "text": "run", "correct": true }
+                {
+                  "text": "teacher",
+                  "correct": false
+                },
+                {
+                  "text": "cow",
+                  "correct": false
+                },
+                {
+                  "text": "run",
+                  "correct": true
+                }
               ],
               "explanation": "run એ ક્રિયા બતાવતો શબ્દ છે, નામ નથી."
             }

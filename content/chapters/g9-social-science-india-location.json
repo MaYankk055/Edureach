@@ -3,7 +3,7 @@
   "board": "CBSE",
   "grade": 9,
   "subject": "social_science",
-  "number": 1,
+  "number": 6,
   "title": {
     "en": "India: size and location",
     "hi": "भारत: आकार और स्थिति",
@@ -12,7 +12,11 @@
   "ncert_ref": "NCERT Social Science (Class 9), Contemporary India I: India — size and location",
   "source": "ncert-social-science-6-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g9-sst-india-lat-long",
@@ -98,8 +102,14 @@
             }
           ],
           "key_terms": [
-            { "term": "मानक याम्योत्तर", "meaning": "भारतीय मानक समय तय करने वाला देशांतर (82°30′ पू.)" },
-            { "term": "कर्क रेखा", "meaning": "23½° उ. अक्षांश, जो भारत के बीच से गुज़रता है" }
+            {
+              "term": "मानक याम्योत्तर",
+              "meaning": "भारतीय मानक समय तय करने वाला देशांतर (82°30′ पू.)"
+            },
+            {
+              "term": "कर्क रेखा",
+              "meaning": "23½° उ. अक्षांश, जो भारत के बीच से गुज़रता है"
+            }
           ]
         },
         "gu": {
@@ -134,8 +144,14 @@
             }
           ],
           "key_terms": [
-            { "term": "પ્રમાણ રેખાંશ", "meaning": "ભારતીય પ્રમાણ સમય નક્કી કરતો રેખાંશ (82°30′ પૂ.)" },
-            { "term": "કર્કવૃત્ત", "meaning": "23½° ઉ. અક્ષાંશ, જે ભારતની વચ્ચેથી પસાર થાય છે" }
+            {
+              "term": "પ્રમાણ રેખાંશ",
+              "meaning": "ભારતીય પ્રમાણ સમય નક્કી કરતો રેખાંશ (82°30′ પૂ.)"
+            },
+            {
+              "term": "કર્કવૃત્ત",
+              "meaning": "23½° ઉ. અક્ષાંશ, જે ભારતની વચ્ચેથી પસાર થાય છે"
+            }
           ]
         }
       },
@@ -149,27 +165,54 @@
             "en": {
               "stem": "India lies in the…",
               "options": [
-                { "text": "Northern Hemisphere", "correct": true },
-                { "text": "Southern Hemisphere", "correct": false },
-                { "text": "Western Hemisphere", "correct": false }
+                {
+                  "text": "Northern Hemisphere",
+                  "correct": true
+                },
+                {
+                  "text": "Southern Hemisphere",
+                  "correct": false
+                },
+                {
+                  "text": "Western Hemisphere",
+                  "correct": false
+                }
               ],
               "explanation": "All of India's latitudes are north of the Equator."
             },
             "hi": {
               "stem": "भारत किस गोलार्ध में है?",
               "options": [
-                { "text": "उत्तरी गोलार्ध", "correct": true },
-                { "text": "दक्षिणी गोलार्ध", "correct": false },
-                { "text": "पश्चिमी गोलार्ध", "correct": false }
+                {
+                  "text": "उत्तरी गोलार्ध",
+                  "correct": true
+                },
+                {
+                  "text": "दक्षिणी गोलार्ध",
+                  "correct": false
+                },
+                {
+                  "text": "पश्चिमी गोलार्ध",
+                  "correct": false
+                }
               ],
               "explanation": "भारत के सभी अक्षांश विषुवत् वृत्त के उत्तर में हैं।"
             },
             "gu": {
               "stem": "ભારત કયા ગોળાર્ધમાં છે?",
               "options": [
-                { "text": "ઉત્તર ગોળાર્ધ", "correct": true },
-                { "text": "દક્ષિણ ગોળાર્ધ", "correct": false },
-                { "text": "પશ્ચિમ ગોળાર્ધ", "correct": false }
+                {
+                  "text": "ઉત્તર ગોળાર્ધ",
+                  "correct": true
+                },
+                {
+                  "text": "દક્ષિણ ગોળાર્ધ",
+                  "correct": false
+                },
+                {
+                  "text": "પશ્ચિમ ગોળાર્ધ",
+                  "correct": false
+                }
               ],
               "explanation": "ભારતના બધા અક્ષાંશ વિષુવવૃત્તની ઉત્તરે છે."
             }
@@ -184,27 +227,54 @@
             "en": {
               "stem": "By area, India is the world's…",
               "options": [
-                { "text": "second largest country", "correct": false },
-                { "text": "fifth largest country", "correct": false },
-                { "text": "seventh largest country", "correct": true }
+                {
+                  "text": "second largest country",
+                  "correct": false
+                },
+                {
+                  "text": "fifth largest country",
+                  "correct": false
+                },
+                {
+                  "text": "seventh largest country",
+                  "correct": true
+                }
               ],
               "explanation": "India is the seventh largest country by area."
             },
             "hi": {
               "stem": "क्षेत्रफल के अनुसार भारत विश्व का…",
               "options": [
-                { "text": "दूसरा सबसे बड़ा देश है", "correct": false },
-                { "text": "पाँचवाँ सबसे बड़ा देश है", "correct": false },
-                { "text": "सातवाँ सबसे बड़ा देश है", "correct": true }
+                {
+                  "text": "दूसरा सबसे बड़ा देश है",
+                  "correct": false
+                },
+                {
+                  "text": "पाँचवाँ सबसे बड़ा देश है",
+                  "correct": false
+                },
+                {
+                  "text": "सातवाँ सबसे बड़ा देश है",
+                  "correct": true
+                }
               ],
               "explanation": "क्षेत्रफल के अनुसार भारत सातवाँ सबसे बड़ा देश है।"
             },
             "gu": {
               "stem": "ક્ષેત્રફળ પ્રમાણે ભારત વિશ્વનો…",
               "options": [
-                { "text": "બીજો સૌથી મોટો દેશ છે", "correct": false },
-                { "text": "પાંચમો સૌથી મોટો દેશ છે", "correct": false },
-                { "text": "સાતમો સૌથી મોટો દેશ છે", "correct": true }
+                {
+                  "text": "બીજો સૌથી મોટો દેશ છે",
+                  "correct": false
+                },
+                {
+                  "text": "પાંચમો સૌથી મોટો દેશ છે",
+                  "correct": false
+                },
+                {
+                  "text": "સાતમો સૌથી મોટો દેશ છે",
+                  "correct": true
+                }
               ],
               "explanation": "ક્ષેત્રફળ પ્રમાણે ભારત સાતમો સૌથી મોટો દેશ છે."
             }
@@ -219,27 +289,54 @@
             "en": {
               "stem": "Which line of latitude divides India into almost two halves?",
               "options": [
-                { "text": "Equator", "correct": false },
-                { "text": "Tropic of Cancer", "correct": true },
-                { "text": "Tropic of Capricorn", "correct": false }
+                {
+                  "text": "Equator",
+                  "correct": false
+                },
+                {
+                  "text": "Tropic of Cancer",
+                  "correct": true
+                },
+                {
+                  "text": "Tropic of Capricorn",
+                  "correct": false
+                }
               ],
               "explanation": "The Tropic of Cancer (23½° N) passes through central India."
             },
             "hi": {
               "stem": "कौन-सी अक्षांश रेखा भारत को लगभग दो भागों में बाँटती है?",
               "options": [
-                { "text": "विषुवत् वृत्त", "correct": false },
-                { "text": "कर्क रेखा", "correct": true },
-                { "text": "मकर रेखा", "correct": false }
+                {
+                  "text": "विषुवत् वृत्त",
+                  "correct": false
+                },
+                {
+                  "text": "कर्क रेखा",
+                  "correct": true
+                },
+                {
+                  "text": "मकर रेखा",
+                  "correct": false
+                }
               ],
               "explanation": "कर्क रेखा (23½° उ.) भारत के बीच से गुज़रती है।"
             },
             "gu": {
               "stem": "કઈ અક્ષાંશ રેખા ભારતને લગભગ બે ભાગમાં વહેંચે છે?",
               "options": [
-                { "text": "વિષુવવૃત્ત", "correct": false },
-                { "text": "કર્કવૃત્ત", "correct": true },
-                { "text": "મકરવૃત્ત", "correct": false }
+                {
+                  "text": "વિષુવવૃત્ત",
+                  "correct": false
+                },
+                {
+                  "text": "કર્કવૃત્ત",
+                  "correct": true
+                },
+                {
+                  "text": "મકરવૃત્ત",
+                  "correct": false
+                }
               ],
               "explanation": "કર્કવૃત્ત (23½° ઉ.) ભારતની વચ્ચેથી પસાર થાય છે."
             }
@@ -278,27 +375,54 @@
             "en": {
               "stem": "India's Standard Meridian is…",
               "options": [
-                { "text": "82°30′ E", "correct": true },
-                { "text": "68°7′ E", "correct": false },
-                { "text": "23°30′ N", "correct": false }
+                {
+                  "text": "82°30′ E",
+                  "correct": true
+                },
+                {
+                  "text": "68°7′ E",
+                  "correct": false
+                },
+                {
+                  "text": "23°30′ N",
+                  "correct": false
+                }
               ],
               "explanation": "IST is set by the 82°30′ E meridian, near Mirzapur."
             },
             "hi": {
               "stem": "भारत का मानक याम्योत्तर है…",
               "options": [
-                { "text": "82°30′ पू.", "correct": true },
-                { "text": "68°7′ पू.", "correct": false },
-                { "text": "23°30′ उ.", "correct": false }
+                {
+                  "text": "82°30′ पू.",
+                  "correct": true
+                },
+                {
+                  "text": "68°7′ पू.",
+                  "correct": false
+                },
+                {
+                  "text": "23°30′ उ.",
+                  "correct": false
+                }
               ],
               "explanation": "IST, मिर्ज़ापुर के पास से गुज़रने वाले 82°30′ पू. याम्योत्तर से तय होता है।"
             },
             "gu": {
               "stem": "ભારતનો પ્રમાણ રેખાંશ છે…",
               "options": [
-                { "text": "82°30′ પૂ.", "correct": true },
-                { "text": "68°7′ પૂ.", "correct": false },
-                { "text": "23°30′ ઉ.", "correct": false }
+                {
+                  "text": "82°30′ પૂ.",
+                  "correct": true
+                },
+                {
+                  "text": "68°7′ પૂ.",
+                  "correct": false
+                },
+                {
+                  "text": "23°30′ ઉ.",
+                  "correct": false
+                }
               ],
               "explanation": "IST મિર્ઝાપુર પાસેથી પસાર થતા 82°30′ પૂ. રેખાંશ પરથી નક્કી થાય છે."
             }

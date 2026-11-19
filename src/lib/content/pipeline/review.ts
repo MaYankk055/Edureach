@@ -1,6 +1,6 @@
 import { LOCALES, type Locale } from "@/lib/i18n/config";
 import { ChapterFileSchema, type Review } from "../schemas";
-import { effectiveStatus, needsReview, reviewHash } from "./model";
+import { effectiveStatus, langsOf, needsReview, reviewHash } from "./model";
 
 export interface ReviewDecision {
   /** "all", a chapter key, or a concept slug. */
@@ -40,6 +40,7 @@ export function applyReview(raw: unknown, decision: ReviewDecision): ReviewChang
   chapter.concepts.forEach((concept, i) => {
     if (!chapterMatches && decision.target !== concept.slug) return;
     for (const lang of decision.langs) {
+      if (!langsOf(concept).includes(lang)) continue; // not translated yet: nothing to review
       if (!needsReview(chapter, lang)) continue;
       const current = effectiveStatus(chapter, concept, lang);
       if (current.status === decision.status && !decision.force) continue;
@@ -84,6 +85,7 @@ export function reviewStatus(raw: unknown): StatusRow[] {
     concept: c.slug,
     statuses: Object.fromEntries(
       LOCALES.map((l) => {
+        if (!langsOf(c).includes(l)) return [l, "untranslated"];
         const st = effectiveStatus(chapter, c, l);
         return [l, st.stale ? "changed" : st.status];
       }),

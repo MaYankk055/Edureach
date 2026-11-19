@@ -181,7 +181,12 @@ describe("buildPacks", () => {
     expect(pack.concepts[0].status).toBeUndefined();
 
     const preview = buildPacks(repo, { preview: true });
-    expect(preview.size).toBe(1 + repo.chapters.length * 3);
+    // One pack per chapter and language that any concept is written in (pilot chapters are English-only).
+    const packs = repo.chapters.reduce(
+      (n, c) => n + new Set(c.data.concepts.flatMap((k) => Object.keys(k.lesson))).size,
+      0,
+    );
+    expect(preview.size).toBe(1 + packs);
     const p = JSON.parse(preview.get("chapters/g6-maths-prime-time.hi.json")!) as ChapterPack;
     expect(p.concepts.map((c) => c.status)).toEqual(["pending_review", "pending_review"]);
   });

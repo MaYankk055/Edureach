@@ -3,16 +3,28 @@
   "board": "CBSE",
   "grade": 1,
   "subject": "evs",
-  "number": 1,
-  "title": { "en": "My body", "hi": "मेरा शरीर", "gu": "મારું શરીર" },
+  "number": 31,
+  "title": {
+    "en": "My body",
+    "hi": "मेरा शरीर",
+    "gu": "મારું શરીર"
+  },
   "ncert_ref": "NCF Foundational Stage 2022: knowing my body and healthy habits",
   "source": "ncf-foundational-stage-2022",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g1-evs-parts-of-body",
-      "title": { "en": "Parts of my body", "hi": "मेरे शरीर के अंग", "gu": "મારા શરીરના અંગો" },
+      "title": {
+        "en": "Parts of my body",
+        "hi": "मेरे शरीर के अंग",
+        "gu": "મારા શરીરના અંગો"
+      },
       "est_minutes": 5,
       "prerequisites": [],
       "lesson": {
@@ -45,8 +57,14 @@
             }
           ],
           "key_terms": [
-            { "term": "sense organs", "meaning": "eyes, ears, nose, tongue and skin" },
-            { "term": "body", "meaning": "all the parts of a person together" }
+            {
+              "term": "sense organs",
+              "meaning": "eyes, ears, nose, tongue and skin"
+            },
+            {
+              "term": "body",
+              "meaning": "all the parts of a person together"
+            }
           ]
         },
         "hi": {
@@ -78,8 +96,14 @@
             }
           ],
           "key_terms": [
-            { "term": "ज्ञानेंद्रियाँ", "meaning": "आँख, कान, नाक, जीभ और त्वचा" },
-            { "term": "शरीर", "meaning": "किसी व्यक्ति के सभी अंग एक साथ" }
+            {
+              "term": "ज्ञानेंद्रियाँ",
+              "meaning": "आँख, कान, नाक, जीभ और त्वचा"
+            },
+            {
+              "term": "शरीर",
+              "meaning": "किसी व्यक्ति के सभी अंग एक साथ"
+            }
           ]
         },
         "gu": {
@@ -111,8 +135,14 @@
             }
           ],
           "key_terms": [
-            { "term": "જ્ઞાનેન્દ્રિયો", "meaning": "આંખ, કાન, નાક, જીભ અને ચામડી" },
-            { "term": "શરીર", "meaning": "વ્યક્તિના બધા અંગો સાથે મળીને" }
+            {
+              "term": "જ્ઞાનેન્દ્રિયો",
+              "meaning": "આંખ, કાન, નાક, જીભ અને ચામડી"
+            },
+            {
+              "term": "શરીર",
+              "meaning": "વ્યક્તિના બધા અંગો સાથે મળીને"
+            }
           ]
         }
       },
@@ -126,27 +156,54 @@
             "en": {
               "stem": "Which part of the body do we use to see?",
               "options": [
-                { "text": "Eyes", "correct": true },
-                { "text": "Ears", "correct": false },
-                { "text": "Nose", "correct": false }
+                {
+                  "text": "Eyes",
+                  "correct": true
+                },
+                {
+                  "text": "Ears",
+                  "correct": false
+                },
+                {
+                  "text": "Nose",
+                  "correct": false
+                }
               ],
               "explanation": "We see with our eyes."
             },
             "hi": {
               "stem": "हम देखने के लिए शरीर के किस अंग का प्रयोग करते हैं?",
               "options": [
-                { "text": "आँखें", "correct": true },
-                { "text": "कान", "correct": false },
-                { "text": "नाक", "correct": false }
+                {
+                  "text": "आँखें",
+                  "correct": true
+                },
+                {
+                  "text": "कान",
+                  "correct": false
+                },
+                {
+                  "text": "नाक",
+                  "correct": false
+                }
               ],
               "explanation": "हम आँखों से देखते हैं।"
             },
             "gu": {
               "stem": "આપણે જોવા માટે શરીરનું કયું અંગ વાપરીએ છીએ?",
               "options": [
-                { "text": "આંખો", "correct": true },
-                { "text": "કાન", "correct": false },
-                { "text": "નાક", "correct": false }
+                {
+                  "text": "આંખો",
+                  "correct": true
+                },
+                {
+                  "text": "કાન",
+                  "correct": false
+                },
+                {
+                  "text": "નાક",
+                  "correct": false
+                }
               ],
               "explanation": "આપણે આંખોથી જોઈએ છીએ."
             }
@@ -161,27 +218,54 @@
             "en": {
               "stem": "Which part helps you smell a flower?",
               "options": [
-                { "text": "Tongue", "correct": false },
-                { "text": "Hands", "correct": false },
-                { "text": "Nose", "correct": true }
+                {
+                  "text": "Tongue",
+                  "correct": false
+                },
+                {
+                  "text": "Hands",
+                  "correct": false
+                },
+                {
+                  "text": "Nose",
+                  "correct": true
+                }
               ],
               "explanation": "We smell with our nose."
             },
             "hi": {
               "stem": "फूल को सूँघने में कौन-सा अंग मदद करता है?",
               "options": [
-                { "text": "जीभ", "correct": false },
-                { "text": "हाथ", "correct": false },
-                { "text": "नाक", "correct": true }
+                {
+                  "text": "जीभ",
+                  "correct": false
+                },
+                {
+                  "text": "हाथ",
+                  "correct": false
+                },
+                {
+                  "text": "नाक",
+                  "correct": true
+                }
               ],
               "explanation": "हम नाक से सूँघते हैं।"
             },
             "gu": {
               "stem": "ફૂલ સૂંઘવામાં કયું અંગ મદદ કરે છે?",
               "options": [
-                { "text": "જીભ", "correct": false },
-                { "text": "હાથ", "correct": false },
-                { "text": "નાક", "correct": true }
+                {
+                  "text": "જીભ",
+                  "correct": false
+                },
+                {
+                  "text": "હાથ",
+                  "correct": false
+                },
+                {
+                  "text": "નાક",
+                  "correct": true
+                }
               ],
               "explanation": "આપણે નાકથી સૂંઘીએ છીએ."
             }
@@ -196,9 +280,18 @@
             "en": {
               "stem": "How do you know that a laddoo is sweet?",
               "options": [
-                { "text": "Ears", "correct": false },
-                { "text": "Tongue", "correct": true },
-                { "text": "Legs", "correct": false }
+                {
+                  "text": "Ears",
+                  "correct": false
+                },
+                {
+                  "text": "Tongue",
+                  "correct": true
+                },
+                {
+                  "text": "Legs",
+                  "correct": false
+                }
               ],
               "hint": "Think about eating.",
               "explanation": "Our tongue tells us how food tastes: sweet, salty or sour."
@@ -206,9 +299,18 @@
             "hi": {
               "stem": "तुम्हें कैसे पता चलता है कि लड्डू मीठा है?",
               "options": [
-                { "text": "कान", "correct": false },
-                { "text": "जीभ", "correct": true },
-                { "text": "पैर", "correct": false }
+                {
+                  "text": "कान",
+                  "correct": false
+                },
+                {
+                  "text": "जीभ",
+                  "correct": true
+                },
+                {
+                  "text": "पैर",
+                  "correct": false
+                }
               ],
               "hint": "खाने के बारे में सोचो।",
               "explanation": "जीभ से हमें खाने का स्वाद पता चलता है: मीठा, नमकीन या खट्टा।"
@@ -216,9 +318,18 @@
             "gu": {
               "stem": "લાડુ ગળ્યો છે તે તમને કેવી રીતે ખબર પડે છે?",
               "options": [
-                { "text": "કાન", "correct": false },
-                { "text": "જીભ", "correct": true },
-                { "text": "પગ", "correct": false }
+                {
+                  "text": "કાન",
+                  "correct": false
+                },
+                {
+                  "text": "જીભ",
+                  "correct": true
+                },
+                {
+                  "text": "પગ",
+                  "correct": false
+                }
               ],
               "hint": "ખાવા વિશે વિચારો.",
               "explanation": "જીભથી આપણને ખોરાકનો સ્વાદ ખબર પડે છે: ગળ્યો, ખારો કે ખાટો."
@@ -260,27 +371,54 @@
             "en": {
               "stem": "Which body parts help us run?",
               "options": [
-                { "text": "Legs", "correct": true },
-                { "text": "Eyes", "correct": false },
-                { "text": "Nose", "correct": false }
+                {
+                  "text": "Legs",
+                  "correct": true
+                },
+                {
+                  "text": "Eyes",
+                  "correct": false
+                },
+                {
+                  "text": "Nose",
+                  "correct": false
+                }
               ],
               "explanation": "We use our legs and feet to walk and run."
             },
             "hi": {
               "stem": "दौड़ने में शरीर के कौन-से अंग मदद करते हैं?",
               "options": [
-                { "text": "पैर", "correct": true },
-                { "text": "आँखें", "correct": false },
-                { "text": "नाक", "correct": false }
+                {
+                  "text": "पैर",
+                  "correct": true
+                },
+                {
+                  "text": "आँखें",
+                  "correct": false
+                },
+                {
+                  "text": "नाक",
+                  "correct": false
+                }
               ],
               "explanation": "हम चलने और दौड़ने के लिए पैरों का प्रयोग करते हैं।"
             },
             "gu": {
               "stem": "દોડવામાં શરીરના કયા અંગો મદદ કરે છે?",
               "options": [
-                { "text": "પગ", "correct": true },
-                { "text": "આંખો", "correct": false },
-                { "text": "નાક", "correct": false }
+                {
+                  "text": "પગ",
+                  "correct": true
+                },
+                {
+                  "text": "આંખો",
+                  "correct": false
+                },
+                {
+                  "text": "નાક",
+                  "correct": false
+                }
               ],
               "explanation": "આપણે ચાલવા અને દોડવા માટે પગ વાપરીએ છીએ."
             }
@@ -313,7 +451,11 @@
     },
     {
       "slug": "g1-evs-keeping-clean",
-      "title": { "en": "Keeping clean", "hi": "साफ़-सफ़ाई", "gu": "સ્વચ્છતા" },
+      "title": {
+        "en": "Keeping clean",
+        "hi": "साफ़-सफ़ाई",
+        "gu": "સ્વચ્છતા"
+      },
       "est_minutes": 5,
       "prerequisites": [],
       "lesson": {
@@ -349,8 +491,14 @@
             }
           ],
           "key_terms": [
-            { "term": "germs", "meaning": "tiny living things that can make us ill" },
-            { "term": "habit", "meaning": "something we do again and again" }
+            {
+              "term": "germs",
+              "meaning": "tiny living things that can make us ill"
+            },
+            {
+              "term": "habit",
+              "meaning": "something we do again and again"
+            }
           ]
         },
         "hi": {
@@ -385,8 +533,14 @@
             }
           ],
           "key_terms": [
-            { "term": "कीटाणु", "meaning": "बहुत छोटे जीव जो हमें बीमार कर सकते हैं" },
-            { "term": "आदत", "meaning": "कोई काम जो हम बार-बार करते हैं" }
+            {
+              "term": "कीटाणु",
+              "meaning": "बहुत छोटे जीव जो हमें बीमार कर सकते हैं"
+            },
+            {
+              "term": "आदत",
+              "meaning": "कोई काम जो हम बार-बार करते हैं"
+            }
           ]
         },
         "gu": {
@@ -421,8 +575,14 @@
             }
           ],
           "key_terms": [
-            { "term": "જંતુઓ", "meaning": "ખૂબ નાના સજીવો જે આપણને બીમાર કરી શકે" },
-            { "term": "ટેવ", "meaning": "કોઈ કામ જે આપણે વારંવાર કરીએ છીએ" }
+            {
+              "term": "જંતુઓ",
+              "meaning": "ખૂબ નાના સજીવો જે આપણને બીમાર કરી શકે"
+            },
+            {
+              "term": "ટેવ",
+              "meaning": "કોઈ કામ જે આપણે વારંવાર કરીએ છીએ"
+            }
           ]
         }
       },
@@ -436,27 +596,54 @@
             "en": {
               "stem": "What should you do before eating?",
               "options": [
-                { "text": "Go to sleep", "correct": false },
-                { "text": "Wash hands with soap", "correct": true },
-                { "text": "Play outside", "correct": false }
+                {
+                  "text": "Go to sleep",
+                  "correct": false
+                },
+                {
+                  "text": "Wash hands with soap",
+                  "correct": true
+                },
+                {
+                  "text": "Play outside",
+                  "correct": false
+                }
               ],
               "explanation": "Washing hands with soap removes germs before they reach your mouth."
             },
             "hi": {
               "stem": "खाने से पहले तुम्हें क्या करना चाहिए?",
               "options": [
-                { "text": "सो जाओ", "correct": false },
-                { "text": "साबुन से हाथ धोओ", "correct": true },
-                { "text": "बाहर खेलो", "correct": false }
+                {
+                  "text": "सो जाओ",
+                  "correct": false
+                },
+                {
+                  "text": "साबुन से हाथ धोओ",
+                  "correct": true
+                },
+                {
+                  "text": "बाहर खेलो",
+                  "correct": false
+                }
               ],
               "explanation": "साबुन से हाथ धोने से कीटाणु मुँह तक पहुँचने से पहले हट जाते हैं।"
             },
             "gu": {
               "stem": "જમતાં પહેલાં તમારે શું કરવું જોઈએ?",
               "options": [
-                { "text": "સૂઈ જાઓ", "correct": false },
-                { "text": "સાબુથી હાથ ધુઓ", "correct": true },
-                { "text": "બહાર રમો", "correct": false }
+                {
+                  "text": "સૂઈ જાઓ",
+                  "correct": false
+                },
+                {
+                  "text": "સાબુથી હાથ ધુઓ",
+                  "correct": true
+                },
+                {
+                  "text": "બહાર રમો",
+                  "correct": false
+                }
               ],
               "explanation": "સાબુથી હાથ ધોવાથી જંતુઓ મોં સુધી પહોંચે તે પહેલાં દૂર થાય છે."
             }
@@ -471,27 +658,54 @@
             "en": {
               "stem": "What are germs?",
               "options": [
-                { "text": "Tiny living things that can make us ill", "correct": true },
-                { "text": "A kind of food", "correct": false },
-                { "text": "Big insects we can see", "correct": false }
+                {
+                  "text": "Tiny living things that can make us ill",
+                  "correct": true
+                },
+                {
+                  "text": "A kind of food",
+                  "correct": false
+                },
+                {
+                  "text": "Big insects we can see",
+                  "correct": false
+                }
               ],
               "explanation": "Germs are too small to see. Some germs can make us ill."
             },
             "hi": {
               "stem": "कीटाणु क्या होते हैं?",
               "options": [
-                { "text": "छोटे जीव जो हमें बीमार कर सकते हैं", "correct": true },
-                { "text": "एक तरह का खाना", "correct": false },
-                { "text": "बड़े कीड़े जो हमें दिखते हैं", "correct": false }
+                {
+                  "text": "छोटे जीव जो हमें बीमार कर सकते हैं",
+                  "correct": true
+                },
+                {
+                  "text": "एक तरह का खाना",
+                  "correct": false
+                },
+                {
+                  "text": "बड़े कीड़े जो हमें दिखते हैं",
+                  "correct": false
+                }
               ],
               "explanation": "कीटाणु इतने छोटे होते हैं कि दिखते नहीं। कुछ कीटाणु हमें बीमार कर सकते हैं।"
             },
             "gu": {
               "stem": "જંતુઓ શું છે?",
               "options": [
-                { "text": "નાના સજીવો જે આપણને બીમાર કરી શકે", "correct": true },
-                { "text": "એક પ્રકારનો ખોરાક", "correct": false },
-                { "text": "મોટા જીવડાં જે આપણને દેખાય", "correct": false }
+                {
+                  "text": "નાના સજીવો જે આપણને બીમાર કરી શકે",
+                  "correct": true
+                },
+                {
+                  "text": "એક પ્રકારનો ખોરાક",
+                  "correct": false
+                },
+                {
+                  "text": "મોટા જીવડાં જે આપણને દેખાય",
+                  "correct": false
+                }
               ],
               "explanation": "જંતુઓ એટલા નાના છે કે દેખાતા નથી. કેટલાક જંતુઓ આપણને બીમાર કરી શકે છે."
             }
@@ -506,27 +720,54 @@
             "en": {
               "stem": "When should we brush our teeth?",
               "options": [
-                { "text": "Only once a week", "correct": false },
-                { "text": "Never", "correct": false },
-                { "text": "In the morning and before sleeping", "correct": true }
+                {
+                  "text": "Only once a week",
+                  "correct": false
+                },
+                {
+                  "text": "Never",
+                  "correct": false
+                },
+                {
+                  "text": "In the morning and before sleeping",
+                  "correct": true
+                }
               ],
               "explanation": "Brushing twice a day, in the morning and before sleeping, keeps teeth clean and strong."
             },
             "hi": {
               "stem": "हमें दाँत कब साफ़ करने चाहिए?",
               "options": [
-                { "text": "हफ़्ते में सिर्फ़ एक बार", "correct": false },
-                { "text": "कभी नहीं", "correct": false },
-                { "text": "सुबह और सोने से पहले", "correct": true }
+                {
+                  "text": "हफ़्ते में सिर्फ़ एक बार",
+                  "correct": false
+                },
+                {
+                  "text": "कभी नहीं",
+                  "correct": false
+                },
+                {
+                  "text": "सुबह और सोने से पहले",
+                  "correct": true
+                }
               ],
               "explanation": "दिन में दो बार, सुबह और सोने से पहले, दाँत साफ़ करने से दाँत साफ़ और मज़बूत रहते हैं।"
             },
             "gu": {
               "stem": "આપણે દાંત ક્યારે સાફ કરવા જોઈએ?",
               "options": [
-                { "text": "અઠવાડિયે ફક્ત એક વાર", "correct": false },
-                { "text": "ક્યારેય નહીં", "correct": false },
-                { "text": "સવારે અને સૂતાં પહેલાં", "correct": true }
+                {
+                  "text": "અઠવાડિયે ફક્ત એક વાર",
+                  "correct": false
+                },
+                {
+                  "text": "ક્યારેય નહીં",
+                  "correct": false
+                },
+                {
+                  "text": "સવારે અને સૂતાં પહેલાં",
+                  "correct": true
+                }
               ],
               "explanation": "દિવસમાં બે વાર, સવારે અને સૂતાં પહેલાં, દાંત સાફ કરવાથી દાંત સ્વચ્છ અને મજબૂત રહે છે."
             }
@@ -564,27 +805,54 @@
             "en": {
               "stem": "Why should we cut our nails?",
               "options": [
-                { "text": "To make them shine", "correct": false },
-                { "text": "So dirt cannot hide under them", "correct": true },
-                { "text": "To make them grow faster", "correct": false }
+                {
+                  "text": "To make them shine",
+                  "correct": false
+                },
+                {
+                  "text": "So dirt cannot hide under them",
+                  "correct": true
+                },
+                {
+                  "text": "To make them grow faster",
+                  "correct": false
+                }
               ],
               "explanation": "Dirt and germs can hide under long nails."
             },
             "hi": {
               "stem": "हमें नाख़ून क्यों काटने चाहिए?",
               "options": [
-                { "text": "ताकि वे चमकें", "correct": false },
-                { "text": "ताकि उनके नीचे गंदगी न छिपे", "correct": true },
-                { "text": "ताकि वे जल्दी बढ़ें", "correct": false }
+                {
+                  "text": "ताकि वे चमकें",
+                  "correct": false
+                },
+                {
+                  "text": "ताकि उनके नीचे गंदगी न छिपे",
+                  "correct": true
+                },
+                {
+                  "text": "ताकि वे जल्दी बढ़ें",
+                  "correct": false
+                }
               ],
               "explanation": "लंबे नाख़ूनों के नीचे गंदगी और कीटाणु छिप सकते हैं।"
             },
             "gu": {
               "stem": "આપણે નખ કેમ કાપવા જોઈએ?",
               "options": [
-                { "text": "જેથી તે ચમકે", "correct": false },
-                { "text": "જેથી તેની નીચે મેલ ન છુપાય", "correct": true },
-                { "text": "જેથી તે ઝડપથી વધે", "correct": false }
+                {
+                  "text": "જેથી તે ચમકે",
+                  "correct": false
+                },
+                {
+                  "text": "જેથી તેની નીચે મેલ ન છુપાય",
+                  "correct": true
+                },
+                {
+                  "text": "જેથી તે ઝડપથી વધે",
+                  "correct": false
+                }
               ],
               "explanation": "લાંબા નખ નીચે મેલ અને જંતુઓ છુપાઈ શકે છે."
             }

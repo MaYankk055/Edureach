@@ -3,16 +3,28 @@
   "board": "CBSE",
   "grade": 10,
   "subject": "hindi",
-  "number": 1,
-  "title": { "en": "Hindi idioms (मुहावरे)", "hi": "मुहावरे", "gu": "હિન્દી રૂઢિપ્રયોગ (मुहावरे)" },
+  "number": 3,
+  "title": {
+    "en": "Hindi idioms (मुहावरे)",
+    "hi": "मुहावरे",
+    "gu": "હિન્દી રૂઢિપ્રયોગ (मुहावरे)"
+  },
   "ncert_ref": "NCERT Hindi (Class 10) grammar: मुहावरे and their use in sentences",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g10-hindi-idioms",
-      "title": { "en": "Hindi idioms (मुहावरे)", "hi": "मुहावरे", "gu": "હિન્દી રૂઢિપ્રયોગ (मुहावरे)" },
+      "title": {
+        "en": "Hindi idioms (मुहावरे)",
+        "hi": "मुहावरे",
+        "gu": "હિન્દી રૂઢિપ્રયોગ (मुहावरे)"
+      },
       "est_minutes": 9,
       "prerequisites": [],
       "lesson": {
@@ -48,7 +60,10 @@
               "term": "मुहावरा",
               "meaning": "a phrase with a special meaning different from its words"
             },
-            { "term": "लोकोक्ति", "meaning": "a proverb: a complete saying" }
+            {
+              "term": "लोकोक्ति",
+              "meaning": "a proverb: a complete saying"
+            }
           ]
         },
         "hi": {
@@ -79,8 +94,14 @@
             }
           ],
           "key_terms": [
-            { "term": "मुहावरा", "meaning": "विशेष अर्थ वाला वाक्यांश" },
-            { "term": "लोकोक्ति", "meaning": "पूरा कथन, कहावत" }
+            {
+              "term": "मुहावरा",
+              "meaning": "विशेष अर्थ वाला वाक्यांश"
+            },
+            {
+              "term": "लोकोक्ति",
+              "meaning": "पूरा कथन, कहावत"
+            }
           ]
         },
         "gu": {
@@ -111,8 +132,14 @@
             }
           ],
           "key_terms": [
-            { "term": "मुहावरा (રૂઢિપ્રયોગ)", "meaning": "ખાસ અર્થવાળો શબ્દસમૂહ" },
-            { "term": "लोकोक्ति (કહેવત)", "meaning": "પૂરું કથન" }
+            {
+              "term": "मुहावरा (રૂઢિપ્રયોગ)",
+              "meaning": "ખાસ અર્થવાળો શબ્દસમૂહ"
+            },
+            {
+              "term": "लोकोक्ति (કહેવત)",
+              "meaning": "પૂરું કથન"
+            }
           ]
         }
       },
@@ -126,27 +153,54 @@
             "en": {
               "stem": "नौ दो ग्यारह होना means…",
               "options": [
-                { "text": "to run away", "correct": true },
-                { "text": "to count", "correct": false },
-                { "text": "to be amazed", "correct": false }
+                {
+                  "text": "to run away",
+                  "correct": true
+                },
+                {
+                  "text": "to count",
+                  "correct": false
+                },
+                {
+                  "text": "to be amazed",
+                  "correct": false
+                }
               ],
               "explanation": "नौ दो ग्यारह होना = to run away."
             },
             "hi": {
               "stem": "नौ दो ग्यारह होना का अर्थ है…",
               "options": [
-                { "text": "भाग जाना", "correct": true },
-                { "text": "गिनती करना", "correct": false },
-                { "text": "हैरान होना", "correct": false }
+                {
+                  "text": "भाग जाना",
+                  "correct": true
+                },
+                {
+                  "text": "गिनती करना",
+                  "correct": false
+                },
+                {
+                  "text": "हैरान होना",
+                  "correct": false
+                }
               ],
               "explanation": "नौ दो ग्यारह होना = भाग जाना।"
             },
             "gu": {
               "stem": "नौ दो ग्यारह होना નો અર્થ છે…",
               "options": [
-                { "text": "ભાગી જવું", "correct": true },
-                { "text": "ગણતરી કરવી", "correct": false },
-                { "text": "નવાઈ પામવું", "correct": false }
+                {
+                  "text": "ભાગી જવું",
+                  "correct": true
+                },
+                {
+                  "text": "ગણતરી કરવી",
+                  "correct": false
+                },
+                {
+                  "text": "નવાઈ પામવું",
+                  "correct": false
+                }
               ],
               "explanation": "नौ दो ग्यारह होना = ભાગી જવું."
             }
@@ -161,27 +215,54 @@
             "en": {
               "stem": "\"तुम तो ईद का चाँद हो गए हो!\" means you…",
               "options": [
-                { "text": "have become famous", "correct": false },
-                { "text": "are very happy", "correct": false },
-                { "text": "are seen very rarely", "correct": true }
+                {
+                  "text": "have become famous",
+                  "correct": false
+                },
+                {
+                  "text": "are very happy",
+                  "correct": false
+                },
+                {
+                  "text": "are seen very rarely",
+                  "correct": true
+                }
               ],
               "explanation": "ईद का चाँद होना = to be seen very rarely."
             },
             "hi": {
               "stem": "\"तुम तो ईद का चाँद हो गए हो!\" का अर्थ है तुम…",
               "options": [
-                { "text": "मशहूर हो गए हो", "correct": false },
-                { "text": "बहुत ख़ुश हो", "correct": false },
-                { "text": "बहुत दिनों बाद दिखाई देते हो", "correct": true }
+                {
+                  "text": "मशहूर हो गए हो",
+                  "correct": false
+                },
+                {
+                  "text": "बहुत ख़ुश हो",
+                  "correct": false
+                },
+                {
+                  "text": "बहुत दिनों बाद दिखाई देते हो",
+                  "correct": true
+                }
               ],
               "explanation": "ईद का चाँद होना = बहुत दिनों बाद दिखाई देना।"
             },
             "gu": {
               "stem": "\"तुम तो ईद का चाँद हो गए हो!\" નો અર્થ છે તમે…",
               "options": [
-                { "text": "પ્રખ્યાત થઈ ગયા છો", "correct": false },
-                { "text": "ખૂબ ખુશ છો", "correct": false },
-                { "text": "ઘણા દિવસે દેખાઓ છો", "correct": true }
+                {
+                  "text": "પ્રખ્યાત થઈ ગયા છો",
+                  "correct": false
+                },
+                {
+                  "text": "ખૂબ ખુશ છો",
+                  "correct": false
+                },
+                {
+                  "text": "ઘણા દિવસે દેખાઓ છો",
+                  "correct": true
+                }
               ],
               "explanation": "ईद का चाँद होना = ઘણા દિવસે દેખાવું."
             }
@@ -196,27 +277,54 @@
             "en": {
               "stem": "Which मुहावरा means \"very dear\"?",
               "options": [
-                { "text": "नाक में दम करना", "correct": false },
-                { "text": "आँखों का तारा", "correct": true },
-                { "text": "हाथ पीले करना", "correct": false }
+                {
+                  "text": "नाक में दम करना",
+                  "correct": false
+                },
+                {
+                  "text": "आँखों का तारा",
+                  "correct": true
+                },
+                {
+                  "text": "हाथ पीले करना",
+                  "correct": false
+                }
               ],
               "explanation": "आँखों का तारा = very dear."
             },
             "hi": {
               "stem": "किस मुहावरे का अर्थ \"बहुत प्यारा\" है?",
               "options": [
-                { "text": "नाक में दम करना", "correct": false },
-                { "text": "आँखों का तारा", "correct": true },
-                { "text": "हाथ पीले करना", "correct": false }
+                {
+                  "text": "नाक में दम करना",
+                  "correct": false
+                },
+                {
+                  "text": "आँखों का तारा",
+                  "correct": true
+                },
+                {
+                  "text": "हाथ पीले करना",
+                  "correct": false
+                }
               ],
               "explanation": "आँखों का तारा = बहुत प्यारा।"
             },
             "gu": {
               "stem": "કયા मुहावरे નો અર્થ \"ખૂબ વહાલું\" છે?",
               "options": [
-                { "text": "नाक में दम करना", "correct": false },
-                { "text": "आँखों का तारा", "correct": true },
-                { "text": "हाथ पीले करना", "correct": false }
+                {
+                  "text": "नाक में दम करना",
+                  "correct": false
+                },
+                {
+                  "text": "आँखों का तारा",
+                  "correct": true
+                },
+                {
+                  "text": "हाथ पीले करना",
+                  "correct": false
+                }
               ],
               "explanation": "आँखों का तारा = ખૂબ વહાલું."
             }
@@ -230,27 +338,54 @@
             "en": {
               "stem": "जादूगर का खेल देखकर सबने ___",
               "options": [
-                { "text": "दाँतों तले उँगली दबा ली", "correct": true },
-                { "text": "हाथ पीले कर दिए", "correct": false },
-                { "text": "नौ दो ग्यारह कर दिए", "correct": false }
+                {
+                  "text": "दाँतों तले उँगली दबा ली",
+                  "correct": true
+                },
+                {
+                  "text": "हाथ पीले कर दिए",
+                  "correct": false
+                },
+                {
+                  "text": "नौ दो ग्यारह कर दिए",
+                  "correct": false
+                }
               ],
               "explanation": "Everyone was amazed: दाँतों तले उँगली दबाना."
             },
             "hi": {
               "stem": "जादूगर का खेल देखकर सबने ___",
               "options": [
-                { "text": "दाँतों तले उँगली दबा ली", "correct": true },
-                { "text": "हाथ पीले कर दिए", "correct": false },
-                { "text": "नौ दो ग्यारह कर दिए", "correct": false }
+                {
+                  "text": "दाँतों तले उँगली दबा ली",
+                  "correct": true
+                },
+                {
+                  "text": "हाथ पीले कर दिए",
+                  "correct": false
+                },
+                {
+                  "text": "नौ दो ग्यारह कर दिए",
+                  "correct": false
+                }
               ],
               "explanation": "सब हैरान हुए: दाँतों तले उँगली दबाना।"
             },
             "gu": {
               "stem": "जादूगर का खेल देखकर सबने ___",
               "options": [
-                { "text": "दाँतों तले उँगली दबा ली", "correct": true },
-                { "text": "हाथ पीले कर दिए", "correct": false },
-                { "text": "नौ दो ग्यारह कर दिए", "correct": false }
+                {
+                  "text": "दाँतों तले उँगली दबा ली",
+                  "correct": true
+                },
+                {
+                  "text": "हाथ पीले कर दिए",
+                  "correct": false
+                },
+                {
+                  "text": "नौ दो ग्यारह कर दिए",
+                  "correct": false
+                }
               ],
               "explanation": "બધા નવાઈ પામ્યા: दाँतों तले उँगली दबाना."
             }
@@ -264,27 +399,54 @@
             "en": {
               "stem": "नाक में दम करना means…",
               "options": [
-                { "text": "to smell something", "correct": false },
-                { "text": "to trouble a lot", "correct": true },
-                { "text": "to breathe deeply", "correct": false }
+                {
+                  "text": "to smell something",
+                  "correct": false
+                },
+                {
+                  "text": "to trouble a lot",
+                  "correct": true
+                },
+                {
+                  "text": "to breathe deeply",
+                  "correct": false
+                }
               ],
               "explanation": "नाक में दम करना = to trouble someone a lot."
             },
             "hi": {
               "stem": "नाक में दम करना का अर्थ है…",
               "options": [
-                { "text": "कुछ सूँघना", "correct": false },
-                { "text": "बहुत परेशान करना", "correct": true },
-                { "text": "गहरी साँस लेना", "correct": false }
+                {
+                  "text": "कुछ सूँघना",
+                  "correct": false
+                },
+                {
+                  "text": "बहुत परेशान करना",
+                  "correct": true
+                },
+                {
+                  "text": "गहरी साँस लेना",
+                  "correct": false
+                }
               ],
               "explanation": "नाक में दम करना = बहुत परेशान करना।"
             },
             "gu": {
               "stem": "नाक में दम करना નો અર્થ છે…",
               "options": [
-                { "text": "કંઈક સૂંઘવું", "correct": false },
-                { "text": "ખૂબ હેરાન કરવું", "correct": true },
-                { "text": "ઊંડો શ્વાસ લેવો", "correct": false }
+                {
+                  "text": "કંઈક સૂંઘવું",
+                  "correct": false
+                },
+                {
+                  "text": "ખૂબ હેરાન કરવું",
+                  "correct": true
+                },
+                {
+                  "text": "ઊંડો શ્વાસ લેવો",
+                  "correct": false
+                }
               ],
               "explanation": "नाक में दम करना = ખૂબ હેરાન કરવું."
             }

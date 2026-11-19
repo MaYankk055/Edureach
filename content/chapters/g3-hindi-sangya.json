@@ -3,16 +3,28 @@
   "board": "CBSE",
   "grade": 3,
   "subject": "hindi",
-  "number": 1,
-  "title": { "en": "Nouns in Hindi (संज्ञा)", "hi": "संज्ञा", "gu": "હિન્દીમાં સંજ્ઞા (संज्ञा)" },
+  "number": 31,
+  "title": {
+    "en": "Nouns in Hindi (संज्ञा)",
+    "hi": "संज्ञा",
+    "gu": "હિન્દીમાં સંજ્ઞા (संज्ञा)"
+  },
   "ncert_ref": "NCERT Hindi (Class 3) learning outcome: identifies naming words (संज्ञा)",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g3-hindi-noun-types",
-      "title": { "en": "Nouns in Hindi (संज्ञा)", "hi": "संज्ञा", "gu": "હિન્દીમાં સંજ્ઞા (संज्ञा)" },
+      "title": {
+        "en": "Nouns in Hindi (संज्ञा)",
+        "hi": "संज्ञा",
+        "gu": "હિન્દીમાં સંજ્ઞા (संज्ञा)"
+      },
       "est_minutes": 7,
       "prerequisites": [],
       "lesson": {
@@ -40,10 +52,22 @@
             }
           ],
           "key_terms": [
-            { "term": "संज्ञा", "meaning": "a naming word" },
-            { "term": "व्यक्तिवाचक", "meaning": "the name of one particular person or place" },
-            { "term": "जातिवाचक", "meaning": "the name of a whole kind" },
-            { "term": "भाववाचक", "meaning": "the name of a feeling or quality" }
+            {
+              "term": "संज्ञा",
+              "meaning": "a naming word"
+            },
+            {
+              "term": "व्यक्तिवाचक",
+              "meaning": "the name of one particular person or place"
+            },
+            {
+              "term": "जातिवाचक",
+              "meaning": "the name of a whole kind"
+            },
+            {
+              "term": "भाववाचक",
+              "meaning": "the name of a feeling or quality"
+            }
           ]
         },
         "hi": {
@@ -70,10 +94,22 @@
             }
           ],
           "key_terms": [
-            { "term": "संज्ञा", "meaning": "नाम बताने वाला शब्द" },
-            { "term": "व्यक्तिवाचक", "meaning": "किसी एक ख़ास व्यक्ति या स्थान का नाम" },
-            { "term": "जातिवाचक", "meaning": "पूरी जाति का नाम" },
-            { "term": "भाववाचक", "meaning": "भाव या गुण का नाम" }
+            {
+              "term": "संज्ञा",
+              "meaning": "नाम बताने वाला शब्द"
+            },
+            {
+              "term": "व्यक्तिवाचक",
+              "meaning": "किसी एक ख़ास व्यक्ति या स्थान का नाम"
+            },
+            {
+              "term": "जातिवाचक",
+              "meaning": "पूरी जाति का नाम"
+            },
+            {
+              "term": "भाववाचक",
+              "meaning": "भाव या गुण का नाम"
+            }
           ]
         },
         "gu": {
@@ -100,10 +136,22 @@
             }
           ],
           "key_terms": [
-            { "term": "संज्ञा (સંજ્ઞા)", "meaning": "નામ બતાવતો શબ્દ" },
-            { "term": "व्यक्तिवाचक", "meaning": "કોઈ એક ચોક્કસ વ્યક્તિ કે સ્થળનું નામ" },
-            { "term": "जातिवाचक", "meaning": "આખી જાતિનું નામ" },
-            { "term": "भाववाचक", "meaning": "ભાવ કે ગુણનું નામ" }
+            {
+              "term": "संज्ञा (સંજ્ઞા)",
+              "meaning": "નામ બતાવતો શબ્દ"
+            },
+            {
+              "term": "व्यक्तिवाचक",
+              "meaning": "કોઈ એક ચોક્કસ વ્યક્તિ કે સ્થળનું નામ"
+            },
+            {
+              "term": "जातिवाचक",
+              "meaning": "આખી જાતિનું નામ"
+            },
+            {
+              "term": "भाववाचक",
+              "meaning": "ભાવ કે ગુણનું નામ"
+            }
           ]
         }
       },
@@ -117,27 +165,54 @@
             "en": {
               "stem": "Which word is a संज्ञा?",
               "options": [
-                { "text": "पेड़", "correct": true },
-                { "text": "दौड़ना", "correct": false },
-                { "text": "सुंदर", "correct": false }
+                {
+                  "text": "पेड़",
+                  "correct": true
+                },
+                {
+                  "text": "दौड़ना",
+                  "correct": false
+                },
+                {
+                  "text": "सुंदर",
+                  "correct": false
+                }
               ],
               "explanation": "पेड़ (tree) is the name of a thing."
             },
             "hi": {
               "stem": "कौन-सा शब्द संज्ञा है?",
               "options": [
-                { "text": "पेड़", "correct": true },
-                { "text": "दौड़ना", "correct": false },
-                { "text": "सुंदर", "correct": false }
+                {
+                  "text": "पेड़",
+                  "correct": true
+                },
+                {
+                  "text": "दौड़ना",
+                  "correct": false
+                },
+                {
+                  "text": "सुंदर",
+                  "correct": false
+                }
               ],
               "explanation": "पेड़ एक वस्तु का नाम है।"
             },
             "gu": {
               "stem": "કયો શબ્દ संज्ञा છે?",
               "options": [
-                { "text": "पेड़", "correct": true },
-                { "text": "दौड़ना", "correct": false },
-                { "text": "सुंदर", "correct": false }
+                {
+                  "text": "पेड़",
+                  "correct": true
+                },
+                {
+                  "text": "दौड़ना",
+                  "correct": false
+                },
+                {
+                  "text": "सुंदर",
+                  "correct": false
+                }
               ],
               "explanation": "पेड़ (ઝાડ) એક વસ્તુનું નામ છે."
             }
@@ -152,27 +227,54 @@
             "en": {
               "stem": "Which is a व्यक्तिवाचक संज्ञा?",
               "options": [
-                { "text": "नदी", "correct": false },
-                { "text": "गंगा", "correct": true },
-                { "text": "पानी", "correct": false }
+                {
+                  "text": "नदी",
+                  "correct": false
+                },
+                {
+                  "text": "गंगा",
+                  "correct": true
+                },
+                {
+                  "text": "पानी",
+                  "correct": false
+                }
               ],
               "explanation": "गंगा names one particular river."
             },
             "hi": {
               "stem": "व्यक्तिवाचक संज्ञा कौन-सी है?",
               "options": [
-                { "text": "नदी", "correct": false },
-                { "text": "गंगा", "correct": true },
-                { "text": "पानी", "correct": false }
+                {
+                  "text": "नदी",
+                  "correct": false
+                },
+                {
+                  "text": "गंगा",
+                  "correct": true
+                },
+                {
+                  "text": "पानी",
+                  "correct": false
+                }
               ],
               "explanation": "गंगा एक ख़ास नदी का नाम है।"
             },
             "gu": {
               "stem": "व्यक्तिवाचक संज्ञा કઈ છે?",
               "options": [
-                { "text": "नदी", "correct": false },
-                { "text": "गंगा", "correct": true },
-                { "text": "पानी", "correct": false }
+                {
+                  "text": "नदी",
+                  "correct": false
+                },
+                {
+                  "text": "गंगा",
+                  "correct": true
+                },
+                {
+                  "text": "पानी",
+                  "correct": false
+                }
               ],
               "explanation": "गंगा એક ચોક્કસ નદીનું નામ છે."
             }
@@ -187,27 +289,54 @@
             "en": {
               "stem": "Which is a भाववाचक संज्ञा?",
               "options": [
-                { "text": "लड़का", "correct": false },
-                { "text": "किताब", "correct": false },
-                { "text": "बचपन", "correct": true }
+                {
+                  "text": "लड़का",
+                  "correct": false
+                },
+                {
+                  "text": "किताब",
+                  "correct": false
+                },
+                {
+                  "text": "बचपन",
+                  "correct": true
+                }
               ],
               "explanation": "बचपन (childhood) is a state you cannot touch."
             },
             "hi": {
               "stem": "भाववाचक संज्ञा कौन-सी है?",
               "options": [
-                { "text": "लड़का", "correct": false },
-                { "text": "किताब", "correct": false },
-                { "text": "बचपन", "correct": true }
+                {
+                  "text": "लड़का",
+                  "correct": false
+                },
+                {
+                  "text": "किताब",
+                  "correct": false
+                },
+                {
+                  "text": "बचपन",
+                  "correct": true
+                }
               ],
               "explanation": "बचपन एक अवस्था है जिसे छू नहीं सकते।"
             },
             "gu": {
               "stem": "भाववाचक संज्ञा કઈ છે?",
               "options": [
-                { "text": "लड़का", "correct": false },
-                { "text": "किताब", "correct": false },
-                { "text": "बचपन", "correct": true }
+                {
+                  "text": "लड़का",
+                  "correct": false
+                },
+                {
+                  "text": "किताब",
+                  "correct": false
+                },
+                {
+                  "text": "बचपन",
+                  "correct": true
+                }
               ],
               "explanation": "बचपन (બાળપણ) એક અવસ્થા છે જેને અડી ન શકાય."
             }
@@ -221,27 +350,54 @@
             "en": {
               "stem": "शहर is which kind of संज्ञा?",
               "options": [
-                { "text": "जातिवाचक", "correct": true },
-                { "text": "व्यक्तिवाचक", "correct": false },
-                { "text": "भाववाचक", "correct": false }
+                {
+                  "text": "जातिवाचक",
+                  "correct": true
+                },
+                {
+                  "text": "व्यक्तिवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "भाववाचक",
+                  "correct": false
+                }
               ],
               "explanation": "शहर (city) names a whole kind, not one city."
             },
             "hi": {
               "stem": "शहर कौन-सी संज्ञा है?",
               "options": [
-                { "text": "जातिवाचक", "correct": true },
-                { "text": "व्यक्तिवाचक", "correct": false },
-                { "text": "भाववाचक", "correct": false }
+                {
+                  "text": "जातिवाचक",
+                  "correct": true
+                },
+                {
+                  "text": "व्यक्तिवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "भाववाचक",
+                  "correct": false
+                }
               ],
               "explanation": "शहर पूरी जाति का नाम है, किसी एक शहर का नहीं।"
             },
             "gu": {
               "stem": "शहर કઈ સંજ્ઞા છે?",
               "options": [
-                { "text": "जातिवाचक", "correct": true },
-                { "text": "व्यक्तिवाचक", "correct": false },
-                { "text": "भाववाचक", "correct": false }
+                {
+                  "text": "जातिवाचक",
+                  "correct": true
+                },
+                {
+                  "text": "व्यक्तिवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "भाववाचक",
+                  "correct": false
+                }
               ],
               "explanation": "शहर (શહેર) આખી જાતિનું નામ છે, કોઈ એક શહેરનું નહીં."
             }

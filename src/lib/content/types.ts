@@ -1,5 +1,13 @@
 import type { Locale } from "@/lib/i18n/config";
-import type { FillBody, I18nText, LessonBody, McqBody, QuestionType } from "./schemas";
+import type {
+  FillBody,
+  I18nText,
+  LessonBody,
+  LessonSource,
+  McqBody,
+  QuestionType,
+  SummaryBody,
+} from "./schemas";
 
 export type { I18nText } from "./schemas";
 
@@ -43,6 +51,8 @@ export interface CatalogChapter {
   title: I18nText;
   ncertRef: string | null;
   source: string; // key into Catalog.sources
+  /** "Official NCERT chapter" link, where learners can read the full textbook text. */
+  officialUrl?: string;
   /** Size in bytes of each published language pack (for the Downloads screen). */
   packBytes: Partial<Record<Locale, number>>;
   concepts: CatalogConcept[];
@@ -63,11 +73,15 @@ export interface ChapterPack {
   chapter: string;
   lang: Locale;
   concepts: PackConcept[];
+  /** Stored chapter summary, glossary and flashcards (schema v2), when written. */
+  summary?: SummaryBody;
 }
 
 export interface PackConcept {
   slug: string;
   id: string;
+  /** Where the lesson's facts and images come from (schema v2). */
+  sources?: LessonSource[];
   /** Review state; only present in local preview packs. */
   status?: "pending_review" | "published" | "rejected";
   lesson: PackLesson;
@@ -82,9 +96,31 @@ export interface PackLesson {
   reviewedOn: string | null;
 }
 
+/** Tags carried into packs (schema v2); absent on older content. */
+interface QuestionMeta {
+  level?: 1 | 2 | 3;
+  cognitive?: "remember" | "understand" | "apply" | "analyse";
+}
+
 export type PackQuestion =
-  | { id: string; type: "mcq"; difficulty: number; check: boolean; body: McqBody }
-  | { id: string; type: "fill"; difficulty: number; check: boolean; body: FillBody };
+  | ({
+      id: string;
+      type: "mcq";
+      /** true_false: two options, True and False. */
+      format?: "mcq" | "true_false";
+      difficulty: number;
+      check: boolean;
+      body: McqBody;
+    } & QuestionMeta)
+  | ({
+      id: string;
+      type: "fill";
+      /** short: a typed answer to a question without a ___ blank. */
+      format?: "fill" | "short";
+      difficulty: number;
+      check: boolean;
+      body: FillBody;
+    } & QuestionMeta);
 
 // ---------------------------------------------------------------------------
 // Postgres rows (read by the reviewer screen through supabase-js, RLS applies)

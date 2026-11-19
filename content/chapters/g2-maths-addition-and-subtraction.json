@@ -1,0 +1,1327 @@
+{
+  "key": "g2-maths-addition-and-subtraction",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "maths",
+  "number": 3,
+  "title": {
+    "en": "Addition and Subtraction",
+    "hi": "जोड़ और घटाना",
+    "gu": "સરવાળો અને બાદબાકી"
+  },
+  "ncert_ref": "Joyful Mathematics (Class 2): addition and subtraction learning outcomes",
+  "source": "ncert-joyful-mathematics",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "Adding puts things together. The answer is the sum.",
+        "Count on from the bigger number to add small numbers.",
+        "Add ones first, then tens. Carry a ten when ones make 10 or more.",
+        "Subtracting takes away. The answer is the difference.",
+        "Break a ten when there are not enough ones.",
+        "Check a subtraction by adding the answer back."
+      ],
+      "glossary": [
+        {
+          "term": "sum",
+          "meaning": "the answer of an addition"
+        },
+        {
+          "term": "difference",
+          "meaning": "the answer of a subtraction"
+        },
+        {
+          "term": "carry",
+          "meaning": "move a new ten to the tens place"
+        },
+        {
+          "term": "break a ten",
+          "meaning": "change 1 ten into 10 ones"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "What does + mean?",
+          "back": "Add"
+        },
+        {
+          "front": "What does − mean?",
+          "back": "Take away"
+        },
+        {
+          "front": "6 + 3 = ?",
+          "back": "9"
+        },
+        {
+          "front": "Start counting on from…",
+          "back": "the bigger number"
+        },
+        {
+          "front": "What do you add first, ones or tens?",
+          "back": "Ones"
+        },
+        {
+          "front": "8 ones + 7 ones = ?",
+          "back": "1 ten and 5 ones"
+        },
+        {
+          "front": "40 − 20 = ?",
+          "back": "20"
+        },
+        {
+          "front": "How do you check 50 − 18 = 32?",
+          "back": "Add 32 + 18"
+        },
+        {
+          "front": "A ten has how many ones?",
+          "back": "10"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g2-maths-add-counting-on",
+      "title": {
+        "en": "Adding by counting on",
+        "hi": "आगे गिनकर जोड़ना",
+        "gu": "આગળ ગણીને સરવાળો"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-counting-to-nine"],
+      "lesson": {
+        "en": {
+          "objectives": ["Add two small numbers by counting on", "Use a number line to add"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Adding** means putting things together. We find how many in all.\n\nThe sign **+** means add. The sign **=** means is the same as."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [5, 3],
+                "shape": "dot"
+              },
+              "alt": "Five dots and three dots",
+              "caption": "5 dots and 3 dots make 8 dots."
+            },
+            {
+              "type": "text",
+              "title": "Count on",
+              "text": "Start with the bigger number. Then count on. For 5 + 3, say 5. Then say 6, 7, 8. The answer is 8."
+            },
+            {
+              "type": "example",
+              "problem": "Meena has 6 mangoes. Her dadi gives her 3 more. How many now?",
+              "steps": ["Start at 6.", "Count on 3: 7, 8, 9."],
+              "answer": "Meena has 9 mangoes.",
+              "calc": [
+                {
+                  "expr": "6 + 3",
+                  "equals": "9"
+                }
+              ]
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 0,
+                "to": 12,
+                "marks": [7, 11],
+                "jumps": [
+                  {
+                    "from": 7,
+                    "to": 8
+                  },
+                  {
+                    "from": 8,
+                    "to": 9
+                  },
+                  {
+                    "from": 9,
+                    "to": 10
+                  },
+                  {
+                    "from": 10,
+                    "to": 11
+                  }
+                ]
+              },
+              "alt": "A number line with four jumps from 7 to 11",
+              "caption": "7 + 4: four jumps from 7 land on 11."
+            },
+            {
+              "type": "example",
+              "problem": "Find 7 + 4 on the number line.",
+              "steps": ["Put your finger on 7.", "Jump 4 times: 8, 9, 10, 11."],
+              "answer": "7 + 4 = 11",
+              "calc": [
+                {
+                  "expr": "7 + 4",
+                  "equals": "11"
+                }
+              ]
+            },
+            {
+              "type": "activity",
+              "title": "Stones in a heap",
+              "text": "Take 4 stones and 5 stones. Put them in one heap. Count them all. Now count on from 5 instead. Do you get the same answer?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "add",
+              "meaning": "put together to find how many in all"
+            },
+            {
+              "term": "sum",
+              "meaning": "the answer when we add"
+            },
+            {
+              "term": "count on",
+              "meaning": "start from a number and count forward"
+            }
+          ],
+          "common_mistakes": [
+            "Counting the first number again. For 5 + 3, do not say 5, 6, 7. Start counting on from 6.",
+            "Starting from the smaller number. It works, but it takes longer."
+          ],
+          "local_example": "At the weekly haat, a vendor has 8 bananas on his cart. He adds 5 more. Count on from 8: 9, 10, 11, 12, 13. He has 13 bananas."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "4+3",
+              "equals": "7"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "4 + 3 = ___",
+              "answer": "7",
+              "hint": "Start at 4. Count on 3.",
+              "explanation": "Count on from 4: 5, 6, 7."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Ravi has 5 pencils. He gets 2 more. How many pencils?",
+              "options": [
+                {
+                  "text": "6",
+                  "correct": false
+                },
+                {
+                  "text": "7",
+                  "correct": true
+                },
+                {
+                  "text": "8",
+                  "correct": false
+                }
+              ],
+              "hint": "Count on from 5.",
+              "explanation": "5, then 6, 7. Ravi has 7 pencils."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "8+5",
+              "equals": "13"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "8 + 5 = ___",
+              "answer": "13",
+              "hint": "Start at 8. Count on 5.",
+              "explanation": "9, 10, 11, 12, 13."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "2+6",
+              "equals": "8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "2 + 6 = ___",
+              "answer": "8",
+              "hint": "Start at the bigger number, 6.",
+              "explanation": "6, then 7, 8."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "5 + 3 is the same as 3 + 5.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Try both ways.",
+              "explanation": "Both make 8. Order does not change the sum."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which sign means add?",
+              "options": [
+                {
+                  "text": "+",
+                  "correct": true
+                },
+                {
+                  "text": "−",
+                  "correct": false
+                },
+                {
+                  "text": "=",
+                  "correct": false
+                }
+              ],
+              "hint": "It looks like a cross.",
+              "explanation": "+ means add."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "9+4",
+              "equals": "13"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "9 + 4 = ___",
+              "answer": "13",
+              "hint": "Count on 4 from 9.",
+              "explanation": "10, 11, 12, 13."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "6+5",
+              "equals": "11"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A hen lays 6 eggs on Monday and 5 on Tuesday. How many eggs in all?",
+              "answer": "11",
+              "hint": "Add 6 and 5.",
+              "explanation": "6 + 5 = 11 eggs."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "To find 7 + 2, where should you start counting on?",
+              "options": [
+                {
+                  "text": "From 2",
+                  "correct": false
+                },
+                {
+                  "text": "From 7",
+                  "correct": true
+                },
+                {
+                  "text": "From 0",
+                  "correct": false
+                }
+              ],
+              "hint": "Start at the bigger number.",
+              "explanation": "Start at 7 and count on 2: 8, 9."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "3+4+5",
+              "equals": "12"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "3 + 4 + 5 = ___",
+              "answer": "12",
+              "hint": "Add two numbers first.",
+              "explanation": "3 + 4 = 7. Then 7 + 5 = 12."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "calc": [
+            {
+              "expr": "6+3",
+              "equals": "9"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Asha says 6 + 3 = 10. What did she do wrong? Give the right answer.",
+              "answer": "9",
+              "hint": "Count on from 6 slowly.",
+              "explanation": "She counted one extra. 6, then 7, 8, 9. The answer is 9."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which two numbers make 10?",
+              "options": [
+                {
+                  "text": "4 and 5",
+                  "correct": false
+                },
+                {
+                  "text": "7 and 3",
+                  "correct": true
+                },
+                {
+                  "text": "8 and 3",
+                  "correct": false
+                }
+              ],
+              "hint": "Add each pair.",
+              "explanation": "7 + 3 = 10. The others make 9 and 11."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        },
+        {
+          "title": "Wikipedia: Addition",
+          "url": "https://en.wikipedia.org/wiki/Addition",
+          "licence": "CC BY-SA 4.0",
+          "author": "Wikipedia contributors",
+          "attribution": "Facts checked against the Wikipedia article \"Addition\" (CC BY-SA 4.0). No text copied; EduReach text is original.",
+          "status": "checked"
+        },
+        {
+          "title": "Wikipedia: Subtraction",
+          "url": "https://en.wikipedia.org/wiki/Subtraction",
+          "licence": "CC BY-SA 4.0",
+          "author": "Wikipedia contributors",
+          "attribution": "Facts checked against the Wikipedia article \"Subtraction\" (CC BY-SA 4.0). No text copied; EduReach text is original.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-maths-add-tens-ones",
+      "title": {
+        "en": "Adding tens and ones",
+        "hi": "दहाई और इकाई जोड़ना",
+        "gu": "દશક અને એકમ ઉમેરવા"
+      },
+      "est_minutes": 10,
+      "prerequisites": ["g2-maths-add-counting-on", "g2-maths-tens-and-ones"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Add two-digit numbers by adding ones, then tens",
+            "Make a new ten when ones are 10 or more"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A number like 34 has 3 tens and 4 ones.\n\nTo add 34 + 25, add the ones first. Then add the tens."
+            },
+            {
+              "type": "example",
+              "problem": "Add 34 + 25.",
+              "steps": ["Ones: 4 + 5 = 9.", "Tens: 3 + 2 = 5 tens.", "5 tens and 9 ones make 59."],
+              "answer": "34 + 25 = 59",
+              "calc": [
+                {
+                  "expr": "34 + 25",
+                  "equals": "59"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Making a new ten",
+              "text": "Sometimes the ones make 10 or more. Then we make a new ten. We carry it to the tens."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [10, 6],
+                "shape": "square"
+              },
+              "alt": "One full row of ten squares and six more squares",
+              "caption": "8 ones + 8 ones = 16 ones = 1 ten and 6 ones."
+            },
+            {
+              "type": "example",
+              "problem": "Add 48 + 28.",
+              "steps": [
+                "Ones: 8 + 8 = 16.",
+                "16 ones = 1 ten and 6 ones. Write 6. Carry 1 ten.",
+                "Tens: 4 + 2 + 1 = 7 tens."
+              ],
+              "answer": "48 + 28 = 76",
+              "calc": [
+                {
+                  "expr": "48 + 28",
+                  "equals": "76"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Always add the ones first. Then you know if you must carry a ten."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "tens",
+              "meaning": "groups of ten"
+            },
+            {
+              "term": "ones",
+              "meaning": "single things, less than ten"
+            },
+            {
+              "term": "carry",
+              "meaning": "move a new ten to the tens place"
+            }
+          ],
+          "common_mistakes": [
+            "Adding the tens first and forgetting the carried ten.",
+            "Writing 16 in the ones place. Only 6 goes there. The 1 is a ten."
+          ],
+          "local_example": "A school has 37 bags of rice and gets 25 more. Ones: 7 + 5 = 12, so carry 1 ten. Tens: 3 + 2 + 1 = 6. The school has 62 bags."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "23+14",
+              "equals": "37"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "23 + 14 = ___",
+              "answer": "37",
+              "hint": "Add ones, then tens.",
+              "explanation": "Ones: 3 + 4 = 7. Tens: 2 + 1 = 3. So 37."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "36+27",
+              "equals": "63"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "36 + 27 = ___",
+              "answer": "63",
+              "hint": "6 + 7 is more than 10.",
+              "explanation": "Ones: 6 + 7 = 13. Write 3, carry 1. Tens: 3 + 2 + 1 = 6. So 63."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "In 45 + 38, the ones make 13. What do you carry to the tens?",
+              "options": [
+                {
+                  "text": "1 ten",
+                  "correct": true
+                },
+                {
+                  "text": "3 tens",
+                  "correct": false
+                },
+                {
+                  "text": "13 tens",
+                  "correct": false
+                }
+              ],
+              "hint": "13 = 1 ten and 3 ones.",
+              "explanation": "Carry 1 ten. Write 3 in the ones place."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "40+30",
+              "equals": "70"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "40 + 30 = ___",
+              "answer": "70",
+              "hint": "4 tens and 3 tens.",
+              "explanation": "4 tens + 3 tens = 7 tens = 70."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "52+6",
+              "equals": "58"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "52 + 6 = ___",
+              "answer": "58",
+              "hint": "Add only the ones.",
+              "explanation": "2 + 6 = 8 ones. Tens stay 5. So 58."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "We add the ones first.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Look at the steps in the lesson.",
+              "explanation": "Yes. Ones first, then tens."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "29+45",
+              "equals": "74"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "29 + 45 = ___",
+              "answer": "74",
+              "hint": "Ones: 9 + 5.",
+              "explanation": "9 + 5 = 14. Write 4, carry 1. Tens: 2 + 4 + 1 = 7. So 74."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "38+17",
+              "equals": "55"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A bus has 38 people. 17 more get on. How many people now?",
+              "answer": "55",
+              "hint": "Add 38 and 17.",
+              "explanation": "Ones: 8 + 7 = 15. Carry 1. Tens: 3 + 1 + 1 = 5. So 55 people."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "How many tens are in 70?",
+              "options": [
+                {
+                  "text": "7",
+                  "correct": true
+                },
+                {
+                  "text": "70",
+                  "correct": false
+                },
+                {
+                  "text": "10",
+                  "correct": false
+                }
+              ],
+              "hint": "70 = ? tens.",
+              "explanation": "70 is 7 tens."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "47+47",
+              "equals": "94"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "47 + 47 = ___",
+              "answer": "94",
+              "hint": "Ones: 7 + 7 = 14.",
+              "explanation": "Write 4, carry 1. Tens: 4 + 4 + 1 = 9. So 94."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Sita wrote 35 + 28 = 513. Her answer is right.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Is 513 more than 100?",
+              "explanation": "Wrong. 5 + 8 = 13, so write 3 and carry 1. 3 + 2 + 1 = 6. The answer is 63."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "26+19",
+              "equals": "45"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Raju has 26 marbles. Mohan has 19 more than Raju. How many does Mohan have?",
+              "answer": "45",
+              "hint": "Add 19 to 26.",
+              "explanation": "26 + 19: ones 6 + 9 = 15, carry 1; tens 2 + 1 + 1 = 4. Mohan has 45."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        },
+        {
+          "title": "Wikipedia: Addition",
+          "url": "https://en.wikipedia.org/wiki/Addition",
+          "licence": "CC BY-SA 4.0",
+          "author": "Wikipedia contributors",
+          "attribution": "Facts checked against the Wikipedia article \"Addition\" (CC BY-SA 4.0). No text copied; EduReach text is original.",
+          "status": "checked"
+        },
+        {
+          "title": "Wikipedia: Subtraction",
+          "url": "https://en.wikipedia.org/wiki/Subtraction",
+          "licence": "CC BY-SA 4.0",
+          "author": "Wikipedia contributors",
+          "attribution": "Facts checked against the Wikipedia article \"Subtraction\" (CC BY-SA 4.0). No text copied; EduReach text is original.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-maths-subtract-take-away",
+      "title": {
+        "en": "Taking away (subtraction)",
+        "hi": "घटाना",
+        "gu": "બાદબાકી"
+      },
+      "est_minutes": 10,
+      "prerequisites": ["g2-maths-add-counting-on", "g2-maths-tens-and-ones"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Subtract by taking away or counting back",
+            "Subtract two-digit numbers, breaking a ten when needed",
+            "Check a subtraction by adding"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Subtracting** means taking away. We find how many are left.\n\nThe sign **−** means take away."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 0,
+                "to": 12,
+                "marks": [9, 6],
+                "jumps": [
+                  {
+                    "from": 9,
+                    "to": 8
+                  },
+                  {
+                    "from": 8,
+                    "to": 7
+                  },
+                  {
+                    "from": 7,
+                    "to": 6
+                  }
+                ]
+              },
+              "alt": "A number line with three jumps back from 9 to 6",
+              "caption": "9 − 3: three jumps back land on 6."
+            },
+            {
+              "type": "example",
+              "problem": "There are 9 birds on a wire. 3 fly away. How many are left?",
+              "steps": ["Start at 9.", "Count back 3: 8, 7, 6."],
+              "answer": "6 birds are left.",
+              "calc": [
+                {
+                  "expr": "9 - 3",
+                  "equals": "6"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "title": "Two-digit numbers",
+              "text": "For big numbers, take away the ones first. Then take away the tens.\n\nIf there are not enough ones, break one ten into 10 ones."
+            },
+            {
+              "type": "example",
+              "problem": "Find 52 − 27.",
+              "steps": [
+                "Ones: 2 is less than 7. Break 1 ten.",
+                "Now 4 tens and 12 ones.",
+                "Ones: 12 − 7 = 5.",
+                "Tens: 4 − 2 = 2."
+              ],
+              "answer": "52 − 27 = 25",
+              "calc": [
+                {
+                  "expr": "52 - 27",
+                  "equals": "25"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Check your answer by adding. 25 + 27 = 52. It matches, so 25 is right."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "subtract",
+              "meaning": "take away to find how many are left"
+            },
+            {
+              "term": "difference",
+              "meaning": "the answer when we subtract"
+            },
+            {
+              "term": "break a ten",
+              "meaning": "change 1 ten into 10 ones"
+            }
+          ],
+          "common_mistakes": [
+            "Taking the smaller ones digit from the bigger one. For 52 − 27, do not do 7 − 2. Break a ten instead.",
+            "Forgetting that the tens digit is now one less after breaking a ten."
+          ],
+          "local_example": "A farmer picks 45 tomatoes. He sells 18 at the market. Ones: break a ten, 15 − 8 = 7. Tens: 3 − 1 = 2. He has 27 tomatoes left."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "8-3",
+              "equals": "5"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "8 − 3 = ___",
+              "answer": "5",
+              "hint": "Count back 3 from 8.",
+              "explanation": "8, then 7, 6, 5."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "64-21",
+              "equals": "43"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "64 − 21 = ___",
+              "answer": "43",
+              "hint": "Ones, then tens.",
+              "explanation": "4 − 1 = 3. 6 − 2 = 4. So 43."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "43-18",
+              "equals": "25"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "43 − 18 = ___",
+              "answer": "25",
+              "hint": "3 is less than 8. Break a ten.",
+              "explanation": "13 − 8 = 5. Tens: 3 − 1 = 2. So 25."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "10-4",
+              "equals": "6"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "10 − 4 = ___",
+              "answer": "6",
+              "hint": "Count back 4.",
+              "explanation": "9, 8, 7, 6."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which sign means take away?",
+              "options": [
+                {
+                  "text": "+",
+                  "correct": false
+                },
+                {
+                  "text": "−",
+                  "correct": true
+                },
+                {
+                  "text": "×",
+                  "correct": false
+                }
+              ],
+              "hint": "It is a short line.",
+              "explanation": "− means take away."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "When we take away, the answer is less than the first number.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Think of birds flying away.",
+              "explanation": "Taking away leaves fewer, so the answer is smaller."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "75-30",
+              "equals": "45"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "75 − 30 = ___",
+              "answer": "45",
+              "hint": "Take 3 tens from 7 tens.",
+              "explanation": "7 tens − 3 tens = 4 tens. Ones stay 5. So 45."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "32-9",
+              "equals": "23"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A class has 32 children. 9 are absent. How many are present?",
+              "answer": "23",
+              "hint": "Find 32 − 9.",
+              "explanation": "Break a ten: 12 − 9 = 3. Tens: 2. So 23 children."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "To check 50 − 18 = 32, you can do…",
+              "options": [
+                {
+                  "text": "32 + 18",
+                  "correct": true
+                },
+                {
+                  "text": "32 − 18",
+                  "correct": false
+                },
+                {
+                  "text": "50 + 18",
+                  "correct": false
+                }
+              ],
+              "hint": "Add the answer and the number taken away.",
+              "explanation": "32 + 18 = 50, so the answer is right."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "91-46",
+              "equals": "45"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "91 − 46 = ___",
+              "answer": "45",
+              "hint": "Break a ten for the ones.",
+              "explanation": "11 − 6 = 5. Tens: 8 − 4 = 4. So 45."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "calc": [
+            {
+              "expr": "61-25",
+              "equals": "36"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Gopal did 61 − 25 and got 44. Find his mistake and the right answer.",
+              "answer": "36",
+              "hint": "He took 1 from 5. He should break a ten.",
+              "explanation": "11 − 5 = 6, tens 5 − 2 = 3. The answer is 36."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "80-35",
+              "equals": "45"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Mina had ₹80. She bought a book for ₹35. How much is left?",
+              "answer": "45",
+              "hint": "Find 80 − 35.",
+              "explanation": "Break a ten: 10 − 5 = 5. Tens: 7 − 3 = 4. ₹45 is left."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        },
+        {
+          "title": "Wikipedia: Addition",
+          "url": "https://en.wikipedia.org/wiki/Addition",
+          "licence": "CC BY-SA 4.0",
+          "author": "Wikipedia contributors",
+          "attribution": "Facts checked against the Wikipedia article \"Addition\" (CC BY-SA 4.0). No text copied; EduReach text is original.",
+          "status": "checked"
+        },
+        {
+          "title": "Wikipedia: Subtraction",
+          "url": "https://en.wikipedia.org/wiki/Subtraction",
+          "licence": "CC BY-SA 4.0",
+          "author": "Wikipedia contributors",
+          "attribution": "Facts checked against the Wikipedia article \"Subtraction\" (CC BY-SA 4.0). No text copied; EduReach text is original.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

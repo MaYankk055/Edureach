@@ -26,6 +26,8 @@ import { validateRepo, type RawRepo, type Repo } from "@/lib/content/pipeline/va
 const ROOT = process.cwd();
 const PACKS = join(ROOT, "public/content");
 const PREVIEW = join(ROOT, "public/content-preview");
+/** Beta packs: everything, drafts marked with their review status (the learner "Beta" toggle). */
+const BETA = join(ROOT, "public/content-beta");
 const SQL_OUT = join(ROOT, "supabase/content/content.sql");
 
 const rel = (p: string) => relative(ROOT, p);
@@ -119,6 +121,10 @@ async function main() {
       // and every normal build deletes them so they can never be deployed.
       rmSync(PREVIEW, { recursive: true, force: true });
       if (values.preview) writeOutputs(PREVIEW, buildPacks(repo, { preview: true }));
+      // Beta packs are deployed on purpose (owner decision, 2026-11-19): learners can turn on
+      // "Beta – AI-generated, awaiting teacher review" in Settings. Every draft is marked.
+      rmSync(BETA, { recursive: true, force: true });
+      writeOutputs(BETA, buildPacks(repo, { preview: true }));
       const bytes = [...packs.values()].reduce((n, s) => n + Buffer.byteLength(s), 0);
       console.log(
         `Built ${packs.size} pack file(s) (${Math.round(bytes / 1024)} KB) in ${rel(PACKS)}/ and ${rel(SQL_OUT)}.` +
@@ -242,6 +248,35 @@ async function publish(dryRun: boolean) {
   const { url, key } = serviceClientEnv();
   const { createClient } = await import("@supabase/supabase-js");
   const sb = createClient(url, key, { auth: { persistSession: false } });
+  // Chapter numbers are unique per subject. When the tree renumbers chapters, an upsert could
+  // collide with a row that hasn't moved yet, so first park every chapter that already exists
+  // at number + 100, then write the final numbers.
+  const { data: existing, error: readErr } = await sb
+    .from("chapters")
+    .select("id, subject_id, number, title_i18n, ncert_ref");
+  if (readErr) throw new Error(`reading chapters failed: ${readErr.message}`);
+  if (existing?.length) {
+    const park = {
+      board: payload.board,
+      sources: [],
+      subjects: [],
+      chapters: existing.map((c) => ({
+        id: c.id,
+        subject_id: c.subject_id,
+        number: (c.number % 100) + 100,
+        title: c.title_i18n,
+        ncert_ref: c.ncert_ref,
+      })),
+      concepts: [],
+      prerequisites: [],
+      lessons: [],
+      questions: [],
+      reviews: [],
+      chunks: [],
+    };
+    const { error: parkErr } = await sb.rpc("content_publish", { p: park });
+    if (parkErr) throw new Error(`content_publish (renumber step) failed: ${parkErr.message}`);
+  }
   const { data, error } = await sb.rpc("content_publish", { p: payload });
   if (error) throw new Error(`content_publish failed: ${error.message}`);
   console.log(`Published to ${new URL(url).hostname}:`, data);

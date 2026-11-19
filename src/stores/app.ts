@@ -18,11 +18,14 @@ interface AppState {
   pendingClassCode: string | null;
   /** Light, dark or follow the phone. Per device, so it applies before anyone signs in. */
   theme: ThemeChoice;
+  /** Show AI drafts awaiting teacher review, clearly labelled (demo; off by default). */
+  betaContent: boolean;
   setActiveProfile: (id: string | null) => void;
   setDeviceLocale: (l: Locale) => void;
   setSession: (s: Session | null) => void;
   setPendingClassCode: (code: string | null) => void;
   setTheme: (t: ThemeChoice) => void;
+  setBetaContent: (on: boolean) => void;
 }
 
 export const useApp = create<AppState>()(
@@ -34,11 +37,13 @@ export const useApp = create<AppState>()(
       authReady: false,
       pendingClassCode: null,
       theme: "system",
+      betaContent: false,
       setActiveProfile: (id) => set({ activeProfileId: id }),
       setDeviceLocale: (deviceLocale) => set({ deviceLocale }),
       setSession: (session) => set({ session, authReady: true }),
       setPendingClassCode: (pendingClassCode) => set({ pendingClassCode }),
       setTheme: (theme) => set({ theme }),
+      setBetaContent: (betaContent) => set({ betaContent }),
     }),
     {
       name: "edureach-app",
@@ -48,6 +53,7 @@ export const useApp = create<AppState>()(
         deviceLocale: s.deviceLocale,
         pendingClassCode: s.pendingClassCode,
         theme: s.theme,
+        betaContent: s.betaContent,
       }),
     },
   ),

@@ -3,7 +3,7 @@
   "board": "CBSE",
   "grade": 10,
   "subject": "english",
-  "number": 1,
+  "number": 3,
   "title": {
     "en": "Active and passive voice",
     "hi": "कर्तृवाच्य और कर्मवाच्य (अंग्रेज़ी)",
@@ -12,7 +12,11 @@
   "ncert_ref": "NCERT English (Class 10) grammar: active and passive voice",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g10-english-voice",
@@ -55,8 +59,14 @@
             }
           ],
           "key_terms": [
-            { "term": "active voice", "meaning": "the subject does the action" },
-            { "term": "passive voice", "meaning": "the subject receives the action" },
+            {
+              "term": "active voice",
+              "meaning": "the subject does the action"
+            },
+            {
+              "term": "passive voice",
+              "meaning": "the subject receives the action"
+            },
             {
               "term": "past participle",
               "meaning": "the verb form used in the passive: written, made, seen"
@@ -94,8 +104,14 @@
             }
           ],
           "key_terms": [
-            { "term": "active voice (कर्तृवाच्य)", "meaning": "कर्ता काम करता है" },
-            { "term": "passive voice (कर्मवाच्य)", "meaning": "कर्ता पर काम होता है" },
+            {
+              "term": "active voice (कर्तृवाच्य)",
+              "meaning": "कर्ता काम करता है"
+            },
+            {
+              "term": "passive voice (कर्मवाच्य)",
+              "meaning": "कर्ता पर काम होता है"
+            },
             {
               "term": "past participle",
               "meaning": "passive में आने वाला क्रिया रूप: written, made, seen"
@@ -133,8 +149,14 @@
             }
           ],
           "key_terms": [
-            { "term": "active voice (કર્તરિ)", "meaning": "કર્તા ક્રિયા કરે છે" },
-            { "term": "passive voice (કર્મણિ)", "meaning": "કર્તા પર ક્રિયા થાય છે" },
+            {
+              "term": "active voice (કર્તરિ)",
+              "meaning": "કર્તા ક્રિયા કરે છે"
+            },
+            {
+              "term": "passive voice (કર્મણિ)",
+              "meaning": "કર્તા પર ક્રિયા થાય છે"
+            },
             {
               "term": "past participle",
               "meaning": "passive માં આવતું ક્રિયાપદ રૂપ: written, made, seen"
@@ -152,27 +174,54 @@
             "en": {
               "stem": "Which sentence is in the passive voice?",
               "options": [
-                { "text": "Meena sings a song.", "correct": false },
-                { "text": "The song is sung by Meena.", "correct": true },
-                { "text": "Meena is singing.", "correct": false }
+                {
+                  "text": "Meena sings a song.",
+                  "correct": false
+                },
+                {
+                  "text": "The song is sung by Meena.",
+                  "correct": true
+                },
+                {
+                  "text": "Meena is singing.",
+                  "correct": false
+                }
               ],
               "explanation": "The subject (the song) receives the action, and the verb is is + sung."
             },
             "hi": {
               "stem": "कौन-सा वाक्य passive voice में है?",
               "options": [
-                { "text": "Meena sings a song.", "correct": false },
-                { "text": "The song is sung by Meena.", "correct": true },
-                { "text": "Meena is singing.", "correct": false }
+                {
+                  "text": "Meena sings a song.",
+                  "correct": false
+                },
+                {
+                  "text": "The song is sung by Meena.",
+                  "correct": true
+                },
+                {
+                  "text": "Meena is singing.",
+                  "correct": false
+                }
               ],
               "explanation": "कर्ता (the song) पर काम होता है, और क्रिया is + sung है।"
             },
             "gu": {
               "stem": "કયું વાક્ય passive voice માં છે?",
               "options": [
-                { "text": "Meena sings a song.", "correct": false },
-                { "text": "The song is sung by Meena.", "correct": true },
-                { "text": "Meena is singing.", "correct": false }
+                {
+                  "text": "Meena sings a song.",
+                  "correct": false
+                },
+                {
+                  "text": "The song is sung by Meena.",
+                  "correct": true
+                },
+                {
+                  "text": "Meena is singing.",
+                  "correct": false
+                }
               ],
               "explanation": "કર્તા (the song) પર ક્રિયા થાય છે, અને ક્રિયાપદ is + sung છે."
             }
@@ -213,27 +262,54 @@
             "en": {
               "stem": "Active: They make toys in this factory. Passive: Toys ___ in this factory.",
               "options": [
-                { "text": "was made", "correct": false },
-                { "text": "is made", "correct": false },
-                { "text": "are made", "correct": true }
+                {
+                  "text": "was made",
+                  "correct": false
+                },
+                {
+                  "text": "is made",
+                  "correct": false
+                },
+                {
+                  "text": "are made",
+                  "correct": true
+                }
               ],
               "explanation": "Simple present, plural subject (toys): are made."
             },
             "hi": {
               "stem": "Active: They make toys in this factory. Passive: Toys ___ in this factory.",
               "options": [
-                { "text": "was made", "correct": false },
-                { "text": "is made", "correct": false },
-                { "text": "are made", "correct": true }
+                {
+                  "text": "was made",
+                  "correct": false
+                },
+                {
+                  "text": "is made",
+                  "correct": false
+                },
+                {
+                  "text": "are made",
+                  "correct": true
+                }
               ],
               "explanation": "Simple present, बहुवचन कर्ता (toys): are made।"
             },
             "gu": {
               "stem": "Active: They make toys in this factory. Passive: Toys ___ in this factory.",
               "options": [
-                { "text": "was made", "correct": false },
-                { "text": "is made", "correct": false },
-                { "text": "are made", "correct": true }
+                {
+                  "text": "was made",
+                  "correct": false
+                },
+                {
+                  "text": "is made",
+                  "correct": false
+                },
+                {
+                  "text": "are made",
+                  "correct": true
+                }
               ],
               "explanation": "Simple present, બહુવચન કર્તા (toys): are made."
             }
@@ -269,27 +345,54 @@
             "en": {
               "stem": "\"My phone was stolen.\" Why is the passive used here?",
               "options": [
-                { "text": "The doer is not known", "correct": true },
-                { "text": "The phone did the action", "correct": false },
-                { "text": "It is the future tense", "correct": false }
+                {
+                  "text": "The doer is not known",
+                  "correct": true
+                },
+                {
+                  "text": "The phone did the action",
+                  "correct": false
+                },
+                {
+                  "text": "It is the future tense",
+                  "correct": false
+                }
               ],
               "explanation": "We don't know who stole it, so the passive puts the focus on the phone."
             },
             "hi": {
               "stem": "\"My phone was stolen.\" यहाँ passive क्यों है?",
               "options": [
-                { "text": "काम करने वाला पता नहीं है", "correct": true },
-                { "text": "फ़ोन ने काम किया", "correct": false },
-                { "text": "यह भविष्यकाल है", "correct": false }
+                {
+                  "text": "काम करने वाला पता नहीं है",
+                  "correct": true
+                },
+                {
+                  "text": "फ़ोन ने काम किया",
+                  "correct": false
+                },
+                {
+                  "text": "यह भविष्यकाल है",
+                  "correct": false
+                }
               ],
               "explanation": "हमें नहीं पता किसने चुराया, इसलिए passive से ध्यान फ़ोन पर रहता है।"
             },
             "gu": {
               "stem": "\"My phone was stolen.\" અહીં passive કેમ છે?",
               "options": [
-                { "text": "ક્રિયા કરનાર ખબર નથી", "correct": true },
-                { "text": "ફોને ક્રિયા કરી", "correct": false },
-                { "text": "આ ભવિષ્યકાળ છે", "correct": false }
+                {
+                  "text": "ક્રિયા કરનાર ખબર નથી",
+                  "correct": true
+                },
+                {
+                  "text": "ફોને ક્રિયા કરી",
+                  "correct": false
+                },
+                {
+                  "text": "આ ભવિષ્યકાળ છે",
+                  "correct": false
+                }
               ],
               "explanation": "કોણે ચોર્યો તે ખબર નથી, તેથી passive થી ધ્યાન ફોન પર રહે છે."
             }

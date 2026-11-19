@@ -3,16 +3,28 @@
   "board": "CBSE",
   "grade": 1,
   "subject": "maths",
-  "number": 1,
-  "title": { "en": "Numbers up to 9", "hi": "9 तक की संख्याएँ", "gu": "9 સુધીની સંખ્યાઓ" },
+  "number": 31,
+  "title": {
+    "en": "Numbers up to 9",
+    "hi": "9 तक की संख्याएँ",
+    "gu": "9 સુધીની સંખ્યાઓ"
+  },
   "ncert_ref": "Joyful Mathematics (Class 1): counting and comparing numbers up to 9",
   "source": "ncert-joyful-mathematics",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g1-maths-counting-to-nine",
-      "title": { "en": "Counting up to 9", "hi": "9 तक गिनती", "gu": "9 સુધી ગણતરી" },
+      "title": {
+        "en": "Counting up to 9",
+        "hi": "9 तक गिनती",
+        "gu": "9 સુધી ગણતરી"
+      },
       "est_minutes": 5,
       "prerequisites": [],
       "lesson": {
@@ -25,7 +37,11 @@
             },
             {
               "type": "visual",
-              "visual": { "kind": "count", "groups": [5], "shape": "dot" },
+              "visual": {
+                "kind": "count",
+                "groups": [5],
+                "shape": "dot"
+              },
               "alt": "Five dots in a row",
               "caption": "1, 2, 3, 4, 5. There are 5 dots."
             },
@@ -45,7 +61,11 @@
             },
             {
               "type": "visual",
-              "visual": { "kind": "count", "groups": [9], "shape": "star" },
+              "visual": {
+                "kind": "count",
+                "groups": [9],
+                "shape": "star"
+              },
               "alt": "Nine stars in a row",
               "caption": "Count the stars. There are 9."
             },
@@ -56,8 +76,14 @@
             }
           ],
           "key_terms": [
-            { "term": "count", "meaning": "say numbers in order to find how many" },
-            { "term": "number", "meaning": "a word or sign that tells how many" }
+            {
+              "term": "count",
+              "meaning": "say numbers in order to find how many"
+            },
+            {
+              "term": "number",
+              "meaning": "a word or sign that tells how many"
+            }
           ]
         },
         "hi": {
@@ -69,7 +95,11 @@
             },
             {
               "type": "visual",
-              "visual": { "kind": "count", "groups": [5], "shape": "dot" },
+              "visual": {
+                "kind": "count",
+                "groups": [5],
+                "shape": "dot"
+              },
               "alt": "एक पंक्ति में पाँच बिंदु",
               "caption": "1, 2, 3, 4, 5. यहाँ 5 बिंदु हैं।"
             },
@@ -89,7 +119,11 @@
             },
             {
               "type": "visual",
-              "visual": { "kind": "count", "groups": [9], "shape": "star" },
+              "visual": {
+                "kind": "count",
+                "groups": [9],
+                "shape": "star"
+              },
               "alt": "एक पंक्ति में नौ तारे",
               "caption": "तारे गिनो। यहाँ 9 तारे हैं।"
             },
@@ -100,8 +134,14 @@
             }
           ],
           "key_terms": [
-            { "term": "गिनना", "meaning": "कितनी चीज़ें हैं, यह जानने के लिए संख्याएँ क्रम से बोलना" },
-            { "term": "संख्या", "meaning": "एक शब्द या चिह्न जो बताता है कि कितने हैं" }
+            {
+              "term": "गिनना",
+              "meaning": "कितनी चीज़ें हैं, यह जानने के लिए संख्याएँ क्रम से बोलना"
+            },
+            {
+              "term": "संख्या",
+              "meaning": "एक शब्द या चिह्न जो बताता है कि कितने हैं"
+            }
           ]
         },
         "gu": {
@@ -113,7 +153,11 @@
             },
             {
               "type": "visual",
-              "visual": { "kind": "count", "groups": [5], "shape": "dot" },
+              "visual": {
+                "kind": "count",
+                "groups": [5],
+                "shape": "dot"
+              },
               "alt": "એક હારમાં પાંચ ટપકાં",
               "caption": "1, 2, 3, 4, 5. અહીં 5 ટપકાં છે."
             },
@@ -127,10 +171,17 @@
               ],
               "answer": "7 કેરી છે."
             },
-            { "type": "tip", "text": "એક જ વસ્તુને બે વાર ન ગણો. ગણ્યા પછી દરેક વસ્તુને એક બાજુ મૂકી દો." },
+            {
+              "type": "tip",
+              "text": "એક જ વસ્તુને બે વાર ન ગણો. ગણ્યા પછી દરેક વસ્તુને એક બાજુ મૂકી દો."
+            },
             {
               "type": "visual",
-              "visual": { "kind": "count", "groups": [9], "shape": "star" },
+              "visual": {
+                "kind": "count",
+                "groups": [9],
+                "shape": "star"
+              },
               "alt": "એક હારમાં નવ તારા",
               "caption": "તારા ગણો. અહીં 9 તારા છે."
             },
@@ -141,8 +192,14 @@
             }
           ],
           "key_terms": [
-            { "term": "ગણવું", "meaning": "કેટલી વસ્તુઓ છે તે જાણવા સંખ્યાઓ ક્રમમાં બોલવી" },
-            { "term": "સંખ્યા", "meaning": "એક શબ્દ કે ચિહ્ન જે કહે છે કે કેટલું છે" }
+            {
+              "term": "ગણવું",
+              "meaning": "કેટલી વસ્તુઓ છે તે જાણવા સંખ્યાઓ ક્રમમાં બોલવી"
+            },
+            {
+              "term": "સંખ્યા",
+              "meaning": "એક શબ્દ કે ચિહ્ન જે કહે છે કે કેટલું છે"
+            }
           ]
         }
       },
@@ -156,9 +213,18 @@
             "en": {
               "stem": "How many fingers are there on one hand?",
               "options": [
-                { "text": "4", "correct": false },
-                { "text": "5", "correct": true },
-                { "text": "6", "correct": false }
+                {
+                  "text": "4",
+                  "correct": false
+                },
+                {
+                  "text": "5",
+                  "correct": true
+                },
+                {
+                  "text": "6",
+                  "correct": false
+                }
               ],
               "hint": "Touch each finger and count.",
               "explanation": "Count the fingers on one hand: 1, 2, 3, 4, 5. There are 5."
@@ -166,9 +232,18 @@
             "hi": {
               "stem": "एक हाथ में कितनी उँगलियाँ होती हैं?",
               "options": [
-                { "text": "4", "correct": false },
-                { "text": "5", "correct": true },
-                { "text": "6", "correct": false }
+                {
+                  "text": "4",
+                  "correct": false
+                },
+                {
+                  "text": "5",
+                  "correct": true
+                },
+                {
+                  "text": "6",
+                  "correct": false
+                }
               ],
               "hint": "हर उँगली को छूकर गिनो।",
               "explanation": "एक हाथ की उँगलियाँ गिनो: 1, 2, 3, 4, 5। कुल 5 हैं।"
@@ -176,9 +251,18 @@
             "gu": {
               "stem": "એક હાથમાં કેટલી આંગળીઓ હોય છે?",
               "options": [
-                { "text": "4", "correct": false },
-                { "text": "5", "correct": true },
-                { "text": "6", "correct": false }
+                {
+                  "text": "4",
+                  "correct": false
+                },
+                {
+                  "text": "5",
+                  "correct": true
+                },
+                {
+                  "text": "6",
+                  "correct": false
+                }
               ],
               "hint": "દરેક આંગળીને અડકીને ગણો.",
               "explanation": "એક હાથની આંગળીઓ ગણો: 1, 2, 3, 4, 5. કુલ 5 છે."
@@ -194,27 +278,54 @@
             "en": {
               "stem": "When we count, which number comes just after 6?",
               "options": [
-                { "text": "5", "correct": false },
-                { "text": "7", "correct": true },
-                { "text": "8", "correct": false }
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "7",
+                  "correct": true
+                },
+                {
+                  "text": "8",
+                  "correct": false
+                }
               ],
               "explanation": "We count 5, 6, 7. So 7 comes just after 6."
             },
             "hi": {
               "stem": "गिनते समय 6 के ठीक बाद कौन-सी संख्या आती है?",
               "options": [
-                { "text": "5", "correct": false },
-                { "text": "7", "correct": true },
-                { "text": "8", "correct": false }
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "7",
+                  "correct": true
+                },
+                {
+                  "text": "8",
+                  "correct": false
+                }
               ],
               "explanation": "हम गिनते हैं 5, 6, 7। इसलिए 6 के ठीक बाद 7 आता है।"
             },
             "gu": {
               "stem": "ગણતી વખતે 6 પછી તરત કઈ સંખ્યા આવે?",
               "options": [
-                { "text": "5", "correct": false },
-                { "text": "7", "correct": true },
-                { "text": "8", "correct": false }
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "7",
+                  "correct": true
+                },
+                {
+                  "text": "8",
+                  "correct": false
+                }
               ],
               "explanation": "આપણે ગણીએ છીએ 5, 6, 7. તેથી 6 પછી તરત 7 આવે."
             }
@@ -255,27 +366,54 @@
             "en": {
               "stem": "Ravi has 2 pencils. His sister gives him 1 more pencil. How many pencils does Ravi have now?",
               "options": [
-                { "text": "1", "correct": false },
-                { "text": "2", "correct": false },
-                { "text": "3", "correct": true }
+                {
+                  "text": "1",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": false
+                },
+                {
+                  "text": "3",
+                  "correct": true
+                }
               ],
               "explanation": "Count all the pencils: 1, 2, and then 3. Ravi has 3 pencils."
             },
             "hi": {
               "stem": "रवि के पास 2 पेंसिलें हैं। उसकी बहन उसे 1 और पेंसिल देती है। अब रवि के पास कितनी पेंसिलें हैं?",
               "options": [
-                { "text": "1", "correct": false },
-                { "text": "2", "correct": false },
-                { "text": "3", "correct": true }
+                {
+                  "text": "1",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": false
+                },
+                {
+                  "text": "3",
+                  "correct": true
+                }
               ],
               "explanation": "सब पेंसिलें गिनो: 1, 2, और फिर 3। रवि के पास 3 पेंसिलें हैं।"
             },
             "gu": {
               "stem": "રવિ પાસે 2 પેન્સિલ છે. તેની બહેન તેને 1 વધુ પેન્સિલ આપે છે. હવે રવિ પાસે કેટલી પેન્સિલ છે?",
               "options": [
-                { "text": "1", "correct": false },
-                { "text": "2", "correct": false },
-                { "text": "3", "correct": true }
+                {
+                  "text": "1",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": false
+                },
+                {
+                  "text": "3",
+                  "correct": true
+                }
               ],
               "explanation": "બધી પેન્સિલ ગણો: 1, 2, અને પછી 3. રવિ પાસે 3 પેન્સિલ છે."
             }
@@ -348,7 +486,11 @@
             },
             {
               "type": "visual",
-              "visual": { "kind": "count", "groups": [6, 3], "shape": "dot" },
+              "visual": {
+                "kind": "count",
+                "groups": [6, 3],
+                "shape": "dot"
+              },
               "alt": "A group of 6 dots and a group of 3 dots",
               "caption": "6 is more than 3."
             },
@@ -373,9 +515,18 @@
             }
           ],
           "key_terms": [
-            { "term": "more", "meaning": "the bigger number of things" },
-            { "term": "less", "meaning": "the smaller number of things" },
-            { "term": "equal", "meaning": "the same number of things" }
+            {
+              "term": "more",
+              "meaning": "the bigger number of things"
+            },
+            {
+              "term": "less",
+              "meaning": "the smaller number of things"
+            },
+            {
+              "term": "equal",
+              "meaning": "the same number of things"
+            }
           ]
         },
         "hi": {
@@ -387,7 +538,11 @@
             },
             {
               "type": "visual",
-              "visual": { "kind": "count", "groups": [6, 3], "shape": "dot" },
+              "visual": {
+                "kind": "count",
+                "groups": [6, 3],
+                "shape": "dot"
+              },
               "alt": "6 बिंदुओं का एक समूह और 3 बिंदुओं का एक समूह",
               "caption": "6, 3 से ज़्यादा है।"
             },
@@ -412,9 +567,18 @@
             }
           ],
           "key_terms": [
-            { "term": "ज़्यादा", "meaning": "चीज़ों की बड़ी संख्या" },
-            { "term": "कम", "meaning": "चीज़ों की छोटी संख्या" },
-            { "term": "बराबर", "meaning": "चीज़ों की एक जैसी संख्या" }
+            {
+              "term": "ज़्यादा",
+              "meaning": "चीज़ों की बड़ी संख्या"
+            },
+            {
+              "term": "कम",
+              "meaning": "चीज़ों की छोटी संख्या"
+            },
+            {
+              "term": "बराबर",
+              "meaning": "चीज़ों की एक जैसी संख्या"
+            }
           ]
         },
         "gu": {
@@ -426,7 +590,11 @@
             },
             {
               "type": "visual",
-              "visual": { "kind": "count", "groups": [6, 3], "shape": "dot" },
+              "visual": {
+                "kind": "count",
+                "groups": [6, 3],
+                "shape": "dot"
+              },
               "alt": "6 ટપકાંનું એક જૂથ અને 3 ટપકાંનું એક જૂથ",
               "caption": "6 એ 3 કરતાં વધારે છે."
             },
@@ -451,9 +619,18 @@
             }
           ],
           "key_terms": [
-            { "term": "વધારે", "meaning": "વસ્તુઓની મોટી સંખ્યા" },
-            { "term": "ઓછું", "meaning": "વસ્તુઓની નાની સંખ્યા" },
-            { "term": "સરખું", "meaning": "વસ્તુઓની એકસરખી સંખ્યા" }
+            {
+              "term": "વધારે",
+              "meaning": "વસ્તુઓની મોટી સંખ્યા"
+            },
+            {
+              "term": "ઓછું",
+              "meaning": "વસ્તુઓની નાની સંખ્યા"
+            },
+            {
+              "term": "સરખું",
+              "meaning": "વસ્તુઓની એકસરખી સંખ્યા"
+            }
           ]
         }
       },
@@ -467,24 +644,42 @@
             "en": {
               "stem": "Which number is more: 5 or 8?",
               "options": [
-                { "text": "5", "correct": false },
-                { "text": "8", "correct": true }
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "8",
+                  "correct": true
+                }
               ],
               "explanation": "When we count, 8 comes after 5. So 8 is more."
             },
             "hi": {
               "stem": "कौन-सी संख्या ज़्यादा है: 5 या 8?",
               "options": [
-                { "text": "5", "correct": false },
-                { "text": "8", "correct": true }
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "8",
+                  "correct": true
+                }
               ],
               "explanation": "गिनते समय 8, 5 के बाद आता है। इसलिए 8 ज़्यादा है।"
             },
             "gu": {
               "stem": "કઈ સંખ્યા વધારે છે: 5 કે 8?",
               "options": [
-                { "text": "5", "correct": false },
-                { "text": "8", "correct": true }
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "8",
+                  "correct": true
+                }
               ],
               "explanation": "ગણતી વખતે 8 એ 5 પછી આવે છે. તેથી 8 વધારે છે."
             }
@@ -499,24 +694,42 @@
             "en": {
               "stem": "Which number is less: 9 or 2?",
               "options": [
-                { "text": "9", "correct": false },
-                { "text": "2", "correct": true }
+                {
+                  "text": "9",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": true
+                }
               ],
               "explanation": "When we count, 2 comes before 9. So 2 is less."
             },
             "hi": {
               "stem": "कौन-सी संख्या कम है: 9 या 2?",
               "options": [
-                { "text": "9", "correct": false },
-                { "text": "2", "correct": true }
+                {
+                  "text": "9",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": true
+                }
               ],
               "explanation": "गिनते समय 2, 9 से पहले आता है। इसलिए 2 कम है।"
             },
             "gu": {
               "stem": "કઈ સંખ્યા ઓછી છે: 9 કે 2?",
               "options": [
-                { "text": "9", "correct": false },
-                { "text": "2", "correct": true }
+                {
+                  "text": "9",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": true
+                }
               ],
               "explanation": "ગણતી વખતે 2 એ 9 પહેલાં આવે છે. તેથી 2 ઓછી છે."
             }
@@ -531,27 +744,54 @@
             "en": {
               "stem": "Group A has 4 balls. Group B has 4 balls. Which is true?",
               "options": [
-                { "text": "Group A has more", "correct": false },
-                { "text": "Group B has more", "correct": false },
-                { "text": "Both groups are equal", "correct": true }
+                {
+                  "text": "Group A has more",
+                  "correct": false
+                },
+                {
+                  "text": "Group B has more",
+                  "correct": false
+                },
+                {
+                  "text": "Both groups are equal",
+                  "correct": true
+                }
               ],
               "explanation": "Both groups have 4 balls, so they are equal."
             },
             "hi": {
               "stem": "समूह A में 4 गेंदें हैं। समूह B में 4 गेंदें हैं। क्या सही है?",
               "options": [
-                { "text": "समूह A में ज़्यादा हैं", "correct": false },
-                { "text": "समूह B में ज़्यादा हैं", "correct": false },
-                { "text": "दोनों समूह बराबर हैं", "correct": true }
+                {
+                  "text": "समूह A में ज़्यादा हैं",
+                  "correct": false
+                },
+                {
+                  "text": "समूह B में ज़्यादा हैं",
+                  "correct": false
+                },
+                {
+                  "text": "दोनों समूह बराबर हैं",
+                  "correct": true
+                }
               ],
               "explanation": "दोनों समूहों में 4 गेंदें हैं, इसलिए वे बराबर हैं।"
             },
             "gu": {
               "stem": "જૂથ A માં 4 દડા છે. જૂથ B માં 4 દડા છે. શું સાચું છે?",
               "options": [
-                { "text": "જૂથ A માં વધારે છે", "correct": false },
-                { "text": "જૂથ B માં વધારે છે", "correct": false },
-                { "text": "બંને જૂથ સરખાં છે", "correct": true }
+                {
+                  "text": "જૂથ A માં વધારે છે",
+                  "correct": false
+                },
+                {
+                  "text": "જૂથ B માં વધારે છે",
+                  "correct": false
+                },
+                {
+                  "text": "બંને જૂથ સરખાં છે",
+                  "correct": true
+                }
               ],
               "explanation": "બંને જૂથમાં 4 દડા છે, તેથી તે સરખાં છે."
             }
@@ -589,24 +829,42 @@
             "en": {
               "stem": "One tree has 7 birds. Another tree has 2 birds. Which tree has fewer birds?",
               "options": [
-                { "text": "7 birds", "correct": false },
-                { "text": "2 birds", "correct": true }
+                {
+                  "text": "7 birds",
+                  "correct": false
+                },
+                {
+                  "text": "2 birds",
+                  "correct": true
+                }
               ],
               "explanation": "2 is less than 7, so the tree with 2 birds has fewer."
             },
             "hi": {
               "stem": "एक पेड़ पर 7 चिड़ियाँ हैं। दूसरे पेड़ पर 2 चिड़ियाँ हैं। किस पेड़ पर कम चिड़ियाँ हैं?",
               "options": [
-                { "text": "7 चिड़ियाँ", "correct": false },
-                { "text": "2 चिड़ियाँ", "correct": true }
+                {
+                  "text": "7 चिड़ियाँ",
+                  "correct": false
+                },
+                {
+                  "text": "2 चिड़ियाँ",
+                  "correct": true
+                }
               ],
               "explanation": "2, 7 से कम है, इसलिए 2 चिड़ियों वाले पेड़ पर कम हैं।"
             },
             "gu": {
               "stem": "એક ઝાડ પર 7 પક્ષી છે. બીજા ઝાડ પર 2 પક્ષી છે. કયા ઝાડ પર ઓછાં પક્ષી છે?",
               "options": [
-                { "text": "7 પક્ષી", "correct": false },
-                { "text": "2 પક્ષી", "correct": true }
+                {
+                  "text": "7 પક્ષી",
+                  "correct": false
+                },
+                {
+                  "text": "2 પક્ષી",
+                  "correct": true
+                }
               ],
               "explanation": "2 એ 7 કરતાં ઓછું છે, તેથી 2 પક્ષીવાળા ઝાડ પર ઓછાં છે."
             }

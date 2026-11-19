@@ -3,16 +3,28 @@
   "board": "CBSE",
   "grade": 2,
   "subject": "hindi",
-  "number": 1,
-  "title": { "en": "Vowel signs (मात्राएँ)", "hi": "मात्राएँ", "gu": "હિન્દી માત્રાઓ (मात्राएँ)" },
+  "number": 31,
+  "title": {
+    "en": "Vowel signs (मात्राएँ)",
+    "hi": "मात्राएँ",
+    "gu": "હિન્દી માત્રાઓ (मात्राएँ)"
+  },
   "ncert_ref": "NCERT Hindi (Class 2) learning outcome: reads words with vowel signs",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g2-hindi-vowel-signs",
-      "title": { "en": "Vowel signs (मात्राएँ)", "hi": "मात्राएँ", "gu": "હિન્દી માત્રાઓ (मात्राएँ)" },
+      "title": {
+        "en": "Vowel signs (मात्राएँ)",
+        "hi": "मात्राएँ",
+        "gu": "હિન્દી માત્રાઓ (मात्राएँ)"
+      },
       "est_minutes": 7,
       "prerequisites": [],
       "lesson": {
@@ -43,7 +55,10 @@
             }
           ],
           "key_terms": [
-            { "term": "मात्रा (matra)", "meaning": "the sign of a vowel when it joins a consonant" }
+            {
+              "term": "मात्रा (matra)",
+              "meaning": "the sign of a vowel when it joins a consonant"
+            }
           ]
         },
         "hi": {
@@ -69,7 +84,12 @@
               "answer": "मी"
             }
           ],
-          "key_terms": [{ "term": "मात्रा", "meaning": "व्यंजन से जुड़ने पर स्वर का चिह्न" }]
+          "key_terms": [
+            {
+              "term": "मात्रा",
+              "meaning": "व्यंजन से जुड़ने पर स्वर का चिह्न"
+            }
+          ]
         },
         "gu": {
           "objectives": ["દરેક સ્વરની માત્રા જાણવી", "માત્રાવાળા અક્ષરો વાંચવા અને લખવા"],
@@ -94,7 +114,12 @@
               "answer": "मी"
             }
           ],
-          "key_terms": [{ "term": "मात्रा (માત્રા)", "meaning": "વ્યંજન સાથે જોડાય ત્યારે સ્વરનું ચિહ્ન" }]
+          "key_terms": [
+            {
+              "term": "मात्रा (માત્રા)",
+              "meaning": "વ્યંજન સાથે જોડાય ત્યારે સ્વરનું ચિહ્ન"
+            }
+          ]
         }
       },
       "questions": [
@@ -130,27 +155,54 @@
             "en": {
               "stem": "Which is the मात्रा for उ?",
               "options": [
-                { "text": "ु", "correct": true },
-                { "text": "ू", "correct": false },
-                { "text": "ो", "correct": false }
+                {
+                  "text": "ु",
+                  "correct": true
+                },
+                {
+                  "text": "ू",
+                  "correct": false
+                },
+                {
+                  "text": "ो",
+                  "correct": false
+                }
               ],
               "explanation": "उ → ु (and ऊ → ू)."
             },
             "hi": {
               "stem": "उ की मात्रा कौन-सी है?",
               "options": [
-                { "text": "ु", "correct": true },
-                { "text": "ू", "correct": false },
-                { "text": "ो", "correct": false }
+                {
+                  "text": "ु",
+                  "correct": true
+                },
+                {
+                  "text": "ू",
+                  "correct": false
+                },
+                {
+                  "text": "ो",
+                  "correct": false
+                }
               ],
               "explanation": "उ → ु (और ऊ → ू)।"
             },
             "gu": {
               "stem": "उ ની માત્રા કઈ છે?",
               "options": [
-                { "text": "ु", "correct": true },
-                { "text": "ू", "correct": false },
-                { "text": "ो", "correct": false }
+                {
+                  "text": "ु",
+                  "correct": true
+                },
+                {
+                  "text": "ू",
+                  "correct": false
+                },
+                {
+                  "text": "ो",
+                  "correct": false
+                }
               ],
               "explanation": "उ → ु (અને ऊ → ू)."
             }
@@ -165,27 +217,54 @@
             "en": {
               "stem": "Which मात्रा is written before the letter?",
               "options": [
-                { "text": "ी", "correct": false },
-                { "text": "ि", "correct": true },
-                { "text": "े", "correct": false }
+                {
+                  "text": "ी",
+                  "correct": false
+                },
+                {
+                  "text": "ि",
+                  "correct": true
+                },
+                {
+                  "text": "े",
+                  "correct": false
+                }
               ],
               "explanation": "The इ sign ि is written before the letter: कि."
             },
             "hi": {
               "stem": "कौन-सी मात्रा अक्षर से पहले लिखी जाती है?",
               "options": [
-                { "text": "ी", "correct": false },
-                { "text": "ि", "correct": true },
-                { "text": "े", "correct": false }
+                {
+                  "text": "ी",
+                  "correct": false
+                },
+                {
+                  "text": "ि",
+                  "correct": true
+                },
+                {
+                  "text": "े",
+                  "correct": false
+                }
               ],
               "explanation": "इ की मात्रा ि अक्षर से पहले लिखी जाती है: कि।"
             },
             "gu": {
               "stem": "કઈ માત્રા અક્ષરની પહેલાં લખાય છે?",
               "options": [
-                { "text": "ी", "correct": false },
-                { "text": "ि", "correct": true },
-                { "text": "े", "correct": false }
+                {
+                  "text": "ी",
+                  "correct": false
+                },
+                {
+                  "text": "ि",
+                  "correct": true
+                },
+                {
+                  "text": "े",
+                  "correct": false
+                }
               ],
               "explanation": "इ ની માત્રા ि અક્ષરની પહેલાં લખાય છે: कि."
             }
@@ -196,9 +275,21 @@
           "type": "fill",
           "difficulty": 0.4,
           "body": {
-            "en": { "stem": "म + ो = ___", "answer": "मो", "explanation": "ओ has the sign ो: मो." },
-            "hi": { "stem": "म + ो = ___", "answer": "मो", "explanation": "ओ की मात्रा ो है: मो।" },
-            "gu": { "stem": "म + ो = ___", "answer": "मो", "explanation": "ओ ની માત્રા ो છે: मो." }
+            "en": {
+              "stem": "म + ो = ___",
+              "answer": "मो",
+              "explanation": "ओ has the sign ो: मो."
+            },
+            "hi": {
+              "stem": "म + ो = ___",
+              "answer": "मो",
+              "explanation": "ओ की मात्रा ो है: मो।"
+            },
+            "gu": {
+              "stem": "म + ो = ___",
+              "answer": "मो",
+              "explanation": "ओ ની માત્રા ो છે: मो."
+            }
           }
         },
         {
@@ -209,27 +300,54 @@
             "en": {
               "stem": "In the word गीत, which vowel sign joins ग?",
               "options": [
-                { "text": "ि (इ)", "correct": false },
-                { "text": "ु (उ)", "correct": false },
-                { "text": "ी (ई)", "correct": true }
+                {
+                  "text": "ि (इ)",
+                  "correct": false
+                },
+                {
+                  "text": "ु (उ)",
+                  "correct": false
+                },
+                {
+                  "text": "ी (ई)",
+                  "correct": true
+                }
               ],
               "explanation": "गी has the long ई sign ी."
             },
             "hi": {
               "stem": "गीत शब्द में ग के साथ कौन-सी मात्रा है?",
               "options": [
-                { "text": "ि (इ)", "correct": false },
-                { "text": "ु (उ)", "correct": false },
-                { "text": "ी (ई)", "correct": true }
+                {
+                  "text": "ि (इ)",
+                  "correct": false
+                },
+                {
+                  "text": "ु (उ)",
+                  "correct": false
+                },
+                {
+                  "text": "ी (ई)",
+                  "correct": true
+                }
               ],
               "explanation": "गी में बड़ी ई की मात्रा ी है।"
             },
             "gu": {
               "stem": "गीत શબ્દમાં ग સાથે કઈ માત્રા છે?",
               "options": [
-                { "text": "ि (इ)", "correct": false },
-                { "text": "ु (उ)", "correct": false },
-                { "text": "ी (ई)", "correct": true }
+                {
+                  "text": "ि (इ)",
+                  "correct": false
+                },
+                {
+                  "text": "ु (उ)",
+                  "correct": false
+                },
+                {
+                  "text": "ी (ई)",
+                  "correct": true
+                }
               ],
               "explanation": "गी માં મોટી ई ની માત્રા ी છે."
             }

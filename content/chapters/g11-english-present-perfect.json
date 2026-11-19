@@ -3,7 +3,7 @@
   "board": "CBSE",
   "grade": 11,
   "subject": "english",
-  "number": 1,
+  "number": 31,
   "title": {
     "en": "Present perfect or simple past?",
     "hi": "Present perfect या simple past? (अंग्रेज़ी)",
@@ -12,7 +12,11 @@
   "ncert_ref": "NCERT English (Class 11) grammar: tense consistency and use of perfect tenses",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g11-english-perfect-vs-past",
@@ -61,8 +65,14 @@
               "term": "present perfect",
               "meaning": "have/has + past participle, linking past to now"
             },
-            { "term": "since", "meaning": "from a point in time" },
-            { "term": "for", "meaning": "for a length of time" }
+            {
+              "term": "since",
+              "meaning": "from a point in time"
+            },
+            {
+              "term": "for",
+              "meaning": "for a length of time"
+            }
           ]
         },
         "hi": {
@@ -102,8 +112,14 @@
               "term": "present perfect",
               "meaning": "have/has + past participle, भूत को अभी से जोड़ता है"
             },
-            { "term": "since", "meaning": "किसी समय बिंदु से" },
-            { "term": "for", "meaning": "किसी अवधि तक" }
+            {
+              "term": "since",
+              "meaning": "किसी समय बिंदु से"
+            },
+            {
+              "term": "for",
+              "meaning": "किसी अवधि तक"
+            }
           ]
         },
         "gu": {
@@ -143,8 +159,14 @@
               "term": "present perfect",
               "meaning": "have/has + past participle, ભૂતકાળને અત્યાર સાથે જોડે છે"
             },
-            { "term": "since", "meaning": "કોઈ સમયબિંદુથી" },
-            { "term": "for", "meaning": "કોઈ સમયગાળા સુધી" }
+            {
+              "term": "since",
+              "meaning": "કોઈ સમયબિંદુથી"
+            },
+            {
+              "term": "for",
+              "meaning": "કોઈ સમયગાળા સુધી"
+            }
           ]
         }
       },
@@ -158,27 +180,54 @@
             "en": {
               "stem": "She has worked here ___ 2018.",
               "options": [
-                { "text": "for", "correct": false },
-                { "text": "since", "correct": true },
-                { "text": "from", "correct": false }
+                {
+                  "text": "for",
+                  "correct": false
+                },
+                {
+                  "text": "since",
+                  "correct": true
+                },
+                {
+                  "text": "from",
+                  "correct": false
+                }
               ],
               "explanation": "2018 is a starting point, so since."
             },
             "hi": {
               "stem": "She has worked here ___ 2018.",
               "options": [
-                { "text": "for", "correct": false },
-                { "text": "since", "correct": true },
-                { "text": "from", "correct": false }
+                {
+                  "text": "for",
+                  "correct": false
+                },
+                {
+                  "text": "since",
+                  "correct": true
+                },
+                {
+                  "text": "from",
+                  "correct": false
+                }
               ],
               "explanation": "2018 शुरुआत का बिंदु है, इसलिए since।"
             },
             "gu": {
               "stem": "She has worked here ___ 2018.",
               "options": [
-                { "text": "for", "correct": false },
-                { "text": "since", "correct": true },
-                { "text": "from", "correct": false }
+                {
+                  "text": "for",
+                  "correct": false
+                },
+                {
+                  "text": "since",
+                  "correct": true
+                },
+                {
+                  "text": "from",
+                  "correct": false
+                }
               ],
               "explanation": "2018 શરૂઆતનું બિંદુ છે, તેથી since."
             }
@@ -193,9 +242,18 @@
             "en": {
               "stem": "Choose the correct sentence.",
               "options": [
-                { "text": "We went to Goa in 2019.", "correct": true },
-                { "text": "We have gone to Goa in 2019.", "correct": false },
-                { "text": "We have went to Goa in 2019.", "correct": false }
+                {
+                  "text": "We went to Goa in 2019.",
+                  "correct": true
+                },
+                {
+                  "text": "We have gone to Goa in 2019.",
+                  "correct": false
+                },
+                {
+                  "text": "We have went to Goa in 2019.",
+                  "correct": false
+                }
               ],
               "hint": "A finished time is stated.",
               "explanation": "in 2019 is a finished time, so the simple past: went."
@@ -203,9 +261,18 @@
             "hi": {
               "stem": "सही वाक्य चुनो।",
               "options": [
-                { "text": "We went to Goa in 2019.", "correct": true },
-                { "text": "We have gone to Goa in 2019.", "correct": false },
-                { "text": "We have went to Goa in 2019.", "correct": false }
+                {
+                  "text": "We went to Goa in 2019.",
+                  "correct": true
+                },
+                {
+                  "text": "We have gone to Goa in 2019.",
+                  "correct": false
+                },
+                {
+                  "text": "We have went to Goa in 2019.",
+                  "correct": false
+                }
               ],
               "hint": "बीता हुआ समय बताया है।",
               "explanation": "in 2019 बीता हुआ समय है, इसलिए simple past: went।"
@@ -213,9 +280,18 @@
             "gu": {
               "stem": "સાચું વાક્ય પસંદ કરો.",
               "options": [
-                { "text": "We went to Goa in 2019.", "correct": true },
-                { "text": "We have gone to Goa in 2019.", "correct": false },
-                { "text": "We have went to Goa in 2019.", "correct": false }
+                {
+                  "text": "We went to Goa in 2019.",
+                  "correct": true
+                },
+                {
+                  "text": "We have gone to Goa in 2019.",
+                  "correct": false
+                },
+                {
+                  "text": "We have went to Goa in 2019.",
+                  "correct": false
+                }
               ],
               "hint": "પૂરો થયેલો સમય કહ્યો છે.",
               "explanation": "in 2019 પૂરો થયેલો સમય છે, તેથી simple past: went."
@@ -275,27 +351,54 @@
             "en": {
               "stem": "\"He ___ the match two days ago.\"",
               "options": [
-                { "text": "has won", "correct": false },
-                { "text": "have won", "correct": false },
-                { "text": "won", "correct": true }
+                {
+                  "text": "has won",
+                  "correct": false
+                },
+                {
+                  "text": "have won",
+                  "correct": false
+                },
+                {
+                  "text": "won",
+                  "correct": true
+                }
               ],
               "explanation": "ago marks a finished time, so the simple past: won."
             },
             "hi": {
               "stem": "\"He ___ the match two days ago.\"",
               "options": [
-                { "text": "has won", "correct": false },
-                { "text": "have won", "correct": false },
-                { "text": "won", "correct": true }
+                {
+                  "text": "has won",
+                  "correct": false
+                },
+                {
+                  "text": "have won",
+                  "correct": false
+                },
+                {
+                  "text": "won",
+                  "correct": true
+                }
               ],
               "explanation": "ago बीते समय का संकेत है, इसलिए simple past: won।"
             },
             "gu": {
               "stem": "\"He ___ the match two days ago.\"",
               "options": [
-                { "text": "has won", "correct": false },
-                { "text": "have won", "correct": false },
-                { "text": "won", "correct": true }
+                {
+                  "text": "has won",
+                  "correct": false
+                },
+                {
+                  "text": "have won",
+                  "correct": false
+                },
+                {
+                  "text": "won",
+                  "correct": true
+                }
               ],
               "explanation": "ago પૂરા થયેલા સમયનો સંકેત છે, તેથી simple past: won."
             }

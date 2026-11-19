@@ -3,12 +3,20 @@
   "board": "CBSE",
   "grade": 4,
   "subject": "hindi",
-  "number": 1,
-  "title": { "en": "Singular and plural in Hindi (वचन)", "hi": "वचन", "gu": "હિન્દીમાં વચન (वचन)" },
+  "number": 31,
+  "title": {
+    "en": "Singular and plural in Hindi (वचन)",
+    "hi": "वचन",
+    "gu": "હિન્દીમાં વચન (वचन)"
+  },
   "ncert_ref": "NCERT Hindi (Class 4) learning outcome: uses singular and plural forms (वचन)",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g4-hindi-ekvachan-bahuvachan",
@@ -44,8 +52,14 @@
             }
           ],
           "key_terms": [
-            { "term": "एकवचन", "meaning": "one" },
-            { "term": "बहुवचन", "meaning": "more than one" }
+            {
+              "term": "एकवचन",
+              "meaning": "one"
+            },
+            {
+              "term": "बहुवचन",
+              "meaning": "more than one"
+            }
           ]
         },
         "hi": {
@@ -72,8 +86,14 @@
             }
           ],
           "key_terms": [
-            { "term": "एकवचन", "meaning": "एक" },
-            { "term": "बहुवचन", "meaning": "एक से अधिक" }
+            {
+              "term": "एकवचन",
+              "meaning": "एक"
+            },
+            {
+              "term": "बहुवचन",
+              "meaning": "एक से अधिक"
+            }
           ]
         },
         "gu": {
@@ -100,8 +120,14 @@
             }
           ],
           "key_terms": [
-            { "term": "एकवचन", "meaning": "એક" },
-            { "term": "बहुवचन", "meaning": "એકથી વધુ" }
+            {
+              "term": "एकवचन",
+              "meaning": "એક"
+            },
+            {
+              "term": "बहुवचन",
+              "meaning": "એકથી વધુ"
+            }
           ]
         }
       },
@@ -141,27 +167,54 @@
             "en": {
               "stem": "बहुवचन of नदी:",
               "options": [
-                { "text": "नदीएँ", "correct": false },
-                { "text": "नदियाँ", "correct": true },
-                { "text": "नदिए", "correct": false }
+                {
+                  "text": "नदीएँ",
+                  "correct": false
+                },
+                {
+                  "text": "नदियाँ",
+                  "correct": true
+                },
+                {
+                  "text": "नदिए",
+                  "correct": false
+                }
               ],
               "explanation": "Words ending in ई take इयाँ: नदियाँ."
             },
             "hi": {
               "stem": "नदी का बहुवचन:",
               "options": [
-                { "text": "नदीएँ", "correct": false },
-                { "text": "नदियाँ", "correct": true },
-                { "text": "नदिए", "correct": false }
+                {
+                  "text": "नदीएँ",
+                  "correct": false
+                },
+                {
+                  "text": "नदियाँ",
+                  "correct": true
+                },
+                {
+                  "text": "नदिए",
+                  "correct": false
+                }
               ],
               "explanation": "ई पर ख़त्म होने वाले शब्दों में इयाँ लगता है: नदियाँ।"
             },
             "gu": {
               "stem": "नदी નું બહુવચન:",
               "options": [
-                { "text": "नदीएँ", "correct": false },
-                { "text": "नदियाँ", "correct": true },
-                { "text": "नदिए", "correct": false }
+                {
+                  "text": "नदीएँ",
+                  "correct": false
+                },
+                {
+                  "text": "नदियाँ",
+                  "correct": true
+                },
+                {
+                  "text": "नदिए",
+                  "correct": false
+                }
               ],
               "explanation": "ई થી પૂરા થતા શબ્દોમાં इयाँ લાગે છે: नदियाँ."
             }
@@ -198,27 +251,54 @@
             "en": {
               "stem": "बहुवचन of चिड़िया:",
               "options": [
-                { "text": "चिड़ियाँ", "correct": true },
-                { "text": "चिड़ियें", "correct": false },
-                { "text": "चिड़िये", "correct": false }
+                {
+                  "text": "चिड़ियाँ",
+                  "correct": true
+                },
+                {
+                  "text": "चिड़ियें",
+                  "correct": false
+                },
+                {
+                  "text": "चिड़िये",
+                  "correct": false
+                }
               ],
               "explanation": "इया words add ँ: चिड़ियाँ."
             },
             "hi": {
               "stem": "चिड़िया का बहुवचन:",
               "options": [
-                { "text": "चिड़ियाँ", "correct": true },
-                { "text": "चिड़ियें", "correct": false },
-                { "text": "चिड़िये", "correct": false }
+                {
+                  "text": "चिड़ियाँ",
+                  "correct": true
+                },
+                {
+                  "text": "चिड़ियें",
+                  "correct": false
+                },
+                {
+                  "text": "चिड़िये",
+                  "correct": false
+                }
               ],
               "explanation": "इया वाले शब्दों में ँ लगता है: चिड़ियाँ।"
             },
             "gu": {
               "stem": "चिड़िया નું બહુવચન:",
               "options": [
-                { "text": "चिड़ियाँ", "correct": true },
-                { "text": "चिड़ियें", "correct": false },
-                { "text": "चिड़िये", "correct": false }
+                {
+                  "text": "चिड़ियाँ",
+                  "correct": true
+                },
+                {
+                  "text": "चिड़ियें",
+                  "correct": false
+                },
+                {
+                  "text": "चिड़िये",
+                  "correct": false
+                }
               ],
               "explanation": "इया વાળા શબ્દોમાં ँ લાગે છે: चिड़ियाँ."
             }
@@ -232,27 +312,54 @@
             "en": {
               "stem": "Which word is एकवचन?",
               "options": [
-                { "text": "केले", "correct": false },
-                { "text": "बातें", "correct": false },
-                { "text": "कमरा", "correct": true }
+                {
+                  "text": "केले",
+                  "correct": false
+                },
+                {
+                  "text": "बातें",
+                  "correct": false
+                },
+                {
+                  "text": "कमरा",
+                  "correct": true
+                }
               ],
               "explanation": "कमरा means one room."
             },
             "hi": {
               "stem": "कौन-सा शब्द एकवचन है?",
               "options": [
-                { "text": "केले", "correct": false },
-                { "text": "बातें", "correct": false },
-                { "text": "कमरा", "correct": true }
+                {
+                  "text": "केले",
+                  "correct": false
+                },
+                {
+                  "text": "बातें",
+                  "correct": false
+                },
+                {
+                  "text": "कमरा",
+                  "correct": true
+                }
               ],
               "explanation": "कमरा एक कमरे का बोध कराता है।"
             },
             "gu": {
               "stem": "કયો શબ્દ એકવચન છે?",
               "options": [
-                { "text": "केले", "correct": false },
-                { "text": "बातें", "correct": false },
-                { "text": "कमरा", "correct": true }
+                {
+                  "text": "केले",
+                  "correct": false
+                },
+                {
+                  "text": "बातें",
+                  "correct": false
+                },
+                {
+                  "text": "कमरा",
+                  "correct": true
+                }
               ],
               "explanation": "कमरा એક ઓરડાનો અર્થ આપે છે."
             }

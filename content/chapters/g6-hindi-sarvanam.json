@@ -3,12 +3,20 @@
   "board": "CBSE",
   "grade": 6,
   "subject": "hindi",
-  "number": 1,
-  "title": { "en": "Pronouns in Hindi (सर्वनाम)", "hi": "सर्वनाम", "gu": "હિન્દીમાં સર્વનામ (सर्वनाम)" },
+  "number": 3,
+  "title": {
+    "en": "Pronouns in Hindi (सर्वनाम)",
+    "hi": "सर्वनाम",
+    "gu": "હિન્દીમાં સર્વનામ (सर्वनाम)"
+  },
   "ncert_ref": "NCERT Hindi (Class 6) grammar: सर्वनाम and its kinds",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g6-hindi-pronoun-kinds",
@@ -41,11 +49,20 @@
               ],
               "answer": "अनिश्चयवाचक"
             },
-            { "type": "tip", "text": "कौन is used for people, क्या for things: कौन आया? क्या गिरा?" }
+            {
+              "type": "tip",
+              "text": "कौन is used for people, क्या for things: कौन आया? क्या गिरा?"
+            }
           ],
           "key_terms": [
-            { "term": "सर्वनाम", "meaning": "a word used in place of a noun" },
-            { "term": "प्रश्नवाचक", "meaning": "a pronoun that asks: कौन, क्या" }
+            {
+              "term": "सर्वनाम",
+              "meaning": "a word used in place of a noun"
+            },
+            {
+              "term": "प्रश्नवाचक",
+              "meaning": "a pronoun that asks: कौन, क्या"
+            }
           ]
         },
         "hi": {
@@ -75,8 +92,14 @@
             }
           ],
           "key_terms": [
-            { "term": "सर्वनाम", "meaning": "संज्ञा के स्थान पर आने वाला शब्द" },
-            { "term": "प्रश्नवाचक", "meaning": "प्रश्न पूछने वाला सर्वनाम: कौन, क्या" }
+            {
+              "term": "सर्वनाम",
+              "meaning": "संज्ञा के स्थान पर आने वाला शब्द"
+            },
+            {
+              "term": "प्रश्नवाचक",
+              "meaning": "प्रश्न पूछने वाला सर्वनाम: कौन, क्या"
+            }
           ]
         },
         "gu": {
@@ -97,11 +120,20 @@
               "steps": ["શું પડ્યું તે ખબર નથી.", "અનિશ્ચિત વસ્તુ માટેનું સર્વનામ अनिश्चयवाचक છે."],
               "answer": "अनिश्चयवाचक"
             },
-            { "type": "tip", "text": "कौन વ્યક્તિઓ માટે અને क्या વસ્તુઓ માટે વપરાય છે: कौन आया? क्या गिरा?" }
+            {
+              "type": "tip",
+              "text": "कौन વ્યક્તિઓ માટે અને क्या વસ્તુઓ માટે વપરાય છે: कौन आया? क्या गिरा?"
+            }
           ],
           "key_terms": [
-            { "term": "सर्वनाम (સર્વનામ)", "meaning": "સંજ્ઞાની જગ્યાએ આવતો શબ્દ" },
-            { "term": "प्रश्नवाचक", "meaning": "પ્રશ્ન પૂછતું સર્વનામ: कौन, क्या" }
+            {
+              "term": "सर्वनाम (સર્વનામ)",
+              "meaning": "સંજ્ઞાની જગ્યાએ આવતો શબ્દ"
+            },
+            {
+              "term": "प्रश्नवाचक",
+              "meaning": "પ્રશ્ન પૂછતું સર્વનામ: कौन, क्या"
+            }
           ]
         }
       },
@@ -138,27 +170,54 @@
             "en": {
               "stem": "Which is a प्रश्नवाचक सर्वनाम?",
               "options": [
-                { "text": "कोई", "correct": false },
-                { "text": "कौन", "correct": true },
-                { "text": "ख़ुद", "correct": false }
+                {
+                  "text": "कोई",
+                  "correct": false
+                },
+                {
+                  "text": "कौन",
+                  "correct": true
+                },
+                {
+                  "text": "ख़ुद",
+                  "correct": false
+                }
               ],
               "explanation": "कौन asks a question."
             },
             "hi": {
               "stem": "प्रश्नवाचक सर्वनाम कौन-सा है?",
               "options": [
-                { "text": "कोई", "correct": false },
-                { "text": "कौन", "correct": true },
-                { "text": "ख़ुद", "correct": false }
+                {
+                  "text": "कोई",
+                  "correct": false
+                },
+                {
+                  "text": "कौन",
+                  "correct": true
+                },
+                {
+                  "text": "ख़ुद",
+                  "correct": false
+                }
               ],
               "explanation": "कौन से प्रश्न पूछा जाता है।"
             },
             "gu": {
               "stem": "प्रश्नवाचक सर्वनाम કયું છે?",
               "options": [
-                { "text": "कोई", "correct": false },
-                { "text": "कौन", "correct": true },
-                { "text": "ख़ुद", "correct": false }
+                {
+                  "text": "कोई",
+                  "correct": false
+                },
+                {
+                  "text": "कौन",
+                  "correct": true
+                },
+                {
+                  "text": "ख़ुद",
+                  "correct": false
+                }
               ],
               "explanation": "कौन વડે પ્રશ્ન પુછાય છે."
             }
@@ -173,27 +232,54 @@
             "en": {
               "stem": "\"मैं अपना काम ख़ुद करता हूँ।\" ख़ुद is…",
               "options": [
-                { "text": "पुरुषवाचक", "correct": false },
-                { "text": "प्रश्नवाचक", "correct": false },
-                { "text": "निजवाचक", "correct": true }
+                {
+                  "text": "पुरुषवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "प्रश्नवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "निजवाचक",
+                  "correct": true
+                }
               ],
               "explanation": "ख़ुद refers to oneself: निजवाचक."
             },
             "hi": {
               "stem": "\"मैं अपना काम ख़ुद करता हूँ।\" ख़ुद है…",
               "options": [
-                { "text": "पुरुषवाचक", "correct": false },
-                { "text": "प्रश्नवाचक", "correct": false },
-                { "text": "निजवाचक", "correct": true }
+                {
+                  "text": "पुरुषवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "प्रश्नवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "निजवाचक",
+                  "correct": true
+                }
               ],
               "explanation": "ख़ुद स्वयं के लिए आया है: निजवाचक।"
             },
             "gu": {
               "stem": "\"मैं अपना काम ख़ुद करता हूँ।\" ख़ुद છે…",
               "options": [
-                { "text": "पुरुषवाचक", "correct": false },
-                { "text": "प्रश्नवाचक", "correct": false },
-                { "text": "निजवाचक", "correct": true }
+                {
+                  "text": "पुरुषवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "प्रश्नवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "निजवाचक",
+                  "correct": true
+                }
               ],
               "explanation": "ख़ुद પોતાના માટે આવ્યું છે: निजवाचक."
             }
@@ -207,27 +293,54 @@
             "en": {
               "stem": "\"बाहर कोई खड़ा है।\" कोई is…",
               "options": [
-                { "text": "अनिश्चयवाचक", "correct": true },
-                { "text": "निश्चयवाचक", "correct": false },
-                { "text": "प्रश्नवाचक", "correct": false }
+                {
+                  "text": "अनिश्चयवाचक",
+                  "correct": true
+                },
+                {
+                  "text": "निश्चयवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "प्रश्नवाचक",
+                  "correct": false
+                }
               ],
               "explanation": "We don't know who it is: अनिश्चयवाचक."
             },
             "hi": {
               "stem": "\"बाहर कोई खड़ा है।\" कोई है…",
               "options": [
-                { "text": "अनिश्चयवाचक", "correct": true },
-                { "text": "निश्चयवाचक", "correct": false },
-                { "text": "प्रश्नवाचक", "correct": false }
+                {
+                  "text": "अनिश्चयवाचक",
+                  "correct": true
+                },
+                {
+                  "text": "निश्चयवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "प्रश्नवाचक",
+                  "correct": false
+                }
               ],
               "explanation": "पता नहीं कौन है: अनिश्चयवाचक।"
             },
             "gu": {
               "stem": "\"बाहर कोई खड़ा है।\" कोई છે…",
               "options": [
-                { "text": "अनिश्चयवाचक", "correct": true },
-                { "text": "निश्चयवाचक", "correct": false },
-                { "text": "प्रश्नवाचक", "correct": false }
+                {
+                  "text": "अनिश्चयवाचक",
+                  "correct": true
+                },
+                {
+                  "text": "निश्चयवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "प्रश्नवाचक",
+                  "correct": false
+                }
               ],
               "explanation": "કોણ છે તે ખબર નથી: अनिश्चयवाचक."
             }
@@ -241,27 +354,54 @@
             "en": {
               "stem": "\"मेज़ पर ___ रखा है?\" (asking about a thing)",
               "options": [
-                { "text": "कौन", "correct": false },
-                { "text": "क्या", "correct": true },
-                { "text": "कोई", "correct": false }
+                {
+                  "text": "कौन",
+                  "correct": false
+                },
+                {
+                  "text": "क्या",
+                  "correct": true
+                },
+                {
+                  "text": "कोई",
+                  "correct": false
+                }
               ],
               "explanation": "For things we ask with क्या."
             },
             "hi": {
               "stem": "\"मेज़ पर ___ रखा है?\" (वस्तु के बारे में पूछना)",
               "options": [
-                { "text": "कौन", "correct": false },
-                { "text": "क्या", "correct": true },
-                { "text": "कोई", "correct": false }
+                {
+                  "text": "कौन",
+                  "correct": false
+                },
+                {
+                  "text": "क्या",
+                  "correct": true
+                },
+                {
+                  "text": "कोई",
+                  "correct": false
+                }
               ],
               "explanation": "वस्तुओं के लिए क्या से पूछते हैं।"
             },
             "gu": {
               "stem": "\"मेज़ पर ___ रखा है?\" (વસ્તુ વિશે પૂછવું)",
               "options": [
-                { "text": "कौन", "correct": false },
-                { "text": "क्या", "correct": true },
-                { "text": "कोई", "correct": false }
+                {
+                  "text": "कौन",
+                  "correct": false
+                },
+                {
+                  "text": "क्या",
+                  "correct": true
+                },
+                {
+                  "text": "कोई",
+                  "correct": false
+                }
               ],
               "explanation": "વસ્તુઓ માટે क्या થી પૂછીએ છીએ."
             }

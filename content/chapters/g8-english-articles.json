@@ -3,7 +3,7 @@
   "board": "CBSE",
   "grade": 8,
   "subject": "english",
-  "number": 1,
+  "number": 3,
   "title": {
     "en": "Articles: a, an and the",
     "hi": "आर्टिकल: a, an और the (अंग्रेज़ी)",
@@ -12,7 +12,11 @@
   "ncert_ref": "NCERT English (Class 8) learning outcome: uses determiners and articles correctly",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g8-english-a-an-the",
@@ -49,8 +53,14 @@
             }
           ],
           "key_terms": [
-            { "term": "indefinite article", "meaning": "a or an: any one, not a specific one" },
-            { "term": "definite article", "meaning": "the: a specific or known one" }
+            {
+              "term": "indefinite article",
+              "meaning": "a or an: any one, not a specific one"
+            },
+            {
+              "term": "definite article",
+              "meaning": "the: a specific or known one"
+            }
           ]
         },
         "hi": {
@@ -78,8 +88,14 @@
             }
           ],
           "key_terms": [
-            { "term": "indefinite article", "meaning": "a या an: कोई भी एक, ख़ास नहीं" },
-            { "term": "definite article", "meaning": "the: कोई ख़ास या जाना-पहचाना" }
+            {
+              "term": "indefinite article",
+              "meaning": "a या an: कोई भी एक, ख़ास नहीं"
+            },
+            {
+              "term": "definite article",
+              "meaning": "the: कोई ख़ास या जाना-पहचाना"
+            }
           ]
         },
         "gu": {
@@ -107,8 +123,14 @@
             }
           ],
           "key_terms": [
-            { "term": "indefinite article", "meaning": "a કે an: કોઈ પણ એક, ચોક્કસ નહીં" },
-            { "term": "definite article", "meaning": "the: કોઈ ચોક્કસ કે જાણીતું" }
+            {
+              "term": "indefinite article",
+              "meaning": "a કે an: કોઈ પણ એક, ચોક્કસ નહીં"
+            },
+            {
+              "term": "definite article",
+              "meaning": "the: કોઈ ચોક્કસ કે જાણીતું"
+            }
           ]
         }
       },
@@ -145,9 +167,18 @@
             "en": {
               "stem": "We waited for ___ hour.",
               "options": [
-                { "text": "a", "correct": false },
-                { "text": "an", "correct": true },
-                { "text": "the", "correct": false }
+                {
+                  "text": "a",
+                  "correct": false
+                },
+                {
+                  "text": "an",
+                  "correct": true
+                },
+                {
+                  "text": "the",
+                  "correct": false
+                }
               ],
               "hint": "Is the h pronounced?",
               "explanation": "The h in hour is silent, so it starts with a vowel sound: an hour."
@@ -155,9 +186,18 @@
             "hi": {
               "stem": "We waited for ___ hour.",
               "options": [
-                { "text": "a", "correct": false },
-                { "text": "an", "correct": true },
-                { "text": "the", "correct": false }
+                {
+                  "text": "a",
+                  "correct": false
+                },
+                {
+                  "text": "an",
+                  "correct": true
+                },
+                {
+                  "text": "the",
+                  "correct": false
+                }
               ],
               "hint": "क्या h बोला जाता है?",
               "explanation": "hour में h नहीं बोला जाता, इसलिए स्वर की आवाज़ से शुरू होता है: an hour।"
@@ -165,9 +205,18 @@
             "gu": {
               "stem": "We waited for ___ hour.",
               "options": [
-                { "text": "a", "correct": false },
-                { "text": "an", "correct": true },
-                { "text": "the", "correct": false }
+                {
+                  "text": "a",
+                  "correct": false
+                },
+                {
+                  "text": "an",
+                  "correct": true
+                },
+                {
+                  "text": "the",
+                  "correct": false
+                }
               ],
               "hint": "શું h બોલાય છે?",
               "explanation": "hour માં h બોલાતો નથી, તેથી તે સ્વરના અવાજથી શરૂ થાય છે: an hour."
@@ -183,8 +232,14 @@
             "en": {
               "stem": "He studies at ___ university.",
               "options": [
-                { "text": "a", "correct": true },
-                { "text": "an", "correct": false }
+                {
+                  "text": "a",
+                  "correct": true
+                },
+                {
+                  "text": "an",
+                  "correct": false
+                }
               ],
               "hint": "Say the word aloud.",
               "explanation": "university begins with a \"yoo\" (consonant) sound, so a university."
@@ -192,8 +247,14 @@
             "hi": {
               "stem": "He studies at ___ university.",
               "options": [
-                { "text": "a", "correct": true },
-                { "text": "an", "correct": false }
+                {
+                  "text": "a",
+                  "correct": true
+                },
+                {
+                  "text": "an",
+                  "correct": false
+                }
               ],
               "hint": "शब्द ज़ोर से बोलो।",
               "explanation": "university \"यू\" (व्यंजन) की आवाज़ से शुरू होता है, इसलिए a university।"
@@ -201,8 +262,14 @@
             "gu": {
               "stem": "He studies at ___ university.",
               "options": [
-                { "text": "a", "correct": true },
-                { "text": "an", "correct": false }
+                {
+                  "text": "a",
+                  "correct": true
+                },
+                {
+                  "text": "an",
+                  "correct": false
+                }
               ],
               "hint": "શબ્દ મોટેથી બોલો.",
               "explanation": "university \"યુ\" (વ્યંજન) ના અવાજથી શરૂ થાય છે, તેથી a university."
@@ -239,27 +306,54 @@
             "en": {
               "stem": "\"I bought a pen. ___ pen writes well.\"",
               "options": [
-                { "text": "A", "correct": false },
-                { "text": "An", "correct": false },
-                { "text": "The", "correct": true }
+                {
+                  "text": "A",
+                  "correct": false
+                },
+                {
+                  "text": "An",
+                  "correct": false
+                },
+                {
+                  "text": "The",
+                  "correct": true
+                }
               ],
               "explanation": "The pen is now known (the one I bought), so use The."
             },
             "hi": {
               "stem": "\"I bought a pen. ___ pen writes well.\"",
               "options": [
-                { "text": "A", "correct": false },
-                { "text": "An", "correct": false },
-                { "text": "The", "correct": true }
+                {
+                  "text": "A",
+                  "correct": false
+                },
+                {
+                  "text": "An",
+                  "correct": false
+                },
+                {
+                  "text": "The",
+                  "correct": true
+                }
               ],
               "explanation": "अब पेन जाना-पहचाना है (जो मैंने ख़रीदा), इसलिए The लगेगा।"
             },
             "gu": {
               "stem": "\"I bought a pen. ___ pen writes well.\"",
               "options": [
-                { "text": "A", "correct": false },
-                { "text": "An", "correct": false },
-                { "text": "The", "correct": true }
+                {
+                  "text": "A",
+                  "correct": false
+                },
+                {
+                  "text": "An",
+                  "correct": false
+                },
+                {
+                  "text": "The",
+                  "correct": true
+                }
               ],
               "explanation": "હવે પેન જાણીતી છે (જે મેં ખરીદી), તેથી The આવશે."
             }

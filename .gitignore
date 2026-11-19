@@ -63,4 +63,5 @@ pw.local.config.ts
 # Built by `pnpm content build` (never commit: preview packs contain unreviewed text)
 /public/content/
 /public/content-preview/
+/public/content-beta/
 /supabase/content/

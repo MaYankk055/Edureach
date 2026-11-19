@@ -1,6 +1,9 @@
-import { Fragment } from "react";
+import { InlineMath, speakable } from "./math";
 
-/** Plain lesson text: blank lines start paragraphs, `**word**` is bold. Nothing else is parsed. */
+/**
+ * Lesson text: blank lines start paragraphs, `**word**` is bold, `$…$` is a formula (KaTeX).
+ * Nothing else is parsed.
+ */
 export function RichText({ text, className }: { text: string; className?: string }) {
   const paragraphs = text.split(/\n{2,}/);
   return (
@@ -13,7 +16,7 @@ export function RichText({ text, className }: { text: string; className?: string
                 {part.slice(2, -2)}
               </strong>
             ) : (
-              <Fragment key={j}>{part}</Fragment>
+              <InlineMath key={j} text={part} />
             ),
           )}
         </p>
@@ -24,5 +27,5 @@ export function RichText({ text, className }: { text: string; className?: string
 
 /** The same text without markup, for read-aloud. */
 export function plainText(text: string): string {
-  return text.replace(/\*\*/g, "").replace(/\s+/g, " ").trim();
+  return speakable(text).replace(/\*\*/g, "").replace(/\s+/g, " ").trim();
 }

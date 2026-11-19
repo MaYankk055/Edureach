@@ -252,6 +252,16 @@
       "sort": 5
     },
     {
+      "grade": 6,
+      "code": "sanskrit",
+      "name": {
+        "en": "Sanskrit",
+        "hi": "संस्कृत",
+        "gu": "સંસ્કૃત"
+      },
+      "sort": 6
+    },
+    {
       "grade": 7,
       "code": "maths",
       "name": {
@@ -302,6 +312,16 @@
       "sort": 5
     },
     {
+      "grade": 7,
+      "code": "sanskrit",
+      "name": {
+        "en": "Sanskrit",
+        "hi": "संस्कृत",
+        "gu": "સંસ્કૃત"
+      },
+      "sort": 6
+    },
+    {
       "grade": 8,
       "code": "maths",
       "name": {
@@ -352,6 +372,16 @@
       "sort": 5
     },
     {
+      "grade": 8,
+      "code": "sanskrit",
+      "name": {
+        "en": "Sanskrit",
+        "hi": "संस्कृत",
+        "gu": "સંસ્કૃત"
+      },
+      "sort": 6
+    },
+    {
       "grade": 9,
       "code": "maths",
       "name": {
@@ -402,6 +432,16 @@
       "sort": 5
     },
     {
+      "grade": 9,
+      "code": "sanskrit",
+      "name": {
+        "en": "Sanskrit",
+        "hi": "संस्कृत",
+        "gu": "સંસ્કૃત"
+      },
+      "sort": 6
+    },
+    {
       "grade": 10,
       "code": "maths",
       "name": {
@@ -450,6 +490,16 @@
         "gu": "હિન્દી"
       },
       "sort": 5
+    },
+    {
+      "grade": 10,
+      "code": "sanskrit",
+      "name": {
+        "en": "Sanskrit",
+        "hi": "संस्कृत",
+        "gu": "સંસ્કૃત"
+      },
+      "sort": 6
     },
     {
       "grade": 11,
@@ -512,6 +562,56 @@
       "sort": 6
     },
     {
+      "grade": 11,
+      "code": "accountancy",
+      "name": {
+        "en": "Accountancy",
+        "hi": "लेखाशास्त्र",
+        "gu": "હિસાબી પદ્ધતિ"
+      },
+      "sort": 7
+    },
+    {
+      "grade": 11,
+      "code": "business_studies",
+      "name": {
+        "en": "Business Studies",
+        "hi": "व्यवसाय अध्ययन",
+        "gu": "વ્યવસાય અભ્યાસ"
+      },
+      "sort": 8
+    },
+    {
+      "grade": 11,
+      "code": "history",
+      "name": {
+        "en": "History",
+        "hi": "इतिहास",
+        "gu": "ઇતિહાસ"
+      },
+      "sort": 9
+    },
+    {
+      "grade": 11,
+      "code": "political_science",
+      "name": {
+        "en": "Political Science",
+        "hi": "राजनीति विज्ञान",
+        "gu": "રાજ્યશાસ્ત્ર"
+      },
+      "sort": 10
+    },
+    {
+      "grade": 11,
+      "code": "geography",
+      "name": {
+        "en": "Geography",
+        "hi": "भूगोल",
+        "gu": "ભૂગોળ"
+      },
+      "sort": 11
+    },
+    {
       "grade": 12,
       "code": "physics",
       "name": {
@@ -570,6 +670,56 @@
         "gu": "અંગ્રેજી"
       },
       "sort": 6
+    },
+    {
+      "grade": 12,
+      "code": "accountancy",
+      "name": {
+        "en": "Accountancy",
+        "hi": "लेखाशास्त्र",
+        "gu": "હિસાબી પદ્ધતિ"
+      },
+      "sort": 7
+    },
+    {
+      "grade": 12,
+      "code": "business_studies",
+      "name": {
+        "en": "Business Studies",
+        "hi": "व्यवसाय अध्ययन",
+        "gu": "વ્યવસાય અભ્યાસ"
+      },
+      "sort": 8
+    },
+    {
+      "grade": 12,
+      "code": "history",
+      "name": {
+        "en": "History",
+        "hi": "इतिहास",
+        "gu": "ઇતિહાસ"
+      },
+      "sort": 9
+    },
+    {
+      "grade": 12,
+      "code": "political_science",
+      "name": {
+        "en": "Political Science",
+        "hi": "राजनीति विज्ञान",
+        "gu": "રાજ્યશાસ્ત્ર"
+      },
+      "sort": 10
+    },
+    {
+      "grade": 12,
+      "code": "geography",
+      "name": {
+        "en": "Geography",
+        "hi": "भूगोल",
+        "gu": "ભૂગોળ"
+      },
+      "sort": 11
     }
   ]
 }

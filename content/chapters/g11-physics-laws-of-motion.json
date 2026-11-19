@@ -3,12 +3,20 @@
   "board": "CBSE",
   "grade": 11,
   "subject": "physics",
-  "number": 1,
-  "title": { "en": "Laws of motion", "hi": "गति के नियम", "gu": "ગતિના નિયમો" },
+  "number": 4,
+  "title": {
+    "en": "Laws of motion",
+    "hi": "गति के नियम",
+    "gu": "ગતિના નિયમો"
+  },
   "ncert_ref": "Physics Part 1 (Class 11), Chapter: Laws of Motion",
   "source": "ncert-physics-11-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g11-physics-newtons-laws",
@@ -110,9 +118,18 @@
             }
           ],
           "key_terms": [
-            { "term": "जड़त्व", "meaning": "वस्तु की अपनी विराम या गति की अवस्था बनाए रखने की प्रवृत्ति" },
-            { "term": "न्यूटन (N)", "meaning": "वह बल जो 1 kg को 1 m/s² का त्वरण दे" },
-            { "term": "नेट बल", "meaning": "वस्तु पर लगे सभी बलों का कुल, दिशाओं को ध्यान में रखकर" }
+            {
+              "term": "जड़त्व",
+              "meaning": "वस्तु की अपनी विराम या गति की अवस्था बनाए रखने की प्रवृत्ति"
+            },
+            {
+              "term": "न्यूटन (N)",
+              "meaning": "वह बल जो 1 kg को 1 m/s² का त्वरण दे"
+            },
+            {
+              "term": "नेट बल",
+              "meaning": "वस्तु पर लगे सभी बलों का कुल, दिशाओं को ध्यान में रखकर"
+            }
           ]
         },
         "gu": {
@@ -153,9 +170,18 @@
             }
           ],
           "key_terms": [
-            { "term": "જડત્વ", "meaning": "પદાર્થની પોતાની સ્થિર કે ગતિની અવસ્થા જાળવી રાખવાની વૃત્તિ" },
-            { "term": "ન્યૂટન (N)", "meaning": "જે બળ 1 kg ને 1 m/s² નો પ્રવેગ આપે" },
-            { "term": "ચોખ્ખું બળ", "meaning": "પદાર્થ પર લાગતાં બધાં બળોનો કુલ, દિશાઓ ધ્યાનમાં લઈને" }
+            {
+              "term": "જડત્વ",
+              "meaning": "પદાર્થની પોતાની સ્થિર કે ગતિની અવસ્થા જાળવી રાખવાની વૃત્તિ"
+            },
+            {
+              "term": "ન્યૂટન (N)",
+              "meaning": "જે બળ 1 kg ને 1 m/s² નો પ્રવેગ આપે"
+            },
+            {
+              "term": "ચોખ્ખું બળ",
+              "meaning": "પદાર્થ પર લાગતાં બધાં બળોનો કુલ, દિશાઓ ધ્યાનમાં લઈને"
+            }
           ]
         }
       },
@@ -195,27 +221,54 @@
             "en": {
               "stem": "Passengers fall forward when a moving bus stops suddenly. This is explained by…",
               "options": [
-                { "text": "Newton's first law (inertia)", "correct": true },
-                { "text": "Newton's third law", "correct": false },
-                { "text": "the law of gravitation", "correct": false }
+                {
+                  "text": "Newton's first law (inertia)",
+                  "correct": true
+                },
+                {
+                  "text": "Newton's third law",
+                  "correct": false
+                },
+                {
+                  "text": "the law of gravitation",
+                  "correct": false
+                }
               ],
               "explanation": "Their bodies tend to keep moving forward when the bus stops: this is inertia, Newton's first law."
             },
             "hi": {
               "stem": "चलती बस के अचानक रुकने पर यात्री आगे गिरते हैं। इसका कारण है…",
               "options": [
-                { "text": "न्यूटन का पहला नियम (जड़त्व)", "correct": true },
-                { "text": "न्यूटन का तीसरा नियम", "correct": false },
-                { "text": "गुरुत्वाकर्षण का नियम", "correct": false }
+                {
+                  "text": "न्यूटन का पहला नियम (जड़त्व)",
+                  "correct": true
+                },
+                {
+                  "text": "न्यूटन का तीसरा नियम",
+                  "correct": false
+                },
+                {
+                  "text": "गुरुत्वाकर्षण का नियम",
+                  "correct": false
+                }
               ],
               "explanation": "बस रुकने पर उनका शरीर आगे चलते रहना चाहता है: यही जड़त्व है, न्यूटन का पहला नियम।"
             },
             "gu": {
               "stem": "ચાલતી બસ અચાનક અટકે ત્યારે મુસાફરો આગળ પડે છે. તેનું કારણ છે…",
               "options": [
-                { "text": "ન્યૂટનનો પ્રથમ નિયમ (જડત્વ)", "correct": true },
-                { "text": "ન્યૂટનનો ત્રીજો નિયમ", "correct": false },
-                { "text": "ગુરુત્વાકર્ષણનો નિયમ", "correct": false }
+                {
+                  "text": "ન્યૂટનનો પ્રથમ નિયમ (જડત્વ)",
+                  "correct": true
+                },
+                {
+                  "text": "ન્યૂટનનો ત્રીજો નિયમ",
+                  "correct": false
+                },
+                {
+                  "text": "ગુરુત્વાકર્ષણનો નિયમ",
+                  "correct": false
+                }
               ],
               "explanation": "બસ અટકે ત્યારે તેમનું શરીર આગળ ગતિ ચાલુ રાખવા માગે છે: આ જ જડત્વ છે, ન્યૂટનનો પ્રથમ નિયમ."
             }
@@ -255,27 +308,54 @@
             "en": {
               "stem": "Action and reaction forces do not cancel each other because they…",
               "options": [
-                { "text": "are unequal", "correct": false },
-                { "text": "act on different objects", "correct": true },
-                { "text": "act in the same direction", "correct": false }
+                {
+                  "text": "are unequal",
+                  "correct": false
+                },
+                {
+                  "text": "act on different objects",
+                  "correct": true
+                },
+                {
+                  "text": "act in the same direction",
+                  "correct": false
+                }
               ],
               "explanation": "They are equal and opposite, but they act on two different objects, so they cannot cancel."
             },
             "hi": {
               "stem": "क्रिया और प्रतिक्रिया बल एक-दूसरे को निरस्त नहीं करते, क्योंकि वे…",
               "options": [
-                { "text": "बराबर नहीं होते", "correct": false },
-                { "text": "अलग-अलग वस्तुओं पर लगते हैं", "correct": true },
-                { "text": "एक ही दिशा में लगते हैं", "correct": false }
+                {
+                  "text": "बराबर नहीं होते",
+                  "correct": false
+                },
+                {
+                  "text": "अलग-अलग वस्तुओं पर लगते हैं",
+                  "correct": true
+                },
+                {
+                  "text": "एक ही दिशा में लगते हैं",
+                  "correct": false
+                }
               ],
               "explanation": "वे बराबर और विपरीत हैं, लेकिन दो अलग-अलग वस्तुओं पर लगते हैं, इसलिए निरस्त नहीं हो सकते।"
             },
             "gu": {
               "stem": "ક્રિયા અને પ્રતિક્રિયા બળો એકબીજાને નાબૂદ કરતાં નથી, કારણ કે તેઓ…",
               "options": [
-                { "text": "સમાન નથી હોતાં", "correct": false },
-                { "text": "જુદા જુદા પદાર્થો પર લાગે છે", "correct": true },
-                { "text": "એક જ દિશામાં લાગે છે", "correct": false }
+                {
+                  "text": "સમાન નથી હોતાં",
+                  "correct": false
+                },
+                {
+                  "text": "જુદા જુદા પદાર્થો પર લાગે છે",
+                  "correct": true
+                },
+                {
+                  "text": "એક જ દિશામાં લાગે છે",
+                  "correct": false
+                }
               ],
               "explanation": "તેઓ સમાન અને વિરુદ્ધ છે, પણ બે જુદા જુદા પદાર્થો પર લાગે છે, તેથી નાબૂદ થઈ શકતાં નથી."
             }
@@ -333,7 +413,11 @@
     },
     {
       "slug": "g11-physics-momentum",
-      "title": { "en": "Momentum and impulse", "hi": "संवेग और आवेग", "gu": "વેગમાન અને આઘાત" },
+      "title": {
+        "en": "Momentum and impulse",
+        "hi": "संवेग और आवेग",
+        "gu": "વેગમાન અને આઘાત"
+      },
       "est_minutes": 12,
       "prerequisites": ["g11-physics-newtons-laws"],
       "lesson": {
@@ -380,9 +464,18 @@
             }
           ],
           "key_terms": [
-            { "term": "momentum", "meaning": "mass × velocity, p = mv" },
-            { "term": "impulse", "meaning": "force × time; it equals the change in momentum" },
-            { "term": "recoil", "meaning": "the backward motion of a gun when it fires" }
+            {
+              "term": "momentum",
+              "meaning": "mass × velocity, p = mv"
+            },
+            {
+              "term": "impulse",
+              "meaning": "force × time; it equals the change in momentum"
+            },
+            {
+              "term": "recoil",
+              "meaning": "the backward motion of a gun when it fires"
+            }
           ]
         },
         "hi": {
@@ -428,9 +521,18 @@
             }
           ],
           "key_terms": [
-            { "term": "संवेग", "meaning": "द्रव्यमान × वेग, p = mv" },
-            { "term": "आवेग", "meaning": "बल × समय; यह संवेग में परिवर्तन के बराबर है" },
-            { "term": "प्रतिक्षेप", "meaning": "गोली चलने पर बंदूक का पीछे हटना" }
+            {
+              "term": "संवेग",
+              "meaning": "द्रव्यमान × वेग, p = mv"
+            },
+            {
+              "term": "आवेग",
+              "meaning": "बल × समय; यह संवेग में परिवर्तन के बराबर है"
+            },
+            {
+              "term": "प्रतिक्षेप",
+              "meaning": "गोली चलने पर बंदूक का पीछे हटना"
+            }
           ]
         },
         "gu": {
@@ -476,9 +578,18 @@
             }
           ],
           "key_terms": [
-            { "term": "વેગમાન", "meaning": "દળ × વેગ, p = mv" },
-            { "term": "આઘાત", "meaning": "બળ × સમય; તે વેગમાનમાં ફેરફાર જેટલો છે" },
-            { "term": "પ્રતિક્ષેપ", "meaning": "ગોળી છૂટતાં બંદૂકનું પાછળ ધકેલાવું" }
+            {
+              "term": "વેગમાન",
+              "meaning": "દળ × વેગ, p = mv"
+            },
+            {
+              "term": "આઘાત",
+              "meaning": "બળ × સમય; તે વેગમાનમાં ફેરફાર જેટલો છે"
+            },
+            {
+              "term": "પ્રતિક્ષેપ",
+              "meaning": "ગોળી છૂટતાં બંદૂકનું પાછળ ધકેલાવું"
+            }
           ]
         }
       },
@@ -518,27 +629,54 @@
             "en": {
               "stem": "A fielder pulls the hands back while catching a fast ball in order to…",
               "options": [
-                { "text": "increase the ball's momentum", "correct": false },
-                { "text": "reduce the change in momentum", "correct": false },
-                { "text": "increase the time of impact and so reduce the force", "correct": true }
+                {
+                  "text": "increase the ball's momentum",
+                  "correct": false
+                },
+                {
+                  "text": "reduce the change in momentum",
+                  "correct": false
+                },
+                {
+                  "text": "increase the time of impact and so reduce the force",
+                  "correct": true
+                }
               ],
               "explanation": "The change in momentum is fixed. A longer stopping time means a smaller force, since F = change in momentum ÷ time."
             },
             "hi": {
               "stem": "तेज़ गेंद पकड़ते समय क्षेत्ररक्षक हाथ पीछे खींचता है, ताकि…",
               "options": [
-                { "text": "गेंद का संवेग बढ़े", "correct": false },
-                { "text": "संवेग में परिवर्तन कम हो", "correct": false },
-                { "text": "टक्कर का समय बढ़े और इसलिए बल कम हो", "correct": true }
+                {
+                  "text": "गेंद का संवेग बढ़े",
+                  "correct": false
+                },
+                {
+                  "text": "संवेग में परिवर्तन कम हो",
+                  "correct": false
+                },
+                {
+                  "text": "टक्कर का समय बढ़े और इसलिए बल कम हो",
+                  "correct": true
+                }
               ],
               "explanation": "संवेग में परिवर्तन तय है। रुकने का समय अधिक होने पर बल कम होता है, क्योंकि F = संवेग में परिवर्तन ÷ समय।"
             },
             "gu": {
               "stem": "ઝડપી દડો પકડતી વખતે ફિલ્ડર હાથ પાછળ ખેંચે છે, જેથી…",
               "options": [
-                { "text": "દડાનું વેગમાન વધે", "correct": false },
-                { "text": "વેગમાનમાં ફેરફાર ઘટે", "correct": false },
-                { "text": "અથડામણનો સમય વધે અને તેથી બળ ઘટે", "correct": true }
+                {
+                  "text": "દડાનું વેગમાન વધે",
+                  "correct": false
+                },
+                {
+                  "text": "વેગમાનમાં ફેરફાર ઘટે",
+                  "correct": false
+                },
+                {
+                  "text": "અથડામણનો સમય વધે અને તેથી બળ ઘટે",
+                  "correct": true
+                }
               ],
               "explanation": "વેગમાનમાં ફેરફાર નક્કી છે. અટકવાનો સમય વધુ હોય તો બળ ઓછું થાય, કારણ કે F = વેગમાનમાં ફેરફાર ÷ સમય."
             }
@@ -603,30 +741,66 @@
             "en": {
               "stem": "The SI unit of momentum is…",
               "options": [
-                { "text": "kg m/s²", "correct": false },
-                { "text": "kg m/s", "correct": true },
-                { "text": "N/s", "correct": false },
-                { "text": "J", "correct": false }
+                {
+                  "text": "kg m/s²",
+                  "correct": false
+                },
+                {
+                  "text": "kg m/s",
+                  "correct": true
+                },
+                {
+                  "text": "N/s",
+                  "correct": false
+                },
+                {
+                  "text": "J",
+                  "correct": false
+                }
               ],
               "explanation": "p = m × v, so the unit is kg × m/s = kg m/s (the same as N s)."
             },
             "hi": {
               "stem": "संवेग का SI मात्रक है…",
               "options": [
-                { "text": "kg m/s²", "correct": false },
-                { "text": "kg m/s", "correct": true },
-                { "text": "N/s", "correct": false },
-                { "text": "J", "correct": false }
+                {
+                  "text": "kg m/s²",
+                  "correct": false
+                },
+                {
+                  "text": "kg m/s",
+                  "correct": true
+                },
+                {
+                  "text": "N/s",
+                  "correct": false
+                },
+                {
+                  "text": "J",
+                  "correct": false
+                }
               ],
               "explanation": "p = m × v, इसलिए मात्रक kg × m/s = kg m/s है (जो N s के बराबर है)।"
             },
             "gu": {
               "stem": "વેગમાનનો SI એકમ છે…",
               "options": [
-                { "text": "kg m/s²", "correct": false },
-                { "text": "kg m/s", "correct": true },
-                { "text": "N/s", "correct": false },
-                { "text": "J", "correct": false }
+                {
+                  "text": "kg m/s²",
+                  "correct": false
+                },
+                {
+                  "text": "kg m/s",
+                  "correct": true
+                },
+                {
+                  "text": "N/s",
+                  "correct": false
+                },
+                {
+                  "text": "J",
+                  "correct": false
+                }
               ],
               "explanation": "p = m × v, તેથી એકમ kg × m/s = kg m/s છે (જે N s જેટલો છે)."
             }

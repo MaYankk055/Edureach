@@ -3,7 +3,7 @@
   "board": "CBSE",
   "grade": 10,
   "subject": "social_science",
-  "number": 1,
+  "number": 19,
   "title": {
     "en": "Sectors of the Indian economy",
     "hi": "भारतीय अर्थव्यवस्था के क्षेत्रक",
@@ -12,7 +12,11 @@
   "ncert_ref": "NCERT Social Science (Class 10), Understanding Economic Development: sectors of the Indian economy",
   "source": "ncert-social-science-6-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g10-sst-primary-secondary-tertiary",
@@ -56,9 +60,18 @@
             }
           ],
           "key_terms": [
-            { "term": "primary sector", "meaning": "activities using natural resources directly" },
-            { "term": "secondary sector", "meaning": "manufacturing goods from raw materials" },
-            { "term": "tertiary sector", "meaning": "services" },
+            {
+              "term": "primary sector",
+              "meaning": "activities using natural resources directly"
+            },
+            {
+              "term": "secondary sector",
+              "meaning": "manufacturing goods from raw materials"
+            },
+            {
+              "term": "tertiary sector",
+              "meaning": "services"
+            },
             {
               "term": "GDP",
               "meaning": "value of final goods and services produced in a country in a year"
@@ -94,10 +107,22 @@
             }
           ],
           "key_terms": [
-            { "term": "प्राथमिक क्षेत्रक", "meaning": "प्राकृतिक संसाधनों का सीधा उपयोग" },
-            { "term": "द्वितीयक क्षेत्रक", "meaning": "कच्चे माल से वस्तुओं का विनिर्माण" },
-            { "term": "तृतीयक क्षेत्रक", "meaning": "सेवाएँ" },
-            { "term": "GDP", "meaning": "देश में एक वर्ष में बनी अंतिम वस्तुओं और सेवाओं का मूल्य" }
+            {
+              "term": "प्राथमिक क्षेत्रक",
+              "meaning": "प्राकृतिक संसाधनों का सीधा उपयोग"
+            },
+            {
+              "term": "द्वितीयक क्षेत्रक",
+              "meaning": "कच्चे माल से वस्तुओं का विनिर्माण"
+            },
+            {
+              "term": "तृतीयक क्षेत्रक",
+              "meaning": "सेवाएँ"
+            },
+            {
+              "term": "GDP",
+              "meaning": "देश में एक वर्ष में बनी अंतिम वस्तुओं और सेवाओं का मूल्य"
+            }
           ]
         },
         "gu": {
@@ -129,10 +154,22 @@
             }
           ],
           "key_terms": [
-            { "term": "પ્રાથમિક ક્ષેત્ર", "meaning": "કુદરતી સંસાધનોનો સીધો ઉપયોગ" },
-            { "term": "દ્વિતીયક ક્ષેત્ર", "meaning": "કાચા માલમાંથી વસ્તુઓનું ઉત્પાદન" },
-            { "term": "તૃતીયક ક્ષેત્ર", "meaning": "સેવાઓ" },
-            { "term": "GDP", "meaning": "દેશમાં એક વર્ષમાં ઉત્પન્ન અંતિમ વસ્તુઓ અને સેવાઓનું મૂલ્ય" }
+            {
+              "term": "પ્રાથમિક ક્ષેત્ર",
+              "meaning": "કુદરતી સંસાધનોનો સીધો ઉપયોગ"
+            },
+            {
+              "term": "દ્વિતીયક ક્ષેત્ર",
+              "meaning": "કાચા માલમાંથી વસ્તુઓનું ઉત્પાદન"
+            },
+            {
+              "term": "તૃતીયક ક્ષેત્ર",
+              "meaning": "સેવાઓ"
+            },
+            {
+              "term": "GDP",
+              "meaning": "દેશમાં એક વર્ષમાં ઉત્પન્ન અંતિમ વસ્તુઓ અને સેવાઓનું મૂલ્ય"
+            }
           ]
         }
       },
@@ -146,27 +183,54 @@
             "en": {
               "stem": "Fishing belongs to the…",
               "options": [
-                { "text": "primary sector", "correct": true },
-                { "text": "secondary sector", "correct": false },
-                { "text": "tertiary sector", "correct": false }
+                {
+                  "text": "primary sector",
+                  "correct": true
+                },
+                {
+                  "text": "secondary sector",
+                  "correct": false
+                },
+                {
+                  "text": "tertiary sector",
+                  "correct": false
+                }
               ],
               "explanation": "Fishing uses a natural resource directly: primary."
             },
             "hi": {
               "stem": "मछली पकड़ना किस क्षेत्रक में है?",
               "options": [
-                { "text": "प्राथमिक क्षेत्रक", "correct": true },
-                { "text": "द्वितीयक क्षेत्रक", "correct": false },
-                { "text": "तृतीयक क्षेत्रक", "correct": false }
+                {
+                  "text": "प्राथमिक क्षेत्रक",
+                  "correct": true
+                },
+                {
+                  "text": "द्वितीयक क्षेत्रक",
+                  "correct": false
+                },
+                {
+                  "text": "तृतीयक क्षेत्रक",
+                  "correct": false
+                }
               ],
               "explanation": "मछली पकड़ना प्राकृतिक संसाधन का सीधा उपयोग है: प्राथमिक।"
             },
             "gu": {
               "stem": "માછીમારી કયા ક્ષેત્રમાં છે?",
               "options": [
-                { "text": "પ્રાથમિક ક્ષેત્ર", "correct": true },
-                { "text": "દ્વિતીયક ક્ષેત્ર", "correct": false },
-                { "text": "તૃતીયક ક્ષેત્ર", "correct": false }
+                {
+                  "text": "પ્રાથમિક ક્ષેત્ર",
+                  "correct": true
+                },
+                {
+                  "text": "દ્વિતીયક ક્ષેત્ર",
+                  "correct": false
+                },
+                {
+                  "text": "તૃતીયક ક્ષેત્ર",
+                  "correct": false
+                }
               ],
               "explanation": "માછીમારી કુદરતી સંસાધનનો સીધો ઉપયોગ છે: પ્રાથમિક."
             }
@@ -181,27 +245,54 @@
             "en": {
               "stem": "A school teacher works in the…",
               "options": [
-                { "text": "primary sector", "correct": false },
-                { "text": "secondary sector", "correct": false },
-                { "text": "tertiary sector", "correct": true }
+                {
+                  "text": "primary sector",
+                  "correct": false
+                },
+                {
+                  "text": "secondary sector",
+                  "correct": false
+                },
+                {
+                  "text": "tertiary sector",
+                  "correct": true
+                }
               ],
               "explanation": "Teaching is a service: tertiary."
             },
             "hi": {
               "stem": "स्कूल का शिक्षक किस क्षेत्रक में काम करता है?",
               "options": [
-                { "text": "प्राथमिक क्षेत्रक", "correct": false },
-                { "text": "द्वितीयक क्षेत्रक", "correct": false },
-                { "text": "तृतीयक क्षेत्रक", "correct": true }
+                {
+                  "text": "प्राथमिक क्षेत्रक",
+                  "correct": false
+                },
+                {
+                  "text": "द्वितीयक क्षेत्रक",
+                  "correct": false
+                },
+                {
+                  "text": "तृतीयक क्षेत्रक",
+                  "correct": true
+                }
               ],
               "explanation": "पढ़ाना एक सेवा है: तृतीयक।"
             },
             "gu": {
               "stem": "શાળાના શિક્ષક કયા ક્ષેત્રમાં કામ કરે છે?",
               "options": [
-                { "text": "પ્રાથમિક ક્ષેત્ર", "correct": false },
-                { "text": "દ્વિતીયક ક્ષેત્ર", "correct": false },
-                { "text": "તૃતીયક ક્ષેત્ર", "correct": true }
+                {
+                  "text": "પ્રાથમિક ક્ષેત્ર",
+                  "correct": false
+                },
+                {
+                  "text": "દ્વિતીયક ક્ષેત્ર",
+                  "correct": false
+                },
+                {
+                  "text": "તૃતીયક ક્ષેત્ર",
+                  "correct": true
+                }
               ],
               "explanation": "ભણાવવું એ સેવા છે: તૃતીયક."
             }
@@ -216,27 +307,54 @@
             "en": {
               "stem": "Why does GDP count only final goods?",
               "options": [
-                { "text": "Because raw materials have no value", "correct": false },
-                { "text": "To avoid counting the same value twice", "correct": true },
-                { "text": "Because services are not included", "correct": false }
+                {
+                  "text": "Because raw materials have no value",
+                  "correct": false
+                },
+                {
+                  "text": "To avoid counting the same value twice",
+                  "correct": true
+                },
+                {
+                  "text": "Because services are not included",
+                  "correct": false
+                }
               ],
               "explanation": "The value of intermediate goods is already inside the final good's price."
             },
             "hi": {
               "stem": "GDP में केवल अंतिम वस्तुएँ क्यों गिनी जाती हैं?",
               "options": [
-                { "text": "क्योंकि कच्चे माल का कोई मूल्य नहीं", "correct": false },
-                { "text": "ताकि एक ही मूल्य दो बार न गिना जाए", "correct": true },
-                { "text": "क्योंकि सेवाएँ शामिल नहीं", "correct": false }
+                {
+                  "text": "क्योंकि कच्चे माल का कोई मूल्य नहीं",
+                  "correct": false
+                },
+                {
+                  "text": "ताकि एक ही मूल्य दो बार न गिना जाए",
+                  "correct": true
+                },
+                {
+                  "text": "क्योंकि सेवाएँ शामिल नहीं",
+                  "correct": false
+                }
               ],
               "explanation": "मध्यवर्ती वस्तुओं का मूल्य अंतिम वस्तु की क़ीमत में पहले से शामिल होता है।"
             },
             "gu": {
               "stem": "GDP માં ફક્ત અંતિમ વસ્તુઓ કેમ ગણાય છે?",
               "options": [
-                { "text": "કારણ કે કાચા માલનું કોઈ મૂલ્ય નથી", "correct": false },
-                { "text": "જેથી એક જ મૂલ્ય બે વાર ન ગણાય", "correct": true },
-                { "text": "કારણ કે સેવાઓ સામેલ નથી", "correct": false }
+                {
+                  "text": "કારણ કે કાચા માલનું કોઈ મૂલ્ય નથી",
+                  "correct": false
+                },
+                {
+                  "text": "જેથી એક જ મૂલ્ય બે વાર ન ગણાય",
+                  "correct": true
+                },
+                {
+                  "text": "કારણ કે સેવાઓ સામેલ નથી",
+                  "correct": false
+                }
               ],
               "explanation": "મધ્યવર્તી વસ્તુઓનું મૂલ્ય અંતિમ વસ્તુની કિંમતમાં પહેલેથી સામેલ હોય છે."
             }
@@ -250,27 +368,54 @@
             "en": {
               "stem": "A sugar mill belongs to the…",
               "options": [
-                { "text": "primary sector", "correct": false },
-                { "text": "secondary sector", "correct": true },
-                { "text": "tertiary sector", "correct": false }
+                {
+                  "text": "primary sector",
+                  "correct": false
+                },
+                {
+                  "text": "secondary sector",
+                  "correct": true
+                },
+                {
+                  "text": "tertiary sector",
+                  "correct": false
+                }
               ],
               "explanation": "It makes sugar from sugarcane: manufacturing, secondary."
             },
             "hi": {
               "stem": "चीनी मिल किस क्षेत्रक में आती है?",
               "options": [
-                { "text": "प्राथमिक क्षेत्रक", "correct": false },
-                { "text": "द्वितीयक क्षेत्रक", "correct": true },
-                { "text": "तृतीयक क्षेत्रक", "correct": false }
+                {
+                  "text": "प्राथमिक क्षेत्रक",
+                  "correct": false
+                },
+                {
+                  "text": "द्वितीयक क्षेत्रक",
+                  "correct": true
+                },
+                {
+                  "text": "तृतीयक क्षेत्रक",
+                  "correct": false
+                }
               ],
               "explanation": "यह गन्ने से चीनी बनाती है: विनिर्माण, द्वितीयक।"
             },
             "gu": {
               "stem": "ખાંડની મિલ કયા ક્ષેત્રમાં આવે છે?",
               "options": [
-                { "text": "પ્રાથમિક ક્ષેત્ર", "correct": false },
-                { "text": "દ્વિતીયક ક્ષેત્ર", "correct": true },
-                { "text": "તૃતીયક ક્ષેત્ર", "correct": false }
+                {
+                  "text": "પ્રાથમિક ક્ષેત્ર",
+                  "correct": false
+                },
+                {
+                  "text": "દ્વિતીયક ક્ષેત્ર",
+                  "correct": true
+                },
+                {
+                  "text": "તૃતીયક ક્ષેત્ર",
+                  "correct": false
+                }
               ],
               "explanation": "તે શેરડીમાંથી ખાંડ બનાવે છે: ઉત્પાદન, દ્વિતીયક."
             }
@@ -284,27 +429,54 @@
             "en": {
               "stem": "Which is a feature of the organised sector?",
               "options": [
-                { "text": "Paid leave and job security", "correct": true },
-                { "text": "Irregular, low-paid work", "correct": false },
-                { "text": "No registration with the government", "correct": false }
+                {
+                  "text": "Paid leave and job security",
+                  "correct": true
+                },
+                {
+                  "text": "Irregular, low-paid work",
+                  "correct": false
+                },
+                {
+                  "text": "No registration with the government",
+                  "correct": false
+                }
               ],
               "explanation": "Organised jobs are registered and give paid leave and security."
             },
             "hi": {
               "stem": "संगठित क्षेत्रक की विशेषता कौन-सी है?",
               "options": [
-                { "text": "सवेतन छुट्टी और नौकरी की सुरक्षा", "correct": true },
-                { "text": "अनियमित, कम वेतन वाला काम", "correct": false },
-                { "text": "सरकार में कोई पंजीकरण नहीं", "correct": false }
+                {
+                  "text": "सवेतन छुट्टी और नौकरी की सुरक्षा",
+                  "correct": true
+                },
+                {
+                  "text": "अनियमित, कम वेतन वाला काम",
+                  "correct": false
+                },
+                {
+                  "text": "सरकार में कोई पंजीकरण नहीं",
+                  "correct": false
+                }
               ],
               "explanation": "संगठित नौकरियाँ पंजीकृत होती हैं और सवेतन छुट्टी व सुरक्षा देती हैं।"
             },
             "gu": {
               "stem": "સંગઠિત ક્ષેત્રની વિશેષતા કઈ છે?",
               "options": [
-                { "text": "પગારવાળી રજા અને નોકરીની સલામતી", "correct": true },
-                { "text": "અનિયમિત, ઓછા પગારવાળું કામ", "correct": false },
-                { "text": "સરકારમાં કોઈ નોંધણી નહીં", "correct": false }
+                {
+                  "text": "પગારવાળી રજા અને નોકરીની સલામતી",
+                  "correct": true
+                },
+                {
+                  "text": "અનિયમિત, ઓછા પગારવાળું કામ",
+                  "correct": false
+                },
+                {
+                  "text": "સરકારમાં કોઈ નોંધણી નહીં",
+                  "correct": false
+                }
               ],
               "explanation": "સંગઠિત નોકરીઓ નોંધાયેલી હોય છે અને પગારવાળી રજા તથા સલામતી આપે છે."
             }

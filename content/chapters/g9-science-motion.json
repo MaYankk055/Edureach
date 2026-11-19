@@ -3,12 +3,20 @@
   "board": "CBSE",
   "grade": 9,
   "subject": "science",
-  "number": 1,
-  "title": { "en": "Motion", "hi": "गति", "gu": "ગતિ" },
+  "number": 7,
+  "title": {
+    "en": "Motion",
+    "hi": "गति",
+    "gu": "ગતિ"
+  },
   "ncert_ref": "Science (Class 9), Chapter: Motion",
   "source": "ncert-science-9-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g9-science-distance-speed",
@@ -39,8 +47,14 @@
                 "to": 10,
                 "marks": [0, 4, 7],
                 "jumps": [
-                  { "from": 0, "to": 7 },
-                  { "from": 7, "to": 4 }
+                  {
+                    "from": 0,
+                    "to": 7
+                  },
+                  {
+                    "from": 7,
+                    "to": 4
+                  }
                 ]
               },
               "alt": "A number line from 0 to 10 with a jump from 0 to 7 and then back to 4",
@@ -67,12 +81,18 @@
             }
           ],
           "key_terms": [
-            { "term": "distance", "meaning": "the total length of the path travelled" },
+            {
+              "term": "distance",
+              "meaning": "the total length of the path travelled"
+            },
             {
               "term": "displacement",
               "meaning": "the shortest distance from start to end, with direction"
             },
-            { "term": "speed", "meaning": "distance travelled per unit time" }
+            {
+              "term": "speed",
+              "meaning": "distance travelled per unit time"
+            }
           ]
         },
         "hi": {
@@ -94,8 +114,14 @@
                 "to": 10,
                 "marks": [0, 4, 7],
                 "jumps": [
-                  { "from": 0, "to": 7 },
-                  { "from": 7, "to": 4 }
+                  {
+                    "from": 0,
+                    "to": 7
+                  },
+                  {
+                    "from": 7,
+                    "to": 4
+                  }
                 ]
               },
               "alt": "0 से 10 तक की संख्या रेखा, जिस पर 0 से 7 तक और फिर वापस 4 तक छलाँग है",
@@ -122,9 +148,18 @@
             }
           ],
           "key_terms": [
-            { "term": "दूरी", "meaning": "तय किए गए पूरे रास्ते की लंबाई" },
-            { "term": "विस्थापन", "meaning": "आरंभ से अंत तक की सबसे छोटी दूरी, दिशा के साथ" },
-            { "term": "चाल", "meaning": "एकांक समय में तय की गई दूरी" }
+            {
+              "term": "दूरी",
+              "meaning": "तय किए गए पूरे रास्ते की लंबाई"
+            },
+            {
+              "term": "विस्थापन",
+              "meaning": "आरंभ से अंत तक की सबसे छोटी दूरी, दिशा के साथ"
+            },
+            {
+              "term": "चाल",
+              "meaning": "एकांक समय में तय की गई दूरी"
+            }
           ]
         },
         "gu": {
@@ -146,8 +181,14 @@
                 "to": 10,
                 "marks": [0, 4, 7],
                 "jumps": [
-                  { "from": 0, "to": 7 },
-                  { "from": 7, "to": 4 }
+                  {
+                    "from": 0,
+                    "to": 7
+                  },
+                  {
+                    "from": 7,
+                    "to": 4
+                  }
                 ]
               },
               "alt": "0 થી 10 સુધીની સંખ્યારેખા, જેના પર 0 થી 7 સુધી અને પછી પાછા 4 સુધી કૂદકો છે",
@@ -174,9 +215,18 @@
             }
           ],
           "key_terms": [
-            { "term": "અંતર", "meaning": "કાપેલા સમગ્ર માર્ગની લંબાઈ" },
-            { "term": "સ્થાનાંતર", "meaning": "શરૂઆતથી અંત સુધીનું સૌથી ટૂંકું અંતર, દિશા સાથે" },
-            { "term": "ઝડપ", "meaning": "એકમ સમયમાં કાપેલું અંતર" }
+            {
+              "term": "અંતર",
+              "meaning": "કાપેલા સમગ્ર માર્ગની લંબાઈ"
+            },
+            {
+              "term": "સ્થાનાંતર",
+              "meaning": "શરૂઆતથી અંત સુધીનું સૌથી ટૂંકું અંતર, દિશા સાથે"
+            },
+            {
+              "term": "ઝડપ",
+              "meaning": "એકમ સમયમાં કાપેલું અંતર"
+            }
           ]
         }
       },
@@ -242,10 +292,22 @@
             "en": {
               "stem": "36 km/h is equal to…",
               "options": [
-                { "text": "5 m/s", "correct": false },
-                { "text": "10 m/s", "correct": true },
-                { "text": "36 m/s", "correct": false },
-                { "text": "129.6 m/s", "correct": false }
+                {
+                  "text": "5 m/s",
+                  "correct": false
+                },
+                {
+                  "text": "10 m/s",
+                  "correct": true
+                },
+                {
+                  "text": "36 m/s",
+                  "correct": false
+                },
+                {
+                  "text": "129.6 m/s",
+                  "correct": false
+                }
               ],
               "hint": "Multiply by 5/18.",
               "explanation": "36 × 5/18 = 10 m/s."
@@ -253,10 +315,22 @@
             "hi": {
               "stem": "36 km/h बराबर है…",
               "options": [
-                { "text": "5 m/s", "correct": false },
-                { "text": "10 m/s", "correct": true },
-                { "text": "36 m/s", "correct": false },
-                { "text": "129.6 m/s", "correct": false }
+                {
+                  "text": "5 m/s",
+                  "correct": false
+                },
+                {
+                  "text": "10 m/s",
+                  "correct": true
+                },
+                {
+                  "text": "36 m/s",
+                  "correct": false
+                },
+                {
+                  "text": "129.6 m/s",
+                  "correct": false
+                }
               ],
               "hint": "5/18 से गुणा करो।",
               "explanation": "36 × 5/18 = 10 m/s।"
@@ -264,10 +338,22 @@
             "gu": {
               "stem": "36 km/h બરાબર છે…",
               "options": [
-                { "text": "5 m/s", "correct": false },
-                { "text": "10 m/s", "correct": true },
-                { "text": "36 m/s", "correct": false },
-                { "text": "129.6 m/s", "correct": false }
+                {
+                  "text": "5 m/s",
+                  "correct": false
+                },
+                {
+                  "text": "10 m/s",
+                  "correct": true
+                },
+                {
+                  "text": "36 m/s",
+                  "correct": false
+                },
+                {
+                  "text": "129.6 m/s",
+                  "correct": false
+                }
               ],
               "hint": "5/18 વડે ગુણો.",
               "explanation": "36 × 5/18 = 10 m/s."
@@ -282,27 +368,54 @@
             "en": {
               "stem": "For any journey, the size of the displacement is…",
               "options": [
-                { "text": "less than or equal to the distance", "correct": true },
-                { "text": "always more than the distance", "correct": false },
-                { "text": "always equal to the distance", "correct": false }
+                {
+                  "text": "less than or equal to the distance",
+                  "correct": true
+                },
+                {
+                  "text": "always more than the distance",
+                  "correct": false
+                },
+                {
+                  "text": "always equal to the distance",
+                  "correct": false
+                }
               ],
               "explanation": "The straight line from start to end is the shortest path, so displacement can never be more than distance."
             },
             "hi": {
               "stem": "किसी भी यात्रा में विस्थापन का परिमाण…",
               "options": [
-                { "text": "दूरी से कम या उसके बराबर होता है", "correct": true },
-                { "text": "हमेशा दूरी से अधिक होता है", "correct": false },
-                { "text": "हमेशा दूरी के बराबर होता है", "correct": false }
+                {
+                  "text": "दूरी से कम या उसके बराबर होता है",
+                  "correct": true
+                },
+                {
+                  "text": "हमेशा दूरी से अधिक होता है",
+                  "correct": false
+                },
+                {
+                  "text": "हमेशा दूरी के बराबर होता है",
+                  "correct": false
+                }
               ],
               "explanation": "आरंभ से अंत तक की सीधी रेखा सबसे छोटा रास्ता है, इसलिए विस्थापन कभी दूरी से अधिक नहीं हो सकता।"
             },
             "gu": {
               "stem": "કોઈ પણ મુસાફરીમાં સ્થાનાંતરનું મૂલ્ય…",
               "options": [
-                { "text": "અંતર કરતાં ઓછું કે તેના બરાબર હોય છે", "correct": true },
-                { "text": "હંમેશાં અંતર કરતાં વધારે હોય છે", "correct": false },
-                { "text": "હંમેશાં અંતર જેટલું હોય છે", "correct": false }
+                {
+                  "text": "અંતર કરતાં ઓછું કે તેના બરાબર હોય છે",
+                  "correct": true
+                },
+                {
+                  "text": "હંમેશાં અંતર કરતાં વધારે હોય છે",
+                  "correct": false
+                },
+                {
+                  "text": "હંમેશાં અંતર જેટલું હોય છે",
+                  "correct": false
+                }
               ],
               "explanation": "શરૂઆતથી અંત સુધીની સીધી રેખા સૌથી ટૂંકો માર્ગ છે, તેથી સ્થાનાંતર ક્યારેય અંતર કરતાં વધારે ન હોઈ શકે."
             }
@@ -360,7 +473,11 @@
     },
     {
       "slug": "g9-science-velocity-acceleration",
-      "title": { "en": "Velocity and acceleration", "hi": "वेग और त्वरण", "gu": "વેગ અને પ્રવેગ" },
+      "title": {
+        "en": "Velocity and acceleration",
+        "hi": "वेग और त्वरण",
+        "gu": "વેગ અને પ્રવેગ"
+      },
       "est_minutes": 10,
       "prerequisites": ["g9-science-distance-speed"],
       "lesson": {
@@ -405,8 +522,14 @@
             }
           ],
           "key_terms": [
-            { "term": "velocity", "meaning": "speed in a given direction" },
-            { "term": "acceleration", "meaning": "the change in velocity per unit time" },
+            {
+              "term": "velocity",
+              "meaning": "speed in a given direction"
+            },
+            {
+              "term": "acceleration",
+              "meaning": "the change in velocity per unit time"
+            },
             {
               "term": "uniform motion",
               "meaning": "equal distances in equal times along a straight line"
@@ -454,9 +577,18 @@
             }
           ],
           "key_terms": [
-            { "term": "वेग", "meaning": "किसी दी गई दिशा में चाल" },
-            { "term": "त्वरण", "meaning": "एकांक समय में वेग में परिवर्तन" },
-            { "term": "एकसमान गति", "meaning": "सीधी रेखा में बराबर समय में बराबर दूरी" }
+            {
+              "term": "वेग",
+              "meaning": "किसी दी गई दिशा में चाल"
+            },
+            {
+              "term": "त्वरण",
+              "meaning": "एकांक समय में वेग में परिवर्तन"
+            },
+            {
+              "term": "एकसमान गति",
+              "meaning": "सीधी रेखा में बराबर समय में बराबर दूरी"
+            }
           ]
         },
         "gu": {
@@ -500,9 +632,18 @@
             }
           ],
           "key_terms": [
-            { "term": "વેગ", "meaning": "આપેલી દિશામાં ઝડપ" },
-            { "term": "પ્રવેગ", "meaning": "એકમ સમયમાં વેગમાં થતો ફેરફાર" },
-            { "term": "નિયમિત ગતિ", "meaning": "સીધી રેખામાં સરખા સમયમાં સરખું અંતર" }
+            {
+              "term": "વેગ",
+              "meaning": "આપેલી દિશામાં ઝડપ"
+            },
+            {
+              "term": "પ્રવેગ",
+              "meaning": "એકમ સમયમાં વેગમાં થતો ફેરફાર"
+            },
+            {
+              "term": "નિયમિત ગતિ",
+              "meaning": "સીધી રેખામાં સરખા સમયમાં સરખું અંતર"
+            }
           ]
         }
       },
@@ -542,9 +683,18 @@
             "en": {
               "stem": "A car goes round a curve at a steady 15 m/s. Which is true?",
               "options": [
-                { "text": "Its velocity stays the same", "correct": false },
-                { "text": "Its speed stays the same but its velocity changes", "correct": true },
-                { "text": "Both speed and velocity stay the same", "correct": false }
+                {
+                  "text": "Its velocity stays the same",
+                  "correct": false
+                },
+                {
+                  "text": "Its speed stays the same but its velocity changes",
+                  "correct": true
+                },
+                {
+                  "text": "Both speed and velocity stay the same",
+                  "correct": false
+                }
               ],
               "hint": "Velocity includes direction.",
               "explanation": "The speed is steady, but the direction keeps changing on a curve, so the velocity changes."
@@ -552,9 +702,18 @@
             "hi": {
               "stem": "एक कार मोड़ पर एक जैसी 15 m/s से घूमती है। कौन-सा सही है?",
               "options": [
-                { "text": "उसका वेग वही रहता है", "correct": false },
-                { "text": "उसकी चाल वही रहती है लेकिन वेग बदलता है", "correct": true },
-                { "text": "चाल और वेग दोनों वही रहते हैं", "correct": false }
+                {
+                  "text": "उसका वेग वही रहता है",
+                  "correct": false
+                },
+                {
+                  "text": "उसकी चाल वही रहती है लेकिन वेग बदलता है",
+                  "correct": true
+                },
+                {
+                  "text": "चाल और वेग दोनों वही रहते हैं",
+                  "correct": false
+                }
               ],
               "hint": "वेग में दिशा भी शामिल है।",
               "explanation": "चाल एक जैसी है, लेकिन मोड़ पर दिशा बदलती रहती है, इसलिए वेग बदलता है।"
@@ -562,9 +721,18 @@
             "gu": {
               "stem": "એક કાર વળાંક પર એકસરખી 15 m/s થી ફરે છે. શું સાચું છે?",
               "options": [
-                { "text": "તેનો વેગ એ જ રહે છે", "correct": false },
-                { "text": "તેની ઝડપ એ જ રહે છે પણ વેગ બદલાય છે", "correct": true },
-                { "text": "ઝડપ અને વેગ બંને એ જ રહે છે", "correct": false }
+                {
+                  "text": "તેનો વેગ એ જ રહે છે",
+                  "correct": false
+                },
+                {
+                  "text": "તેની ઝડપ એ જ રહે છે પણ વેગ બદલાય છે",
+                  "correct": true
+                },
+                {
+                  "text": "ઝડપ અને વેગ બંને એ જ રહે છે",
+                  "correct": false
+                }
               ],
               "hint": "વેગમાં દિશા પણ સામેલ છે.",
               "explanation": "ઝડપ એકસરખી છે, પણ વળાંક પર દિશા બદલાતી રહે છે, તેથી વેગ બદલાય છે."
@@ -605,27 +773,54 @@
             "en": {
               "stem": "An object in uniform motion along a straight line has an acceleration of…",
               "options": [
-                { "text": "zero", "correct": true },
-                { "text": "a positive value", "correct": false },
-                { "text": "a negative value", "correct": false }
+                {
+                  "text": "zero",
+                  "correct": true
+                },
+                {
+                  "text": "a positive value",
+                  "correct": false
+                },
+                {
+                  "text": "a negative value",
+                  "correct": false
+                }
               ],
               "explanation": "Its velocity does not change, so its acceleration is zero."
             },
             "hi": {
               "stem": "सीधी रेखा में एकसमान गति वाली वस्तु का त्वरण…",
               "options": [
-                { "text": "शून्य होता है", "correct": true },
-                { "text": "धनात्मक होता है", "correct": false },
-                { "text": "ऋणात्मक होता है", "correct": false }
+                {
+                  "text": "शून्य होता है",
+                  "correct": true
+                },
+                {
+                  "text": "धनात्मक होता है",
+                  "correct": false
+                },
+                {
+                  "text": "ऋणात्मक होता है",
+                  "correct": false
+                }
               ],
               "explanation": "उसका वेग नहीं बदलता, इसलिए त्वरण शून्य है।"
             },
             "gu": {
               "stem": "સીધી રેખામાં નિયમિત ગતિ કરતા પદાર્થનો પ્રવેગ…",
               "options": [
-                { "text": "શૂન્ય હોય છે", "correct": true },
-                { "text": "ધન હોય છે", "correct": false },
-                { "text": "ઋણ હોય છે", "correct": false }
+                {
+                  "text": "શૂન્ય હોય છે",
+                  "correct": true
+                },
+                {
+                  "text": "ધન હોય છે",
+                  "correct": false
+                },
+                {
+                  "text": "ઋણ હોય છે",
+                  "correct": false
+                }
               ],
               "explanation": "તેનો વેગ બદલાતો નથી, તેથી પ્રવેગ શૂન્ય છે."
             }
@@ -639,30 +834,66 @@
             "en": {
               "stem": "The SI unit of acceleration is…",
               "options": [
-                { "text": "m/s", "correct": false },
-                { "text": "m", "correct": false },
-                { "text": "m/s²", "correct": true },
-                { "text": "s/m", "correct": false }
+                {
+                  "text": "m/s",
+                  "correct": false
+                },
+                {
+                  "text": "m",
+                  "correct": false
+                },
+                {
+                  "text": "m/s²",
+                  "correct": true
+                },
+                {
+                  "text": "s/m",
+                  "correct": false
+                }
               ],
               "explanation": "Acceleration is change in velocity (m/s) per second, so its unit is m/s²."
             },
             "hi": {
               "stem": "त्वरण का SI मात्रक है…",
               "options": [
-                { "text": "m/s", "correct": false },
-                { "text": "m", "correct": false },
-                { "text": "m/s²", "correct": true },
-                { "text": "s/m", "correct": false }
+                {
+                  "text": "m/s",
+                  "correct": false
+                },
+                {
+                  "text": "m",
+                  "correct": false
+                },
+                {
+                  "text": "m/s²",
+                  "correct": true
+                },
+                {
+                  "text": "s/m",
+                  "correct": false
+                }
               ],
               "explanation": "त्वरण प्रति सेकंड वेग (m/s) में परिवर्तन है, इसलिए इसका मात्रक m/s² है।"
             },
             "gu": {
               "stem": "પ્રવેગનો SI એકમ છે…",
               "options": [
-                { "text": "m/s", "correct": false },
-                { "text": "m", "correct": false },
-                { "text": "m/s²", "correct": true },
-                { "text": "s/m", "correct": false }
+                {
+                  "text": "m/s",
+                  "correct": false
+                },
+                {
+                  "text": "m",
+                  "correct": false
+                },
+                {
+                  "text": "m/s²",
+                  "correct": true
+                },
+                {
+                  "text": "s/m",
+                  "correct": false
+                }
               ],
               "explanation": "પ્રવેગ એ પ્રતિ સેકન્ડ વેગ (m/s) માં ફેરફાર છે, તેથી તેનો એકમ m/s² છે."
             }

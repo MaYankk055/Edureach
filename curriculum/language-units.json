@@ -1,0 +1,129 @@
+{
+  "_note": "Skill-based units for language subjects in Classes 6-10, where the owner's list gives only the strands (Prose, Poetry, Grammar, Comprehension). Designed by EduReach, not NCERT chapter names. A 'key' reuses an existing chapter file. Writing skills are filed under Comprehension (reading and writing tasks). Passages for Prose and Poetry must be original or public domain.",
+  "english": {
+    "6": [
+      ["Prose", "Reading a story: characters and setting"],
+      ["Poetry", "Rhyme and rhythm"],
+      ["Grammar", "Pronouns", "g6-english-pronouns"],
+      ["Grammar", "Adjectives and adverbs"],
+      ["Grammar", "Simple present tense"],
+      ["Comprehension", "Finding the main idea"],
+      ["Comprehension", "Writing an informal letter"]
+    ],
+    "7": [
+      ["Prose", "Sequence of events in a story"],
+      ["Poetry", "Imagery in poems"],
+      ["Grammar", "The simple past tense", "g7-english-simple-past"],
+      ["Grammar", "Prepositions"],
+      ["Grammar", "Conjunctions"],
+      ["Comprehension", "Making inferences"],
+      ["Comprehension", "Writing a notice"]
+    ],
+    "8": [
+      ["Prose", "Theme and message"],
+      ["Poetry", "Simile and metaphor"],
+      ["Grammar", "Articles: a, an and the", "g8-english-articles"],
+      ["Grammar", "Present continuous and present perfect"],
+      ["Grammar", "Modal verbs"],
+      ["Comprehension", "Fact and opinion"],
+      ["Comprehension", "Writing a formal letter"]
+    ],
+    "9": [
+      ["Prose", "Character and motive"],
+      ["Poetry", "Personification and alliteration"],
+      ["Grammar", "Subject-verb agreement", "g9-english-subject-verb-agreement"],
+      ["Grammar", "Tenses: review and consistency"],
+      ["Grammar", "Determiners"],
+      ["Comprehension", "Unseen discursive passage"],
+      ["Comprehension", "Descriptive paragraph writing"]
+    ],
+    "10": [
+      ["Prose", "Point of view and narration"],
+      ["Poetry", "Poetic devices: review"],
+      ["Grammar", "Active and passive voice", "g10-english-active-passive"],
+      ["Grammar", "Reported speech"],
+      ["Grammar", "Editing and omission"],
+      ["Comprehension", "Case-based passage"],
+      ["Comprehension", "Analytical paragraph writing"]
+    ]
+  },
+  "hindi": {
+    "6": [
+      ["Prose", "कहानी के पात्र और घटनाएँ"],
+      ["Poetry", "कविता में लय और तुक"],
+      ["Grammar", "सर्वनाम", "g6-hindi-sarvanam"],
+      ["Grammar", "क्रिया और उसके भेद"],
+      ["Comprehension", "अपठित गद्यांश: मुख्य विचार"],
+      ["Comprehension", "अनौपचारिक पत्र लेखन"]
+    ],
+    "7": [
+      ["Prose", "निबंध और संस्मरण पढ़ना"],
+      ["Poetry", "कविता का भाव"],
+      ["Grammar", "विशेषण", "g7-hindi-visheshan"],
+      ["Grammar", "कारक"],
+      ["Comprehension", "अपठित पद्यांश"],
+      ["Comprehension", "सूचना और संदेश लेखन"]
+    ],
+    "8": [
+      ["Prose", "कहानी का संदेश"],
+      ["Poetry", "अलंकार: अनुप्रास और उपमा"],
+      ["Grammar", "काल", "g8-hindi-kaal"],
+      ["Grammar", "पर्यायवाची और विलोम शब्द"],
+      ["Comprehension", "अपठित गद्यांश: निष्कर्ष निकालना"],
+      ["Comprehension", "औपचारिक पत्र लेखन"]
+    ],
+    "9": [
+      ["Prose", "पाठ का प्रतिपाद्य"],
+      ["Poetry", "रस का परिचय"],
+      ["Grammar", "स्वर संधि", "g9-hindi-sandhi"],
+      ["Grammar", "उपसर्ग और प्रत्यय"],
+      ["Comprehension", "अपठित गद्यांश और पद्यांश"],
+      ["Comprehension", "अनुच्छेद लेखन"]
+    ],
+    "10": [
+      ["Prose", "लेखक का दृष्टिकोण"],
+      ["Poetry", "कविता का सौंदर्य"],
+      ["Grammar", "मुहावरे", "g10-hindi-muhavare"],
+      ["Grammar", "वाच्य"],
+      ["Grammar", "पद परिचय"],
+      ["Comprehension", "विज्ञापन और संदेश लेखन"]
+    ]
+  },
+  "sanskrit": {
+    "6": [
+      ["Prose", "सरल संस्कृत वाक्य पठनम्"],
+      ["Poetry", "सुभाषितानि (सार्वजनिक क्षेत्र)"],
+      ["Grammar", "वर्णमाला और उच्चारण"],
+      ["Grammar", "शब्दरूप: बालक, लता, फल"],
+      ["Comprehension", "चित्र-वर्णनम्"]
+    ],
+    "7": [
+      ["Prose", "लघु कथा पठनम्"],
+      ["Poetry", "श्लोक पठनम् और अर्थ"],
+      ["Grammar", "धातुरूप: लट् लकार"],
+      ["Grammar", "संख्या: एक से पचास"],
+      ["Comprehension", "अपठित अवबोधनम्"]
+    ],
+    "8": [
+      ["Prose", "संवाद पठनम्"],
+      ["Poetry", "सुभाषित: नीति श्लोक"],
+      ["Grammar", "धातुरूप: लृट् और लङ् लकार"],
+      ["Grammar", "सर्वनाम शब्दरूप"],
+      ["Comprehension", "पत्र लेखनम्"]
+    ],
+    "9": [
+      ["Prose", "गद्य अवबोधनम्"],
+      ["Poetry", "श्लोक अन्वय"],
+      ["Grammar", "सन्धि: स्वर सन्धि"],
+      ["Grammar", "प्रत्यय: क्त्वा, ल्यप्, तुमुन्"],
+      ["Comprehension", "अपठित गद्यांश"]
+    ],
+    "10": [
+      ["Prose", "पाठ अवबोधनम्"],
+      ["Poetry", "श्लोक भावार्थ"],
+      ["Grammar", "समास परिचय"],
+      ["Grammar", "वाच्य परिवर्तन"],
+      ["Comprehension", "रचनात्मक लेखनम्"]
+    ]
+  }
+}

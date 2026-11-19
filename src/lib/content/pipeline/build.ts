@@ -1,5 +1,5 @@
 import { LOCALES, type Locale } from "@/lib/i18n/config";
-import type { Block, ChapterFile, LessonBody, SourceConcept } from "../schemas";
+import type { Block, ChapterFile, LessonBody, SourceConcept, SourceQuestion } from "../schemas";
 import type {
   Catalog,
   CatalogChapter,
@@ -9,7 +9,7 @@ import type {
   PackQuestion,
 } from "../types";
 import { ids, shortHash } from "./ids";
-import { effectiveStatus, needsReview, reviewHash, subjectKey } from "./model";
+import { effectiveStatus, langsOf, needsReview, reviewHash, subjectKey } from "./model";
 import type { Repo } from "./validate";
 
 /** Built files, keyed by path relative to the output folder. */
@@ -34,22 +34,28 @@ function packConcept(
     ...(preview ? { status: st.status } : {}),
     lesson: {
       id: ids.lesson(concept.slug, lang),
-      body: concept.lesson[lang],
+      body: concept.lesson[lang]!,
       machineTranslated: chapter.translation[lang] === "machine",
       reviewedBy: st.reviewedBy,
       reviewedOn: st.reviewedOn,
     },
-    questions: concept.questions.map(
-      (q) =>
-        ({
-          id: ids.question(concept.slug, q.id, lang),
-          type: q.type,
-          difficulty: q.difficulty,
-          check: q.check,
-          body: q.body[lang],
-        }) as PackQuestion,
-    ),
+    questions: concept.questions.map((q) => packQuestion(concept.slug, q, lang)),
+    ...(concept.sources?.length ? { sources: concept.sources } : {}),
   };
+}
+
+/** A question as the app sees it. Short answers travel as `fill` (typed answer, no blank). */
+export function packQuestion(slug: string, q: SourceQuestion, lang: Locale): PackQuestion {
+  return {
+    id: ids.question(slug, q.id, lang),
+    type: q.type === "short" ? "fill" : q.type,
+    ...(q.type === "short" ? { format: "short" } : q.format ? { format: q.format } : {}),
+    difficulty: q.difficulty,
+    ...(q.level ? { level: q.level } : {}),
+    ...(q.cognitive ? { cognitive: q.cognitive } : {}),
+    check: q.check,
+    body: q.body[lang]!,
+  } as PackQuestion;
 }
 
 /**
@@ -83,6 +89,7 @@ export function buildPacks(repo: Repo, { preview = false } = {}): Outputs {
       title: ch.title,
       ncertRef: ch.ncert_ref,
       source: ch.source,
+      ...(ch.official_url ? { officialUrl: ch.official_url } : {}),
       packBytes: {},
       concepts: ch.concepts.map((c) => ({
         slug: c.slug,
@@ -90,7 +97,7 @@ export function buildPacks(repo: Repo, { preview = false } = {}): Outputs {
         title: c.title,
         estMinutes: c.est_minutes,
         prerequisites: c.prerequisites,
-        published: LOCALES.filter(
+        published: langsOf(c).filter(
           (l) => preview || effectiveStatus(ch, c, l).status === "published",
         ),
       })),
@@ -99,10 +106,17 @@ export function buildPacks(repo: Repo, { preview = false } = {}): Outputs {
 
     for (const lang of LOCALES) {
       const concepts = ch.concepts
+        .filter((c) => langsOf(c).includes(lang))
         .filter((c) => preview || effectiveStatus(ch, c, lang).status === "published")
         .map((c) => packConcept(c, lang, ch, preview));
       if (!concepts.length) continue;
-      const pack: ChapterPack = { chapter: ch.key, lang, concepts };
+      const summary = ch.summary?.[lang];
+      const pack: ChapterPack = {
+        chapter: ch.key,
+        lang,
+        concepts,
+        ...(summary ? { summary } : {}),
+      };
       const body = json(pack);
       out.set(`chapters/${ch.key}.${lang}.json`, body);
       catChapter.packBytes[lang] = Buffer.byteLength(body);
@@ -152,12 +166,16 @@ export function lessonChunks(body: LessonBody): string[] {
         return [b.title, b.problem, ...b.steps, b.answer].filter(Boolean).join("\n");
       case "visual":
         return [b.alt, b.caption].filter(Boolean).join("\n");
+      case "math":
+        return [b.caption, b.tex].filter(Boolean).join("\n");
     }
   };
   const chunks = body.blocks.map(blockText).filter((t): t is string => !!t);
   if (body.key_terms.length) {
     chunks.push(body.key_terms.map((t) => `${t.term}: ${t.meaning}`).join("\n"));
   }
+  if (body.common_mistakes?.length) chunks.push(body.common_mistakes.join("\n"));
+  if (body.local_example) chunks.push(body.local_example);
   return chunks;
 }
 
@@ -180,6 +198,12 @@ export interface PublishPayload {
  * file decisions are applied, in-app decisions survive unchanged text, edits go back to review,
  * and AI-written rows are inserted as pending_review and promoted afterwards.
  */
+/** Tree entries with no chapter file yet. */
+export function plannedChapters(repo: Repo) {
+  const have = new Set(repo.chapters.map((c) => c.data.key));
+  return repo.tree.filter((e) => !have.has(e.key));
+}
+
 export function buildPayload(repo: Repo): PublishPayload {
   const chapters = repo.chapters.map((c) => c.data).sort(chapterSort);
   const board = repo.curriculum.board;
@@ -204,13 +228,24 @@ export function buildPayload(repo: Repo): PublishPayload {
       name: s.name,
       sort: s.sort,
     })),
-    chapters: chapters.map((ch) => ({
-      id: ids.chapter(ch.key),
-      subject_id: ids.subject(board, ch.grade, ch.subject),
-      number: ch.number,
-      title: ch.title,
-      ncert_ref: ch.ncert_ref,
-    })),
+    chapters: [
+      ...chapters.map((ch) => ({
+        id: ids.chapter(ch.key),
+        subject_id: ids.subject(board, ch.grade, ch.subject),
+        number: ch.number,
+        title: ch.title as Record<string, string>,
+        ncert_ref: ch.ncert_ref,
+      })),
+      // Planned chapters without content yet: rows only (English title), so the tree is in
+      // Postgres. The app's catalog lists only chapters that have lessons.
+      ...plannedChapters(repo).map((e) => ({
+        id: ids.chapter(e.key),
+        subject_id: ids.subject(board, e.class, e.subject_code),
+        number: e.chapter_order,
+        title: { en: e.chapter_title } as Record<string, string>,
+        ncert_ref: null,
+      })),
+    ],
     concepts: concepts.map(({ ch, c, sort }) => ({
       id: ids.concept(c.slug),
       chapter_id: ids.chapter(ch.key),
@@ -231,7 +266,7 @@ export function buildPayload(repo: Repo): PublishPayload {
   };
 
   for (const { ch, c } of concepts) {
-    for (const lang of LOCALES) {
+    for (const lang of langsOf(c)) {
       const st = effectiveStatus(ch, c, lang);
       const aiText = needsReview(ch, lang);
       const insertStatus = aiText ? "pending_review" : st.status;
@@ -242,7 +277,7 @@ export function buildPayload(repo: Repo): PublishPayload {
         concept_id: ids.concept(c.slug),
         lang,
         status: insertStatus,
-        body: c.lesson[lang],
+        body: c.lesson[lang]!,
         est_minutes: c.est_minutes,
         source_id: sourceIds.get(ch.source),
         origin: ch.origin,
@@ -254,7 +289,7 @@ export function buildPayload(repo: Repo): PublishPayload {
           concept_id: ids.concept(c.slug),
           lang,
           type: q.type,
-          body: q.body[lang],
+          body: { ...q.body[lang]!, ...(q.type === "mcq" && q.format ? { format: q.format } : {}) },
           difficulty: q.difficulty,
           status: insertStatus,
           origin: ch.origin === "ai_generated" || machine ? "ai_generated" : "authored",
@@ -275,7 +310,7 @@ export function buildPayload(repo: Repo): PublishPayload {
           : null,
         needs_review: aiText,
       });
-      for (const text of lessonChunks(c.lesson[lang])) {
+      for (const text of lessonChunks(c.lesson[lang]!)) {
         payload.chunks.push({
           lesson_id: lessonId,
           lang,

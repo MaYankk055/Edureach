@@ -3,12 +3,20 @@
   "board": "CBSE",
   "grade": 4,
   "subject": "evs",
-  "number": 1,
-  "title": { "en": "Food we eat", "hi": "हमारा भोजन", "gu": "આપણો ખોરાક" },
+  "number": 3,
+  "title": {
+    "en": "Food we eat",
+    "hi": "हमारा भोजन",
+    "gu": "આપણો ખોરાક"
+  },
   "ncert_ref": "Our Wondrous World (Class 4): learning outcomes on food and nutrition",
   "source": "ncert-our-wondrous-world",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g4-evs-food-groups",
@@ -58,9 +66,18 @@
             }
           ],
           "key_terms": [
-            { "term": "nutrients", "meaning": "the useful things in food that our body needs" },
-            { "term": "balanced meal", "meaning": "a meal with foods from all three groups" },
-            { "term": "protein", "meaning": "a nutrient that helps the body grow and repair" }
+            {
+              "term": "nutrients",
+              "meaning": "the useful things in food that our body needs"
+            },
+            {
+              "term": "balanced meal",
+              "meaning": "a meal with foods from all three groups"
+            },
+            {
+              "term": "protein",
+              "meaning": "a nutrient that helps the body grow and repair"
+            }
           ]
         },
         "hi": {
@@ -101,9 +118,18 @@
             }
           ],
           "key_terms": [
-            { "term": "पोषक तत्व", "meaning": "भोजन की वे उपयोगी चीज़ें जिनकी शरीर को ज़रूरत है" },
-            { "term": "संतुलित भोजन", "meaning": "तीनों समूहों के भोजन वाला खाना" },
-            { "term": "प्रोटीन", "meaning": "एक पोषक तत्व जो शरीर को बढ़ने और मरम्मत में मदद करता है" }
+            {
+              "term": "पोषक तत्व",
+              "meaning": "भोजन की वे उपयोगी चीज़ें जिनकी शरीर को ज़रूरत है"
+            },
+            {
+              "term": "संतुलित भोजन",
+              "meaning": "तीनों समूहों के भोजन वाला खाना"
+            },
+            {
+              "term": "प्रोटीन",
+              "meaning": "एक पोषक तत्व जो शरीर को बढ़ने और मरम्मत में मदद करता है"
+            }
           ]
         },
         "gu": {
@@ -144,9 +170,18 @@
             }
           ],
           "key_terms": [
-            { "term": "પોષક તત્ત્વો", "meaning": "ખોરાકની ઉપયોગી વસ્તુઓ જેની શરીરને જરૂર છે" },
-            { "term": "સમતોલ આહાર", "meaning": "ત્રણેય જૂથના ખોરાકવાળું ભોજન" },
-            { "term": "પ્રોટીન", "meaning": "એક પોષક તત્ત્વ જે શરીરને વધવા અને મરામતમાં મદદ કરે" }
+            {
+              "term": "પોષક તત્ત્વો",
+              "meaning": "ખોરાકની ઉપયોગી વસ્તુઓ જેની શરીરને જરૂર છે"
+            },
+            {
+              "term": "સમતોલ આહાર",
+              "meaning": "ત્રણેય જૂથના ખોરાકવાળું ભોજન"
+            },
+            {
+              "term": "પ્રોટીન",
+              "meaning": "એક પોષક તત્ત્વ જે શરીરને વધવા અને મરામતમાં મદદ કરે"
+            }
           ]
         }
       },
@@ -160,27 +195,54 @@
             "en": {
               "stem": "Which of these is mainly an energy-giving food?",
               "options": [
-                { "text": "Rice", "correct": true },
-                { "text": "Spinach", "correct": false },
-                { "text": "Dal", "correct": false }
+                {
+                  "text": "Rice",
+                  "correct": true
+                },
+                {
+                  "text": "Spinach",
+                  "correct": false
+                },
+                {
+                  "text": "Dal",
+                  "correct": false
+                }
               ],
               "explanation": "Rice gives us energy. Spinach is protective and dal is body-building."
             },
             "hi": {
               "stem": "इनमें से मुख्य रूप से ऊर्जा देने वाला भोजन कौन-सा है?",
               "options": [
-                { "text": "चावल", "correct": true },
-                { "text": "पालक", "correct": false },
-                { "text": "दाल", "correct": false }
+                {
+                  "text": "चावल",
+                  "correct": true
+                },
+                {
+                  "text": "पालक",
+                  "correct": false
+                },
+                {
+                  "text": "दाल",
+                  "correct": false
+                }
               ],
               "explanation": "चावल हमें ऊर्जा देता है। पालक सुरक्षा देने वाला और दाल शरीर बनाने वाली है।"
             },
             "gu": {
               "stem": "આમાંથી મુખ્યત્વે શક્તિ આપનારો ખોરાક કયો છે?",
               "options": [
-                { "text": "ભાત", "correct": true },
-                { "text": "પાલક", "correct": false },
-                { "text": "દાળ", "correct": false }
+                {
+                  "text": "ભાત",
+                  "correct": true
+                },
+                {
+                  "text": "પાલક",
+                  "correct": false
+                },
+                {
+                  "text": "દાળ",
+                  "correct": false
+                }
               ],
               "explanation": "ભાત આપણને શક્તિ આપે છે. પાલક રક્ષણ આપનારી અને દાળ શરીર બનાવનારી છે."
             }
@@ -195,27 +257,54 @@
             "en": {
               "stem": "Dal, milk and eggs mainly help us…",
               "options": [
-                { "text": "Grow and repair the body", "correct": true },
-                { "text": "See in the dark", "correct": false },
-                { "text": "Sleep longer", "correct": false }
+                {
+                  "text": "Grow and repair the body",
+                  "correct": true
+                },
+                {
+                  "text": "See in the dark",
+                  "correct": false
+                },
+                {
+                  "text": "Sleep longer",
+                  "correct": false
+                }
               ],
               "explanation": "These are body-building foods rich in protein."
             },
             "hi": {
               "stem": "दाल, दूध और अंडे मुख्य रूप से हमारी किसमें मदद करते हैं?",
               "options": [
-                { "text": "बढ़ने और शरीर की मरम्मत में", "correct": true },
-                { "text": "अँधेरे में देखने में", "correct": false },
-                { "text": "ज़्यादा देर सोने में", "correct": false }
+                {
+                  "text": "बढ़ने और शरीर की मरम्मत में",
+                  "correct": true
+                },
+                {
+                  "text": "अँधेरे में देखने में",
+                  "correct": false
+                },
+                {
+                  "text": "ज़्यादा देर सोने में",
+                  "correct": false
+                }
               ],
               "explanation": "ये प्रोटीन से भरपूर शरीर बनाने वाले भोजन हैं।"
             },
             "gu": {
               "stem": "દાળ, દૂધ અને ઈંડાં મુખ્યત્વે આપણને શેમાં મદદ કરે છે?",
               "options": [
-                { "text": "વધવામાં અને શરીરની મરામતમાં", "correct": true },
-                { "text": "અંધારામાં જોવામાં", "correct": false },
-                { "text": "વધુ વાર ઊંઘવામાં", "correct": false }
+                {
+                  "text": "વધવામાં અને શરીરની મરામતમાં",
+                  "correct": true
+                },
+                {
+                  "text": "અંધારામાં જોવામાં",
+                  "correct": false
+                },
+                {
+                  "text": "વધુ વાર ઊંઘવામાં",
+                  "correct": false
+                }
               ],
               "explanation": "આ પ્રોટીનથી ભરપૂર શરીર બનાવનારા ખોરાક છે."
             }
@@ -230,27 +319,54 @@
             "en": {
               "stem": "What does a balanced meal have?",
               "options": [
-                { "text": "Foods from all three groups", "correct": true },
-                { "text": "Only sweets", "correct": false },
-                { "text": "Only rice", "correct": false }
+                {
+                  "text": "Foods from all three groups",
+                  "correct": true
+                },
+                {
+                  "text": "Only sweets",
+                  "correct": false
+                },
+                {
+                  "text": "Only rice",
+                  "correct": false
+                }
               ],
               "explanation": "A balanced meal has energy-giving, body-building and protective foods in the right amounts."
             },
             "hi": {
               "stem": "संतुलित भोजन में क्या होता है?",
               "options": [
-                { "text": "तीनों समूहों के भोजन", "correct": true },
-                { "text": "सिर्फ़ मिठाइयाँ", "correct": false },
-                { "text": "सिर्फ़ चावल", "correct": false }
+                {
+                  "text": "तीनों समूहों के भोजन",
+                  "correct": true
+                },
+                {
+                  "text": "सिर्फ़ मिठाइयाँ",
+                  "correct": false
+                },
+                {
+                  "text": "सिर्फ़ चावल",
+                  "correct": false
+                }
               ],
               "explanation": "संतुलित भोजन में ऊर्जा देने वाले, शरीर बनाने वाले और सुरक्षा देने वाले भोजन सही मात्रा में होते हैं।"
             },
             "gu": {
               "stem": "સમતોલ આહારમાં શું હોય છે?",
               "options": [
-                { "text": "ત્રણેય જૂથનો ખોરાક", "correct": true },
-                { "text": "ફક્ત મીઠાઈ", "correct": false },
-                { "text": "ફક્ત ભાત", "correct": false }
+                {
+                  "text": "ત્રણેય જૂથનો ખોરાક",
+                  "correct": true
+                },
+                {
+                  "text": "ફક્ત મીઠાઈ",
+                  "correct": false
+                },
+                {
+                  "text": "ફક્ત ભાત",
+                  "correct": false
+                }
               ],
               "explanation": "સમતોલ આહારમાં શક્તિ આપનારો, શરીર બનાવનારો અને રક્ષણ આપનારો ખોરાક યોગ્ય માત્રામાં હોય છે."
             }
@@ -265,27 +381,54 @@
             "en": {
               "stem": "Which food group do fruits and vegetables belong to?",
               "options": [
-                { "text": "Protective", "correct": true },
-                { "text": "Energy-giving", "correct": false },
-                { "text": "Body-building", "correct": false }
+                {
+                  "text": "Protective",
+                  "correct": true
+                },
+                {
+                  "text": "Energy-giving",
+                  "correct": false
+                },
+                {
+                  "text": "Body-building",
+                  "correct": false
+                }
               ],
               "explanation": "Fruits and vegetables protect us from illness."
             },
             "hi": {
               "stem": "फल और सब्ज़ियाँ किस समूह के हैं?",
               "options": [
-                { "text": "सुरक्षा देने वाले", "correct": true },
-                { "text": "ऊर्जा देने वाले", "correct": false },
-                { "text": "शरीर बनाने वाले", "correct": false }
+                {
+                  "text": "सुरक्षा देने वाले",
+                  "correct": true
+                },
+                {
+                  "text": "ऊर्जा देने वाले",
+                  "correct": false
+                },
+                {
+                  "text": "शरीर बनाने वाले",
+                  "correct": false
+                }
               ],
               "explanation": "फल और सब्ज़ियाँ हमें बीमारी से बचाते हैं।"
             },
             "gu": {
               "stem": "ફળો અને શાકભાજી કયા જૂથનાં છે?",
               "options": [
-                { "text": "રક્ષણ આપનારા", "correct": true },
-                { "text": "શક્તિ આપનારા", "correct": false },
-                { "text": "શરીર બનાવનારા", "correct": false }
+                {
+                  "text": "રક્ષણ આપનારા",
+                  "correct": true
+                },
+                {
+                  "text": "શક્તિ આપનારા",
+                  "correct": false
+                },
+                {
+                  "text": "શરીર બનાવનારા",
+                  "correct": false
+                }
               ],
               "explanation": "ફળો અને શાકભાજી આપણને બીમારીથી બચાવે છે."
             }
@@ -357,7 +500,10 @@
             "Name the plant part we eat"
           ],
           "blocks": [
-            { "type": "text", "text": "All our food comes from **plants** or **animals**." },
+            {
+              "type": "text",
+              "text": "All our food comes from **plants** or **animals**."
+            },
             {
               "type": "text",
               "title": "Food from plants",
@@ -389,8 +535,14 @@
             }
           ],
           "key_terms": [
-            { "term": "crop", "meaning": "a plant grown in large amounts for food" },
-            { "term": "dairy", "meaning": "milk and foods made from milk" }
+            {
+              "term": "crop",
+              "meaning": "a plant grown in large amounts for food"
+            },
+            {
+              "term": "dairy",
+              "meaning": "milk and foods made from milk"
+            }
           ]
         },
         "hi": {
@@ -399,7 +551,10 @@
             "पौधे का वह भाग बताना जो हम खाते हैं"
           ],
           "blocks": [
-            { "type": "text", "text": "हमारा सारा भोजन **पौधों** या **जानवरों** से आता है।" },
+            {
+              "type": "text",
+              "text": "हमारा सारा भोजन **पौधों** या **जानवरों** से आता है।"
+            },
             {
               "type": "text",
               "title": "पौधों से भोजन",
@@ -416,7 +571,10 @@
               "steps": ["छाछ दही और पानी से बनती है।", "दही दूध से बनता है।", "दूध गाय या भैंस से आता है।"],
               "answer": "छाछ जानवरों से मिलने वाले स्रोत, यानी दूध से आती है।"
             },
-            { "type": "tip", "text": "आलू ज़मीन के नीचे उगता है, पर वह जड़ नहीं, तना है।" },
+            {
+              "type": "tip",
+              "text": "आलू ज़मीन के नीचे उगता है, पर वह जड़ नहीं, तना है।"
+            },
             {
               "type": "activity",
               "title": "थाली जासूस",
@@ -424,8 +582,14 @@
             }
           ],
           "key_terms": [
-            { "term": "फ़सल", "meaning": "भोजन के लिए बड़ी मात्रा में उगाया गया पौधा" },
-            { "term": "डेयरी उत्पाद", "meaning": "दूध और दूध से बनी चीज़ें" }
+            {
+              "term": "फ़सल",
+              "meaning": "भोजन के लिए बड़ी मात्रा में उगाया गया पौधा"
+            },
+            {
+              "term": "डेयरी उत्पाद",
+              "meaning": "दूध और दूध से बनी चीज़ें"
+            }
           ]
         },
         "gu": {
@@ -434,7 +598,10 @@
             "છોડનો કયો ભાગ આપણે ખાઈએ છીએ તે કહેવું"
           ],
           "blocks": [
-            { "type": "text", "text": "આપણો બધો ખોરાક **છોડ** કે **પ્રાણીઓ**માંથી આવે છે." },
+            {
+              "type": "text",
+              "text": "આપણો બધો ખોરાક **છોડ** કે **પ્રાણીઓ**માંથી આવે છે."
+            },
             {
               "type": "text",
               "title": "છોડમાંથી ખોરાક",
@@ -451,7 +618,10 @@
               "steps": ["છાશ દહીં અને પાણીમાંથી બને છે.", "દહીં દૂધમાંથી બને છે.", "દૂધ ગાય કે ભેંસમાંથી આવે છે."],
               "answer": "છાશ પ્રાણીજ સ્ત્રોત, એટલે કે દૂધમાંથી આવે છે."
             },
-            { "type": "tip", "text": "બટાકા જમીનની નીચે ઊગે છે, પણ તે મૂળ નહીં, થડ છે." },
+            {
+              "type": "tip",
+              "text": "બટાકા જમીનની નીચે ઊગે છે, પણ તે મૂળ નહીં, થડ છે."
+            },
             {
               "type": "activity",
               "title": "થાળી જાસૂસ",
@@ -459,8 +629,14 @@
             }
           ],
           "key_terms": [
-            { "term": "પાક", "meaning": "ખોરાક માટે મોટી માત્રામાં ઉગાડેલો છોડ" },
-            { "term": "ડેરી પેદાશો", "meaning": "દૂધ અને દૂધમાંથી બનેલી વસ્તુઓ" }
+            {
+              "term": "પાક",
+              "meaning": "ખોરાક માટે મોટી માત્રામાં ઉગાડેલો છોડ"
+            },
+            {
+              "term": "ડેરી પેદાશો",
+              "meaning": "દૂધ અને દૂધમાંથી બનેલી વસ્તુઓ"
+            }
           ]
         }
       },
@@ -474,27 +650,54 @@
             "en": {
               "stem": "Which of these comes from an animal?",
               "options": [
-                { "text": "Honey", "correct": true },
-                { "text": "Rice", "correct": false },
-                { "text": "Spinach", "correct": false }
+                {
+                  "text": "Honey",
+                  "correct": true
+                },
+                {
+                  "text": "Rice",
+                  "correct": false
+                },
+                {
+                  "text": "Spinach",
+                  "correct": false
+                }
               ],
               "explanation": "Honey is made by bees. Rice and spinach come from plants."
             },
             "hi": {
               "stem": "इनमें से कौन-सी चीज़ जानवर से आती है?",
               "options": [
-                { "text": "शहद", "correct": true },
-                { "text": "चावल", "correct": false },
-                { "text": "पालक", "correct": false }
+                {
+                  "text": "शहद",
+                  "correct": true
+                },
+                {
+                  "text": "चावल",
+                  "correct": false
+                },
+                {
+                  "text": "पालक",
+                  "correct": false
+                }
               ],
               "explanation": "शहद मधुमक्खियाँ बनाती हैं। चावल और पालक पौधों से आते हैं।"
             },
             "gu": {
               "stem": "આમાંથી કઈ વસ્તુ પ્રાણીમાંથી આવે છે?",
               "options": [
-                { "text": "મધ", "correct": true },
-                { "text": "ચોખા", "correct": false },
-                { "text": "પાલક", "correct": false }
+                {
+                  "text": "મધ",
+                  "correct": true
+                },
+                {
+                  "text": "ચોખા",
+                  "correct": false
+                },
+                {
+                  "text": "પાલક",
+                  "correct": false
+                }
               ],
               "explanation": "મધ મધમાખીઓ બનાવે છે. ચોખા અને પાલક છોડમાંથી આવે છે."
             }
@@ -509,27 +712,54 @@
             "en": {
               "stem": "Which part of the spinach plant do we eat?",
               "options": [
-                { "text": "Leaves", "correct": true },
-                { "text": "Roots", "correct": false },
-                { "text": "Seeds", "correct": false }
+                {
+                  "text": "Leaves",
+                  "correct": true
+                },
+                {
+                  "text": "Roots",
+                  "correct": false
+                },
+                {
+                  "text": "Seeds",
+                  "correct": false
+                }
               ],
               "explanation": "We eat the leaves of spinach."
             },
             "hi": {
               "stem": "पालक के पौधे का कौन-सा भाग हम खाते हैं?",
               "options": [
-                { "text": "पत्तियाँ", "correct": true },
-                { "text": "जड़ें", "correct": false },
-                { "text": "बीज", "correct": false }
+                {
+                  "text": "पत्तियाँ",
+                  "correct": true
+                },
+                {
+                  "text": "जड़ें",
+                  "correct": false
+                },
+                {
+                  "text": "बीज",
+                  "correct": false
+                }
               ],
               "explanation": "हम पालक की पत्तियाँ खाते हैं।"
             },
             "gu": {
               "stem": "પાલકના છોડનો કયો ભાગ આપણે ખાઈએ છીએ?",
               "options": [
-                { "text": "પાંદડાં", "correct": true },
-                { "text": "મૂળ", "correct": false },
-                { "text": "બીજ", "correct": false }
+                {
+                  "text": "પાંદડાં",
+                  "correct": true
+                },
+                {
+                  "text": "મૂળ",
+                  "correct": false
+                },
+                {
+                  "text": "બીજ",
+                  "correct": false
+                }
               ],
               "explanation": "આપણે પાલકનાં પાંદડાં ખાઈએ છીએ."
             }
@@ -544,27 +774,54 @@
             "en": {
               "stem": "What is paneer made from?",
               "options": [
-                { "text": "Milk", "correct": true },
-                { "text": "Wheat", "correct": false },
-                { "text": "Oil", "correct": false }
+                {
+                  "text": "Milk",
+                  "correct": true
+                },
+                {
+                  "text": "Wheat",
+                  "correct": false
+                },
+                {
+                  "text": "Oil",
+                  "correct": false
+                }
               ],
               "explanation": "Paneer is made by curdling milk, so it comes from milk."
             },
             "hi": {
               "stem": "पनीर किससे बनता है?",
               "options": [
-                { "text": "दूध", "correct": true },
-                { "text": "गेहूँ", "correct": false },
-                { "text": "तेल", "correct": false }
+                {
+                  "text": "दूध",
+                  "correct": true
+                },
+                {
+                  "text": "गेहूँ",
+                  "correct": false
+                },
+                {
+                  "text": "तेल",
+                  "correct": false
+                }
               ],
               "explanation": "पनीर दूध को फाड़कर बनाया जाता है, इसलिए यह दूध से बनता है।"
             },
             "gu": {
               "stem": "પનીર શેમાંથી બને છે?",
               "options": [
-                { "text": "દૂધ", "correct": true },
-                { "text": "ઘઉં", "correct": false },
-                { "text": "તેલ", "correct": false }
+                {
+                  "text": "દૂધ",
+                  "correct": true
+                },
+                {
+                  "text": "ઘઉં",
+                  "correct": false
+                },
+                {
+                  "text": "તેલ",
+                  "correct": false
+                }
               ],
               "explanation": "પનીર દૂધ ફાડીને બનાવાય છે, તેથી તે દૂધમાંથી બને છે."
             }
@@ -579,27 +836,54 @@
             "en": {
               "stem": "Which part of the plant are wheat and rice grains?",
               "options": [
-                { "text": "Seeds", "correct": true },
-                { "text": "Leaves", "correct": false },
-                { "text": "Roots", "correct": false }
+                {
+                  "text": "Seeds",
+                  "correct": true
+                },
+                {
+                  "text": "Leaves",
+                  "correct": false
+                },
+                {
+                  "text": "Roots",
+                  "correct": false
+                }
               ],
               "explanation": "Wheat and rice grains are the seeds of the plant."
             },
             "hi": {
               "stem": "गेहूँ और चावल के दाने पौधे का कौन-सा भाग हैं?",
               "options": [
-                { "text": "बीज", "correct": true },
-                { "text": "पत्तियाँ", "correct": false },
-                { "text": "जड़ें", "correct": false }
+                {
+                  "text": "बीज",
+                  "correct": true
+                },
+                {
+                  "text": "पत्तियाँ",
+                  "correct": false
+                },
+                {
+                  "text": "जड़ें",
+                  "correct": false
+                }
               ],
               "explanation": "गेहूँ और चावल के दाने पौधे के बीज हैं।"
             },
             "gu": {
               "stem": "ઘઉં અને ચોખાના દાણા છોડનો કયો ભાગ છે?",
               "options": [
-                { "text": "બીજ", "correct": true },
-                { "text": "પાંદડાં", "correct": false },
-                { "text": "મૂળ", "correct": false }
+                {
+                  "text": "બીજ",
+                  "correct": true
+                },
+                {
+                  "text": "પાંદડાં",
+                  "correct": false
+                },
+                {
+                  "text": "મૂળ",
+                  "correct": false
+                }
               ],
               "explanation": "ઘઉં અને ચોખાના દાણા છોડનાં બીજ છે."
             }

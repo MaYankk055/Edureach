@@ -3,7 +3,7 @@
   "board": "CBSE",
   "grade": 4,
   "subject": "english",
-  "number": 1,
+  "number": 31,
   "title": {
     "en": "Doing words",
     "hi": "काम बताने वाले शब्द (अंग्रेज़ी)",
@@ -12,7 +12,11 @@
   "ncert_ref": "NCERT English (Class 4) learning outcome: identifies and uses action words",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g4-english-verbs",
@@ -56,8 +60,14 @@
             }
           ],
           "key_terms": [
-            { "term": "verb", "meaning": "a doing (action) word" },
-            { "term": "-ing form", "meaning": "the verb form used with am/is/are, like playing" }
+            {
+              "term": "verb",
+              "meaning": "a doing (action) word"
+            },
+            {
+              "term": "-ing form",
+              "meaning": "the verb form used with am/is/are, like playing"
+            }
           ]
         },
         "hi": {
@@ -92,8 +102,14 @@
             }
           ],
           "key_terms": [
-            { "term": "verb (क्रिया)", "meaning": "काम बताने वाला शब्द" },
-            { "term": "-ing रूप", "meaning": "am/is/are के साथ आने वाला क्रिया का रूप, जैसे playing" }
+            {
+              "term": "verb (क्रिया)",
+              "meaning": "काम बताने वाला शब्द"
+            },
+            {
+              "term": "-ing रूप",
+              "meaning": "am/is/are के साथ आने वाला क्रिया का रूप, जैसे playing"
+            }
           ]
         },
         "gu": {
@@ -128,8 +144,14 @@
             }
           ],
           "key_terms": [
-            { "term": "verb (ક્રિયાપદ)", "meaning": "ક્રિયા દર્શાવતો શબ્દ" },
-            { "term": "-ing રૂપ", "meaning": "am/is/are સાથે આવતું ક્રિયાપદનું રૂપ, જેમ કે playing" }
+            {
+              "term": "verb (ક્રિયાપદ)",
+              "meaning": "ક્રિયા દર્શાવતો શબ્દ"
+            },
+            {
+              "term": "-ing રૂપ",
+              "meaning": "am/is/are સાથે આવતું ક્રિયાપદનું રૂપ, જેમ કે playing"
+            }
           ]
         }
       },
@@ -143,27 +165,54 @@
             "en": {
               "stem": "Which word is a doing word?",
               "options": [
-                { "text": "table", "correct": false },
-                { "text": "swim", "correct": true },
-                { "text": "blue", "correct": false }
+                {
+                  "text": "table",
+                  "correct": false
+                },
+                {
+                  "text": "swim",
+                  "correct": true
+                },
+                {
+                  "text": "blue",
+                  "correct": false
+                }
               ],
               "explanation": "swim is something you do."
             },
             "hi": {
               "stem": "कौन-सा शब्द काम बताने वाला शब्द है?",
               "options": [
-                { "text": "table", "correct": false },
-                { "text": "swim", "correct": true },
-                { "text": "blue", "correct": false }
+                {
+                  "text": "table",
+                  "correct": false
+                },
+                {
+                  "text": "swim",
+                  "correct": true
+                },
+                {
+                  "text": "blue",
+                  "correct": false
+                }
               ],
               "explanation": "swim (तैरना) एक काम है।"
             },
             "gu": {
               "stem": "કયો શબ્દ ક્રિયા દર્શાવે છે?",
               "options": [
-                { "text": "table", "correct": false },
-                { "text": "swim", "correct": true },
-                { "text": "blue", "correct": false }
+                {
+                  "text": "table",
+                  "correct": false
+                },
+                {
+                  "text": "swim",
+                  "correct": true
+                },
+                {
+                  "text": "blue",
+                  "correct": false
+                }
               ],
               "explanation": "swim (તરવું) એક ક્રિયા છે."
             }
@@ -178,9 +227,18 @@
             "en": {
               "stem": "They ___ dancing.",
               "options": [
-                { "text": "am", "correct": false },
-                { "text": "is", "correct": false },
-                { "text": "are", "correct": true }
+                {
+                  "text": "am",
+                  "correct": false
+                },
+                {
+                  "text": "is",
+                  "correct": false
+                },
+                {
+                  "text": "are",
+                  "correct": true
+                }
               ],
               "hint": "Use are with they.",
               "explanation": "They are dancing."
@@ -188,9 +246,18 @@
             "hi": {
               "stem": "They ___ dancing.",
               "options": [
-                { "text": "am", "correct": false },
-                { "text": "is", "correct": false },
-                { "text": "are", "correct": true }
+                {
+                  "text": "am",
+                  "correct": false
+                },
+                {
+                  "text": "is",
+                  "correct": false
+                },
+                {
+                  "text": "are",
+                  "correct": true
+                }
               ],
               "hint": "they के साथ are लगता है।",
               "explanation": "They are dancing।"
@@ -198,9 +265,18 @@
             "gu": {
               "stem": "They ___ dancing.",
               "options": [
-                { "text": "am", "correct": false },
-                { "text": "is", "correct": false },
-                { "text": "are", "correct": true }
+                {
+                  "text": "am",
+                  "correct": false
+                },
+                {
+                  "text": "is",
+                  "correct": false
+                },
+                {
+                  "text": "are",
+                  "correct": true
+                }
               ],
               "hint": "they સાથે are વપરાય છે.",
               "explanation": "They are dancing."
@@ -241,27 +317,54 @@
             "en": {
               "stem": "\"The cow eats grass.\" The verb is…",
               "options": [
-                { "text": "eats", "correct": true },
-                { "text": "cow", "correct": false },
-                { "text": "grass", "correct": false }
+                {
+                  "text": "eats",
+                  "correct": true
+                },
+                {
+                  "text": "cow",
+                  "correct": false
+                },
+                {
+                  "text": "grass",
+                  "correct": false
+                }
               ],
               "explanation": "eats tells what the cow does."
             },
             "hi": {
               "stem": "\"The cow eats grass.\" इसमें verb है…",
               "options": [
-                { "text": "eats", "correct": true },
-                { "text": "cow", "correct": false },
-                { "text": "grass", "correct": false }
+                {
+                  "text": "eats",
+                  "correct": true
+                },
+                {
+                  "text": "cow",
+                  "correct": false
+                },
+                {
+                  "text": "grass",
+                  "correct": false
+                }
               ],
               "explanation": "eats बताता है कि गाय क्या करती है।"
             },
             "gu": {
               "stem": "\"The cow eats grass.\" તેમાં verb છે…",
               "options": [
-                { "text": "eats", "correct": true },
-                { "text": "cow", "correct": false },
-                { "text": "grass", "correct": false }
+                {
+                  "text": "eats",
+                  "correct": true
+                },
+                {
+                  "text": "cow",
+                  "correct": false
+                },
+                {
+                  "text": "grass",
+                  "correct": false
+                }
               ],
               "explanation": "eats બતાવે છે કે ગાય શું કરે છે."
             }

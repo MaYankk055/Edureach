@@ -3,12 +3,20 @@
   "board": "CBSE",
   "grade": 7,
   "subject": "hindi",
-  "number": 1,
-  "title": { "en": "Adjectives in Hindi (विशेषण)", "hi": "विशेषण", "gu": "હિન્દીમાં વિશેષણ (विशेषण)" },
+  "number": 3,
+  "title": {
+    "en": "Adjectives in Hindi (विशेषण)",
+    "hi": "विशेषण",
+    "gu": "હિન્દીમાં વિશેષણ (विशेषण)"
+  },
   "ncert_ref": "NCERT Hindi (Class 7) grammar: विशेषण and विशेष्य",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g7-hindi-adjective-kinds",
@@ -47,8 +55,14 @@
             }
           ],
           "key_terms": [
-            { "term": "विशेषण", "meaning": "a word describing a noun or pronoun" },
-            { "term": "विशेष्य", "meaning": "the word that the विशेषण describes" }
+            {
+              "term": "विशेषण",
+              "meaning": "a word describing a noun or pronoun"
+            },
+            {
+              "term": "विशेष्य",
+              "meaning": "the word that the विशेषण describes"
+            }
           ]
         },
         "hi": {
@@ -75,8 +89,14 @@
             }
           ],
           "key_terms": [
-            { "term": "विशेषण", "meaning": "संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द" },
-            { "term": "विशेष्य", "meaning": "जिसकी विशेषता बताई जाए" }
+            {
+              "term": "विशेषण",
+              "meaning": "संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द"
+            },
+            {
+              "term": "विशेष्य",
+              "meaning": "जिसकी विशेषता बताई जाए"
+            }
           ]
         },
         "gu": {
@@ -103,8 +123,14 @@
             }
           ],
           "key_terms": [
-            { "term": "विशेषण (વિશેષણ)", "meaning": "સંજ્ઞા કે સર્વનામની વિશેષતા બતાવતો શબ્દ" },
-            { "term": "विशेष्य (વિશેષ્ય)", "meaning": "જેની વિશેષતા બતાવાય તે" }
+            {
+              "term": "विशेषण (વિશેષણ)",
+              "meaning": "સંજ્ઞા કે સર્વનામની વિશેષતા બતાવતો શબ્દ"
+            },
+            {
+              "term": "विशेष्य (વિશેષ્ય)",
+              "meaning": "જેની વિશેષતા બતાવાય તે"
+            }
           ]
         }
       },
@@ -141,27 +167,54 @@
             "en": {
               "stem": "\"कक्षा में तीस बच्चे हैं।\" तीस is…",
               "options": [
-                { "text": "गुणवाचक", "correct": false },
-                { "text": "संख्यावाचक", "correct": true },
-                { "text": "परिमाणवाचक", "correct": false }
+                {
+                  "text": "गुणवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "संख्यावाचक",
+                  "correct": true
+                },
+                {
+                  "text": "परिमाणवाचक",
+                  "correct": false
+                }
               ],
               "explanation": "तीस counts the children: संख्यावाचक."
             },
             "hi": {
               "stem": "\"कक्षा में तीस बच्चे हैं।\" तीस है…",
               "options": [
-                { "text": "गुणवाचक", "correct": false },
-                { "text": "संख्यावाचक", "correct": true },
-                { "text": "परिमाणवाचक", "correct": false }
+                {
+                  "text": "गुणवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "संख्यावाचक",
+                  "correct": true
+                },
+                {
+                  "text": "परिमाणवाचक",
+                  "correct": false
+                }
               ],
               "explanation": "तीस बच्चों की गिनती बताता है: संख्यावाचक।"
             },
             "gu": {
               "stem": "\"कक्षा में तीस बच्चे हैं।\" तीस છે…",
               "options": [
-                { "text": "गुणवाचक", "correct": false },
-                { "text": "संख्यावाचक", "correct": true },
-                { "text": "परिमाणवाचक", "correct": false }
+                {
+                  "text": "गुणवाचक",
+                  "correct": false
+                },
+                {
+                  "text": "संख्यावाचक",
+                  "correct": true
+                },
+                {
+                  "text": "परिमाणवाचक",
+                  "correct": false
+                }
               ],
               "explanation": "तीस બાળકોની ગણતરી બતાવે છે: संख्यावाचक."
             }
@@ -176,27 +229,54 @@
             "en": {
               "stem": "Which phrase has a परिमाणवाचक विशेषण?",
               "options": [
-                { "text": "चार कुर्सियाँ", "correct": false },
-                { "text": "सुंदर फूल", "correct": false },
-                { "text": "थोड़ा पानी", "correct": true }
+                {
+                  "text": "चार कुर्सियाँ",
+                  "correct": false
+                },
+                {
+                  "text": "सुंदर फूल",
+                  "correct": false
+                },
+                {
+                  "text": "थोड़ा पानी",
+                  "correct": true
+                }
               ],
               "explanation": "थोड़ा measures an amount of water."
             },
             "hi": {
               "stem": "किस वाक्यांश में परिमाणवाचक विशेषण है?",
               "options": [
-                { "text": "चार कुर्सियाँ", "correct": false },
-                { "text": "सुंदर फूल", "correct": false },
-                { "text": "थोड़ा पानी", "correct": true }
+                {
+                  "text": "चार कुर्सियाँ",
+                  "correct": false
+                },
+                {
+                  "text": "सुंदर फूल",
+                  "correct": false
+                },
+                {
+                  "text": "थोड़ा पानी",
+                  "correct": true
+                }
               ],
               "explanation": "थोड़ा पानी की मात्रा बताता है।"
             },
             "gu": {
               "stem": "કયા શબ્દસમૂહમાં परिमाणवाचक विशेषण છે?",
               "options": [
-                { "text": "चार कुर्सियाँ", "correct": false },
-                { "text": "सुंदर फूल", "correct": false },
-                { "text": "थोड़ा पानी", "correct": true }
+                {
+                  "text": "चार कुर्सियाँ",
+                  "correct": false
+                },
+                {
+                  "text": "सुंदर फूल",
+                  "correct": false
+                },
+                {
+                  "text": "थोड़ा पानी",
+                  "correct": true
+                }
               ],
               "explanation": "थोड़ा પાણીની માત્રા બતાવે છે."
             }
@@ -232,27 +312,54 @@
             "en": {
               "stem": "\"यह घड़ी नई है।\" यह is…",
               "options": [
-                { "text": "सार्वनामिक विशेषण", "correct": true },
-                { "text": "पुरुषवाचक सर्वनाम", "correct": false },
-                { "text": "संख्यावाचक विशेषण", "correct": false }
+                {
+                  "text": "सार्वनामिक विशेषण",
+                  "correct": true
+                },
+                {
+                  "text": "पुरुषवाचक सर्वनाम",
+                  "correct": false
+                },
+                {
+                  "text": "संख्यावाचक विशेषण",
+                  "correct": false
+                }
               ],
               "explanation": "यह comes before the noun घड़ी and points it out: सार्वनामिक विशेषण."
             },
             "hi": {
               "stem": "\"यह घड़ी नई है।\" यह है…",
               "options": [
-                { "text": "सार्वनामिक विशेषण", "correct": true },
-                { "text": "पुरुषवाचक सर्वनाम", "correct": false },
-                { "text": "संख्यावाचक विशेषण", "correct": false }
+                {
+                  "text": "सार्वनामिक विशेषण",
+                  "correct": true
+                },
+                {
+                  "text": "पुरुषवाचक सर्वनाम",
+                  "correct": false
+                },
+                {
+                  "text": "संख्यावाचक विशेषण",
+                  "correct": false
+                }
               ],
               "explanation": "यह संज्ञा घड़ी से पहले आकर उसकी ओर संकेत करता है: सार्वनामिक विशेषण।"
             },
             "gu": {
               "stem": "\"यह घड़ी नई है।\" यह છે…",
               "options": [
-                { "text": "सार्वनामिक विशेषण", "correct": true },
-                { "text": "पुरुषवाचक सर्वनाम", "correct": false },
-                { "text": "संख्यावाचक विशेषण", "correct": false }
+                {
+                  "text": "सार्वनामिक विशेषण",
+                  "correct": true
+                },
+                {
+                  "text": "पुरुषवाचक सर्वनाम",
+                  "correct": false
+                },
+                {
+                  "text": "संख्यावाचक विशेषण",
+                  "correct": false
+                }
               ],
               "explanation": "यह સંજ્ઞા घड़ी પહેલાં આવીને તેના તરફ સંકેત કરે છે: सार्वनामिक विशेषण."
             }

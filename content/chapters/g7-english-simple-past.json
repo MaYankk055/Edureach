@@ -3,7 +3,7 @@
   "board": "CBSE",
   "grade": 7,
   "subject": "english",
-  "number": 1,
+  "number": 3,
   "title": {
     "en": "The simple past tense",
     "hi": "सामान्य भूतकाल (अंग्रेज़ी)",
@@ -12,7 +12,11 @@
   "ncert_ref": "NCERT English (Class 7) learning outcome: uses past tense forms correctly",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g7-english-past-tense-forms",
@@ -57,8 +61,14 @@
             }
           ],
           "key_terms": [
-            { "term": "simple past", "meaning": "the tense for a finished action in the past" },
-            { "term": "irregular verb", "meaning": "a verb whose past form does not end in -ed" }
+            {
+              "term": "simple past",
+              "meaning": "the tense for a finished action in the past"
+            },
+            {
+              "term": "irregular verb",
+              "meaning": "a verb whose past form does not end in -ed"
+            }
           ]
         },
         "hi": {
@@ -94,8 +104,14 @@
             }
           ],
           "key_terms": [
-            { "term": "simple past", "meaning": "बीते समय में पूरे हुए काम का काल" },
-            { "term": "irregular verb", "meaning": "वह क्रिया जिसका भूतकाल रूप -ed पर ख़त्म नहीं होता" }
+            {
+              "term": "simple past",
+              "meaning": "बीते समय में पूरे हुए काम का काल"
+            },
+            {
+              "term": "irregular verb",
+              "meaning": "वह क्रिया जिसका भूतकाल रूप -ed पर ख़त्म नहीं होता"
+            }
           ]
         },
         "gu": {
@@ -131,8 +147,14 @@
             }
           ],
           "key_terms": [
-            { "term": "simple past", "meaning": "ભૂતકાળમાં પૂરા થયેલા કામનો કાળ" },
-            { "term": "irregular verb", "meaning": "જે ક્રિયાપદનું ભૂતકાળ રૂપ -ed થી પૂરું થતું નથી" }
+            {
+              "term": "simple past",
+              "meaning": "ભૂતકાળમાં પૂરા થયેલા કામનો કાળ"
+            },
+            {
+              "term": "irregular verb",
+              "meaning": "જે ક્રિયાપદનું ભૂતકાળ રૂપ -ed થી પૂરું થતું નથી"
+            }
           ]
         }
       },
@@ -195,9 +217,18 @@
             "en": {
               "stem": "Choose the correct sentence.",
               "options": [
-                { "text": "I did not saw the film.", "correct": false },
-                { "text": "I did not see the film.", "correct": true },
-                { "text": "I not saw the film.", "correct": false }
+                {
+                  "text": "I did not saw the film.",
+                  "correct": false
+                },
+                {
+                  "text": "I did not see the film.",
+                  "correct": true
+                },
+                {
+                  "text": "I not saw the film.",
+                  "correct": false
+                }
               ],
               "hint": "After did, use the base verb.",
               "explanation": "did + base verb: did not see."
@@ -205,9 +236,18 @@
             "hi": {
               "stem": "सही वाक्य चुनो।",
               "options": [
-                { "text": "I did not saw the film.", "correct": false },
-                { "text": "I did not see the film.", "correct": true },
-                { "text": "I not saw the film.", "correct": false }
+                {
+                  "text": "I did not saw the film.",
+                  "correct": false
+                },
+                {
+                  "text": "I did not see the film.",
+                  "correct": true
+                },
+                {
+                  "text": "I not saw the film.",
+                  "correct": false
+                }
               ],
               "hint": "did के बाद मूल क्रिया आती है।",
               "explanation": "did + मूल क्रिया: did not see।"
@@ -215,9 +255,18 @@
             "gu": {
               "stem": "સાચું વાક્ય પસંદ કરો.",
               "options": [
-                { "text": "I did not saw the film.", "correct": false },
-                { "text": "I did not see the film.", "correct": true },
-                { "text": "I not saw the film.", "correct": false }
+                {
+                  "text": "I did not saw the film.",
+                  "correct": false
+                },
+                {
+                  "text": "I did not see the film.",
+                  "correct": true
+                },
+                {
+                  "text": "I not saw the film.",
+                  "correct": false
+                }
               ],
               "hint": "did પછી મૂળ ક્રિયાપદ આવે છે.",
               "explanation": "did + મૂળ ક્રિયાપદ: did not see."
@@ -232,27 +281,54 @@
             "en": {
               "stem": "The past form of buy is…",
               "options": [
-                { "text": "buyed", "correct": false },
-                { "text": "brought", "correct": false },
-                { "text": "bought", "correct": true }
+                {
+                  "text": "buyed",
+                  "correct": false
+                },
+                {
+                  "text": "brought",
+                  "correct": false
+                },
+                {
+                  "text": "bought",
+                  "correct": true
+                }
               ],
               "explanation": "buy → bought. (brought is the past of bring.)"
             },
             "hi": {
               "stem": "buy का भूतकाल रूप है…",
               "options": [
-                { "text": "buyed", "correct": false },
-                { "text": "brought", "correct": false },
-                { "text": "bought", "correct": true }
+                {
+                  "text": "buyed",
+                  "correct": false
+                },
+                {
+                  "text": "brought",
+                  "correct": false
+                },
+                {
+                  "text": "bought",
+                  "correct": true
+                }
               ],
               "explanation": "buy → bought। (brought, bring का भूतकाल है।)"
             },
             "gu": {
               "stem": "buy નું ભૂતકાળ રૂપ છે…",
               "options": [
-                { "text": "buyed", "correct": false },
-                { "text": "brought", "correct": false },
-                { "text": "bought", "correct": true }
+                {
+                  "text": "buyed",
+                  "correct": false
+                },
+                {
+                  "text": "brought",
+                  "correct": false
+                },
+                {
+                  "text": "bought",
+                  "correct": true
+                }
               ],
               "explanation": "buy → bought. (brought એ bring નો ભૂતકાળ છે.)"
             }

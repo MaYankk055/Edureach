@@ -3,16 +3,28 @@
   "board": "CBSE",
   "grade": 5,
   "subject": "hindi",
-  "number": 1,
-  "title": { "en": "Gender in Hindi (लिंग)", "hi": "लिंग", "gu": "હિન્દીમાં લિંગ (लिंग)" },
+  "number": 31,
+  "title": {
+    "en": "Gender in Hindi (लिंग)",
+    "hi": "लिंग",
+    "gu": "હિન્દીમાં લિંગ (लिंग)"
+  },
   "ncert_ref": "NCERT Hindi (Class 5) learning outcome: uses masculine and feminine forms (लिंग)",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g5-hindi-pulling-striling",
-      "title": { "en": "Gender in Hindi (लिंग)", "hi": "लिंग", "gu": "હિન્દીમાં લિંગ (लिंग)" },
+      "title": {
+        "en": "Gender in Hindi (लिंग)",
+        "hi": "लिंग",
+        "gu": "હિન્દીમાં લિંગ (लिंग)"
+      },
       "est_minutes": 8,
       "prerequisites": [],
       "lesson": {
@@ -52,8 +64,14 @@
             }
           ],
           "key_terms": [
-            { "term": "पुल्लिंग", "meaning": "masculine gender" },
-            { "term": "स्त्रीलिंग", "meaning": "feminine gender" }
+            {
+              "term": "पुल्लिंग",
+              "meaning": "masculine gender"
+            },
+            {
+              "term": "स्त्रीलिंग",
+              "meaning": "feminine gender"
+            }
           ]
         },
         "hi": {
@@ -92,8 +110,14 @@
             }
           ],
           "key_terms": [
-            { "term": "पुल्लिंग", "meaning": "पुरुष जाति का बोध" },
-            { "term": "स्त्रीलिंग", "meaning": "स्त्री जाति का बोध" }
+            {
+              "term": "पुल्लिंग",
+              "meaning": "पुरुष जाति का बोध"
+            },
+            {
+              "term": "स्त्रीलिंग",
+              "meaning": "स्त्री जाति का बोध"
+            }
           ]
         },
         "gu": {
@@ -132,8 +156,14 @@
             }
           ],
           "key_terms": [
-            { "term": "पुल्लिंग (પુંલિંગ)", "meaning": "પુરુષ જાતિ" },
-            { "term": "स्त्रीलिंग (સ્ત્રીલિંગ)", "meaning": "સ્ત્રી જાતિ" }
+            {
+              "term": "पुल्लिंग (પુંલિંગ)",
+              "meaning": "પુરુષ જાતિ"
+            },
+            {
+              "term": "स्त्रीलिंग (સ્ત્રીલિંગ)",
+              "meaning": "સ્ત્રી જાતિ"
+            }
           ]
         }
       },
@@ -154,7 +184,11 @@
               "answer": "घोड़ी",
               "explanation": "घोड़ा → घोड़ी।"
             },
-            "gu": { "stem": "घोड़ा નું स्त्रीलिंग: ___", "answer": "घोड़ी", "explanation": "घोड़ा → घोड़ी." }
+            "gu": {
+              "stem": "घोड़ा નું स्त्रीलिंग: ___",
+              "answer": "घोड़ी",
+              "explanation": "घोड़ा → घोड़ी."
+            }
           }
         },
         {
@@ -166,27 +200,54 @@
             "en": {
               "stem": "स्त्रीलिंग of शेर:",
               "options": [
-                { "text": "शेरी", "correct": false },
-                { "text": "शेरिन", "correct": false },
-                { "text": "शेरनी", "correct": true }
+                {
+                  "text": "शेरी",
+                  "correct": false
+                },
+                {
+                  "text": "शेरिन",
+                  "correct": false
+                },
+                {
+                  "text": "शेरनी",
+                  "correct": true
+                }
               ],
               "explanation": "शेर → शेरनी (like मोर → मोरनी)."
             },
             "hi": {
               "stem": "शेर का स्त्रीलिंग:",
               "options": [
-                { "text": "शेरी", "correct": false },
-                { "text": "शेरिन", "correct": false },
-                { "text": "शेरनी", "correct": true }
+                {
+                  "text": "शेरी",
+                  "correct": false
+                },
+                {
+                  "text": "शेरिन",
+                  "correct": false
+                },
+                {
+                  "text": "शेरनी",
+                  "correct": true
+                }
               ],
               "explanation": "शेर → शेरनी (जैसे मोर → मोरनी)।"
             },
             "gu": {
               "stem": "शेर નું स्त्रीलिंग:",
               "options": [
-                { "text": "शेरी", "correct": false },
-                { "text": "शेरिन", "correct": false },
-                { "text": "शेरनी", "correct": true }
+                {
+                  "text": "शेरी",
+                  "correct": false
+                },
+                {
+                  "text": "शेरिन",
+                  "correct": false
+                },
+                {
+                  "text": "शेरनी",
+                  "correct": true
+                }
               ],
               "explanation": "शेर → शेरनी (જેમ मोर → मोरनी)."
             }
@@ -201,27 +262,54 @@
             "en": {
               "stem": "लड़की स्कूल ___ है।",
               "options": [
-                { "text": "जाता", "correct": false },
-                { "text": "जाती", "correct": true },
-                { "text": "जाते", "correct": false }
+                {
+                  "text": "जाता",
+                  "correct": false
+                },
+                {
+                  "text": "जाती",
+                  "correct": true
+                },
+                {
+                  "text": "जाते",
+                  "correct": false
+                }
               ],
               "explanation": "लड़की is स्त्रीलिंग, so जाती."
             },
             "hi": {
               "stem": "लड़की स्कूल ___ है।",
               "options": [
-                { "text": "जाता", "correct": false },
-                { "text": "जाती", "correct": true },
-                { "text": "जाते", "correct": false }
+                {
+                  "text": "जाता",
+                  "correct": false
+                },
+                {
+                  "text": "जाती",
+                  "correct": true
+                },
+                {
+                  "text": "जाते",
+                  "correct": false
+                }
               ],
               "explanation": "लड़की स्त्रीलिंग है, इसलिए जाती।"
             },
             "gu": {
               "stem": "लड़की स्कूल ___ है।",
               "options": [
-                { "text": "जाता", "correct": false },
-                { "text": "जाती", "correct": true },
-                { "text": "जाते", "correct": false }
+                {
+                  "text": "जाता",
+                  "correct": false
+                },
+                {
+                  "text": "जाती",
+                  "correct": true
+                },
+                {
+                  "text": "जाते",
+                  "correct": false
+                }
               ],
               "explanation": "लड़की स्त्रीलिंग છે, તેથી जाती."
             }
@@ -242,7 +330,11 @@
               "answer": "रानी",
               "explanation": "राजा → रानी।"
             },
-            "gu": { "stem": "राजा નું स्त्रीलिंग: ___", "answer": "रानी", "explanation": "राजा → रानी." }
+            "gu": {
+              "stem": "राजा નું स्त्रीलिंग: ___",
+              "answer": "रानी",
+              "explanation": "राजा → रानी."
+            }
           }
         },
         {
@@ -253,8 +345,14 @@
             "en": {
               "stem": "किताब is…",
               "options": [
-                { "text": "स्त्रीलिंग", "correct": true },
-                { "text": "पुल्लिंग", "correct": false }
+                {
+                  "text": "स्त्रीलिंग",
+                  "correct": true
+                },
+                {
+                  "text": "पुल्लिंग",
+                  "correct": false
+                }
               ],
               "hint": "Try: किताब अच्छी/अच्छा है.",
               "explanation": "We say \"किताब अच्छी है\", so किताब is स्त्रीलिंग."
@@ -262,8 +360,14 @@
             "hi": {
               "stem": "किताब है…",
               "options": [
-                { "text": "स्त्रीलिंग", "correct": true },
-                { "text": "पुल्लिंग", "correct": false }
+                {
+                  "text": "स्त्रीलिंग",
+                  "correct": true
+                },
+                {
+                  "text": "पुल्लिंग",
+                  "correct": false
+                }
               ],
               "hint": "बोलकर देखो: किताब अच्छी/अच्छा है।",
               "explanation": "हम कहते हैं \"किताब अच्छी है\", इसलिए किताब स्त्रीलिंग है।"
@@ -271,8 +375,14 @@
             "gu": {
               "stem": "किताब છે…",
               "options": [
-                { "text": "स्त्रीलिंग", "correct": true },
-                { "text": "पुल्लिंग", "correct": false }
+                {
+                  "text": "स्त्रीलिंग",
+                  "correct": true
+                },
+                {
+                  "text": "पुल्लिंग",
+                  "correct": false
+                }
               ],
               "hint": "બોલીને જુઓ: किताब अच्छी/अच्छा है.",
               "explanation": "આપણે કહીએ છીએ \"किताब अच्छी है\", તેથી किताब स्त्रीलिंग છે."

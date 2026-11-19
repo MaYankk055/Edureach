@@ -3,12 +3,20 @@
   "board": "CBSE",
   "grade": 10,
   "subject": "science",
-  "number": 1,
-  "title": { "en": "Electricity", "hi": "विद्युत", "gu": "વિદ્યુત" },
+  "number": 11,
+  "title": {
+    "en": "Electricity",
+    "hi": "विद्युत",
+    "gu": "વિદ્યુત"
+  },
   "ncert_ref": "Science (Class 10), Chapter: Electricity",
   "source": "ncert-science-9-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g10-science-ohms-law",
@@ -58,12 +66,18 @@
             }
           ],
           "key_terms": [
-            { "term": "electric current", "meaning": "the rate of flow of charge, in amperes (A)" },
+            {
+              "term": "electric current",
+              "meaning": "the rate of flow of charge, in amperes (A)"
+            },
             {
               "term": "potential difference",
               "meaning": "the work done to move a unit charge between two points, in volts (V)"
             },
-            { "term": "resistance", "meaning": "how much a conductor opposes current, in ohms (Ω)" }
+            {
+              "term": "resistance",
+              "meaning": "how much a conductor opposes current, in ohms (Ω)"
+            }
           ]
         },
         "hi": {
@@ -104,12 +118,18 @@
             }
           ],
           "key_terms": [
-            { "term": "विद्युत धारा", "meaning": "आवेश के बहने की दर, ऐम्पियर (A) में" },
+            {
+              "term": "विद्युत धारा",
+              "meaning": "आवेश के बहने की दर, ऐम्पियर (A) में"
+            },
             {
               "term": "विभवांतर",
               "meaning": "दो बिंदुओं के बीच एकांक आवेश को ले जाने में किया गया कार्य, वोल्ट (V) में"
             },
-            { "term": "प्रतिरोध", "meaning": "चालक धारा का कितना विरोध करता है, ओम (Ω) में" }
+            {
+              "term": "प्रतिरोध",
+              "meaning": "चालक धारा का कितना विरोध करता है, ओम (Ω) में"
+            }
           ]
         },
         "gu": {
@@ -150,12 +170,18 @@
             }
           ],
           "key_terms": [
-            { "term": "વિદ્યુતપ્રવાહ", "meaning": "વિદ્યુતભાર વહેવાનો દર, ઍમ્પિયર (A) માં" },
+            {
+              "term": "વિદ્યુતપ્રવાહ",
+              "meaning": "વિદ્યુતભાર વહેવાનો દર, ઍમ્પિયર (A) માં"
+            },
             {
               "term": "વિદ્યુતસ્થિતિમાનનો તફાવત",
               "meaning": "બે બિંદુઓ વચ્ચે એકમ વિદ્યુતભારને લઈ જવામાં થતું કાર્ય, વોલ્ટ (V) માં"
             },
-            { "term": "અવરોધ", "meaning": "વાહક પ્રવાહનો કેટલો વિરોધ કરે છે, ઓહ્મ (Ω) માં" }
+            {
+              "term": "અવરોધ",
+              "meaning": "વાહક પ્રવાહનો કેટલો વિરોધ કરે છે, ઓહ્મ (Ω) માં"
+            }
           ]
         }
       },
@@ -221,27 +247,54 @@
             "en": {
               "stem": "How is an ammeter connected in a circuit?",
               "options": [
-                { "text": "In series", "correct": true },
-                { "text": "In parallel", "correct": false },
-                { "text": "Either way", "correct": false }
+                {
+                  "text": "In series",
+                  "correct": true
+                },
+                {
+                  "text": "In parallel",
+                  "correct": false
+                },
+                {
+                  "text": "Either way",
+                  "correct": false
+                }
               ],
               "explanation": "An ammeter measures the current through a part of the circuit, so all of that current must pass through it: it goes in series."
             },
             "hi": {
               "stem": "ऐमीटर को परिपथ में कैसे जोड़ते हैं?",
               "options": [
-                { "text": "श्रेणी में", "correct": true },
-                { "text": "समांतर में", "correct": false },
-                { "text": "किसी भी तरह", "correct": false }
+                {
+                  "text": "श्रेणी में",
+                  "correct": true
+                },
+                {
+                  "text": "समांतर में",
+                  "correct": false
+                },
+                {
+                  "text": "किसी भी तरह",
+                  "correct": false
+                }
               ],
               "explanation": "ऐमीटर परिपथ के किसी भाग से बहने वाली धारा मापता है, इसलिए पूरी धारा उससे गुज़रनी चाहिए: वह श्रेणी में जुड़ता है।"
             },
             "gu": {
               "stem": "એમીટરને પરિપથમાં કેવી રીતે જોડાય છે?",
               "options": [
-                { "text": "શ્રેણીમાં", "correct": true },
-                { "text": "સમાંતરમાં", "correct": false },
-                { "text": "કોઈ પણ રીતે", "correct": false }
+                {
+                  "text": "શ્રેણીમાં",
+                  "correct": true
+                },
+                {
+                  "text": "સમાંતરમાં",
+                  "correct": false
+                },
+                {
+                  "text": "કોઈ પણ રીતે",
+                  "correct": false
+                }
               ],
               "explanation": "એમીટર પરિપથના કોઈ ભાગમાંથી વહેતો પ્રવાહ માપે છે, તેથી બધો પ્રવાહ તેમાંથી પસાર થવો જોઈએ: તે શ્રેણીમાં જોડાય છે."
             }
@@ -255,30 +308,66 @@
             "en": {
               "stem": "The SI unit of resistance is the…",
               "options": [
-                { "text": "volt", "correct": false },
-                { "text": "ampere", "correct": false },
-                { "text": "ohm", "correct": true },
-                { "text": "coulomb", "correct": false }
+                {
+                  "text": "volt",
+                  "correct": false
+                },
+                {
+                  "text": "ampere",
+                  "correct": false
+                },
+                {
+                  "text": "ohm",
+                  "correct": true
+                },
+                {
+                  "text": "coulomb",
+                  "correct": false
+                }
               ],
               "explanation": "Resistance is measured in ohms (Ω)."
             },
             "hi": {
               "stem": "प्रतिरोध का SI मात्रक है…",
               "options": [
-                { "text": "वोल्ट", "correct": false },
-                { "text": "ऐम्पियर", "correct": false },
-                { "text": "ओम", "correct": true },
-                { "text": "कूलॉम", "correct": false }
+                {
+                  "text": "वोल्ट",
+                  "correct": false
+                },
+                {
+                  "text": "ऐम्पियर",
+                  "correct": false
+                },
+                {
+                  "text": "ओम",
+                  "correct": true
+                },
+                {
+                  "text": "कूलॉम",
+                  "correct": false
+                }
               ],
               "explanation": "प्रतिरोध ओम (Ω) में मापा जाता है।"
             },
             "gu": {
               "stem": "અવરોધનો SI એકમ છે…",
               "options": [
-                { "text": "વોલ્ટ", "correct": false },
-                { "text": "ઍમ્પિયર", "correct": false },
-                { "text": "ઓહ્મ", "correct": true },
-                { "text": "કુલંબ", "correct": false }
+                {
+                  "text": "વોલ્ટ",
+                  "correct": false
+                },
+                {
+                  "text": "ઍમ્પિયર",
+                  "correct": false
+                },
+                {
+                  "text": "ઓહ્મ",
+                  "correct": true
+                },
+                {
+                  "text": "કુલંબ",
+                  "correct": false
+                }
               ],
               "explanation": "અવરોધ ઓહ્મ (Ω) માં મપાય છે."
             }
@@ -292,27 +381,54 @@
             "en": {
               "stem": "If a wire is replaced by a longer wire of the same material and thickness, its resistance…",
               "options": [
-                { "text": "decreases", "correct": false },
-                { "text": "increases", "correct": true },
-                { "text": "stays the same", "correct": false }
+                {
+                  "text": "decreases",
+                  "correct": false
+                },
+                {
+                  "text": "increases",
+                  "correct": true
+                },
+                {
+                  "text": "stays the same",
+                  "correct": false
+                }
               ],
               "explanation": "Resistance is proportional to length, so a longer wire has more resistance."
             },
             "hi": {
               "stem": "अगर किसी तार को उसी पदार्थ और मोटाई के लंबे तार से बदलें, तो प्रतिरोध…",
               "options": [
-                { "text": "घटता है", "correct": false },
-                { "text": "बढ़ता है", "correct": true },
-                { "text": "वही रहता है", "correct": false }
+                {
+                  "text": "घटता है",
+                  "correct": false
+                },
+                {
+                  "text": "बढ़ता है",
+                  "correct": true
+                },
+                {
+                  "text": "वही रहता है",
+                  "correct": false
+                }
               ],
               "explanation": "प्रतिरोध लंबाई के समानुपाती होता है, इसलिए लंबे तार का प्रतिरोध अधिक होता है।"
             },
             "gu": {
               "stem": "જો કોઈ તારને એ જ પદાર્થ અને જાડાઈના લાંબા તાર વડે બદલીએ, તો અવરોધ…",
               "options": [
-                { "text": "ઘટે છે", "correct": false },
-                { "text": "વધે છે", "correct": true },
-                { "text": "એ જ રહે છે", "correct": false }
+                {
+                  "text": "ઘટે છે",
+                  "correct": false
+                },
+                {
+                  "text": "વધે છે",
+                  "correct": true
+                },
+                {
+                  "text": "એ જ રહે છે",
+                  "correct": false
+                }
               ],
               "explanation": "અવરોધ લંબાઈના સમપ્રમાણમાં હોય છે, તેથી લાંબા તારનો અવરોધ વધુ હોય છે."
             }
@@ -437,7 +553,10 @@
             }
           ],
           "key_terms": [
-            { "term": "श्रेणी क्रम", "meaning": "एक के बाद एक जुड़े, इसलिए हर भाग से वही धारा बहती है" },
+            {
+              "term": "श्रेणी क्रम",
+              "meaning": "एक के बाद एक जुड़े, इसलिए हर भाग से वही धारा बहती है"
+            },
             {
               "term": "समांतर क्रम",
               "meaning": "उन्हीं दो बिंदुओं के बीच जुड़े, इसलिए हर भाग पर वही विभवांतर होता है"
@@ -554,30 +673,54 @@
             "en": {
               "stem": "Why are household appliances connected in parallel?",
               "options": [
-                { "text": "To make the total resistance larger", "correct": false },
+                {
+                  "text": "To make the total resistance larger",
+                  "correct": false
+                },
                 {
                   "text": "So each gets the full voltage and can work on its own",
                   "correct": true
                 },
-                { "text": "So the same current flows through all of them", "correct": false }
+                {
+                  "text": "So the same current flows through all of them",
+                  "correct": false
+                }
               ],
               "explanation": "In parallel every appliance gets the full mains voltage and can be switched on or off without affecting the others."
             },
             "hi": {
               "stem": "घर के उपकरण समांतर में क्यों जोड़े जाते हैं?",
               "options": [
-                { "text": "कुल प्रतिरोध बढ़ाने के लिए", "correct": false },
-                { "text": "ताकि हर एक को पूरा वोल्टेज मिले और वह अपने-आप चल सके", "correct": true },
-                { "text": "ताकि सब में वही धारा बहे", "correct": false }
+                {
+                  "text": "कुल प्रतिरोध बढ़ाने के लिए",
+                  "correct": false
+                },
+                {
+                  "text": "ताकि हर एक को पूरा वोल्टेज मिले और वह अपने-आप चल सके",
+                  "correct": true
+                },
+                {
+                  "text": "ताकि सब में वही धारा बहे",
+                  "correct": false
+                }
               ],
               "explanation": "समांतर में हर उपकरण को पूरा मेन वोल्टेज मिलता है और उसे दूसरों पर असर डाले बिना चालू या बंद किया जा सकता है।"
             },
             "gu": {
               "stem": "ઘરનાં ઉપકરણો સમાંતરમાં કેમ જોડાય છે?",
               "options": [
-                { "text": "કુલ અવરોધ વધારવા", "correct": false },
-                { "text": "જેથી દરેકને પૂરો વોલ્ટેજ મળે અને તે પોતાની રીતે ચાલી શકે", "correct": true },
-                { "text": "જેથી બધામાં એ જ પ્રવાહ વહે", "correct": false }
+                {
+                  "text": "કુલ અવરોધ વધારવા",
+                  "correct": false
+                },
+                {
+                  "text": "જેથી દરેકને પૂરો વોલ્ટેજ મળે અને તે પોતાની રીતે ચાલી શકે",
+                  "correct": true
+                },
+                {
+                  "text": "જેથી બધામાં એ જ પ્રવાહ વહે",
+                  "correct": false
+                }
               ],
               "explanation": "સમાંતરમાં દરેક ઉપકરણને પૂરો મેઇન વોલ્ટેજ મળે છે અને તેને બીજાને અસર કર્યા વિના ચાલુ કે બંધ કરી શકાય છે."
             }
@@ -591,10 +734,22 @@
             "en": {
               "stem": "4 Ω and 12 Ω are joined in parallel. The total resistance is…",
               "options": [
-                { "text": "3 Ω", "correct": true },
-                { "text": "8 Ω", "correct": false },
-                { "text": "16 Ω", "correct": false },
-                { "text": "48 Ω", "correct": false }
+                {
+                  "text": "3 Ω",
+                  "correct": true
+                },
+                {
+                  "text": "8 Ω",
+                  "correct": false
+                },
+                {
+                  "text": "16 Ω",
+                  "correct": false
+                },
+                {
+                  "text": "48 Ω",
+                  "correct": false
+                }
               ],
               "hint": "Use (R₁ × R₂) ÷ (R₁ + R₂).",
               "explanation": "(4 × 12) ÷ (4 + 12) = 48 ÷ 16 = 3 Ω, less than the smaller resistor."
@@ -602,10 +757,22 @@
             "hi": {
               "stem": "4 Ω और 12 Ω समांतर में जुड़े हैं। कुल प्रतिरोध है…",
               "options": [
-                { "text": "3 Ω", "correct": true },
-                { "text": "8 Ω", "correct": false },
-                { "text": "16 Ω", "correct": false },
-                { "text": "48 Ω", "correct": false }
+                {
+                  "text": "3 Ω",
+                  "correct": true
+                },
+                {
+                  "text": "8 Ω",
+                  "correct": false
+                },
+                {
+                  "text": "16 Ω",
+                  "correct": false
+                },
+                {
+                  "text": "48 Ω",
+                  "correct": false
+                }
               ],
               "hint": "(R₁ × R₂) ÷ (R₁ + R₂) का प्रयोग करो।",
               "explanation": "(4 × 12) ÷ (4 + 12) = 48 ÷ 16 = 3 Ω, जो छोटे प्रतिरोधक से भी कम है।"
@@ -613,10 +780,22 @@
             "gu": {
               "stem": "4 Ω અને 12 Ω સમાંતરમાં જોડાયેલા છે. કુલ અવરોધ છે…",
               "options": [
-                { "text": "3 Ω", "correct": true },
-                { "text": "8 Ω", "correct": false },
-                { "text": "16 Ω", "correct": false },
-                { "text": "48 Ω", "correct": false }
+                {
+                  "text": "3 Ω",
+                  "correct": true
+                },
+                {
+                  "text": "8 Ω",
+                  "correct": false
+                },
+                {
+                  "text": "16 Ω",
+                  "correct": false
+                },
+                {
+                  "text": "48 Ω",
+                  "correct": false
+                }
               ],
               "hint": "(R₁ × R₂) ÷ (R₁ + R₂) વાપરો.",
               "explanation": "(4 × 12) ÷ (4 + 12) = 48 ÷ 16 = 3 Ω, જે નાના અવરોધક કરતાં પણ ઓછો છે."

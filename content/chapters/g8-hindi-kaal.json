@@ -3,16 +3,28 @@
   "board": "CBSE",
   "grade": 8,
   "subject": "hindi",
-  "number": 1,
-  "title": { "en": "Tenses in Hindi (काल)", "hi": "काल", "gu": "હિન્દીમાં કાળ (काल)" },
+  "number": 3,
+  "title": {
+    "en": "Tenses in Hindi (काल)",
+    "hi": "काल",
+    "gu": "હિન્દીમાં કાળ (काल)"
+  },
   "ncert_ref": "NCERT Hindi (Class 8) grammar: काल (tense)",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g8-hindi-tense-kinds",
-      "title": { "en": "Tenses in Hindi (काल)", "hi": "काल", "gu": "હિન્દીમાં કાળ (काल)" },
+      "title": {
+        "en": "Tenses in Hindi (काल)",
+        "hi": "काल",
+        "gu": "હિન્દીમાં કાળ (काल)"
+      },
       "est_minutes": 8,
       "prerequisites": [],
       "lesson": {
@@ -43,9 +55,18 @@
             }
           ],
           "key_terms": [
-            { "term": "भूतकाल", "meaning": "past tense" },
-            { "term": "वर्तमान काल", "meaning": "present tense" },
-            { "term": "भविष्यत् काल", "meaning": "future tense" }
+            {
+              "term": "भूतकाल",
+              "meaning": "past tense"
+            },
+            {
+              "term": "वर्तमान काल",
+              "meaning": "present tense"
+            },
+            {
+              "term": "भविष्यत् काल",
+              "meaning": "future tense"
+            }
           ]
         },
         "hi": {
@@ -75,9 +96,18 @@
             }
           ],
           "key_terms": [
-            { "term": "भूतकाल", "meaning": "बीता हुआ समय" },
-            { "term": "वर्तमान काल", "meaning": "चल रहा समय" },
-            { "term": "भविष्यत् काल", "meaning": "आने वाला समय" }
+            {
+              "term": "भूतकाल",
+              "meaning": "बीता हुआ समय"
+            },
+            {
+              "term": "वर्तमान काल",
+              "meaning": "चल रहा समय"
+            },
+            {
+              "term": "भविष्यत् काल",
+              "meaning": "आने वाला समय"
+            }
           ]
         },
         "gu": {
@@ -107,9 +137,18 @@
             }
           ],
           "key_terms": [
-            { "term": "भूतकाल (ભૂતકાળ)", "meaning": "વીતેલો સમય" },
-            { "term": "वर्तमान काल (વર્તમાનકાળ)", "meaning": "ચાલુ સમય" },
-            { "term": "भविष्यत् काल (ભવિષ્યકાળ)", "meaning": "આવનારો સમય" }
+            {
+              "term": "भूतकाल (ભૂતકાળ)",
+              "meaning": "વીતેલો સમય"
+            },
+            {
+              "term": "वर्तमान काल (વર્તમાનકાળ)",
+              "meaning": "ચાલુ સમય"
+            },
+            {
+              "term": "भविष्यत् काल (ભવિષ્યકાળ)",
+              "meaning": "આવનારો સમય"
+            }
           ]
         }
       },
@@ -123,27 +162,54 @@
             "en": {
               "stem": "\"बच्चे मैदान में खेल रहे हैं।\" is in…",
               "options": [
-                { "text": "वर्तमान काल", "correct": true },
-                { "text": "भूतकाल", "correct": false },
-                { "text": "भविष्यत् काल", "correct": false }
+                {
+                  "text": "वर्तमान काल",
+                  "correct": true
+                },
+                {
+                  "text": "भूतकाल",
+                  "correct": false
+                },
+                {
+                  "text": "भविष्यत् काल",
+                  "correct": false
+                }
               ],
               "explanation": "खेल रहे हैं — happening now: वर्तमान काल."
             },
             "hi": {
               "stem": "\"बच्चे मैदान में खेल रहे हैं।\" किस काल में है?",
               "options": [
-                { "text": "वर्तमान काल", "correct": true },
-                { "text": "भूतकाल", "correct": false },
-                { "text": "भविष्यत् काल", "correct": false }
+                {
+                  "text": "वर्तमान काल",
+                  "correct": true
+                },
+                {
+                  "text": "भूतकाल",
+                  "correct": false
+                },
+                {
+                  "text": "भविष्यत् काल",
+                  "correct": false
+                }
               ],
               "explanation": "खेल रहे हैं — अभी हो रहा है: वर्तमान काल।"
             },
             "gu": {
               "stem": "\"बच्चे मैदान में खेल रहे हैं।\" કયા કાળમાં છે?",
               "options": [
-                { "text": "वर्तमान काल", "correct": true },
-                { "text": "भूतकाल", "correct": false },
-                { "text": "भविष्यत् काल", "correct": false }
+                {
+                  "text": "वर्तमान काल",
+                  "correct": true
+                },
+                {
+                  "text": "भूतकाल",
+                  "correct": false
+                },
+                {
+                  "text": "भविष्यत् काल",
+                  "correct": false
+                }
               ],
               "explanation": "खेल रहे हैं — અત્યારે થાય છે: वर्तमान काल."
             }
@@ -158,27 +224,54 @@
             "en": {
               "stem": "Which sentence is in भूतकाल?",
               "options": [
-                { "text": "वह गाना गाएगी।", "correct": false },
-                { "text": "वह गाना गा चुकी थी।", "correct": true },
-                { "text": "वह गाना गाती है।", "correct": false }
+                {
+                  "text": "वह गाना गाएगी।",
+                  "correct": false
+                },
+                {
+                  "text": "वह गाना गा चुकी थी।",
+                  "correct": true
+                },
+                {
+                  "text": "वह गाना गाती है।",
+                  "correct": false
+                }
               ],
               "explanation": "गा चुकी थी shows a finished past action."
             },
             "hi": {
               "stem": "कौन-सा वाक्य भूतकाल में है?",
               "options": [
-                { "text": "वह गाना गाएगी।", "correct": false },
-                { "text": "वह गाना गा चुकी थी।", "correct": true },
-                { "text": "वह गाना गाती है।", "correct": false }
+                {
+                  "text": "वह गाना गाएगी।",
+                  "correct": false
+                },
+                {
+                  "text": "वह गाना गा चुकी थी।",
+                  "correct": true
+                },
+                {
+                  "text": "वह गाना गाती है।",
+                  "correct": false
+                }
               ],
               "explanation": "गा चुकी थी बीते समय में पूरा हुआ काम बताता है।"
             },
             "gu": {
               "stem": "કયું વાક્ય भूतकाल માં છે?",
               "options": [
-                { "text": "वह गाना गाएगी।", "correct": false },
-                { "text": "वह गाना गा चुकी थी।", "correct": true },
-                { "text": "वह गाना गाती है।", "correct": false }
+                {
+                  "text": "वह गाना गाएगी।",
+                  "correct": false
+                },
+                {
+                  "text": "वह गाना गा चुकी थी।",
+                  "correct": true
+                },
+                {
+                  "text": "वह गाना गाती है।",
+                  "correct": false
+                }
               ],
               "explanation": "गा चुकी थी ભૂતકાળમાં પૂરું થયેલું કામ બતાવે છે."
             }
@@ -221,9 +314,18 @@
             "en": {
               "stem": "\"मैं कल दिल्ली गया था।\" Here कल means…",
               "options": [
-                { "text": "tomorrow", "correct": false },
-                { "text": "today", "correct": false },
-                { "text": "yesterday", "correct": true }
+                {
+                  "text": "tomorrow",
+                  "correct": false
+                },
+                {
+                  "text": "today",
+                  "correct": false
+                },
+                {
+                  "text": "yesterday",
+                  "correct": true
+                }
               ],
               "hint": "Look at the verb.",
               "explanation": "गया था is past, so कल here means yesterday."
@@ -231,9 +333,18 @@
             "hi": {
               "stem": "\"मैं कल दिल्ली गया था।\" यहाँ कल का अर्थ है…",
               "options": [
-                { "text": "आने वाला कल", "correct": false },
-                { "text": "आज", "correct": false },
-                { "text": "बीता हुआ कल", "correct": true }
+                {
+                  "text": "आने वाला कल",
+                  "correct": false
+                },
+                {
+                  "text": "आज",
+                  "correct": false
+                },
+                {
+                  "text": "बीता हुआ कल",
+                  "correct": true
+                }
               ],
               "hint": "क्रिया देखो।",
               "explanation": "गया था भूतकाल है, इसलिए यहाँ कल बीता हुआ कल है।"
@@ -241,9 +352,18 @@
             "gu": {
               "stem": "\"मैं कल दिल्ली गया था।\" અહીં कल નો અર્થ છે…",
               "options": [
-                { "text": "આવતી કાલ", "correct": false },
-                { "text": "આજ", "correct": false },
-                { "text": "ગઈ કાલ", "correct": true }
+                {
+                  "text": "આવતી કાલ",
+                  "correct": false
+                },
+                {
+                  "text": "આજ",
+                  "correct": false
+                },
+                {
+                  "text": "ગઈ કાલ",
+                  "correct": true
+                }
               ],
               "hint": "ક્રિયાપદ જુઓ.",
               "explanation": "गया था ભૂતકાળ છે, તેથી અહીં कल એટલે ગઈ કાલ."
@@ -258,27 +378,54 @@
             "en": {
               "stem": "Which sentence is in भविष्यत् काल?",
               "options": [
-                { "text": "दादी कहानी सुनाएँगी।", "correct": true },
-                { "text": "दादी कहानी सुना रही हैं।", "correct": false },
-                { "text": "दादी ने कहानी सुनाई।", "correct": false }
+                {
+                  "text": "दादी कहानी सुनाएँगी।",
+                  "correct": true
+                },
+                {
+                  "text": "दादी कहानी सुना रही हैं।",
+                  "correct": false
+                },
+                {
+                  "text": "दादी ने कहानी सुनाई।",
+                  "correct": false
+                }
               ],
               "explanation": "सुनाएँगी has the future ending."
             },
             "hi": {
               "stem": "कौन-सा वाक्य भविष्यत् काल में है?",
               "options": [
-                { "text": "दादी कहानी सुनाएँगी।", "correct": true },
-                { "text": "दादी कहानी सुना रही हैं।", "correct": false },
-                { "text": "दादी ने कहानी सुनाई।", "correct": false }
+                {
+                  "text": "दादी कहानी सुनाएँगी।",
+                  "correct": true
+                },
+                {
+                  "text": "दादी कहानी सुना रही हैं।",
+                  "correct": false
+                },
+                {
+                  "text": "दादी ने कहानी सुनाई।",
+                  "correct": false
+                }
               ],
               "explanation": "सुनाएँगी में भविष्यत् का अंत है।"
             },
             "gu": {
               "stem": "કયું વાક્ય भविष्यत् काल માં છે?",
               "options": [
-                { "text": "दादी कहानी सुनाएँगी।", "correct": true },
-                { "text": "दादी कहानी सुना रही हैं।", "correct": false },
-                { "text": "दादी ने कहानी सुनाई।", "correct": false }
+                {
+                  "text": "दादी कहानी सुनाएँगी।",
+                  "correct": true
+                },
+                {
+                  "text": "दादी कहानी सुना रही हैं।",
+                  "correct": false
+                },
+                {
+                  "text": "दादी ने कहानी सुनाई।",
+                  "correct": false
+                }
               ],
               "explanation": "सुनाएँगी માં ભવિષ્યનો અંત છે."
             }

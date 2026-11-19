@@ -72,6 +72,13 @@ export const VisualSchema = z.discriminatedUnion("kind", [
 ]);
 export type Visual = z.infer<typeof VisualSchema>;
 
+/**
+ * A machine check for a worked example or a numeric answer: `expr` is evaluated and must equal
+ * `equals` (both arithmetic: + - * / ^ ( ) sqrt pi). The build fails if it doesn't (Phase 6).
+ */
+export const CalcSchema = z.object({ expr: text, equals: text });
+export type Calc = z.infer<typeof CalcSchema>;
+
 export const BlockSchema = z.discriminatedUnion("type", [
   /** Plain explanation. `**word**` marks bold; a blank line starts a new paragraph. */
   z.object({ type: z.literal("text"), title: text.optional(), text }),
@@ -82,6 +89,10 @@ export const BlockSchema = z.discriminatedUnion("type", [
     problem: text,
     steps: z.array(text).min(1).max(8),
     answer: text,
+    /** Checks of the arithmetic (maths and science examples). */
+    calc: z.array(CalcSchema).max(8).optional(),
+    /** Why this example has no calc (e.g. "conceptual, no arithmetic"). */
+    no_calc: text.optional(),
   }),
   /** Something to do away from the screen, with things found at home. */
   z.object({ type: z.literal("activity"), title: text.optional(), text }),
@@ -93,6 +104,8 @@ export const BlockSchema = z.discriminatedUnion("type", [
     alt: text,
     caption: text.optional(),
   }),
+  /** A displayed formula in LaTeX, rendered with KaTeX (bundled, works offline). */
+  z.object({ type: z.literal("math"), tex: text, caption: text.optional() }),
 ]);
 export type Block = z.infer<typeof BlockSchema>;
 
@@ -101,8 +114,12 @@ export type Term = z.infer<typeof TermSchema>;
 
 export const LessonBodySchema = z.object({
   objectives: z.array(text).min(1).max(4),
-  blocks: z.array(BlockSchema).min(2).max(14),
+  blocks: z.array(BlockSchema).min(2).max(16),
   key_terms: z.array(TermSchema).max(8),
+  /** Mistakes learners often make, and how to avoid them (schema v2). */
+  common_mistakes: z.array(text).max(5).optional(),
+  /** An example from everyday life in rural India: farming, markets, monsoon, transport (v2). */
+  local_example: text.optional(),
 });
 export type LessonBody = z.infer<typeof LessonBodySchema>;
 
@@ -111,6 +128,8 @@ export type LessonBody = z.infer<typeof LessonBodySchema>;
 // ---------------------------------------------------------------------------
 
 export const McqBodySchema = z.object({
+  /** A short passage or case for case-based questions, shown above the stem. */
+  context: text.optional(),
   stem: text,
   options: z
     .array(z.object({ text, correct: z.boolean() }))
@@ -127,37 +146,79 @@ export const McqBodySchema = z.object({
 });
 export type McqBody = z.infer<typeof McqBodySchema>;
 
-/** Fill in the blank. The stem shows the blank as `___`. Answers are matched leniently. */
-export const FillBodySchema = z.object({
-  stem: text.refine((s) => s.includes("___"), { message: "stem must contain ___ for the blank" }),
+const fillFields = {
+  context: text.optional(),
   answer: text,
   /** Other accepted spellings or forms. */
   accept: z.array(text).max(8).default([]),
   hint: text.optional(),
   explanation: text,
+};
+
+/** Fill in the blank. The stem shows the blank as `___`. Answers are matched leniently. */
+export const FillBodySchema = z.object({
+  stem: text.refine((s) => s.includes("___"), { message: "stem must contain ___ for the blank" }),
+  ...fillFields,
 });
 export type FillBody = z.infer<typeof FillBodySchema>;
+
+/** Short answer: a typed answer to a question without a blank (`format: "short"`). */
+export const ShortBodySchema = z.object({ stem: text, ...fillFields });
 
 export const QuestionTypeSchema = z.enum(["mcq", "fill"]);
 export type QuestionType = z.infer<typeof QuestionTypeSchema>;
 
-const perLang = <T extends z.ZodType>(body: T) => z.object({ en: body, hi: body, gu: body });
+/**
+ * One body per language. English is required; Hindi and Gujarati may be added later (Phase 5).
+ * A concept is available in a language only when its lesson and every question have that language.
+ */
+const perLang = <T extends z.ZodType>(body: T) =>
+  z.object({ en: body, hi: body.optional(), gu: body.optional() });
+
+export const CognitiveSchema = z.enum(["remember", "understand", "apply", "analyse"]);
+
+/** Tags shared by every question (required in schema v2). */
+const questionTags = {
+  /** 1 easy, 2 medium, 3 hard (the numeric `difficulty` drives the learning engine). */
+  level: z.union([z.literal(1), z.literal(2), z.literal(3)]).optional(),
+  cognitive: CognitiveSchema.optional(),
+  /** Higher-order or case-based (Classes 9–12 need two per chapter). */
+  hots: z.boolean().optional(),
+  /** Machine checks for a numeric answer. */
+  calc: z.array(CalcSchema).max(4).optional(),
+  /** Why a numeric answer has no calc (e.g. "read off the equation: the coefficient of x"). */
+  no_calc: text.optional(),
+};
 
 /** A question as authored, with one body per language. `check` questions form the lesson check. */
 export const SourceQuestionSchema = z.discriminatedUnion("type", [
   z.object({
     id: KeySchema,
     type: z.literal("mcq"),
+    /** true_false: a two-option MCQ (True / False), stored as mcq so the database is unchanged. */
+    format: z.enum(["mcq", "true_false"]).optional(),
     difficulty: z.number().min(0).max(1),
     check: z.boolean().default(false),
+    ...questionTags,
     body: perLang(McqBodySchema),
   }),
   z.object({
     id: KeySchema,
     type: z.literal("fill"),
+    format: z.literal("fill").optional(),
     difficulty: z.number().min(0).max(1),
     check: z.boolean().default(false),
+    ...questionTags,
     body: perLang(FillBodySchema),
+  }),
+  /** Short answer: stored as `fill` in packs and Postgres (the stem has no blank). */
+  z.object({
+    id: KeySchema,
+    type: z.literal("short"),
+    difficulty: z.number().min(0).max(1),
+    check: z.boolean().default(false),
+    ...questionTags,
+    body: perLang(ShortBodySchema),
   }),
 ]);
 export type SourceQuestion = z.infer<typeof SourceQuestionSchema>;
@@ -183,6 +244,18 @@ export type Review = z.infer<typeof ReviewSchema>;
 // Chapter file
 // ---------------------------------------------------------------------------
 
+/** Where a lesson's facts or images come from (schema v2: required on every lesson). */
+export const LessonSourceSchema = z.object({
+  title: text,
+  url: z.string().regex(/^https?:\/\/\S+$/, "must be an http(s) URL"),
+  licence: text,
+  author: text,
+  attribution: text,
+  /** "needs_verification" when a fact could not be checked; the item stays in review. */
+  status: z.enum(["checked", "needs_verification"]).default("checked"),
+});
+export type LessonSource = z.infer<typeof LessonSourceSchema>;
+
 export const SourceConceptSchema = z.object({
   slug: z.string().regex(/^[a-z0-9-]{3,120}$/),
   title: I18nTextSchema,
@@ -191,6 +264,8 @@ export const SourceConceptSchema = z.object({
   prerequisites: z.array(z.string()).default([]),
   lesson: perLang(LessonBodySchema),
   questions: z.array(SourceQuestionSchema).min(3).max(20),
+  /** Sources for this concept's facts, examples and images (schema v2). */
+  sources: z.array(LessonSourceSchema).max(8).optional(),
   review: z.partialRecord(z.enum(LOCALES), ReviewSchema).default({}),
 });
 export type SourceConcept = z.infer<typeof SourceConceptSchema>;
@@ -213,6 +288,26 @@ export const ChapterFileSchema = z.object({
   /** How each language was produced. Machine translations are reviewed like AI text. */
   translation: z.object({ en: howMade, hi: howMade, gu: howMade }),
   concepts: z.array(SourceConceptSchema).min(1).max(20),
+  /**
+   * 1: the original format. 2: the full template (summary, glossary, flashcards, sources,
+   * tagged question bank, common mistakes, local example, calc checks); the validator enforces it.
+   */
+  schema_version: z.union([z.literal(1), z.literal(2)]).default(1),
+  /** Content version, raised on each substantive edit. */
+  version: z.number().int().min(1).default(1),
+  /** Link to the official NCERT chapter page, where learners can read the full text. */
+  official_url: z
+    .string()
+    .regex(/^https?:\/\/\S+$/)
+    .optional(),
+  /** Chapter summary (key points), glossary and 8–10 flashcards, per language (v2). */
+  summary: z
+    .object({
+      en: z.lazy(() => SummaryBodySchema),
+      hi: z.lazy(() => SummaryBodySchema).optional(),
+      gu: z.lazy(() => SummaryBodySchema).optional(),
+    })
+    .optional(),
 });
 export type ChapterFile = z.infer<typeof ChapterFileSchema>;
 
@@ -234,6 +329,32 @@ export const CurriculumSchema = z.object({
     .min(1),
 });
 export type Curriculum = z.infer<typeof CurriculumSchema>;
+
+// ---------------------------------------------------------------------------
+// Planned curriculum tree (curriculum/curriculum.json, generated from the owner's list)
+// ---------------------------------------------------------------------------
+
+export const TreeEntrySchema = z.object({
+  class: z.number().int().min(1).max(12),
+  stage: z.enum(["foundational", "preparatory", "middle", "secondary", "senior_secondary"]),
+  subject: text,
+  subject_code: z.string().regex(/^[a-z_]{2,32}$/),
+  strand: text.nullable(),
+  chapter_order: z.number().int().min(1).max(40),
+  chapter_title: text,
+  key: KeySchema,
+  slug: KeySchema,
+  id: z.uuid(),
+  board: z.literal("NCERT/CBSE"),
+  origin: z.enum(["owner_list", "edureach_language_unit", "edureach_supplementary"]),
+  flags: z.array(text),
+  content_file: text.nullable(),
+});
+export type TreeEntry = z.infer<typeof TreeEntrySchema>;
+export const TreeFileSchema = z.object({
+  board: z.literal("NCERT/CBSE"),
+  chapters: z.array(TreeEntrySchema),
+});
 
 export function isLocaleKey(k: string): k is Locale {
   return (LOCALES as readonly string[]).includes(k);

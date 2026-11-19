@@ -3,16 +3,28 @@
   "board": "CBSE",
   "grade": 6,
   "subject": "english",
-  "number": 1,
-  "title": { "en": "Pronouns", "hi": "सर्वनाम (अंग्रेज़ी)", "gu": "સર્વનામ (અંગ્રેજી)" },
+  "number": 3,
+  "title": {
+    "en": "Pronouns",
+    "hi": "सर्वनाम (अंग्रेज़ी)",
+    "gu": "સર્વનામ (અંગ્રેજી)"
+  },
   "ncert_ref": "NCERT English (Class 6) learning outcome: uses pronouns correctly",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g6-english-subject-object-pronouns",
-      "title": { "en": "Pronouns", "hi": "सर्वनाम (अंग्रेज़ी)", "gu": "સર્વનામ (અંગ્રેજી)" },
+      "title": {
+        "en": "Pronouns",
+        "hi": "सर्वनाम (अंग्रेज़ी)",
+        "gu": "સર્વનામ (અંગ્રેજી)"
+      },
       "est_minutes": 8,
       "prerequisites": [],
       "lesson": {
@@ -46,9 +58,18 @@
             }
           ],
           "key_terms": [
-            { "term": "pronoun", "meaning": "a word used instead of a noun" },
-            { "term": "subject pronoun", "meaning": "I, he, she, we, they: does the action" },
-            { "term": "object pronoun", "meaning": "me, him, her, us, them: receives the action" }
+            {
+              "term": "pronoun",
+              "meaning": "a word used instead of a noun"
+            },
+            {
+              "term": "subject pronoun",
+              "meaning": "I, he, she, we, they: does the action"
+            },
+            {
+              "term": "object pronoun",
+              "meaning": "me, him, her, us, them: receives the action"
+            }
           ]
         },
         "hi": {
@@ -81,9 +102,18 @@
             }
           ],
           "key_terms": [
-            { "term": "pronoun (सर्वनाम)", "meaning": "noun की जगह आने वाला शब्द" },
-            { "term": "subject pronoun", "meaning": "I, he, she, we, they: काम करने वाला" },
-            { "term": "object pronoun", "meaning": "me, him, her, us, them: जिस पर काम हो" }
+            {
+              "term": "pronoun (सर्वनाम)",
+              "meaning": "noun की जगह आने वाला शब्द"
+            },
+            {
+              "term": "subject pronoun",
+              "meaning": "I, he, she, we, they: काम करने वाला"
+            },
+            {
+              "term": "object pronoun",
+              "meaning": "me, him, her, us, them: जिस पर काम हो"
+            }
           ]
         },
         "gu": {
@@ -116,9 +146,18 @@
             }
           ],
           "key_terms": [
-            { "term": "pronoun (સર્વનામ)", "meaning": "noun ની જગ્યાએ આવતો શબ્દ" },
-            { "term": "subject pronoun", "meaning": "I, he, she, we, they: ક્રિયા કરનાર" },
-            { "term": "object pronoun", "meaning": "me, him, her, us, them: જેના પર ક્રિયા થાય" }
+            {
+              "term": "pronoun (સર્વનામ)",
+              "meaning": "noun ની જગ્યાએ આવતો શબ્દ"
+            },
+            {
+              "term": "subject pronoun",
+              "meaning": "I, he, she, we, they: ક્રિયા કરનાર"
+            },
+            {
+              "term": "object pronoun",
+              "meaning": "me, him, her, us, them: જેના પર ક્રિયા થાય"
+            }
           ]
         }
       },
@@ -132,27 +171,54 @@
             "en": {
               "stem": "\"The dog wagged ___ tail.\" Choose the pronoun for the dog.",
               "options": [
-                { "text": "his", "correct": false },
-                { "text": "its", "correct": true },
-                { "text": "their", "correct": false }
+                {
+                  "text": "his",
+                  "correct": false
+                },
+                {
+                  "text": "its",
+                  "correct": true
+                },
+                {
+                  "text": "their",
+                  "correct": false
+                }
               ],
               "explanation": "For an animal or thing we usually use it / its."
             },
             "hi": {
               "stem": "\"The dog wagged ___ tail.\" कुत्ते के लिए pronoun चुनो।",
               "options": [
-                { "text": "his", "correct": false },
-                { "text": "its", "correct": true },
-                { "text": "their", "correct": false }
+                {
+                  "text": "his",
+                  "correct": false
+                },
+                {
+                  "text": "its",
+                  "correct": true
+                },
+                {
+                  "text": "their",
+                  "correct": false
+                }
               ],
               "explanation": "जानवर या चीज़ के लिए आमतौर पर it / its लगता है।"
             },
             "gu": {
               "stem": "\"The dog wagged ___ tail.\" કૂતરા માટે pronoun પસંદ કરો.",
               "options": [
-                { "text": "his", "correct": false },
-                { "text": "its", "correct": true },
-                { "text": "their", "correct": false }
+                {
+                  "text": "his",
+                  "correct": false
+                },
+                {
+                  "text": "its",
+                  "correct": true
+                },
+                {
+                  "text": "their",
+                  "correct": false
+                }
               ],
               "explanation": "પ્રાણી કે વસ્તુ માટે સામાન્ય રીતે it / its વપરાય છે."
             }
@@ -167,9 +233,18 @@
             "en": {
               "stem": "The teacher praised ___.",
               "options": [
-                { "text": "we", "correct": false },
-                { "text": "they", "correct": false },
-                { "text": "them", "correct": true }
+                {
+                  "text": "we",
+                  "correct": false
+                },
+                {
+                  "text": "they",
+                  "correct": false
+                },
+                {
+                  "text": "them",
+                  "correct": true
+                }
               ],
               "hint": "It receives the action.",
               "explanation": "After the verb praised, use the object pronoun them."
@@ -177,9 +252,18 @@
             "hi": {
               "stem": "The teacher praised ___.",
               "options": [
-                { "text": "we", "correct": false },
-                { "text": "they", "correct": false },
-                { "text": "them", "correct": true }
+                {
+                  "text": "we",
+                  "correct": false
+                },
+                {
+                  "text": "they",
+                  "correct": false
+                },
+                {
+                  "text": "them",
+                  "correct": true
+                }
               ],
               "hint": "उस पर काम हो रहा है।",
               "explanation": "praised क्रिया के बाद object pronoun them लगेगा।"
@@ -187,9 +271,18 @@
             "gu": {
               "stem": "The teacher praised ___.",
               "options": [
-                { "text": "we", "correct": false },
-                { "text": "they", "correct": false },
-                { "text": "them", "correct": true }
+                {
+                  "text": "we",
+                  "correct": false
+                },
+                {
+                  "text": "they",
+                  "correct": false
+                },
+                {
+                  "text": "them",
+                  "correct": true
+                }
               ],
               "hint": "તેના પર ક્રિયા થાય છે.",
               "explanation": "praised ક્રિયાપદ પછી object pronoun them આવશે."
@@ -205,9 +298,18 @@
             "en": {
               "stem": "Choose the correct sentence.",
               "options": [
-                { "text": "Ravi and I went to the market.", "correct": true },
-                { "text": "Ravi and me went to the market.", "correct": false },
-                { "text": "Me and Ravi went to the market.", "correct": false }
+                {
+                  "text": "Ravi and I went to the market.",
+                  "correct": true
+                },
+                {
+                  "text": "Ravi and me went to the market.",
+                  "correct": false
+                },
+                {
+                  "text": "Me and Ravi went to the market.",
+                  "correct": false
+                }
               ],
               "hint": "Remove Ravi and check.",
               "explanation": "\"I went\" is correct, so \"Ravi and I went\"."
@@ -215,9 +317,18 @@
             "hi": {
               "stem": "सही वाक्य चुनो।",
               "options": [
-                { "text": "Ravi and I went to the market.", "correct": true },
-                { "text": "Ravi and me went to the market.", "correct": false },
-                { "text": "Me and Ravi went to the market.", "correct": false }
+                {
+                  "text": "Ravi and I went to the market.",
+                  "correct": true
+                },
+                {
+                  "text": "Ravi and me went to the market.",
+                  "correct": false
+                },
+                {
+                  "text": "Me and Ravi went to the market.",
+                  "correct": false
+                }
               ],
               "hint": "Ravi को हटाकर जाँचो।",
               "explanation": "\"I went\" सही है, इसलिए \"Ravi and I went\"।"
@@ -225,9 +336,18 @@
             "gu": {
               "stem": "સાચું વાક્ય પસંદ કરો.",
               "options": [
-                { "text": "Ravi and I went to the market.", "correct": true },
-                { "text": "Ravi and me went to the market.", "correct": false },
-                { "text": "Me and Ravi went to the market.", "correct": false }
+                {
+                  "text": "Ravi and I went to the market.",
+                  "correct": true
+                },
+                {
+                  "text": "Ravi and me went to the market.",
+                  "correct": false
+                },
+                {
+                  "text": "Me and Ravi went to the market.",
+                  "correct": false
+                }
               ],
               "hint": "Ravi ને કાઢીને ચકાસો.",
               "explanation": "\"I went\" સાચું છે, તેથી \"Ravi and I went\"."

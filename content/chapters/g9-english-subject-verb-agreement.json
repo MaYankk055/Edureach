@@ -3,7 +3,7 @@
   "board": "CBSE",
   "grade": 9,
   "subject": "english",
-  "number": 1,
+  "number": 3,
   "title": {
     "en": "Subject–verb agreement",
     "hi": "कर्ता और क्रिया का मेल (अंग्रेज़ी)",
@@ -12,7 +12,11 @@
   "ncert_ref": "NCERT English (Class 9) grammar: subject-verb concord",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g9-english-concord",
@@ -54,8 +58,14 @@
             }
           ],
           "key_terms": [
-            { "term": "subject", "meaning": "who or what the sentence is about" },
-            { "term": "agreement (concord)", "meaning": "the verb matching the subject in number" }
+            {
+              "term": "subject",
+              "meaning": "who or what the sentence is about"
+            },
+            {
+              "term": "agreement (concord)",
+              "meaning": "the verb matching the subject in number"
+            }
           ]
         },
         "hi": {
@@ -88,8 +98,14 @@
             }
           ],
           "key_terms": [
-            { "term": "subject (कर्ता)", "meaning": "वाक्य किसके बारे में है" },
-            { "term": "agreement (मेल)", "meaning": "क्रिया का वचन में कर्ता से मेल" }
+            {
+              "term": "subject (कर्ता)",
+              "meaning": "वाक्य किसके बारे में है"
+            },
+            {
+              "term": "agreement (मेल)",
+              "meaning": "क्रिया का वचन में कर्ता से मेल"
+            }
           ]
         },
         "gu": {
@@ -122,8 +138,14 @@
             }
           ],
           "key_terms": [
-            { "term": "subject (કર્તા)", "meaning": "વાક્ય કોના વિશે છે" },
-            { "term": "agreement (મેળ)", "meaning": "ક્રિયાપદનો વચનમાં કર્તા સાથે મેળ" }
+            {
+              "term": "subject (કર્તા)",
+              "meaning": "વાક્ય કોના વિશે છે"
+            },
+            {
+              "term": "agreement (મેળ)",
+              "meaning": "ક્રિયાપદનો વચનમાં કર્તા સાથે મેળ"
+            }
           ]
         }
       },
@@ -160,8 +182,14 @@
             "en": {
               "stem": "Each of the players ___ a jersey.",
               "options": [
-                { "text": "has", "correct": true },
-                { "text": "have", "correct": false }
+                {
+                  "text": "has",
+                  "correct": true
+                },
+                {
+                  "text": "have",
+                  "correct": false
+                }
               ],
               "hint": "Each is singular.",
               "explanation": "Each takes a singular verb: has."
@@ -169,8 +197,14 @@
             "hi": {
               "stem": "Each of the players ___ a jersey.",
               "options": [
-                { "text": "has", "correct": true },
-                { "text": "have", "correct": false }
+                {
+                  "text": "has",
+                  "correct": true
+                },
+                {
+                  "text": "have",
+                  "correct": false
+                }
               ],
               "hint": "Each एकवचन है।",
               "explanation": "Each के साथ एकवचन क्रिया: has।"
@@ -178,8 +212,14 @@
             "gu": {
               "stem": "Each of the players ___ a jersey.",
               "options": [
-                { "text": "has", "correct": true },
-                { "text": "have", "correct": false }
+                {
+                  "text": "has",
+                  "correct": true
+                },
+                {
+                  "text": "have",
+                  "correct": false
+                }
               ],
               "hint": "Each એકવચન છે.",
               "explanation": "Each સાથે એકવચન ક્રિયાપદ: has."
@@ -195,9 +235,18 @@
             "en": {
               "stem": "Neither Ravi nor his friends ___ ready.",
               "options": [
-                { "text": "is", "correct": false },
-                { "text": "are", "correct": true },
-                { "text": "was", "correct": false }
+                {
+                  "text": "is",
+                  "correct": false
+                },
+                {
+                  "text": "are",
+                  "correct": true
+                },
+                {
+                  "text": "was",
+                  "correct": false
+                }
               ],
               "hint": "Look at the nearer subject.",
               "explanation": "The nearer subject is friends (plural), so are."
@@ -205,9 +254,18 @@
             "hi": {
               "stem": "Neither Ravi nor his friends ___ ready.",
               "options": [
-                { "text": "is", "correct": false },
-                { "text": "are", "correct": true },
-                { "text": "was", "correct": false }
+                {
+                  "text": "is",
+                  "correct": false
+                },
+                {
+                  "text": "are",
+                  "correct": true
+                },
+                {
+                  "text": "was",
+                  "correct": false
+                }
               ],
               "hint": "पास वाला कर्ता देखो।",
               "explanation": "पास वाला कर्ता friends (बहुवचन) है, इसलिए are।"
@@ -215,9 +273,18 @@
             "gu": {
               "stem": "Neither Ravi nor his friends ___ ready.",
               "options": [
-                { "text": "is", "correct": false },
-                { "text": "are", "correct": true },
-                { "text": "was", "correct": false }
+                {
+                  "text": "is",
+                  "correct": false
+                },
+                {
+                  "text": "are",
+                  "correct": true
+                },
+                {
+                  "text": "was",
+                  "correct": false
+                }
               ],
               "hint": "નજીકનો કર્તા જુઓ.",
               "explanation": "નજીકનો કર્તા friends (બહુવચન) છે, તેથી are."
@@ -232,24 +299,42 @@
             "en": {
               "stem": "The teacher, along with the students, ___ going on a trip.",
               "options": [
-                { "text": "is", "correct": true },
-                { "text": "are", "correct": false }
+                {
+                  "text": "is",
+                  "correct": true
+                },
+                {
+                  "text": "are",
+                  "correct": false
+                }
               ],
               "explanation": "along with does not change the subject: The teacher is."
             },
             "hi": {
               "stem": "The teacher, along with the students, ___ going on a trip.",
               "options": [
-                { "text": "is", "correct": true },
-                { "text": "are", "correct": false }
+                {
+                  "text": "is",
+                  "correct": true
+                },
+                {
+                  "text": "are",
+                  "correct": false
+                }
               ],
               "explanation": "along with कर्ता नहीं बदलता: The teacher is।"
             },
             "gu": {
               "stem": "The teacher, along with the students, ___ going on a trip.",
               "options": [
-                { "text": "is", "correct": true },
-                { "text": "are", "correct": false }
+                {
+                  "text": "is",
+                  "correct": true
+                },
+                {
+                  "text": "are",
+                  "correct": false
+                }
               ],
               "explanation": "along with કર્તા બદલતું નથી: The teacher is."
             }

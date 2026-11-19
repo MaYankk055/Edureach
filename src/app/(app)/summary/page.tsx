@@ -49,6 +49,12 @@ function Notes({ profile }: { profile: LocalProfile }) {
   };
 
   const make = async () => {
+    // A chapter with a written summary (schema v2) uses it: reviewed text, offline, no AI quota.
+    const stored = local.packs?.find((p) => p.chapter === chosen.chapterKey)?.summary;
+    if (stored) {
+      setNotes({ body: stored, ai: false });
+      return;
+    }
     if (mode !== "online" || limitHit) {
       setNotes({ body: offlineNotes(), ai: false });
       return;

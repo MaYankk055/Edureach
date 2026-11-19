@@ -1,0 +1,1378 @@
+{
+  "key": "g10-maths-quadratic-equations",
+  "board": "CBSE",
+  "grade": 10,
+  "subject": "maths",
+  "number": 4,
+  "title": {
+    "en": "Quadratic Equations",
+    "hi": "द्विघात समीकरण",
+    "gu": "દ્વિઘાત સમીકરણ"
+  },
+  "ncert_ref": "Mathematics (Class 10), Chapter 4: Quadratic Equations",
+  "source": "ncert-mathematics-9-10",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "A quadratic equation has the standard form $ax^2 + bx + c = 0$ with $a \\neq 0$.",
+        "Simplify and bring all terms to one side before deciding if an equation is quadratic.",
+        "A root makes the equation true; a quadratic has at most two roots.",
+        "Factorise by splitting the middle term: two numbers with product $ac$ and sum $b$.",
+        "Quadratic formula: $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$.",
+        "Discriminant $D = b^2 - 4ac$: $D > 0$ two distinct real roots, $D = 0$ equal roots, $D < 0$ no real roots.",
+        "Reject roots that make no sense in a word problem (negative lengths or times)."
+      ],
+      "glossary": [
+        {
+          "term": "quadratic equation",
+          "meaning": "an equation of degree 2"
+        },
+        {
+          "term": "root",
+          "meaning": "a value that satisfies the equation"
+        },
+        {
+          "term": "discriminant",
+          "meaning": "$b^2 - 4ac$"
+        },
+        {
+          "term": "standard form",
+          "meaning": "$ax^2 + bx + c = 0$"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Standard form?",
+          "back": "$ax^2 + bx + c = 0$, $a \\neq 0$"
+        },
+        {
+          "front": "Maximum number of roots?",
+          "back": "Two"
+        },
+        {
+          "front": "Splitting the middle term needs…",
+          "back": "product $ac$, sum $b$"
+        },
+        {
+          "front": "Quadratic formula?",
+          "back": "$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$"
+        },
+        {
+          "front": "$D > 0$ means…",
+          "back": "two distinct real roots"
+        },
+        {
+          "front": "$D = 0$ means…",
+          "back": "two equal roots"
+        },
+        {
+          "front": "$D < 0$ means…",
+          "back": "no real roots"
+        },
+        {
+          "front": "Roots of $(x - 2)(x + 3) = 0$?",
+          "back": "2 and −3"
+        },
+        {
+          "front": "Why not divide $x^2 = 3x$ by $x$?",
+          "back": "You lose the root 0"
+        },
+        {
+          "front": "Discriminant of $x^2 - 6x + 9$?",
+          "back": "0"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g10-maths-quadratic-standard-form",
+      "title": {
+        "en": "What is a quadratic equation?",
+        "hi": "द्विघात समीकरण क्या है?",
+        "gu": "દ્વિઘાત સમીકરણ શું છે?"
+      },
+      "est_minutes": 10,
+      "prerequisites": ["g10-maths-ap-nth-term"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Recognise a quadratic equation",
+            "Write it in standard form $ax^2 + bx + c = 0$",
+            "Form a quadratic equation from a word problem"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **quadratic equation** in $x$ can be written as"
+            },
+            {
+              "type": "math",
+              "tex": "ax^2 + bx + c = 0,\\quad a \\neq 0",
+              "caption": "a, b and c are real numbers; a cannot be zero."
+            },
+            {
+              "type": "text",
+              "text": "The highest power of $x$ is 2. If $a = 0$, the $x^2$ term disappears and the equation is linear, not quadratic.\n\nBefore solving, bring every term to one side so the other side is 0. This is the **standard form**."
+            },
+            {
+              "type": "example",
+              "problem": "Is $(x - 2)^2 + 1 = 2x - 3$ a quadratic equation?",
+              "steps": [
+                "Expand: $x^2 - 4x + 4 + 1 = 2x - 3$.",
+                "Bring all terms to the left: $x^2 - 6x + 8 = 0$.",
+                "The highest power is 2 and $a = 1 \\neq 0$."
+              ],
+              "answer": "Yes: $x^2 - 6x + 8 = 0$",
+              "calc": [
+                {
+                  "expr": "(5-2)^2 + 1 - (2*5 - 3)",
+                  "equals": "5^2 - 6*5 + 8"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "A rectangular field is 3 m longer than it is wide. Its area is 108 m². Write an equation for its width $x$.",
+              "steps": [
+                "Length = $x + 3$.",
+                "Area = length × width: $x(x + 3) = 108$.",
+                "Standard form: $x^2 + 3x - 108 = 0$."
+              ],
+              "answer": "$x^2 + 3x - 108 = 0$ (the width is 9 m, which fits: 9 × 12 = 108)",
+              "calc": [
+                {
+                  "expr": "9*(9+3)",
+                  "equals": "108"
+                },
+                {
+                  "expr": "9^2 + 3*9 - 108",
+                  "equals": "0"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Check: after simplifying, is the $x^2$ term still there? If it cancels out, the equation is not quadratic."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "quadratic equation",
+              "meaning": "an equation of degree 2: $ax^2 + bx + c = 0$ with $a \\neq 0$"
+            },
+            {
+              "term": "standard form",
+              "meaning": "all terms on one side, 0 on the other"
+            },
+            {
+              "term": "degree",
+              "meaning": "the highest power of the variable"
+            }
+          ],
+          "common_mistakes": [
+            "Calling an equation quadratic before simplifying. $x^2 + 2x = x^2 + 5$ simplifies to $2x = 5$, which is linear.",
+            "Forgetting to move every term to one side before reading $a$, $b$ and $c$."
+          ],
+          "local_example": "A farmer fences a square cattle pen and adds a 2 m wide strip on one side for a feed trough. If the total area must be 80 m², the side $x$ satisfies $x(x + 2) = 80$, a quadratic equation."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which is a quadratic equation?",
+              "options": [
+                {
+                  "text": "$3x + 5 = 0$",
+                  "correct": false
+                },
+                {
+                  "text": "$x^2 - 4x + 1 = 0$",
+                  "correct": true
+                },
+                {
+                  "text": "$x^3 = 8$",
+                  "correct": false
+                }
+              ],
+              "hint": "Highest power 2.",
+              "explanation": "$x^2 - 4x + 1 = 0$ has degree 2."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "no_calc": "read off the equation: the coefficient of x",
+          "body": {
+            "en": {
+              "stem": "In $2x^2 - 7x + 3 = 0$, the value of $b$ is ___",
+              "answer": "-7",
+              "hint": "Compare with $ax^2 + bx + c$.",
+              "explanation": "$a = 2$, $b = -7$, $c = 3$."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "analyse",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "$x^2 + 3x = x^2 - 5$ is a quadratic equation.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Simplify first.",
+              "explanation": "The $x^2$ terms cancel: $3x = -5$ is linear."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "In $ax^2 + bx + c = 0$, $a$ can be 0.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "What happens to $x^2$?",
+              "explanation": "If $a = 0$ there is no $x^2$ term, so it is not quadratic."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "no_calc": "definition, no arithmetic",
+          "body": {
+            "en": {
+              "stem": "The degree of a quadratic equation is ___",
+              "answer": "2",
+              "hint": "Highest power of $x$.",
+              "explanation": "A quadratic has degree 2."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Write $x^2 = 5x - 6$ in standard form.",
+              "options": [
+                {
+                  "text": "$x^2 - 5x + 6 = 0$",
+                  "correct": true
+                },
+                {
+                  "text": "$x^2 + 5x + 6 = 0$",
+                  "correct": false
+                },
+                {
+                  "text": "$x^2 - 5x - 6 = 0$",
+                  "correct": false
+                }
+              ],
+              "hint": "Bring everything to the left.",
+              "explanation": "$x^2 - 5x + 6 = 0$."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "1 - 5",
+              "equals": "-4"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Simplify $(x + 1)^2 = 2x + 5$ to standard form. The constant term $c$ is ___",
+              "answer": "-4",
+              "hint": "Expand $(x+1)^2$.",
+              "explanation": "$x^2 + 2x + 1 = 2x + 5$ gives $x^2 - 4 = 0$, so $c = -4$."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "The product of two consecutive whole numbers is 132. If the smaller is $x$, which equation fits?",
+              "options": [
+                {
+                  "text": "$x^2 + x - 132 = 0$",
+                  "correct": true
+                },
+                {
+                  "text": "$x^2 - 132 = 0$",
+                  "correct": false
+                },
+                {
+                  "text": "$2x + 1 = 132$",
+                  "correct": false
+                }
+              ],
+              "hint": "The numbers are $x$ and $x + 1$.",
+              "explanation": "$x(x + 1) = 132$, i.e. $x^2 + x - 132 = 0$."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "$x(x - 4) = 0$ is a quadratic equation.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Expand it.",
+              "explanation": "$x^2 - 4x = 0$ has degree 2."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "sqrt(50/2)",
+              "equals": "5"
+            },
+            {
+              "expr": "2*5*5",
+              "equals": "50"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A rectangle's length is twice its width $x$, and its area is 50 cm². Find the width in cm.",
+              "answer": "5",
+              "hint": "Area $= 2x \\cdot x$.",
+              "explanation": "$2x^2 = 50$, so $x^2 = 25$ and $x = 5$ (a width cannot be negative)."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "hots": true,
+          "body": {
+            "en": {
+              "stem": "A train covers 360 km at a uniform speed $x$ km/h. If the speed were 5 km/h more, it would take 1 hour less. Which equation describes this?",
+              "options": [
+                {
+                  "text": "$\\frac{360}{x} - \\frac{360}{x+5} = 1$",
+                  "correct": true
+                },
+                {
+                  "text": "$\\frac{360}{x} + \\frac{360}{x+5} = 1$",
+                  "correct": false
+                },
+                {
+                  "text": "$360x - 5 = 1$",
+                  "correct": false
+                }
+              ],
+              "hint": "Time = distance ÷ speed.",
+              "explanation": "Old time minus new time is 1 hour: $\\frac{360}{x} - \\frac{360}{x+5} = 1$, which simplifies to $x^2 + 5x - 1800 = 0$."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "hots": true,
+          "calc": [
+            {
+              "expr": "40^2 + 5*40 - 1800",
+              "equals": "0"
+            },
+            {
+              "expr": "40",
+              "equals": "40"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A train's speed $x$ (km/h) satisfies $x^2 + 5x - 1800 = 0$. The speed $x$ is ___ km/h.",
+              "answer": "40",
+              "hint": "Try factors of 1800 that differ by 5.",
+              "explanation": "$(x + 45)(x - 40) = 0$; speed is positive, so $x = 40$ km/h."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mathematics (Class 10), Chapter 4: Quadratic Equations (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mathematics (Class 10), Chapter 4: Quadratic Equations. Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        },
+        {
+          "title": "Wikipedia: Quadratic equation",
+          "url": "https://en.wikipedia.org/wiki/Quadratic_equation",
+          "licence": "CC BY-SA 4.0",
+          "author": "Wikipedia contributors",
+          "attribution": "Facts checked against the Wikipedia article \"Quadratic equation\" (CC BY-SA 4.0). No text copied; EduReach text is original.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g10-maths-quadratic-factorisation",
+      "title": {
+        "en": "Solving by factorisation",
+        "hi": "गुणनखंड द्वारा हल",
+        "gu": "અવયવીકરણથી ઉકેલ"
+      },
+      "est_minutes": 12,
+      "prerequisites": ["g10-maths-quadratic-standard-form"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Factorise $ax^2 + bx + c$ by splitting the middle term",
+            "Find the roots of a quadratic equation",
+            "Check roots by substituting them"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **root** of a quadratic equation is a value of $x$ that makes it true. A quadratic equation has at most two roots.\n\nIf a product of two factors is 0, one of the factors must be 0. So if we can factorise the quadratic, we can read off the roots."
+            },
+            {
+              "type": "text",
+              "title": "Splitting the middle term",
+              "text": "To factorise $ax^2 + bx + c$, find two numbers whose **product is $ac$** and whose **sum is $b$**. Split the middle term with them and group."
+            },
+            {
+              "type": "example",
+              "problem": "Solve $2x^2 - 5x + 3 = 0$.",
+              "steps": [
+                "$ac = 2 \\times 3 = 6$. Two numbers with product 6 and sum $-5$: $-2$ and $-3$.",
+                "$2x^2 - 2x - 3x + 3 = 0$, so $2x(x - 1) - 3(x - 1) = 0$.",
+                "$(2x - 3)(x - 1) = 0$, so $x = \\frac{3}{2}$ or $x = 1$."
+              ],
+              "answer": "$x = 1$ or $x = \\frac{3}{2}$",
+              "calc": [
+                {
+                  "expr": "2*1^2 - 5*1 + 3",
+                  "equals": "0"
+                },
+                {
+                  "expr": "2*(3/2)^2 - 5*(3/2) + 3",
+                  "equals": "0"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "Solve $x^2 - 3x - 10 = 0$.",
+              "steps": [
+                "$ac = -10$. Numbers with product $-10$ and sum $-3$: $-5$ and $2$.",
+                "$x^2 - 5x + 2x - 10 = 0$, so $x(x - 5) + 2(x - 5) = 0$.",
+                "$(x - 5)(x + 2) = 0$."
+              ],
+              "answer": "$x = 5$ or $x = -2$",
+              "calc": [
+                {
+                  "expr": "5^2 - 3*5 - 10",
+                  "equals": "0"
+                },
+                {
+                  "expr": "(-2)^2 - 3*(-2) - 10",
+                  "equals": "0"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Always check: put each root back into the equation. Both sides must be equal."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "root",
+              "meaning": "a value of $x$ that satisfies the equation"
+            },
+            {
+              "term": "factorise",
+              "meaning": "write as a product of simpler expressions"
+            },
+            {
+              "term": "splitting the middle term",
+              "meaning": "writing $bx$ as the sum of two terms whose coefficients multiply to $ac$"
+            }
+          ],
+          "common_mistakes": [
+            "Looking for numbers whose product is $c$ instead of $ac$ when $a \\neq 1$.",
+            "Dividing both sides by $x$, which loses the root $x = 0$. For $x^2 = 3x$, factorise: $x(x - 3) = 0$, so $x = 0$ or $3$."
+          ],
+          "local_example": "A shopkeeper at a weekly market finds that the profit $P$ (in ₹) from selling $x$ crates satisfies $x^2 - 7x + 12 = 0$ for break-even points. Factorising, $(x - 3)(x - 4) = 0$: he breaks even at 3 or 4 crates."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "If $(x - 4)(x + 1) = 0$, the roots are…",
+              "options": [
+                {
+                  "text": "4 and −1",
+                  "correct": true
+                },
+                {
+                  "text": "−4 and 1",
+                  "correct": false
+                },
+                {
+                  "text": "4 and 1",
+                  "correct": false
+                }
+              ],
+              "hint": "Set each factor to 0.",
+              "explanation": "$x - 4 = 0$ gives 4; $x + 1 = 0$ gives −1."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "(7 + sqrt(49 - 40))/2",
+              "equals": "5"
+            },
+            {
+              "expr": "5^2 - 7*5 + 10",
+              "equals": "0"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "The larger root of $x^2 - 7x + 10 = 0$ is ___",
+              "answer": "5",
+              "hint": "Product 10, sum −7.",
+              "explanation": "$(x - 2)(x - 5) = 0$: roots 2 and 5."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "(-1 + sqrt(1 + 48))/2",
+              "equals": "3"
+            },
+            {
+              "expr": "3^2 + 3 - 12",
+              "equals": "0"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "The positive root of $x^2 + x - 12 = 0$ is ___",
+              "answer": "3",
+              "hint": "Product −12, sum 1.",
+              "explanation": "$(x + 4)(x - 3) = 0$: roots −4 and 3."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A quadratic equation can have at most two roots.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Degree 2.",
+              "explanation": "A quadratic has at most two roots."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "-(-6)",
+              "equals": "6"
+            },
+            {
+              "expr": "6*(6-6)",
+              "equals": "0"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "The roots of $x(x - 6) = 0$ are 0 and ___",
+              "answer": "6",
+              "hint": "Set each factor to 0.",
+              "explanation": "$x = 0$ or $x - 6 = 0$."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "To factorise $x^2 + 5x + 6$, we need two numbers with product ___ and sum 5.",
+              "options": [
+                {
+                  "text": "6",
+                  "correct": true
+                },
+                {
+                  "text": "5",
+                  "correct": false
+                },
+                {
+                  "text": "11",
+                  "correct": false
+                }
+              ],
+              "hint": "Product is $ac$.",
+              "explanation": "Product 6 and sum 5: 2 and 3."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "2*(1/2)^2 - 7*(1/2) + 3",
+              "equals": "0"
+            },
+            {
+              "expr": "1/2",
+              "equals": "0.5"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "The smaller root of $2x^2 - 7x + 3 = 0$ is ___ (as a fraction or decimal).",
+              "answer": "1/2",
+              "accept": ["0.5", ".5"],
+              "hint": "$ac = 6$; numbers −1 and −6.",
+              "explanation": "$(2x - 1)(x - 3) = 0$: roots $\\frac{1}{2}$ and 3."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Dividing $x^2 = 4x$ by $x$ gives all the roots.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "What about $x = 0$?",
+              "explanation": "It loses $x = 0$. Factorise: $x(x - 4) = 0$, roots 0 and 4."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which pair splits the middle term of $3x^2 - 10x + 8$?",
+              "options": [
+                {
+                  "text": "−4 and −6",
+                  "correct": true
+                },
+                {
+                  "text": "−2 and −8",
+                  "correct": false
+                },
+                {
+                  "text": "4 and 6",
+                  "correct": false
+                }
+              ],
+              "hint": "Product $3 \\times 8 = 24$, sum −10.",
+              "explanation": "−4 × −6 = 24 and −4 + (−6) = −10."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "6*(2/3)^2 - 2/3 - 2",
+              "equals": "0"
+            },
+            {
+              "expr": "2/3",
+              "equals": "0.6666666667"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Find the positive root of $6x^2 - x - 2 = 0$ (as a fraction).",
+              "answer": "2/3",
+              "accept": ["0.67", "0.667"],
+              "hint": "$ac = -12$; numbers −4 and 3.",
+              "explanation": "$(3x - 2)(2x + 1) = 0$: roots $\\frac{2}{3}$ and $-\\frac{1}{2}$."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "hots": true,
+          "calc": [
+            {
+              "expr": "(-1 + sqrt(1 + 4*306))/2",
+              "equals": "17"
+            },
+            {
+              "expr": "17*18",
+              "equals": "306"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Two consecutive positive integers have a product of 306. What is the smaller one?",
+              "answer": "17",
+              "hint": "$x(x + 1) = 306$.",
+              "explanation": "$x^2 + x - 306 = 0$, $(x + 18)(x - 17) = 0$, so 17 (and 18)."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "hots": true,
+          "body": {
+            "en": {
+              "stem": "A student solves $x^2 - 9 = 0$ and writes only $x = 3$. What is missing?",
+              "options": [
+                {
+                  "text": "$x = -3$",
+                  "correct": true
+                },
+                {
+                  "text": "$x = 9$",
+                  "correct": false
+                },
+                {
+                  "text": "Nothing",
+                  "correct": false
+                }
+              ],
+              "hint": "$x^2 - 9 = (x - 3)(x + 3)$.",
+              "explanation": "Both 3 and −3 satisfy it."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mathematics (Class 10), Chapter 4: Quadratic Equations (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mathematics (Class 10), Chapter 4: Quadratic Equations. Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        },
+        {
+          "title": "Wikipedia: Quadratic equation",
+          "url": "https://en.wikipedia.org/wiki/Quadratic_equation",
+          "licence": "CC BY-SA 4.0",
+          "author": "Wikipedia contributors",
+          "attribution": "Facts checked against the Wikipedia article \"Quadratic equation\" (CC BY-SA 4.0). No text copied; EduReach text is original.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g10-maths-quadratic-formula-roots",
+      "title": {
+        "en": "The quadratic formula and nature of roots",
+        "hi": "द्विघाती सूत्र और मूलों की प्रकृति",
+        "gu": "દ્વિઘાત સૂત્ર અને બીજની પ્રકૃતિ"
+      },
+      "est_minutes": 14,
+      "prerequisites": ["g10-maths-quadratic-factorisation"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Use the quadratic formula",
+            "Find the discriminant $b^2 - 4ac$",
+            "Decide the nature of roots without solving"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Every quadratic equation $ax^2 + bx + c = 0$ can be solved with the **quadratic formula**, even when factorising is hard:"
+            },
+            {
+              "type": "math",
+              "tex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}"
+            },
+            {
+              "type": "text",
+              "title": "The discriminant",
+              "text": "The number under the root, $D = b^2 - 4ac$, is the **discriminant**. It tells us the nature of the roots:\n\nIf $D > 0$: two distinct real roots.\nIf $D = 0$: two equal real roots, $x = -\\frac{b}{2a}$.\nIf $D < 0$: no real roots."
+            },
+            {
+              "type": "example",
+              "problem": "Solve $x^2 - 4x + 1 = 0$ with the formula.",
+              "steps": [
+                "$a = 1$, $b = -4$, $c = 1$. $D = 16 - 4 = 12$.",
+                "$x = \\frac{4 \\pm \\sqrt{12}}{2} = 2 \\pm \\sqrt{3}$."
+              ],
+              "answer": "$x = 2 + \\sqrt{3} \\approx 3.732$ or $x = 2 - \\sqrt{3} \\approx 0.268$",
+              "calc": [
+                {
+                  "expr": "(-4)^2 - 4*1*1",
+                  "equals": "12"
+                },
+                {
+                  "expr": "(2+sqrt(3))^2 - 4*(2+sqrt(3)) + 1",
+                  "equals": "0"
+                },
+                {
+                  "expr": "(2-sqrt(3))^2 - 4*(2-sqrt(3)) + 1",
+                  "equals": "0"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "Find the nature of the roots of $2x^2 - 4x + 3 = 0$.",
+              "steps": ["$D = (-4)^2 - 4 \\times 2 \\times 3 = 16 - 24 = -8$.", "$D < 0$."],
+              "answer": "No real roots",
+              "calc": [
+                {
+                  "expr": "(-4)^2 - 4*2*3",
+                  "equals": "-8"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Find $D$ first. It tells you whether to look for real roots at all, and a perfect-square $D$ means the equation also factorises neatly."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "quadratic formula",
+              "meaning": "$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$"
+            },
+            {
+              "term": "discriminant",
+              "meaning": "$D = b^2 - 4ac$"
+            },
+            {
+              "term": "real roots",
+              "meaning": "roots that are real numbers"
+            }
+          ],
+          "common_mistakes": [
+            "Writing $-b^2$ instead of $b^2$ when $b$ is negative. $(-4)^2 = 16$, not $-16$.",
+            "Dividing only the square root by $2a$. The whole numerator $-b \\pm \\sqrt{D}$ is divided by $2a$."
+          ],
+          "local_example": "A ball is thrown up from a rooftop; its height after $t$ seconds is $h = -5t^2 + 10t + 15$ metres. To find when it hits the ground, solve $-5t^2 + 10t + 15 = 0$: $t = 3$ s (the other root, $t = -1$, makes no sense in time)."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "3^2 - 4*1*2",
+              "equals": "1"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "The discriminant of $x^2 + 3x + 2 = 0$ is ___",
+              "answer": "1",
+              "hint": "$b^2 - 4ac$.",
+              "explanation": "$9 - 8 = 1$."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "If $D = 0$, the equation has…",
+              "options": [
+                {
+                  "text": "two equal real roots",
+                  "correct": true
+                },
+                {
+                  "text": "two distinct real roots",
+                  "correct": false
+                },
+                {
+                  "text": "no real roots",
+                  "correct": false
+                }
+              ],
+              "hint": "$\\sqrt{0} = 0$.",
+              "explanation": "With $D = 0$ both roots equal $-\\frac{b}{2a}$."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "(2 + sqrt((-2)^2 - 4*1*(-8)))/2",
+              "equals": "4"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "The larger root of $x^2 - 2x - 8 = 0$ by the formula is ___",
+              "answer": "4",
+              "hint": "$D = 4 + 32 = 36$.",
+              "explanation": "$x = \\frac{2 \\pm 6}{2}$: 4 or −2."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "If $D < 0$, the equation has no real roots.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Square root of a negative number.",
+              "explanation": "There is no real square root of a negative number."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "The discriminant of $ax^2 + bx + c = 0$ is…",
+              "options": [
+                {
+                  "text": "$b^2 - 4ac$",
+                  "correct": true
+                },
+                {
+                  "text": "$b^2 + 4ac$",
+                  "correct": false
+                },
+                {
+                  "text": "$4ac - b^2$",
+                  "correct": false
+                }
+              ],
+              "hint": "It is under the root sign.",
+              "explanation": "$D = b^2 - 4ac$."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "(-6)^2 - 4*1*9",
+              "equals": "0"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "The discriminant of $x^2 - 6x + 9 = 0$ is ___",
+              "answer": "0",
+              "hint": "$36 - 36$.",
+              "explanation": "$D = 0$: equal roots (both 3)."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "2^2 - 4*3*1",
+              "equals": "-8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "The nature of the roots of $3x^2 + 2x + 1 = 0$ is…",
+              "options": [
+                {
+                  "text": "no real roots",
+                  "correct": true
+                },
+                {
+                  "text": "two equal roots",
+                  "correct": false
+                },
+                {
+                  "text": "two distinct real roots",
+                  "correct": false
+                }
+              ],
+              "hint": "Find $D$.",
+              "explanation": "$D = 4 - 12 = -8 < 0$."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "4^2 - 4*4*1",
+              "equals": "0"
+            },
+            {
+              "expr": "4",
+              "equals": "4"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "For equal roots, $kx^2 + 4x + 1 = 0$ needs $k =$ ___",
+              "answer": "4",
+              "hint": "Set $D = 0$.",
+              "explanation": "$16 - 4k = 0$, so $k = 4$."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "$x^2 + 1 = 0$ has two real roots.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "$D = 0 - 4$.",
+              "explanation": "$D = -4 < 0$: no real roots."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "-1 + sqrt(5)",
+              "equals": "1.2360679775"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "The positive root of $x^2 + 2x - 4 = 0$, to 3 decimal places, is ___",
+              "answer": "1.236",
+              "accept": ["1.24"],
+              "hint": "$x = -1 \\pm \\sqrt{5}$.",
+              "explanation": "$x = -1 + \\sqrt{5} \\approx 1.236$."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "hots": true,
+          "body": {
+            "en": {
+              "context": "A stone is thrown upwards from a 15 m high roof. Its height above the ground after $t$ seconds is $h = -5t^2 + 10t + 15$ metres.",
+              "stem": "A ball's height is $h = -5t^2 + 10t + 15$. When does it hit the ground ($h = 0$)?",
+              "options": [
+                {
+                  "text": "$t = 3$ s",
+                  "correct": true
+                },
+                {
+                  "text": "$t = -1$ s",
+                  "correct": false
+                },
+                {
+                  "text": "$t = 1$ s",
+                  "correct": false
+                }
+              ],
+              "hint": "Solve and reject the negative time.",
+              "explanation": "$t^2 - 2t - 3 = 0$, $(t - 3)(t + 1) = 0$; time cannot be negative, so 3 s."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "hots": true,
+          "calc": [
+            {
+              "expr": "6^2 - 36",
+              "equals": "0"
+            },
+            {
+              "expr": "6",
+              "equals": "6"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "For which value of $p$ does $x^2 - px + 9 = 0$ have equal positive roots?",
+              "answer": "6",
+              "hint": "$D = p^2 - 36 = 0$.",
+              "explanation": "$p = \\pm 6$; the roots $\\frac{p}{2}$ are positive only for $p = 6$."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mathematics (Class 10), Chapter 4: Quadratic Equations (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mathematics (Class 10), Chapter 4: Quadratic Equations. Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        },
+        {
+          "title": "Wikipedia: Quadratic equation",
+          "url": "https://en.wikipedia.org/wiki/Quadratic_equation",
+          "licence": "CC BY-SA 4.0",
+          "author": "Wikipedia contributors",
+          "attribution": "Facts checked against the Wikipedia article \"Quadratic equation\" (CC BY-SA 4.0). No text copied; EduReach text is original.",
+          "status": "checked"
+        },
+        {
+          "title": "Wikipedia: Quadratic formula",
+          "url": "https://en.wikipedia.org/wiki/Quadratic_formula",
+          "licence": "CC BY-SA 4.0",
+          "author": "Wikipedia contributors",
+          "attribution": "Facts checked against the Wikipedia article \"Quadratic formula\" (CC BY-SA 4.0). No text copied; EduReach text is original.",
+          "status": "checked"
+        },
+        {
+          "title": "Wikipedia: Discriminant",
+          "url": "https://en.wikipedia.org/wiki/Discriminant",
+          "licence": "CC BY-SA 4.0",
+          "author": "Wikipedia contributors",
+          "attribution": "Facts checked against the Wikipedia article \"Discriminant\" (CC BY-SA 4.0). No text copied; EduReach text is original.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

@@ -19,6 +19,14 @@ export function reviewHash(concept: SourceConcept, lang: Locale): string {
   });
 }
 
+/**
+ * Languages a concept is available in: its lesson and every question have that language.
+ * English always; Hindi and Gujarati once translated (Phase 5).
+ */
+export function langsOf(concept: SourceConcept): Locale[] {
+  return LOCALES.filter((l) => !!concept.lesson[l] && concept.questions.every((q) => !!q.body[l]));
+}
+
 /** True when text in this language was written or translated by AI and needs review. */
 export function needsReview(chapter: ChapterFile, lang: Locale): boolean {
   return chapter.origin === "ai_generated" || chapter.translation[lang] === "machine";

@@ -3,12 +3,20 @@
   "board": "CBSE",
   "grade": 10,
   "subject": "maths",
-  "number": 1,
-  "title": { "en": "Arithmetic progressions", "hi": "समांतर श्रेढ़ियाँ", "gu": "સમાંતર શ્રેણીઓ" },
+  "number": 5,
+  "title": {
+    "en": "Arithmetic progressions",
+    "hi": "समांतर श्रेढ़ियाँ",
+    "gu": "સમાંતર શ્રેણીઓ"
+  },
   "ncert_ref": "Mathematics (Class 10), Chapter: Arithmetic Progressions",
   "source": "ncert-mathematics-9-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g10-maths-ap-nth-term",
@@ -39,10 +47,22 @@
                 "to": 14,
                 "marks": [2, 5, 8, 11, 14],
                 "jumps": [
-                  { "from": 2, "to": 5 },
-                  { "from": 5, "to": 8 },
-                  { "from": 8, "to": 11 },
-                  { "from": 11, "to": 14 }
+                  {
+                    "from": 2,
+                    "to": 5
+                  },
+                  {
+                    "from": 5,
+                    "to": 8
+                  },
+                  {
+                    "from": 8,
+                    "to": 11
+                  },
+                  {
+                    "from": 11,
+                    "to": 14
+                  }
                 ]
               },
               "alt": "Number line with equal jumps of 3 from 2 to 14",
@@ -104,10 +124,22 @@
                 "to": 14,
                 "marks": [2, 5, 8, 11, 14],
                 "jumps": [
-                  { "from": 2, "to": 5 },
-                  { "from": 5, "to": 8 },
-                  { "from": 8, "to": 11 },
-                  { "from": 11, "to": 14 }
+                  {
+                    "from": 2,
+                    "to": 5
+                  },
+                  {
+                    "from": 5,
+                    "to": 8
+                  },
+                  {
+                    "from": 8,
+                    "to": 11
+                  },
+                  {
+                    "from": 11,
+                    "to": 14
+                  }
                 ]
               },
               "alt": "संख्या रेखा पर 2 से 14 तक 3 की बराबर छलाँगें",
@@ -140,8 +172,14 @@
             }
           ],
           "key_terms": [
-            { "term": "समांतर श्रेढ़ी", "meaning": "संख्याओं की सूची जिसमें पास-पास के पदों का अंतर एक ही हो" },
-            { "term": "सार्व अंतर", "meaning": "अगला पद पाने के लिए जोड़ी जाने वाली निश्चित संख्या d" }
+            {
+              "term": "समांतर श्रेढ़ी",
+              "meaning": "संख्याओं की सूची जिसमें पास-पास के पदों का अंतर एक ही हो"
+            },
+            {
+              "term": "सार्व अंतर",
+              "meaning": "अगला पद पाने के लिए जोड़ी जाने वाली निश्चित संख्या d"
+            }
           ]
         },
         "gu": {
@@ -163,10 +201,22 @@
                 "to": 14,
                 "marks": [2, 5, 8, 11, 14],
                 "jumps": [
-                  { "from": 2, "to": 5 },
-                  { "from": 5, "to": 8 },
-                  { "from": 8, "to": 11 },
-                  { "from": 11, "to": 14 }
+                  {
+                    "from": 2,
+                    "to": 5
+                  },
+                  {
+                    "from": 5,
+                    "to": 8
+                  },
+                  {
+                    "from": 8,
+                    "to": 11
+                  },
+                  {
+                    "from": 11,
+                    "to": 14
+                  }
                 ]
               },
               "alt": "સંખ્યારેખા પર 2 થી 14 સુધી 3 ના સરખા કૂદકા",
@@ -199,8 +249,14 @@
             }
           ],
           "key_terms": [
-            { "term": "સમાંતર શ્રેણી", "meaning": "સંખ્યાઓની યાદી જેમાં પાસપાસેનાં પદોનો તફાવત એક જ હોય" },
-            { "term": "સામાન્ય તફાવત", "meaning": "પછીનું પદ મેળવવા ઉમેરાતી નિશ્ચિત સંખ્યા d" }
+            {
+              "term": "સમાંતર શ્રેણી",
+              "meaning": "સંખ્યાઓની યાદી જેમાં પાસપાસેનાં પદોનો તફાવત એક જ હોય"
+            },
+            {
+              "term": "સામાન્ય તફાવત",
+              "meaning": "પછીનું પદ મેળવવા ઉમેરાતી નિશ્ચિત સંખ્યા d"
+            }
           ]
         }
       },
@@ -237,10 +293,22 @@
             "en": {
               "stem": "Which list is an AP?",
               "options": [
-                { "text": "1, 3, 9, 27, …", "correct": false },
-                { "text": "1, 4, 9, 16, …", "correct": false },
-                { "text": "−5, −2, 1, 4, …", "correct": true },
-                { "text": "2, 3, 5, 8, …", "correct": false }
+                {
+                  "text": "1, 3, 9, 27, …",
+                  "correct": false
+                },
+                {
+                  "text": "1, 4, 9, 16, …",
+                  "correct": false
+                },
+                {
+                  "text": "−5, −2, 1, 4, …",
+                  "correct": true
+                },
+                {
+                  "text": "2, 3, 5, 8, …",
+                  "correct": false
+                }
               ],
               "hint": "Check that every gap is the same.",
               "explanation": "−5, −2, 1, 4 has the same gap 3 each time. The others have changing gaps."
@@ -248,10 +316,22 @@
             "hi": {
               "stem": "कौन-सी सूची AP है?",
               "options": [
-                { "text": "1, 3, 9, 27, …", "correct": false },
-                { "text": "1, 4, 9, 16, …", "correct": false },
-                { "text": "−5, −2, 1, 4, …", "correct": true },
-                { "text": "2, 3, 5, 8, …", "correct": false }
+                {
+                  "text": "1, 3, 9, 27, …",
+                  "correct": false
+                },
+                {
+                  "text": "1, 4, 9, 16, …",
+                  "correct": false
+                },
+                {
+                  "text": "−5, −2, 1, 4, …",
+                  "correct": true
+                },
+                {
+                  "text": "2, 3, 5, 8, …",
+                  "correct": false
+                }
               ],
               "hint": "देखो कि हर अंतर बराबर है या नहीं।",
               "explanation": "−5, −2, 1, 4 में हर बार अंतर 3 है। बाक़ी में अंतर बदलता है।"
@@ -259,10 +339,22 @@
             "gu": {
               "stem": "કઈ યાદી AP છે?",
               "options": [
-                { "text": "1, 3, 9, 27, …", "correct": false },
-                { "text": "1, 4, 9, 16, …", "correct": false },
-                { "text": "−5, −2, 1, 4, …", "correct": true },
-                { "text": "2, 3, 5, 8, …", "correct": false }
+                {
+                  "text": "1, 3, 9, 27, …",
+                  "correct": false
+                },
+                {
+                  "text": "1, 4, 9, 16, …",
+                  "correct": false
+                },
+                {
+                  "text": "−5, −2, 1, 4, …",
+                  "correct": true
+                },
+                {
+                  "text": "2, 3, 5, 8, …",
+                  "correct": false
+                }
               ],
               "hint": "ચકાસો કે દરેક તફાવત સરખો છે કે નહીં.",
               "explanation": "−5, −2, 1, 4 માં દર વખતે તફાવત 3 છે. બાકીનામાં તફાવત બદલાય છે."
@@ -419,7 +511,10 @@
             }
           ],
           "key_terms": [
-            { "term": "Sₙ", "meaning": "the sum of the first n terms of an AP" },
+            {
+              "term": "Sₙ",
+              "meaning": "the sum of the first n terms of an AP"
+            },
             {
               "term": "last term (l)",
               "meaning": "the final term in the part of the AP being added"
@@ -465,8 +560,14 @@
             }
           ],
           "key_terms": [
-            { "term": "Sₙ", "meaning": "AP के पहले n पदों का योग" },
-            { "term": "अंतिम पद (l)", "meaning": "AP के जोड़े जा रहे भाग का आख़िरी पद" }
+            {
+              "term": "Sₙ",
+              "meaning": "AP के पहले n पदों का योग"
+            },
+            {
+              "term": "अंतिम पद (l)",
+              "meaning": "AP के जोड़े जा रहे भाग का आख़िरी पद"
+            }
           ]
         },
         "gu": {
@@ -508,8 +609,14 @@
             }
           ],
           "key_terms": [
-            { "term": "Sₙ", "meaning": "AP નાં પ્રથમ n પદોનો સરવાળો" },
-            { "term": "છેલ્લું પદ (l)", "meaning": "AP ના ઉમેરાતા ભાગનું છેલ્લું પદ" }
+            {
+              "term": "Sₙ",
+              "meaning": "AP નાં પ્રથમ n પદોનો સરવાળો"
+            },
+            {
+              "term": "છેલ્લું પદ (l)",
+              "meaning": "AP ના ઉમેરાતા ભાગનું છેલ્લું પદ"
+            }
           ]
         }
       },
@@ -575,27 +682,54 @@
             "en": {
               "stem": "A tank gets 5 L in the 1st minute, 7 L in the 2nd, 9 L in the 3rd, and so on. To find the total water after 8 minutes you need…",
               "options": [
-                { "text": "S₈", "correct": true },
-                { "text": "a₈", "correct": false },
-                { "text": "d", "correct": false }
+                {
+                  "text": "S₈",
+                  "correct": true
+                },
+                {
+                  "text": "a₈",
+                  "correct": false
+                },
+                {
+                  "text": "d",
+                  "correct": false
+                }
               ],
               "explanation": "\"Total after 8 minutes\" is the sum of the first 8 terms, S₈."
             },
             "hi": {
               "stem": "एक टंकी में पहले मिनट 5 L, दूसरे में 7 L, तीसरे में 9 L पानी आता है, और इसी तरह आगे। 8 मिनट बाद कुल पानी जानने के लिए चाहिए…",
               "options": [
-                { "text": "S₈", "correct": true },
-                { "text": "a₈", "correct": false },
-                { "text": "d", "correct": false }
+                {
+                  "text": "S₈",
+                  "correct": true
+                },
+                {
+                  "text": "a₈",
+                  "correct": false
+                },
+                {
+                  "text": "d",
+                  "correct": false
+                }
               ],
               "explanation": "\"8 मिनट बाद कुल\" पहले 8 पदों का योग S₈ है।"
             },
             "gu": {
               "stem": "એક ટાંકીમાં પહેલી મિનિટે 5 L, બીજીમાં 7 L, ત્રીજીમાં 9 L પાણી આવે છે, અને એ રીતે આગળ. 8 મિનિટ પછી કુલ પાણી જાણવા જોઈએ…",
               "options": [
-                { "text": "S₈", "correct": true },
-                { "text": "a₈", "correct": false },
-                { "text": "d", "correct": false }
+                {
+                  "text": "S₈",
+                  "correct": true
+                },
+                {
+                  "text": "a₈",
+                  "correct": false
+                },
+                {
+                  "text": "d",
+                  "correct": false
+                }
               ],
               "explanation": "\"8 મિનિટ પછી કુલ\" એ પ્રથમ 8 પદોનો સરવાળો S₈ છે."
             }

@@ -3,7 +3,7 @@
   "board": "CBSE",
   "grade": 12,
   "subject": "economics",
-  "number": 1,
+  "number": 31,
   "title": {
     "en": "Demand and the law of demand",
     "hi": "माँग और माँग का नियम",
@@ -12,7 +12,11 @@
   "ncert_ref": "Introductory Microeconomics (Class 12), Theory of Consumer Behaviour: demand",
   "source": "ncert-economics-11-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g12-econ-law-of-demand",
@@ -57,8 +61,14 @@
               "term": "law of demand",
               "meaning": "price and quantity demanded move in opposite directions, other things the same"
             },
-            { "term": "substitutes", "meaning": "goods used in place of each other" },
-            { "term": "complements", "meaning": "goods used together" }
+            {
+              "term": "substitutes",
+              "meaning": "goods used in place of each other"
+            },
+            {
+              "term": "complements",
+              "meaning": "goods used together"
+            }
           ]
         },
         "hi": {
@@ -94,8 +104,14 @@
               "term": "माँग का नियम",
               "meaning": "अन्य बातें समान रहने पर क़ीमत और माँगी गई मात्रा उलटी दिशा में चलती हैं"
             },
-            { "term": "स्थानापन्न वस्तुएँ", "meaning": "एक-दूसरे की जगह प्रयोग होने वाली वस्तुएँ" },
-            { "term": "पूरक वस्तुएँ", "meaning": "साथ-साथ प्रयोग होने वाली वस्तुएँ" }
+            {
+              "term": "स्थानापन्न वस्तुएँ",
+              "meaning": "एक-दूसरे की जगह प्रयोग होने वाली वस्तुएँ"
+            },
+            {
+              "term": "पूरक वस्तुएँ",
+              "meaning": "साथ-साथ प्रयोग होने वाली वस्तुएँ"
+            }
           ]
         },
         "gu": {
@@ -131,8 +147,14 @@
               "term": "માંગનો નિયમ",
               "meaning": "અન્ય બાબતો સ્થિર રહેતાં કિંમત અને માંગેલો જથ્થો વિરુદ્ધ દિશામાં ચાલે છે"
             },
-            { "term": "અવેજી વસ્તુઓ", "meaning": "એકબીજાની જગ્યાએ વપરાતી વસ્તુઓ" },
-            { "term": "પૂરક વસ્તુઓ", "meaning": "સાથે વપરાતી વસ્તુઓ" }
+            {
+              "term": "અવેજી વસ્તુઓ",
+              "meaning": "એકબીજાની જગ્યાએ વપરાતી વસ્તુઓ"
+            },
+            {
+              "term": "પૂરક વસ્તુઓ",
+              "meaning": "સાથે વપરાતી વસ્તુઓ"
+            }
           ]
         }
       },
@@ -146,27 +168,54 @@
             "en": {
               "stem": "According to the law of demand, when price rises, quantity demanded…",
               "options": [
-                { "text": "rises", "correct": false },
-                { "text": "falls", "correct": true },
-                { "text": "stays the same", "correct": false }
+                {
+                  "text": "rises",
+                  "correct": false
+                },
+                {
+                  "text": "falls",
+                  "correct": true
+                },
+                {
+                  "text": "stays the same",
+                  "correct": false
+                }
               ],
               "explanation": "Price and quantity demanded move in opposite directions."
             },
             "hi": {
               "stem": "माँग के नियम के अनुसार क़ीमत बढ़ने पर माँगी गई मात्रा…",
               "options": [
-                { "text": "बढ़ती है", "correct": false },
-                { "text": "घटती है", "correct": true },
-                { "text": "वही रहती है", "correct": false }
+                {
+                  "text": "बढ़ती है",
+                  "correct": false
+                },
+                {
+                  "text": "घटती है",
+                  "correct": true
+                },
+                {
+                  "text": "वही रहती है",
+                  "correct": false
+                }
               ],
               "explanation": "क़ीमत और माँगी गई मात्रा उलटी दिशा में चलती हैं।"
             },
             "gu": {
               "stem": "માંગના નિયમ પ્રમાણે કિંમત વધતાં માંગેલો જથ્થો…",
               "options": [
-                { "text": "વધે છે", "correct": false },
-                { "text": "ઘટે છે", "correct": true },
-                { "text": "એ જ રહે છે", "correct": false }
+                {
+                  "text": "વધે છે",
+                  "correct": false
+                },
+                {
+                  "text": "ઘટે છે",
+                  "correct": true
+                },
+                {
+                  "text": "એ જ રહે છે",
+                  "correct": false
+                }
               ],
               "explanation": "કિંમત અને માંગેલો જથ્થો વિરુદ્ધ દિશામાં ચાલે છે."
             }
@@ -181,9 +230,18 @@
             "en": {
               "stem": "If petrol becomes much dearer, the demand for cars will…",
               "options": [
-                { "text": "fall", "correct": true },
-                { "text": "rise", "correct": false },
-                { "text": "not change", "correct": false }
+                {
+                  "text": "fall",
+                  "correct": true
+                },
+                {
+                  "text": "rise",
+                  "correct": false
+                },
+                {
+                  "text": "not change",
+                  "correct": false
+                }
               ],
               "hint": "Cars and petrol are used together.",
               "explanation": "Complements: a higher petrol price reduces the demand for cars."
@@ -191,9 +249,18 @@
             "hi": {
               "stem": "अगर पेट्रोल बहुत महँगा हो जाए, तो कारों की माँग…",
               "options": [
-                { "text": "घटेगी", "correct": true },
-                { "text": "बढ़ेगी", "correct": false },
-                { "text": "नहीं बदलेगी", "correct": false }
+                {
+                  "text": "घटेगी",
+                  "correct": true
+                },
+                {
+                  "text": "बढ़ेगी",
+                  "correct": false
+                },
+                {
+                  "text": "नहीं बदलेगी",
+                  "correct": false
+                }
               ],
               "hint": "कार और पेट्रोल साथ प्रयोग होते हैं।",
               "explanation": "पूरक वस्तुएँ: पेट्रोल महँगा होने से कारों की माँग घटती है।"
@@ -201,9 +268,18 @@
             "gu": {
               "stem": "જો પેટ્રોલ ઘણું મોંઘું થાય, તો કારની માંગ…",
               "options": [
-                { "text": "ઘટશે", "correct": true },
-                { "text": "વધશે", "correct": false },
-                { "text": "બદલાશે નહીં", "correct": false }
+                {
+                  "text": "ઘટશે",
+                  "correct": true
+                },
+                {
+                  "text": "વધશે",
+                  "correct": false
+                },
+                {
+                  "text": "બદલાશે નહીં",
+                  "correct": false
+                }
               ],
               "hint": "કાર અને પેટ્રોલ સાથે વપરાય છે.",
               "explanation": "પૂરક વસ્તુઓ: પેટ્રોલ મોંઘું થતાં કારની માંગ ઘટે છે."
@@ -219,27 +295,54 @@
             "en": {
               "stem": "Which causes a SHIFT of the demand curve for apples?",
               "options": [
-                { "text": "A fall in the price of apples", "correct": false },
-                { "text": "A rise in the price of apples", "correct": false },
-                { "text": "A rise in consumers' income", "correct": true }
+                {
+                  "text": "A fall in the price of apples",
+                  "correct": false
+                },
+                {
+                  "text": "A rise in the price of apples",
+                  "correct": false
+                },
+                {
+                  "text": "A rise in consumers' income",
+                  "correct": true
+                }
               ],
               "explanation": "A change in the good's own price moves along the curve; a change in income shifts it."
             },
             "hi": {
               "stem": "सेब के माँग वक्र में खिसकाव किससे होगा?",
               "options": [
-                { "text": "सेब की क़ीमत घटने से", "correct": false },
-                { "text": "सेब की क़ीमत बढ़ने से", "correct": false },
-                { "text": "उपभोक्ताओं की आय बढ़ने से", "correct": true }
+                {
+                  "text": "सेब की क़ीमत घटने से",
+                  "correct": false
+                },
+                {
+                  "text": "सेब की क़ीमत बढ़ने से",
+                  "correct": false
+                },
+                {
+                  "text": "उपभोक्ताओं की आय बढ़ने से",
+                  "correct": true
+                }
               ],
               "explanation": "वस्तु की अपनी क़ीमत बदलने से वक्र पर संचलन होता है; आय बदलने से वक्र खिसकता है।"
             },
             "gu": {
               "stem": "સફરજનના માંગ વક્રમાં ખસેડ શેનાથી થશે?",
               "options": [
-                { "text": "સફરજનની કિંમત ઘટવાથી", "correct": false },
-                { "text": "સફરજનની કિંમત વધવાથી", "correct": false },
-                { "text": "ઉપભોક્તાઓની આવક વધવાથી", "correct": true }
+                {
+                  "text": "સફરજનની કિંમત ઘટવાથી",
+                  "correct": false
+                },
+                {
+                  "text": "સફરજનની કિંમત વધવાથી",
+                  "correct": false
+                },
+                {
+                  "text": "ઉપભોક્તાઓની આવક વધવાથી",
+                  "correct": true
+                }
               ],
               "explanation": "વસ્તુની પોતાની કિંમત બદલાતાં વક્ર પર હિલચાલ થાય છે; આવક બદલાતાં વક્ર ખસે છે."
             }
@@ -253,27 +356,54 @@
             "en": {
               "stem": "The demand curve usually slopes…",
               "options": [
-                { "text": "downward from left to right", "correct": true },
-                { "text": "upward from left to right", "correct": false },
-                { "text": "neither; it is flat", "correct": false }
+                {
+                  "text": "downward from left to right",
+                  "correct": true
+                },
+                {
+                  "text": "upward from left to right",
+                  "correct": false
+                },
+                {
+                  "text": "neither; it is flat",
+                  "correct": false
+                }
               ],
               "explanation": "Higher price, lower quantity: the curve slopes down."
             },
             "hi": {
               "stem": "माँग वक्र आमतौर पर ढलान लेता है…",
               "options": [
-                { "text": "बाएँ से दाएँ नीचे की ओर", "correct": true },
-                { "text": "बाएँ से दाएँ ऊपर की ओर", "correct": false },
-                { "text": "कोई नहीं; यह सपाट है", "correct": false }
+                {
+                  "text": "बाएँ से दाएँ नीचे की ओर",
+                  "correct": true
+                },
+                {
+                  "text": "बाएँ से दाएँ ऊपर की ओर",
+                  "correct": false
+                },
+                {
+                  "text": "कोई नहीं; यह सपाट है",
+                  "correct": false
+                }
               ],
               "explanation": "ऊँची क़ीमत, कम मात्रा: वक्र नीचे की ओर ढलता है।"
             },
             "gu": {
               "stem": "માંગ વક્ર સામાન્ય રીતે ઢળે છે…",
               "options": [
-                { "text": "ડાબેથી જમણે નીચે તરફ", "correct": true },
-                { "text": "ડાબેથી જમણે ઉપર તરફ", "correct": false },
-                { "text": "કોઈ નહીં; તે સપાટ છે", "correct": false }
+                {
+                  "text": "ડાબેથી જમણે નીચે તરફ",
+                  "correct": true
+                },
+                {
+                  "text": "ડાબેથી જમણે ઉપર તરફ",
+                  "correct": false
+                },
+                {
+                  "text": "કોઈ નહીં; તે સપાટ છે",
+                  "correct": false
+                }
               ],
               "explanation": "ઊંચી કિંમત, ઓછો જથ્થો: વક્ર નીચે તરફ ઢળે છે."
             }
@@ -287,27 +417,54 @@
             "en": {
               "stem": "For a normal good, when income rises, demand…",
               "options": [
-                { "text": "falls", "correct": false },
-                { "text": "rises", "correct": true },
-                { "text": "becomes zero", "correct": false }
+                {
+                  "text": "falls",
+                  "correct": false
+                },
+                {
+                  "text": "rises",
+                  "correct": true
+                },
+                {
+                  "text": "becomes zero",
+                  "correct": false
+                }
               ],
               "explanation": "Normal goods are bought more when income rises."
             },
             "hi": {
               "stem": "सामान्य वस्तु के लिए आय बढ़ने पर माँग…",
               "options": [
-                { "text": "घटती है", "correct": false },
-                { "text": "बढ़ती है", "correct": true },
-                { "text": "शून्य हो जाती है", "correct": false }
+                {
+                  "text": "घटती है",
+                  "correct": false
+                },
+                {
+                  "text": "बढ़ती है",
+                  "correct": true
+                },
+                {
+                  "text": "शून्य हो जाती है",
+                  "correct": false
+                }
               ],
               "explanation": "आय बढ़ने पर सामान्य वस्तुएँ ज़्यादा ख़रीदी जाती हैं।"
             },
             "gu": {
               "stem": "સામાન્ય વસ્તુ માટે આવક વધતાં માંગ…",
               "options": [
-                { "text": "ઘટે છે", "correct": false },
-                { "text": "વધે છે", "correct": true },
-                { "text": "શૂન્ય થાય છે", "correct": false }
+                {
+                  "text": "ઘટે છે",
+                  "correct": false
+                },
+                {
+                  "text": "વધે છે",
+                  "correct": true
+                },
+                {
+                  "text": "શૂન્ય થાય છે",
+                  "correct": false
+                }
               ],
               "explanation": "આવક વધતાં સામાન્ય વસ્તુઓ વધુ ખરીદાય છે."
             }

@@ -3,7 +3,7 @@
   "board": "CBSE",
   "grade": 5,
   "subject": "english",
-  "number": 1,
+  "number": 31,
   "title": {
     "en": "Describing words",
     "hi": "विशेषता बताने वाले शब्द (अंग्रेज़ी)",
@@ -12,7 +12,11 @@
   "ncert_ref": "NCERT English (Class 5) learning outcome: uses adjectives, including comparison",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g5-english-adjectives",
@@ -48,9 +52,18 @@
             }
           ],
           "key_terms": [
-            { "term": "adjective", "meaning": "a word that describes a noun" },
-            { "term": "comparative", "meaning": "the -er form, for comparing two" },
-            { "term": "superlative", "meaning": "the -est form, for comparing three or more" }
+            {
+              "term": "adjective",
+              "meaning": "a word that describes a noun"
+            },
+            {
+              "term": "comparative",
+              "meaning": "the -er form, for comparing two"
+            },
+            {
+              "term": "superlative",
+              "meaning": "the -est form, for comparing three or more"
+            }
           ]
         },
         "hi": {
@@ -77,9 +90,18 @@
             }
           ],
           "key_terms": [
-            { "term": "adjective (विशेषण)", "meaning": "noun की विशेषता बताने वाला शब्द" },
-            { "term": "comparative", "meaning": "-er वाला रूप, दो की तुलना के लिए" },
-            { "term": "superlative", "meaning": "-est वाला रूप, तीन या ज़्यादा की तुलना के लिए" }
+            {
+              "term": "adjective (विशेषण)",
+              "meaning": "noun की विशेषता बताने वाला शब्द"
+            },
+            {
+              "term": "comparative",
+              "meaning": "-er वाला रूप, दो की तुलना के लिए"
+            },
+            {
+              "term": "superlative",
+              "meaning": "-est वाला रूप, तीन या ज़्यादा की तुलना के लिए"
+            }
           ]
         },
         "gu": {
@@ -106,9 +128,18 @@
             }
           ],
           "key_terms": [
-            { "term": "adjective (વિશેષણ)", "meaning": "noun ની વિશેષતા બતાવતો શબ્દ" },
-            { "term": "comparative", "meaning": "-er વાળું રૂપ, બેની સરખામણી માટે" },
-            { "term": "superlative", "meaning": "-est વાળું રૂપ, ત્રણ કે વધુની સરખામણી માટે" }
+            {
+              "term": "adjective (વિશેષણ)",
+              "meaning": "noun ની વિશેષતા બતાવતો શબ્દ"
+            },
+            {
+              "term": "comparative",
+              "meaning": "-er વાળું રૂપ, બેની સરખામણી માટે"
+            },
+            {
+              "term": "superlative",
+              "meaning": "-est વાળું રૂપ, ત્રણ કે વધુની સરખામણી માટે"
+            }
           ]
         }
       },
@@ -122,27 +153,54 @@
             "en": {
               "stem": "\"The old man sat down.\" Which word is an adjective?",
               "options": [
-                { "text": "man", "correct": false },
-                { "text": "sat", "correct": false },
-                { "text": "old", "correct": true }
+                {
+                  "text": "man",
+                  "correct": false
+                },
+                {
+                  "text": "sat",
+                  "correct": false
+                },
+                {
+                  "text": "old",
+                  "correct": true
+                }
               ],
               "explanation": "old describes the man."
             },
             "hi": {
               "stem": "\"The old man sat down.\" इसमें adjective कौन-सा है?",
               "options": [
-                { "text": "man", "correct": false },
-                { "text": "sat", "correct": false },
-                { "text": "old", "correct": true }
+                {
+                  "text": "man",
+                  "correct": false
+                },
+                {
+                  "text": "sat",
+                  "correct": false
+                },
+                {
+                  "text": "old",
+                  "correct": true
+                }
               ],
               "explanation": "old आदमी की विशेषता बताता है।"
             },
             "gu": {
               "stem": "\"The old man sat down.\" તેમાં adjective કયો છે?",
               "options": [
-                { "text": "man", "correct": false },
-                { "text": "sat", "correct": false },
-                { "text": "old", "correct": true }
+                {
+                  "text": "man",
+                  "correct": false
+                },
+                {
+                  "text": "sat",
+                  "correct": false
+                },
+                {
+                  "text": "old",
+                  "correct": true
+                }
               ],
               "explanation": "old માણસની વિશેષતા બતાવે છે."
             }
@@ -208,27 +266,54 @@
             "en": {
               "stem": "Riya is the ___ singer in our class.",
               "options": [
-                { "text": "goodest", "correct": false },
-                { "text": "best", "correct": true },
-                { "text": "better", "correct": false }
+                {
+                  "text": "goodest",
+                  "correct": false
+                },
+                {
+                  "text": "best",
+                  "correct": true
+                },
+                {
+                  "text": "better",
+                  "correct": false
+                }
               ],
               "explanation": "good → better → best. For the whole class we use best."
             },
             "hi": {
               "stem": "Riya is the ___ singer in our class.",
               "options": [
-                { "text": "goodest", "correct": false },
-                { "text": "best", "correct": true },
-                { "text": "better", "correct": false }
+                {
+                  "text": "goodest",
+                  "correct": false
+                },
+                {
+                  "text": "best",
+                  "correct": true
+                },
+                {
+                  "text": "better",
+                  "correct": false
+                }
               ],
               "explanation": "good → better → best। पूरी कक्षा के लिए best लगता है।"
             },
             "gu": {
               "stem": "Riya is the ___ singer in our class.",
               "options": [
-                { "text": "goodest", "correct": false },
-                { "text": "best", "correct": true },
-                { "text": "better", "correct": false }
+                {
+                  "text": "goodest",
+                  "correct": false
+                },
+                {
+                  "text": "best",
+                  "correct": true
+                },
+                {
+                  "text": "better",
+                  "correct": false
+                }
               ],
               "explanation": "good → better → best. આખા વર્ગ માટે best વપરાય."
             }
@@ -242,27 +327,54 @@
             "en": {
               "stem": "This garden is ___ than that one.",
               "options": [
-                { "text": "more beautiful", "correct": true },
-                { "text": "beautifuller", "correct": false },
-                { "text": "most beautiful", "correct": false }
+                {
+                  "text": "more beautiful",
+                  "correct": true
+                },
+                {
+                  "text": "beautifuller",
+                  "correct": false
+                },
+                {
+                  "text": "most beautiful",
+                  "correct": false
+                }
               ],
               "explanation": "Long adjectives use more for comparing two."
             },
             "hi": {
               "stem": "This garden is ___ than that one.",
               "options": [
-                { "text": "more beautiful", "correct": true },
-                { "text": "beautifuller", "correct": false },
-                { "text": "most beautiful", "correct": false }
+                {
+                  "text": "more beautiful",
+                  "correct": true
+                },
+                {
+                  "text": "beautifuller",
+                  "correct": false
+                },
+                {
+                  "text": "most beautiful",
+                  "correct": false
+                }
               ],
               "explanation": "लंबे adjective में दो की तुलना के लिए more लगता है।"
             },
             "gu": {
               "stem": "This garden is ___ than that one.",
               "options": [
-                { "text": "more beautiful", "correct": true },
-                { "text": "beautifuller", "correct": false },
-                { "text": "most beautiful", "correct": false }
+                {
+                  "text": "more beautiful",
+                  "correct": true
+                },
+                {
+                  "text": "beautifuller",
+                  "correct": false
+                },
+                {
+                  "text": "most beautiful",
+                  "correct": false
+                }
               ],
               "explanation": "લાંબા adjective માં બેની સરખામણી માટે more વપરાય છે."
             }

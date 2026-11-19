@@ -10,6 +10,7 @@ import type { PackQuestion } from "@/lib/content/types";
 import type { Locale } from "@/lib/i18n/config";
 import { cn } from "@/lib/utils";
 import { ListenButton } from "./listen-button";
+import { InlineMath, speakable } from "./math";
 
 export interface AttemptResult {
   correct: boolean;
@@ -25,7 +26,7 @@ function Stem({ text }: { text: string }) {
     <>
       {parts.map((p, i) => (
         <span key={i}>
-          {p}
+          <InlineMath text={p} />
           {i < parts.length - 1 ? (
             <>
               <span
@@ -110,8 +111,20 @@ export function QuestionCard({
         <p className="text-muted text-sm font-semibold">
           {t("questionOf", { n: position.n, total: position.total })}
         </p>
-        <ListenButton text={body.stem.replaceAll("___", "…")} lang={lang} />
+        <ListenButton
+          text={speakable([body.context, body.stem].filter(Boolean).join(". ")).replaceAll(
+            "___",
+            "…",
+          )}
+          lang={lang}
+        />
       </div>
+
+      {body.context ? (
+        <div className="bg-wash border-line rounded-xl border-[1.5px] p-3 text-[17px] leading-relaxed">
+          <InlineMath text={body.context} />
+        </div>
+      ) : null}
 
       {question.type === "mcq" ? (
         <fieldset className="flex flex-col gap-2.5" disabled={finished}>
@@ -143,7 +156,9 @@ export function QuestionCard({
                   checked={choice === i}
                   onChange={() => setChoice(i)}
                 />
-                <span className="flex-1">{o.text}</span>
+                <span className="flex-1">
+                  <InlineMath text={o.text} />
+                </span>
                 {showRight ? <CheckCircle2 aria-hidden className="text-success size-6" /> : null}
                 {showWrong ? <XCircle aria-hidden className="text-danger size-6" /> : null}
               </label>
@@ -183,7 +198,7 @@ export function QuestionCard({
               {body.hint ? (
                 <>
                   {" "}
-                  <span className="font-bold">{t("hint")}:</span> {body.hint}
+                  <span className="font-bold">{t("hint")}:</span> <InlineMath text={body.hint} />
                 </>
               ) : null}
             </span>
@@ -194,7 +209,9 @@ export function QuestionCard({
             <CheckCircle2 aria-hidden className="size-6 shrink-0" />
             <div>
               <p className="font-bold">{t("correct")}</p>
-              <p className="text-ink">{body.explanation}</p>
+              <p className="text-ink">
+                <InlineMath text={body.explanation} />
+              </p>
             </div>
           </div>
         ) : null}
@@ -202,8 +219,10 @@ export function QuestionCard({
           <div className="bg-danger-soft text-danger flex gap-2 rounded-xl p-3">
             <CircleAlert aria-hidden className="size-6 shrink-0" />
             <div>
-              <p className="font-bold">{t("theAnswerIs", { answer: answerText })}</p>
-              <p className="text-ink">{body.explanation}</p>
+              <p className="font-bold">{t("theAnswerIs", { answer: speakable(answerText) })}</p>
+              <p className="text-ink">
+                <InlineMath text={body.explanation} />
+              </p>
             </div>
           </div>
         ) : null}

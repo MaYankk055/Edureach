@@ -27,6 +27,8 @@ function blockText(b: Block): string {
       return [b.title, b.problem, ...b.steps, b.answer].filter(Boolean).join(" ");
     case "visual":
       return [b.alt, b.caption].filter(Boolean).join(". ");
+    case "math":
+      return [b.caption, b.tex].filter(Boolean).join(": ");
   }
 }
 

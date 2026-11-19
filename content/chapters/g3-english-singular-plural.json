@@ -3,12 +3,20 @@
   "board": "CBSE",
   "grade": 3,
   "subject": "english",
-  "number": 1,
-  "title": { "en": "One and many", "hi": "एकवचन और बहुवचन (अंग्रेज़ी)", "gu": "એકવચન અને બહુવચન (અંગ્રેજી)" },
+  "number": 31,
+  "title": {
+    "en": "One and many",
+    "hi": "एकवचन और बहुवचन (अंग्रेज़ी)",
+    "gu": "એકવચન અને બહુવચન (અંગ્રેજી)"
+  },
   "ncert_ref": "NCERT English (Class 3) learning outcome: uses singular and plural forms",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g3-english-plurals",
@@ -49,8 +57,14 @@
             }
           ],
           "key_terms": [
-            { "term": "singular", "meaning": "one" },
-            { "term": "plural", "meaning": "more than one" }
+            {
+              "term": "singular",
+              "meaning": "one"
+            },
+            {
+              "term": "plural",
+              "meaning": "more than one"
+            }
           ]
         },
         "hi": {
@@ -82,8 +96,14 @@
             }
           ],
           "key_terms": [
-            { "term": "singular (एकवचन)", "meaning": "एक" },
-            { "term": "plural (बहुवचन)", "meaning": "एक से ज़्यादा" }
+            {
+              "term": "singular (एकवचन)",
+              "meaning": "एक"
+            },
+            {
+              "term": "plural (बहुवचन)",
+              "meaning": "एक से ज़्यादा"
+            }
           ]
         },
         "gu": {
@@ -115,8 +135,14 @@
             }
           ],
           "key_terms": [
-            { "term": "singular (એકવચન)", "meaning": "એક" },
-            { "term": "plural (બહુવચન)", "meaning": "એકથી વધુ" }
+            {
+              "term": "singular (એકવચન)",
+              "meaning": "એક"
+            },
+            {
+              "term": "plural (બહુવચન)",
+              "meaning": "એકથી વધુ"
+            }
           ]
         }
       },
@@ -179,27 +205,54 @@
             "en": {
               "stem": "What is the plural of child?",
               "options": [
-                { "text": "childs", "correct": false },
-                { "text": "childes", "correct": false },
-                { "text": "children", "correct": true }
+                {
+                  "text": "childs",
+                  "correct": false
+                },
+                {
+                  "text": "childes",
+                  "correct": false
+                },
+                {
+                  "text": "children",
+                  "correct": true
+                }
               ],
               "explanation": "child is a special word: one child, many children."
             },
             "hi": {
               "stem": "child का बहुवचन क्या है?",
               "options": [
-                { "text": "childs", "correct": false },
-                { "text": "childes", "correct": false },
-                { "text": "children", "correct": true }
+                {
+                  "text": "childs",
+                  "correct": false
+                },
+                {
+                  "text": "childes",
+                  "correct": false
+                },
+                {
+                  "text": "children",
+                  "correct": true
+                }
               ],
               "explanation": "child एक ख़ास शब्द है: one child, many children।"
             },
             "gu": {
               "stem": "child નું બહુવચન શું છે?",
               "options": [
-                { "text": "childs", "correct": false },
-                { "text": "childes", "correct": false },
-                { "text": "children", "correct": true }
+                {
+                  "text": "childs",
+                  "correct": false
+                },
+                {
+                  "text": "childes",
+                  "correct": false
+                },
+                {
+                  "text": "children",
+                  "correct": true
+                }
               ],
               "explanation": "child એક ખાસ શબ્દ છે: one child, many children."
             }
@@ -213,27 +266,54 @@
             "en": {
               "stem": "What is the plural of foot?",
               "options": [
-                { "text": "feet", "correct": true },
-                { "text": "foots", "correct": false },
-                { "text": "footes", "correct": false }
+                {
+                  "text": "feet",
+                  "correct": true
+                },
+                {
+                  "text": "foots",
+                  "correct": false
+                },
+                {
+                  "text": "footes",
+                  "correct": false
+                }
               ],
               "explanation": "foot → feet, like tooth → teeth."
             },
             "hi": {
               "stem": "foot का बहुवचन क्या है?",
               "options": [
-                { "text": "feet", "correct": true },
-                { "text": "foots", "correct": false },
-                { "text": "footes", "correct": false }
+                {
+                  "text": "feet",
+                  "correct": true
+                },
+                {
+                  "text": "foots",
+                  "correct": false
+                },
+                {
+                  "text": "footes",
+                  "correct": false
+                }
               ],
               "explanation": "foot → feet, जैसे tooth → teeth।"
             },
             "gu": {
               "stem": "foot નું બહુવચન શું છે?",
               "options": [
-                { "text": "feet", "correct": true },
-                { "text": "foots", "correct": false },
-                { "text": "footes", "correct": false }
+                {
+                  "text": "feet",
+                  "correct": true
+                },
+                {
+                  "text": "foots",
+                  "correct": false
+                },
+                {
+                  "text": "footes",
+                  "correct": false
+                }
               ],
               "explanation": "foot → feet, જેમ tooth → teeth."
             }

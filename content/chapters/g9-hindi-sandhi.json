@@ -3,16 +3,28 @@
   "board": "CBSE",
   "grade": 9,
   "subject": "hindi",
-  "number": 1,
-  "title": { "en": "Vowel sandhi (स्वर संधि)", "hi": "स्वर संधि", "gu": "સ્વર સંધિ (हिन्दी)" },
+  "number": 3,
+  "title": {
+    "en": "Vowel sandhi (स्वर संधि)",
+    "hi": "स्वर संधि",
+    "gu": "સ્વર સંધિ (हिन्दी)"
+  },
   "ncert_ref": "NCERT Hindi (Class 9) grammar: संधि — दीर्घ and गुण संधि",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g9-hindi-deergh-gun-sandhi",
-      "title": { "en": "Vowel sandhi (स्वर संधि)", "hi": "स्वर संधि", "gu": "સ્વર સંધિ (हिन्दी)" },
+      "title": {
+        "en": "Vowel sandhi (स्वर संधि)",
+        "hi": "स्वर संधि",
+        "gu": "સ્વર સંધિ (हिन्दी)"
+      },
       "est_minutes": 10,
       "prerequisites": [],
       "lesson": {
@@ -45,9 +57,18 @@
             }
           ],
           "key_terms": [
-            { "term": "संधि", "meaning": "the joining of sounds where two words meet" },
-            { "term": "दीर्घ संधि", "meaning": "two similar vowels become one long vowel" },
-            { "term": "गुण संधि", "meaning": "अ/आ + इ/ई = ए; अ/आ + उ/ऊ = ओ" }
+            {
+              "term": "संधि",
+              "meaning": "the joining of sounds where two words meet"
+            },
+            {
+              "term": "दीर्घ संधि",
+              "meaning": "two similar vowels become one long vowel"
+            },
+            {
+              "term": "गुण संधि",
+              "meaning": "अ/आ + इ/ई = ए; अ/आ + उ/ऊ = ओ"
+            }
           ]
         },
         "hi": {
@@ -79,9 +100,18 @@
             }
           ],
           "key_terms": [
-            { "term": "संधि", "meaning": "दो वर्णों के मेल से होने वाला परिवर्तन" },
-            { "term": "दीर्घ संधि", "meaning": "दो सजातीय स्वर मिलकर दीर्घ स्वर" },
-            { "term": "गुण संधि", "meaning": "अ/आ + इ/ई = ए; अ/आ + उ/ऊ = ओ" }
+            {
+              "term": "संधि",
+              "meaning": "दो वर्णों के मेल से होने वाला परिवर्तन"
+            },
+            {
+              "term": "दीर्घ संधि",
+              "meaning": "दो सजातीय स्वर मिलकर दीर्घ स्वर"
+            },
+            {
+              "term": "गुण संधि",
+              "meaning": "अ/आ + इ/ई = ए; अ/आ + उ/ऊ = ओ"
+            }
           ]
         },
         "gu": {
@@ -113,9 +143,18 @@
             }
           ],
           "key_terms": [
-            { "term": "संधि (સંધિ)", "meaning": "બે વર્ણોના મેળથી થતો ફેરફાર" },
-            { "term": "दीर्घ संधि", "meaning": "બે સજાતીય સ્વર મળીને દીર્ઘ સ્વર" },
-            { "term": "गुण संधि", "meaning": "अ/आ + इ/ई = ए; अ/आ + उ/ऊ = ओ" }
+            {
+              "term": "संधि (સંધિ)",
+              "meaning": "બે વર્ણોના મેળથી થતો ફેરફાર"
+            },
+            {
+              "term": "दीर्घ संधि",
+              "meaning": "બે સજાતીય સ્વર મળીને દીર્ઘ સ્વર"
+            },
+            {
+              "term": "गुण संधि",
+              "meaning": "अ/आ + इ/ई = ए; अ/आ + उ/ऊ = ओ"
+            }
           ]
         }
       },
@@ -152,8 +191,14 @@
             "en": {
               "stem": "देव + इंद्र = देवेंद्र is which संधि?",
               "options": [
-                { "text": "दीर्घ संधि", "correct": false },
-                { "text": "गुण संधि", "correct": true }
+                {
+                  "text": "दीर्घ संधि",
+                  "correct": false
+                },
+                {
+                  "text": "गुण संधि",
+                  "correct": true
+                }
               ],
               "hint": "अ + इ = ?",
               "explanation": "अ + इ = ए, which is गुण संधि."
@@ -161,8 +206,14 @@
             "hi": {
               "stem": "देव + इंद्र = देवेंद्र में कौन-सी संधि है?",
               "options": [
-                { "text": "दीर्घ संधि", "correct": false },
-                { "text": "गुण संधि", "correct": true }
+                {
+                  "text": "दीर्घ संधि",
+                  "correct": false
+                },
+                {
+                  "text": "गुण संधि",
+                  "correct": true
+                }
               ],
               "hint": "अ + इ = ?",
               "explanation": "अ + इ = ए, यह गुण संधि है।"
@@ -170,8 +221,14 @@
             "gu": {
               "stem": "देव + इंद्र = देवेंद्र માં કઈ સંધિ છે?",
               "options": [
-                { "text": "दीर्घ संधि", "correct": false },
-                { "text": "गुण संधि", "correct": true }
+                {
+                  "text": "दीर्घ संधि",
+                  "correct": false
+                },
+                {
+                  "text": "गुण संधि",
+                  "correct": true
+                }
               ],
               "hint": "अ + इ = ?",
               "explanation": "अ + इ = ए, આ गुण संधि છે."
@@ -187,27 +244,54 @@
             "en": {
               "stem": "संधि-विच्छेद of हिमालय:",
               "options": [
-                { "text": "हिम + आलय", "correct": true },
-                { "text": "हिमा + लय", "correct": false },
-                { "text": "हिम + अलय", "correct": false }
+                {
+                  "text": "हिम + आलय",
+                  "correct": true
+                },
+                {
+                  "text": "हिमा + लय",
+                  "correct": false
+                },
+                {
+                  "text": "हिम + अलय",
+                  "correct": false
+                }
               ],
               "explanation": "हिम + आलय: अ + आ = आ."
             },
             "hi": {
               "stem": "हिमालय का संधि-विच्छेद:",
               "options": [
-                { "text": "हिम + आलय", "correct": true },
-                { "text": "हिमा + लय", "correct": false },
-                { "text": "हिम + अलय", "correct": false }
+                {
+                  "text": "हिम + आलय",
+                  "correct": true
+                },
+                {
+                  "text": "हिमा + लय",
+                  "correct": false
+                },
+                {
+                  "text": "हिम + अलय",
+                  "correct": false
+                }
               ],
               "explanation": "हिम + आलय: अ + आ = आ।"
             },
             "gu": {
               "stem": "हिमालय નો સંધિ-વિચ્છેદ:",
               "options": [
-                { "text": "हिम + आलय", "correct": true },
-                { "text": "हिमा + लय", "correct": false },
-                { "text": "हिम + अलय", "correct": false }
+                {
+                  "text": "हिम + आलय",
+                  "correct": true
+                },
+                {
+                  "text": "हिमा + लय",
+                  "correct": false
+                },
+                {
+                  "text": "हिम + अलय",
+                  "correct": false
+                }
               ],
               "explanation": "हिम + आलय: अ + आ = आ."
             }
@@ -246,27 +330,54 @@
             "en": {
               "stem": "रवि + इंद्र = ?",
               "options": [
-                { "text": "रवेंद्र", "correct": false },
-                { "text": "रविंद्र", "correct": false },
-                { "text": "रवींद्र", "correct": true }
+                {
+                  "text": "रवेंद्र",
+                  "correct": false
+                },
+                {
+                  "text": "रविंद्र",
+                  "correct": false
+                },
+                {
+                  "text": "रवींद्र",
+                  "correct": true
+                }
               ],
               "explanation": "इ + इ = ई (दीर्घ संधि): रवींद्र."
             },
             "hi": {
               "stem": "रवि + इंद्र = ?",
               "options": [
-                { "text": "रवेंद्र", "correct": false },
-                { "text": "रविंद्र", "correct": false },
-                { "text": "रवींद्र", "correct": true }
+                {
+                  "text": "रवेंद्र",
+                  "correct": false
+                },
+                {
+                  "text": "रविंद्र",
+                  "correct": false
+                },
+                {
+                  "text": "रवींद्र",
+                  "correct": true
+                }
               ],
               "explanation": "इ + इ = ई (दीर्घ संधि): रवींद्र।"
             },
             "gu": {
               "stem": "रवि + इंद्र = ?",
               "options": [
-                { "text": "रवेंद्र", "correct": false },
-                { "text": "रविंद्र", "correct": false },
-                { "text": "रवींद्र", "correct": true }
+                {
+                  "text": "रवेंद्र",
+                  "correct": false
+                },
+                {
+                  "text": "रविंद्र",
+                  "correct": false
+                },
+                {
+                  "text": "रवींद्र",
+                  "correct": true
+                }
               ],
               "explanation": "इ + इ = ई (दीर्घ संधि): रवींद्र."
             }

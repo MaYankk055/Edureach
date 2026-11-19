@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import type { Locale } from "@/lib/i18n/config";
+import { useApp } from "@/stores/app";
 import type { Catalog, ChapterPack } from "./types";
 
 /**
@@ -12,6 +13,13 @@ import type { Catalog, ChapterPack } from "./types";
 export const CONTENT_BASE = "/content";
 /** Unreviewed preview packs. Only exist locally after `pnpm content build --preview`. */
 export const PREVIEW_BASE = "/content-preview";
+/** Everything including AI drafts (each marked), for learners who turn on Beta in Settings. */
+export const BETA_BASE = "/content-beta";
+
+/** The content folder this device reads: approved packs, or Beta packs when the toggle is on. */
+export function useContentBase(): string {
+  return useApp((s) => (s.betaContent ? BETA_BASE : CONTENT_BASE));
+}
 
 export type Load<T> =
   | { status: "loading" }
@@ -88,7 +96,9 @@ function useLoad<T>(key: string | null, load: () => Promise<T | null>): Load<T> 
   return result && result.key === key ? result.state : { status: "loading" };
 }
 
-export function useCatalog(base = CONTENT_BASE): Load<Catalog> {
+export function useCatalog(explicitBase?: string): Load<Catalog> {
+  const deviceBase = useContentBase();
+  const base = explicitBase ?? deviceBase;
   return useLoad(base, () => fetchCatalog(base));
 }
 
@@ -96,8 +106,10 @@ export function useChapterPack(
   chapter: string | null,
   lang: Locale | null,
   version: string | null,
-  base = CONTENT_BASE,
+  explicitBase?: string,
 ): Load<ChapterPack> {
+  const deviceBase = useContentBase();
+  const base = explicitBase ?? deviceBase;
   const key = chapter && lang && version ? `${base}|${chapter}|${lang}|${version}` : null;
   return useLoad(key, () => fetchChapterPack(chapter!, lang!, version!, base));
 }
@@ -107,8 +119,10 @@ export function useChapterPacks(
   chapters: string[],
   lang: Locale | null,
   version: string | null,
-  base = CONTENT_BASE,
+  explicitBase?: string,
 ): Load<ChapterPack[]> {
+  const deviceBase = useContentBase();
+  const base = explicitBase ?? deviceBase;
   const unique = [...new Set(chapters)].sort();
   const key = lang && version ? `${base}|${lang}|${version}|${unique.join(",")}` : null;
   return useLoad(key, async () => {

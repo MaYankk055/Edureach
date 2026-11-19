@@ -207,7 +207,11 @@
     "themeLight": "Light",
     "themeDark": "Dark",
     "switchToDark": "Switch to dark mode",
-    "switchToLight": "Switch to light mode"
+    "switchToLight": "Switch to light mode",
+    "betaTitle": "Beta lessons",
+    "betaLead": "Show new lessons that were written with AI and are still waiting for a teacher to check them. They are marked \"Beta\". Mistakes are possible.",
+    "betaOff": "Approved only",
+    "betaOn": "Show Beta"
   },
   "offline": {
     "title": "You are offline",
@@ -289,7 +293,13 @@
     "offlineMissing": "This lesson isn't saved on this phone yet. Connect to the internet once to open it.",
     "alignedTo": "Aligned to {ref}.",
     "reviewedBy": "Checked by {name} on {date}.",
-    "machineTranslated": "Translated with machine help, then checked by a person."
+    "machineTranslated": "Translated with machine help, then checked by a person.",
+    "localExample": "In everyday life",
+    "commonMistakes": "Common mistakes",
+    "sources": "Sources and licences",
+    "officialChapter": "Read the official NCERT chapter",
+    "needsVerification": "needs verification",
+    "betaBadge": "Beta – AI-generated, awaiting teacher review"
   },
   "review": {
     "title": "Content review",

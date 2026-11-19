@@ -38,6 +38,16 @@ const serwist = new Serwist({
       matcher: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith("/content/chapters/"),
       handler: new CacheFirst({ cacheName: PACK_CACHE }),
     },
+    // Beta packs (AI drafts, labelled): same caching as the approved ones, separate caches.
+    {
+      matcher: ({ url, sameOrigin }) => sameOrigin && url.pathname === "/content-beta/catalog.json",
+      handler: new NetworkFirst({ cacheName: `${CATALOG_CACHE}-beta`, networkTimeoutSeconds: 4 }),
+    },
+    {
+      matcher: ({ url, sameOrigin }) =>
+        sameOrigin && url.pathname.startsWith("/content-beta/chapters/"),
+      handler: new CacheFirst({ cacheName: `${PACK_CACHE}-beta` }),
+    },
     // Unreviewed preview packs exist only in local development and are never cached.
     {
       matcher: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith("/content-preview/"),

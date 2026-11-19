@@ -75,6 +75,8 @@ export default function SettingsPage() {
   const session = useApp((s) => s.session);
   const theme = useApp((s) => s.theme);
   const setTheme = useApp((s) => s.setTheme);
+  const beta = useApp((s) => s.betaContent);
+  const setBeta = useApp((s) => s.setBetaContent);
   const role = useAccountRole();
   const [pinMode, setPinMode] = useState(false);
   const [pin, setPinValue] = useState("");
@@ -147,6 +149,19 @@ export default function SettingsPage() {
           options={[
             { value: "normal", label: t("settings.contrastNormal") },
             { value: "high", label: t("settings.contrastHigh") },
+          ]}
+        />
+      </Card>
+
+      <Card title={t("settings.betaTitle")}>
+        <p className="text-muted">{t("settings.betaLead")}</p>
+        <Segmented
+          legend={t("settings.betaTitle")}
+          value={beta ? "on" : "off"}
+          onChange={(v) => setBeta(v === "on")}
+          options={[
+            { value: "off", label: t("settings.betaOff") },
+            { value: "on", label: t("settings.betaOn") },
           ]}
         />
       </Card>

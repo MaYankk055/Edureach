@@ -1,0 +1,97 @@
+{
+  "_note": "Resume file for content batches (Phase 4). Updated after every batch.",
+  "updated": "2026-11-19",
+  "phase": "3-pilot-awaiting-owner-review",
+  "planned_chapters": 634,
+  "chapters_with_content": 59,
+  "pilot": [
+    {
+      "key": "g2-maths-addition-and-subtraction",
+      "file": "content/chapters/g2-maths-addition-and-subtraction.json",
+      "status": "ai_draft_pending_review",
+      "languages": ["en"],
+      "concepts": 3,
+      "questions": 36,
+      "calc_checks": 30,
+      "hots": 0,
+      "formats": {
+        "fill": 17,
+        "mcq": 8,
+        "true_false": 4,
+        "short": 7
+      },
+      "flashcards": 9
+    },
+    {
+      "key": "g5-evs-plants-and-animals",
+      "file": "content/chapters/g5-evs-plants-and-animals.json",
+      "status": "ai_draft_pending_review",
+      "languages": ["en"],
+      "concepts": 3,
+      "questions": 36,
+      "calc_checks": 0,
+      "hots": 0,
+      "formats": {
+        "mcq": 16,
+        "true_false": 9,
+        "fill": 5,
+        "short": 6
+      },
+      "flashcards": 9
+    },
+    {
+      "key": "g8-science-force-and-pressure",
+      "file": "content/chapters/g8-science-force-and-pressure.json",
+      "status": "ai_draft_pending_review",
+      "languages": ["en"],
+      "concepts": 3,
+      "questions": 36,
+      "calc_checks": 14,
+      "hots": 0,
+      "formats": {
+        "mcq": 14,
+        "fill": 11,
+        "true_false": 7,
+        "short": 4
+      },
+      "flashcards": 10
+    },
+    {
+      "key": "g10-maths-quadratic-equations",
+      "file": "content/chapters/g10-maths-quadratic-equations.json",
+      "status": "ai_draft_pending_review",
+      "languages": ["en"],
+      "concepts": 3,
+      "questions": 36,
+      "calc_checks": 22,
+      "hots": 6,
+      "formats": {
+        "mcq": 12,
+        "fill": 13,
+        "true_false": 7,
+        "short": 4
+      },
+      "flashcards": 10
+    },
+    {
+      "key": "g12-physics-current-electricity",
+      "file": "content/chapters/g12-physics-current-electricity.json",
+      "status": "ai_draft_pending_review",
+      "languages": ["en"],
+      "concepts": 3,
+      "questions": 36,
+      "calc_checks": 27,
+      "hots": 5,
+      "formats": {
+        "fill": 15,
+        "mcq": 13,
+        "true_false": 5,
+        "short": 3
+      },
+      "flashcards": 10
+    }
+  ],
+  "done": [],
+  "pending": ["owner review of the pilot"],
+  "failed": []
+}

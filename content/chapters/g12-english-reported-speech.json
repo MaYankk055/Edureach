@@ -3,16 +3,28 @@
   "board": "CBSE",
   "grade": 12,
   "subject": "english",
-  "number": 1,
-  "title": { "en": "Reported speech", "hi": "अप्रत्यक्ष कथन (अंग्रेज़ी)", "gu": "પરોક્ષ કથન (અંગ્રેજી)" },
+  "number": 31,
+  "title": {
+    "en": "Reported speech",
+    "hi": "अप्रत्यक्ष कथन (अंग्रेज़ी)",
+    "gu": "પરોક્ષ કથન (અંગ્રેજી)"
+  },
   "ncert_ref": "NCERT English (Class 12) grammar: reporting statements and questions",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g12-english-indirect-speech",
-      "title": { "en": "Reported speech", "hi": "अप्रत्यक्ष कथन (अंग्रेज़ी)", "gu": "પરોક્ષ કથન (અંગ્રેજી)" },
+      "title": {
+        "en": "Reported speech",
+        "hi": "अप्रत्यक्ष कथन (अंग्रेज़ी)",
+        "gu": "પરોક્ષ કથન (અંગ્રેજી)"
+      },
       "est_minutes": 10,
       "prerequisites": [],
       "lesson": {
@@ -51,12 +63,18 @@
             }
           ],
           "key_terms": [
-            { "term": "direct speech", "meaning": "the speaker's exact words, in quotation marks" },
+            {
+              "term": "direct speech",
+              "meaning": "the speaker's exact words, in quotation marks"
+            },
             {
               "term": "reported speech",
               "meaning": "the speaker's words reported, usually after that"
             },
-            { "term": "backshift", "meaning": "moving the tense one step into the past" }
+            {
+              "term": "backshift",
+              "meaning": "moving the tense one step into the past"
+            }
           ]
         },
         "hi": {
@@ -102,7 +120,10 @@
               "term": "reported speech (अप्रत्यक्ष कथन)",
               "meaning": "वक्ता की बात बताई गई, आमतौर पर that के बाद"
             },
-            { "term": "backshift", "meaning": "काल को एक कदम भूत की ओर ले जाना" }
+            {
+              "term": "backshift",
+              "meaning": "काल को एक कदम भूत की ओर ले जाना"
+            }
           ]
         },
         "gu": {
@@ -148,7 +169,10 @@
               "term": "reported speech (પરોક્ષ કથન)",
               "meaning": "વક્તાની વાત જણાવાયેલી, સામાન્ય રીતે that પછી"
             },
-            { "term": "backshift", "meaning": "કાળને એક પગલું ભૂતકાળ તરફ લઈ જવો" }
+            {
+              "term": "backshift",
+              "meaning": "કાળને એક પગલું ભૂતકાળ તરફ લઈ જવો"
+            }
           ]
         }
       },
@@ -185,27 +209,54 @@
             "en": {
               "stem": "He said, \"I will help you.\" → He said that he ___ help me.",
               "options": [
-                { "text": "will", "correct": false },
-                { "text": "shall", "correct": false },
-                { "text": "would", "correct": true }
+                {
+                  "text": "will",
+                  "correct": false
+                },
+                {
+                  "text": "shall",
+                  "correct": false
+                },
+                {
+                  "text": "would",
+                  "correct": true
+                }
               ],
               "explanation": "will moves back to would."
             },
             "hi": {
               "stem": "He said, \"I will help you.\" → He said that he ___ help me.",
               "options": [
-                { "text": "will", "correct": false },
-                { "text": "shall", "correct": false },
-                { "text": "would", "correct": true }
+                {
+                  "text": "will",
+                  "correct": false
+                },
+                {
+                  "text": "shall",
+                  "correct": false
+                },
+                {
+                  "text": "would",
+                  "correct": true
+                }
               ],
               "explanation": "will पीछे जाकर would बनता है।"
             },
             "gu": {
               "stem": "He said, \"I will help you.\" → He said that he ___ help me.",
               "options": [
-                { "text": "will", "correct": false },
-                { "text": "shall", "correct": false },
-                { "text": "would", "correct": true }
+                {
+                  "text": "will",
+                  "correct": false
+                },
+                {
+                  "text": "shall",
+                  "correct": false
+                },
+                {
+                  "text": "would",
+                  "correct": true
+                }
               ],
               "explanation": "will પાછળ જઈને would બને છે."
             }
@@ -220,9 +271,18 @@
             "en": {
               "stem": "She asked, \"Where do you live?\" Which is the correct reported form?",
               "options": [
-                { "text": "She asked where I lived.", "correct": true },
-                { "text": "She asked where did I live.", "correct": false },
-                { "text": "She asked where do I live.", "correct": false }
+                {
+                  "text": "She asked where I lived.",
+                  "correct": true
+                },
+                {
+                  "text": "She asked where did I live.",
+                  "correct": false
+                },
+                {
+                  "text": "She asked where do I live.",
+                  "correct": false
+                }
               ],
               "hint": "Use statement word order.",
               "explanation": "Reported questions use statement order and backshift: where I lived."
@@ -230,9 +290,18 @@
             "hi": {
               "stem": "She asked, \"Where do you live?\" सही अप्रत्यक्ष रूप कौन-सा है?",
               "options": [
-                { "text": "She asked where I lived.", "correct": true },
-                { "text": "She asked where did I live.", "correct": false },
-                { "text": "She asked where do I live.", "correct": false }
+                {
+                  "text": "She asked where I lived.",
+                  "correct": true
+                },
+                {
+                  "text": "She asked where did I live.",
+                  "correct": false
+                },
+                {
+                  "text": "She asked where do I live.",
+                  "correct": false
+                }
               ],
               "hint": "कथन वाला शब्द-क्रम रखो।",
               "explanation": "अप्रत्यक्ष प्रश्न में कथन का क्रम और काल-परिवर्तन होता है: where I lived।"
@@ -240,9 +309,18 @@
             "gu": {
               "stem": "She asked, \"Where do you live?\" સાચું પરોક્ષ રૂપ કયું છે?",
               "options": [
-                { "text": "She asked where I lived.", "correct": true },
-                { "text": "She asked where did I live.", "correct": false },
-                { "text": "She asked where do I live.", "correct": false }
+                {
+                  "text": "She asked where I lived.",
+                  "correct": true
+                },
+                {
+                  "text": "She asked where did I live.",
+                  "correct": false
+                },
+                {
+                  "text": "She asked where do I live.",
+                  "correct": false
+                }
               ],
               "hint": "વિધાનનો શબ્દક્રમ રાખો.",
               "explanation": "પરોક્ષ પ્રશ્નમાં વિધાનનો ક્રમ અને કાળ-ફેરફાર થાય છે: where I lived."
@@ -279,27 +357,54 @@
             "en": {
               "stem": "She says, \"I am busy.\" → She says that she ___ busy.",
               "options": [
-                { "text": "was", "correct": false },
-                { "text": "is", "correct": true },
-                { "text": "had been", "correct": false }
+                {
+                  "text": "was",
+                  "correct": false
+                },
+                {
+                  "text": "is",
+                  "correct": true
+                },
+                {
+                  "text": "had been",
+                  "correct": false
+                }
               ],
               "explanation": "The reporting verb says is present, so the tense does not change."
             },
             "hi": {
               "stem": "She says, \"I am busy.\" → She says that she ___ busy.",
               "options": [
-                { "text": "was", "correct": false },
-                { "text": "is", "correct": true },
-                { "text": "had been", "correct": false }
+                {
+                  "text": "was",
+                  "correct": false
+                },
+                {
+                  "text": "is",
+                  "correct": true
+                },
+                {
+                  "text": "had been",
+                  "correct": false
+                }
               ],
               "explanation": "reporting क्रिया says वर्तमान में है, इसलिए काल नहीं बदलता।"
             },
             "gu": {
               "stem": "She says, \"I am busy.\" → She says that she ___ busy.",
               "options": [
-                { "text": "was", "correct": false },
-                { "text": "is", "correct": true },
-                { "text": "had been", "correct": false }
+                {
+                  "text": "was",
+                  "correct": false
+                },
+                {
+                  "text": "is",
+                  "correct": true
+                },
+                {
+                  "text": "had been",
+                  "correct": false
+                }
               ],
               "explanation": "reporting ક્રિયાપદ says વર્તમાનમાં છે, તેથી કાળ બદલાતો નથી."
             }

@@ -44,14 +44,22 @@ async function asReviewer<T>(fn: () => Promise<T>): Promise<T> {
 
 /** Counted from the content files, so adding lessons doesn't break these tests. */
 let concepts = 0;
-let questionsPerLang = 0;
+/** Lessons and questions: one per concept (or question) per language it has (Phase 5 adds hi/gu). */
+let lessons = 0;
+let questions = 0;
+let translatedLessons = 0;
 
 beforeAll(async () => {
   raw = unreviewedRepo();
   for (const c of raw.chapters)
-    for (const k of (c.json as { concepts: { questions: unknown[] }[] }).concepts) {
+    for (const k of (
+      c.json as { concepts: { lesson: Record<string, unknown>; questions: unknown[] }[] }
+    ).concepts) {
+      const langs = Object.keys(k.lesson).length;
       concepts++;
-      questionsPerLang += k.questions.length;
+      lessons += langs;
+      questions += k.questions.length * langs;
+      translatedLessons += langs - 1;
     }
   db = await contentDatabase(process.cwd(), sqlFor(raw));
   await db.exec(
@@ -66,8 +74,8 @@ afterAll(async () => {
 
 describe("seeded content in Postgres", () => {
   it("loads every lesson and question with a source that has a licence", async () => {
-    expect(await count("select count(*) from public.lessons")).toBe(concepts * 3);
-    expect(await count("select count(*) from public.questions")).toBe(questionsPerLang * 3);
+    expect(await count("select count(*) from public.lessons")).toBe(lessons);
+    expect(await count("select count(*) from public.questions")).toBe(questions);
     expect(
       await count(`select count(*) from public.lessons l join public.sources s on s.id = l.source_id
                    where btrim(s.licence) = '' or btrim(s.attribution) = '' or s.url !~ '^https?://'`),
@@ -82,11 +90,11 @@ describe("seeded content in Postgres", () => {
 
   it("opens one review-queue item per lesson", async () => {
     expect(await count("select count(*) from public.review_queue where state = 'open'")).toBe(
-      concepts * 3,
+      lessons,
     );
     expect(
       await count("select count(*) from public.review_queue where reason = 'machine_translated'"),
-    ).toBe(concepts * 2);
+    ).toBe(translatedLessons);
   });
 
   it("still refuses AI-written lessons inserted as published", async () => {
@@ -99,8 +107,8 @@ describe("seeded content in Postgres", () => {
 
   it("is idempotent: running the SQL again changes nothing", async () => {
     await db.exec(sqlFor(raw));
-    expect(await count("select count(*) from public.lessons")).toBe(concepts * 3);
-    expect(await count("select count(*) from public.review_queue")).toBe(concepts * 3);
+    expect(await count("select count(*) from public.lessons")).toBe(lessons);
+    expect(await count("select count(*) from public.review_queue")).toBe(lessons);
     expect(await count("select count(*) from public.content_chunks")).toBeGreaterThan(96);
   });
 
@@ -109,8 +117,12 @@ describe("seeded content in Postgres", () => {
     const g6 = rows.find(
       (r) => r.grade_level === 6 && r.subject_code === "maths" && r.lang === "en",
     )!;
+    // Chapters include planned ones from the curriculum tree (rows without lessons yet).
+    const planned = (
+      raw.tree as { chapters: { class: number; subject_code: string }[] } | undefined
+    )?.chapters.filter((e) => e.class === 6 && e.subject_code === "maths").length;
     expect(g6).toMatchObject({
-      chapters: 1,
+      chapters: planned ?? 1,
       concepts: 2,
       lessons_published: 0,
       lessons_pending: 2,

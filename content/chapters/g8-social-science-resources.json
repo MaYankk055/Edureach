@@ -3,16 +3,28 @@
   "board": "CBSE",
   "grade": 8,
   "subject": "social_science",
-  "number": 1,
-  "title": { "en": "Resources", "hi": "संसाधन", "gu": "સંસાધનો" },
+  "number": 9,
+  "title": {
+    "en": "Resources",
+    "hi": "संसाधन",
+    "gu": "સંસાધનો"
+  },
   "ncert_ref": "NCERT Social Science (Class 8), Geography: resources and their conservation",
   "source": "ncert-social-science-6-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g8-sst-resource-types",
-      "title": { "en": "Resources", "hi": "संसाधन", "gu": "સંસાધનો" },
+      "title": {
+        "en": "Resources",
+        "hi": "संसाधन",
+        "gu": "સંસાધનો"
+      },
       "est_minutes": 9,
       "prerequisites": [],
       "lesson": {
@@ -48,8 +60,14 @@
             }
           ],
           "key_terms": [
-            { "term": "resource", "meaning": "anything that is useful and has value" },
-            { "term": "renewable resource", "meaning": "one that nature replaces quickly" },
+            {
+              "term": "resource",
+              "meaning": "anything that is useful and has value"
+            },
+            {
+              "term": "renewable resource",
+              "meaning": "one that nature replaces quickly"
+            },
             {
               "term": "sustainable development",
               "meaning": "meeting today's needs while saving resources for the future"
@@ -88,8 +106,14 @@
             }
           ],
           "key_terms": [
-            { "term": "संसाधन", "meaning": "जो उपयोगी हो और जिसका मूल्य हो" },
-            { "term": "नवीकरणीय संसाधन", "meaning": "जिसे प्रकृति जल्दी फिर से भर दे" },
+            {
+              "term": "संसाधन",
+              "meaning": "जो उपयोगी हो और जिसका मूल्य हो"
+            },
+            {
+              "term": "नवीकरणीय संसाधन",
+              "meaning": "जिसे प्रकृति जल्दी फिर से भर दे"
+            },
             {
               "term": "सतत पोषणीय विकास",
               "meaning": "आज की ज़रूरतें पूरी करते हुए भविष्य के लिए संसाधन बचाना"
@@ -128,9 +152,18 @@
             }
           ],
           "key_terms": [
-            { "term": "સંસાધન", "meaning": "જે ઉપયોગી હોય અને જેનું મૂલ્ય હોય" },
-            { "term": "પુનઃપ્રાપ્ય સંસાધન", "meaning": "જેને કુદરત ઝડપથી ફરી ભરી દે" },
-            { "term": "ટકાઉ વિકાસ", "meaning": "આજની જરૂરિયાતો પૂરી કરતાં ભવિષ્ય માટે સંસાધનો બચાવવાં" }
+            {
+              "term": "સંસાધન",
+              "meaning": "જે ઉપયોગી હોય અને જેનું મૂલ્ય હોય"
+            },
+            {
+              "term": "પુનઃપ્રાપ્ય સંસાધન",
+              "meaning": "જેને કુદરત ઝડપથી ફરી ભરી દે"
+            },
+            {
+              "term": "ટકાઉ વિકાસ",
+              "meaning": "આજની જરૂરિયાતો પૂરી કરતાં ભવિષ્ય માટે સંસાધનો બચાવવાં"
+            }
           ]
         }
       },
@@ -144,27 +177,54 @@
             "en": {
               "stem": "Which is a renewable resource?",
               "options": [
-                { "text": "Petroleum", "correct": false },
-                { "text": "Sunlight", "correct": true },
-                { "text": "Coal", "correct": false }
+                {
+                  "text": "Petroleum",
+                  "correct": false
+                },
+                {
+                  "text": "Sunlight",
+                  "correct": true
+                },
+                {
+                  "text": "Coal",
+                  "correct": false
+                }
               ],
               "explanation": "Sunlight is replaced every day by nature."
             },
             "hi": {
               "stem": "कौन-सा नवीकरणीय संसाधन है?",
               "options": [
-                { "text": "पेट्रोलियम", "correct": false },
-                { "text": "धूप", "correct": true },
-                { "text": "कोयला", "correct": false }
+                {
+                  "text": "पेट्रोलियम",
+                  "correct": false
+                },
+                {
+                  "text": "धूप",
+                  "correct": true
+                },
+                {
+                  "text": "कोयला",
+                  "correct": false
+                }
               ],
               "explanation": "धूप प्रकृति हर दिन फिर से देती है।"
             },
             "gu": {
               "stem": "કયું પુનઃપ્રાપ્ય સંસાધન છે?",
               "options": [
-                { "text": "પેટ્રોલિયમ", "correct": false },
-                { "text": "સૂર્યપ્રકાશ", "correct": true },
-                { "text": "કોલસો", "correct": false }
+                {
+                  "text": "પેટ્રોલિયમ",
+                  "correct": false
+                },
+                {
+                  "text": "સૂર્યપ્રકાશ",
+                  "correct": true
+                },
+                {
+                  "text": "કોલસો",
+                  "correct": false
+                }
               ],
               "explanation": "સૂર્યપ્રકાશ કુદરત દરરોજ ફરી આપે છે."
             }
@@ -179,27 +239,54 @@
             "en": {
               "stem": "A bridge is a…",
               "options": [
-                { "text": "natural resource", "correct": false },
-                { "text": "human resource", "correct": false },
-                { "text": "human-made resource", "correct": true }
+                {
+                  "text": "natural resource",
+                  "correct": false
+                },
+                {
+                  "text": "human resource",
+                  "correct": false
+                },
+                {
+                  "text": "human-made resource",
+                  "correct": true
+                }
               ],
               "explanation": "People build bridges from natural materials: human-made."
             },
             "hi": {
               "stem": "पुल एक…",
               "options": [
-                { "text": "प्राकृतिक संसाधन है", "correct": false },
-                { "text": "मानव संसाधन है", "correct": false },
-                { "text": "मानव-निर्मित संसाधन है", "correct": true }
+                {
+                  "text": "प्राकृतिक संसाधन है",
+                  "correct": false
+                },
+                {
+                  "text": "मानव संसाधन है",
+                  "correct": false
+                },
+                {
+                  "text": "मानव-निर्मित संसाधन है",
+                  "correct": true
+                }
               ],
               "explanation": "लोग प्राकृतिक सामग्री से पुल बनाते हैं: मानव-निर्मित।"
             },
             "gu": {
               "stem": "પુલ એક…",
               "options": [
-                { "text": "કુદરતી સંસાધન છે", "correct": false },
-                { "text": "માનવ સંસાધન છે", "correct": false },
-                { "text": "માનવસર્જિત સંસાધન છે", "correct": true }
+                {
+                  "text": "કુદરતી સંસાધન છે",
+                  "correct": false
+                },
+                {
+                  "text": "માનવ સંસાધન છે",
+                  "correct": false
+                },
+                {
+                  "text": "માનવસર્જિત સંસાધન છે",
+                  "correct": true
+                }
               ],
               "explanation": "લોકો કુદરતી સામગ્રીમાંથી પુલ બનાવે છે: માનવસર્જિત."
             }
@@ -214,27 +301,54 @@
             "en": {
               "stem": "Sustainable development means…",
               "options": [
-                { "text": "using resources so that some are left for the future", "correct": true },
-                { "text": "using all resources as fast as possible", "correct": false },
-                { "text": "never using any resources", "correct": false }
+                {
+                  "text": "using resources so that some are left for the future",
+                  "correct": true
+                },
+                {
+                  "text": "using all resources as fast as possible",
+                  "correct": false
+                },
+                {
+                  "text": "never using any resources",
+                  "correct": false
+                }
               ],
               "explanation": "We meet our needs while saving resources for future generations."
             },
             "hi": {
               "stem": "सतत पोषणीय विकास का अर्थ है…",
               "options": [
-                { "text": "संसाधनों का ऐसा प्रयोग कि भविष्य के लिए भी बचें", "correct": true },
-                { "text": "सभी संसाधनों का जल्दी से जल्दी प्रयोग", "correct": false },
-                { "text": "कभी कोई संसाधन प्रयोग न करना", "correct": false }
+                {
+                  "text": "संसाधनों का ऐसा प्रयोग कि भविष्य के लिए भी बचें",
+                  "correct": true
+                },
+                {
+                  "text": "सभी संसाधनों का जल्दी से जल्दी प्रयोग",
+                  "correct": false
+                },
+                {
+                  "text": "कभी कोई संसाधन प्रयोग न करना",
+                  "correct": false
+                }
               ],
               "explanation": "हम अपनी ज़रूरतें पूरी करते हुए आने वाली पीढ़ियों के लिए संसाधन बचाते हैं।"
             },
             "gu": {
               "stem": "ટકાઉ વિકાસ એટલે…",
               "options": [
-                { "text": "સંસાધનોનો એવો ઉપયોગ કે ભવિષ્ય માટે પણ બચે", "correct": true },
-                { "text": "બધાં સંસાધનોનો શક્ય તેટલો ઝડપી ઉપયોગ", "correct": false },
-                { "text": "ક્યારેય કોઈ સંસાધન ન વાપરવું", "correct": false }
+                {
+                  "text": "સંસાધનોનો એવો ઉપયોગ કે ભવિષ્ય માટે પણ બચે",
+                  "correct": true
+                },
+                {
+                  "text": "બધાં સંસાધનોનો શક્ય તેટલો ઝડપી ઉપયોગ",
+                  "correct": false
+                },
+                {
+                  "text": "ક્યારેય કોઈ સંસાધન ન વાપરવું",
+                  "correct": false
+                }
               ],
               "explanation": "આપણે આપણી જરૂરિયાતો પૂરી કરતાં ભાવિ પેઢીઓ માટે સંસાધનો બચાવીએ છીએ."
             }
@@ -248,27 +362,54 @@
             "en": {
               "stem": "A skilled doctor is an example of a…",
               "options": [
-                { "text": "natural resource", "correct": false },
-                { "text": "human resource", "correct": true },
-                { "text": "non-renewable resource", "correct": false }
+                {
+                  "text": "natural resource",
+                  "correct": false
+                },
+                {
+                  "text": "human resource",
+                  "correct": true
+                },
+                {
+                  "text": "non-renewable resource",
+                  "correct": false
+                }
               ],
               "explanation": "People and their skills are human resources."
             },
             "hi": {
               "stem": "एक कुशल डॉक्टर किसका उदाहरण है?",
               "options": [
-                { "text": "प्राकृतिक संसाधन", "correct": false },
-                { "text": "मानव संसाधन", "correct": true },
-                { "text": "अनवीकरणीय संसाधन", "correct": false }
+                {
+                  "text": "प्राकृतिक संसाधन",
+                  "correct": false
+                },
+                {
+                  "text": "मानव संसाधन",
+                  "correct": true
+                },
+                {
+                  "text": "अनवीकरणीय संसाधन",
+                  "correct": false
+                }
               ],
               "explanation": "लोग और उनका कौशल मानव संसाधन हैं।"
             },
             "gu": {
               "stem": "એક કુશળ ડૉક્ટર શેનું ઉદાહરણ છે?",
               "options": [
-                { "text": "કુદરતી સંસાધન", "correct": false },
-                { "text": "માનવ સંસાધન", "correct": true },
-                { "text": "અપુનઃપ્રાપ્ય સંસાધન", "correct": false }
+                {
+                  "text": "કુદરતી સંસાધન",
+                  "correct": false
+                },
+                {
+                  "text": "માનવ સંસાધન",
+                  "correct": true
+                },
+                {
+                  "text": "અપુનઃપ્રાપ્ય સંસાધન",
+                  "correct": false
+                }
               ],
               "explanation": "લોકો અને તેમનું કૌશલ્ય માનવ સંસાધન છે."
             }
@@ -282,27 +423,54 @@
             "en": {
               "stem": "Which is non-renewable?",
               "options": [
-                { "text": "Natural gas", "correct": true },
-                { "text": "Wind", "correct": false },
-                { "text": "Water in rivers", "correct": false }
+                {
+                  "text": "Natural gas",
+                  "correct": true
+                },
+                {
+                  "text": "Wind",
+                  "correct": false
+                },
+                {
+                  "text": "Water in rivers",
+                  "correct": false
+                }
               ],
               "explanation": "Natural gas takes millions of years to form."
             },
             "hi": {
               "stem": "कौन-सा अनवीकरणीय है?",
               "options": [
-                { "text": "प्राकृतिक गैस", "correct": true },
-                { "text": "पवन", "correct": false },
-                { "text": "नदियों का पानी", "correct": false }
+                {
+                  "text": "प्राकृतिक गैस",
+                  "correct": true
+                },
+                {
+                  "text": "पवन",
+                  "correct": false
+                },
+                {
+                  "text": "नदियों का पानी",
+                  "correct": false
+                }
               ],
               "explanation": "प्राकृतिक गैस को बनने में लाखों वर्ष लगते हैं।"
             },
             "gu": {
               "stem": "કયું અપુનઃપ્રાપ્ય છે?",
               "options": [
-                { "text": "કુદરતી વાયુ", "correct": true },
-                { "text": "પવન", "correct": false },
-                { "text": "નદીઓનું પાણી", "correct": false }
+                {
+                  "text": "કુદરતી વાયુ",
+                  "correct": true
+                },
+                {
+                  "text": "પવન",
+                  "correct": false
+                },
+                {
+                  "text": "નદીઓનું પાણી",
+                  "correct": false
+                }
               ],
               "explanation": "કુદરતી વાયુને બનતાં લાખો વર્ષ લાગે છે."
             }

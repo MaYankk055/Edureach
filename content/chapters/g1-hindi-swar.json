@@ -3,16 +3,28 @@
   "board": "CBSE",
   "grade": 1,
   "subject": "hindi",
-  "number": 1,
-  "title": { "en": "Hindi vowels (स्वर)", "hi": "स्वर", "gu": "હિન્દી સ્વર (स्वर)" },
+  "number": 31,
+  "title": {
+    "en": "Hindi vowels (स्वर)",
+    "hi": "स्वर",
+    "gu": "હિન્દી સ્વર (स्वर)"
+  },
   "ncert_ref": "NCERT Hindi (Class 1) learning outcome: recognises Devanagari vowels",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
   "concepts": [
     {
       "slug": "g1-hindi-vowels",
-      "title": { "en": "Hindi vowels (स्वर)", "hi": "स्वर", "gu": "હિન્દી સ્વર (स्वर)" },
+      "title": {
+        "en": "Hindi vowels (स्वर)",
+        "hi": "स्वर",
+        "gu": "હિન્દી સ્વર (स्वर)"
+      },
       "est_minutes": 6,
       "prerequisites": [],
       "lesson": {
@@ -41,7 +53,10 @@
             }
           ],
           "key_terms": [
-            { "term": "स्वर (swar)", "meaning": "a vowel: a sound that can be said on its own" }
+            {
+              "term": "स्वर (swar)",
+              "meaning": "a vowel: a sound that can be said on its own"
+            }
           ]
         },
         "hi": {
@@ -68,7 +83,12 @@
               "text": "स्वरों को क्रम से बोलो और हर स्वर पर एक ताली बजाओ। तुमने कितनी तालियाँ बजाईं?"
             }
           ],
-          "key_terms": [{ "term": "स्वर", "meaning": "वह ध्वनि जो अपने-आप बोली जा सके" }]
+          "key_terms": [
+            {
+              "term": "स्वर",
+              "meaning": "वह ध्वनि जो अपने-आप बोली जा सके"
+            }
+          ]
         },
         "gu": {
           "objectives": ["હિન્દીના સ્વર વાંચવા અને બોલવા", "શબ્દની શરૂઆતનો સ્વર ઓળખવો"],
@@ -94,7 +114,12 @@
               "text": "સ્વરો ક્રમમાં બોલો અને દરેક સ્વરે એક તાળી પાડો. તમે કેટલી તાળીઓ પાડી?"
             }
           ],
-          "key_terms": [{ "term": "स्वर (સ્વર)", "meaning": "એવો અવાજ જે પોતાની જાતે બોલી શકાય" }]
+          "key_terms": [
+            {
+              "term": "स्वर (સ્વર)",
+              "meaning": "એવો અવાજ જે પોતાની જાતે બોલી શકાય"
+            }
+          ]
         }
       },
       "questions": [
@@ -130,27 +155,54 @@
             "en": {
               "stem": "Which vowel does इमली start with?",
               "options": [
-                { "text": "अ", "correct": false },
-                { "text": "इ", "correct": true },
-                { "text": "उ", "correct": false }
+                {
+                  "text": "अ",
+                  "correct": false
+                },
+                {
+                  "text": "इ",
+                  "correct": true
+                },
+                {
+                  "text": "उ",
+                  "correct": false
+                }
               ],
               "explanation": "इमली starts with इ."
             },
             "hi": {
               "stem": "इमली किस स्वर से शुरू होती है?",
               "options": [
-                { "text": "अ", "correct": false },
-                { "text": "इ", "correct": true },
-                { "text": "उ", "correct": false }
+                {
+                  "text": "अ",
+                  "correct": false
+                },
+                {
+                  "text": "इ",
+                  "correct": true
+                },
+                {
+                  "text": "उ",
+                  "correct": false
+                }
               ],
               "explanation": "इमली इ से शुरू होती है।"
             },
             "gu": {
               "stem": "इमली કયા સ્વરથી શરૂ થાય છે?",
               "options": [
-                { "text": "अ", "correct": false },
-                { "text": "इ", "correct": true },
-                { "text": "उ", "correct": false }
+                {
+                  "text": "अ",
+                  "correct": false
+                },
+                {
+                  "text": "इ",
+                  "correct": true
+                },
+                {
+                  "text": "उ",
+                  "correct": false
+                }
               ],
               "explanation": "इमली इ થી શરૂ થાય છે."
             }
@@ -165,27 +217,54 @@
             "en": {
               "stem": "Which vowel comes after आ?",
               "options": [
-                { "text": "ई", "correct": false },
-                { "text": "उ", "correct": false },
-                { "text": "इ", "correct": true }
+                {
+                  "text": "ई",
+                  "correct": false
+                },
+                {
+                  "text": "उ",
+                  "correct": false
+                },
+                {
+                  "text": "इ",
+                  "correct": true
+                }
               ],
               "explanation": "The order is अ आ इ ई …"
             },
             "hi": {
               "stem": "आ के बाद कौन-सा स्वर आता है?",
               "options": [
-                { "text": "ई", "correct": false },
-                { "text": "उ", "correct": false },
-                { "text": "इ", "correct": true }
+                {
+                  "text": "ई",
+                  "correct": false
+                },
+                {
+                  "text": "उ",
+                  "correct": false
+                },
+                {
+                  "text": "इ",
+                  "correct": true
+                }
               ],
               "explanation": "क्रम है अ आ इ ई …"
             },
             "gu": {
               "stem": "आ પછી કયો સ્વર આવે છે?",
               "options": [
-                { "text": "ई", "correct": false },
-                { "text": "उ", "correct": false },
-                { "text": "इ", "correct": true }
+                {
+                  "text": "ई",
+                  "correct": false
+                },
+                {
+                  "text": "उ",
+                  "correct": false
+                },
+                {
+                  "text": "इ",
+                  "correct": true
+                }
               ],
               "explanation": "ક્રમ છે अ आ इ ई …"
             }
@@ -199,27 +278,54 @@
             "en": {
               "stem": "Which word starts with उ?",
               "options": [
-                { "text": "उल्लू", "correct": true },
-                { "text": "आम", "correct": false },
-                { "text": "एक", "correct": false }
+                {
+                  "text": "उल्लू",
+                  "correct": true
+                },
+                {
+                  "text": "आम",
+                  "correct": false
+                },
+                {
+                  "text": "एक",
+                  "correct": false
+                }
               ],
               "explanation": "उल्लू starts with उ."
             },
             "hi": {
               "stem": "कौन-सा शब्द उ से शुरू होता है?",
               "options": [
-                { "text": "उल्लू", "correct": true },
-                { "text": "आम", "correct": false },
-                { "text": "एक", "correct": false }
+                {
+                  "text": "उल्लू",
+                  "correct": true
+                },
+                {
+                  "text": "आम",
+                  "correct": false
+                },
+                {
+                  "text": "एक",
+                  "correct": false
+                }
               ],
               "explanation": "उल्लू, उ से शुरू होता है।"
             },
             "gu": {
               "stem": "કયો શબ્દ उ થી શરૂ થાય છે?",
               "options": [
-                { "text": "उल्लू", "correct": true },
-                { "text": "आम", "correct": false },
-                { "text": "एक", "correct": false }
+                {
+                  "text": "उल्लू",
+                  "correct": true
+                },
+                {
+                  "text": "आम",
+                  "correct": false
+                },
+                {
+                  "text": "एक",
+                  "correct": false
+                }
               ],
               "explanation": "उल्लू એ उ થી શરૂ થાય છે."
             }
