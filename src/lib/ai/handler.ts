@@ -2,6 +2,7 @@ import { z } from "zod";
 import { uuidv7 } from "@/lib/ids";
 import { FillBodySchema, McqBodySchema, SummaryBodySchema } from "@/lib/content/schemas";
 import { LOCALES, type Locale } from "@/lib/i18n/config";
+import { plainMath, plainMathDeep } from "./math-text";
 import { redactPII, safeReply, screenInput, screenOutput, type BlockCategory } from "./guardrails";
 import type { Usage, UsageLimiter } from "./limits";
 import { systemPrompt, wrapLearner } from "./prompts";
@@ -224,7 +225,7 @@ export async function handleAi(
       const json = JSON.parse(result.text.replace(/^```(json)?\s*|\s*```$/g, ""));
       const check = (req.tool === "quiz" ? QuizSchema : SummaryBodySchema).safeParse(json);
       if (!check.success) throw new Error("schema");
-      data = check.data;
+      data = plainMathDeep(check.data);
     } catch {
       return {
         status: 502,
@@ -233,7 +234,7 @@ export async function handleAi(
     }
   }
 
-  const answer = redactPII(result.text);
+  const answer = plainMath(redactPII(result.text));
   const usedSources = sources.filter((s) => structured || answer.includes(`[${s.n}]`));
   // Saving the history must never cost the learner a good answer: if it fails, answer anyway
   // with fresh ids (a later request with an unknown chatId simply starts a new chat).

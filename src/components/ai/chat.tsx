@@ -26,6 +26,7 @@ import { getSupabase } from "@/lib/supabase/client";
 import { useOnline } from "@/lib/use-online";
 import { cn } from "@/lib/utils";
 import { useApp } from "@/stores/app";
+import { plainMath } from "@/lib/ai/math-text";
 
 interface Turn {
   role: "user" | "assistant";
@@ -70,7 +71,8 @@ function localAnswer(
  * readable text, and [n] markers become links to the cited lessons. Nothing else is parsed.
  */
 export function AiText({ text, citations }: { text: string; citations: Citation[] }) {
-  const lines = text
+  // plainMath also cleans answers saved before the server started converting LaTeX.
+  const lines = plainMath(text)
     .replace(/\r/g, "")
     .split("\n")
     .map((l) => l.replace(/^\s*#{1,6}\s+/, "").replace(/^\s*[*-]\s+/, "• "));
