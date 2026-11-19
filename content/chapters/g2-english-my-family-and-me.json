@@ -1,0 +1,1104 @@
+{
+  "key": "g2-english-my-family-and-me",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "english",
+  "number": 1,
+  "title": {
+    "en": "My Family and Me",
+    "hi": "मेरा परिवार और मैं",
+    "gu": "મારો પરિવાર અને હું"
+  },
+  "ncert_ref": "Mridang (English, Class 2): theme-based learning outcomes",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "en",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "he for a boy, she for a girl, it for a thing or animal, they for many.",
+        "Read the question first, then find the key word in the passage.",
+        "ee as in tree; oo as in moon.",
+        "Answer who, what and where questions from the passage, not from memory."
+      ],
+      "glossary": [
+        {
+          "term": "he",
+          "meaning": "a boy or man"
+        },
+        {
+          "term": "she",
+          "meaning": "a girl or woman"
+        },
+        {
+          "term": "passage",
+          "meaning": "short piece of writing"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Word for a girl?",
+          "back": "she"
+        },
+        {
+          "front": "Word for many?",
+          "back": "they"
+        },
+        {
+          "front": "The cat … sleeping?",
+          "back": "It is"
+        },
+        {
+          "front": "Who cooks in 'Our Sunday'?",
+          "back": "Father"
+        },
+        {
+          "front": "Where do they go?",
+          "back": "the fair"
+        },
+        {
+          "front": "ee word?",
+          "back": "tree"
+        },
+        {
+          "front": "oo word?",
+          "back": "moon"
+        },
+        {
+          "front": "feed → oo?",
+          "back": "food"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g2-english-he-she-they",
+      "title": {
+        "en": "He, she, it, they",
+        "hi": "he, she, it, they",
+        "gu": "he, she, it, they"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-english-family-words"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Use he, she, it and they instead of names",
+            "Choose the right word for a boy, a girl, a thing or many"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We do not repeat names again and again.\n\nFor a boy we say **he**. For a girl we say **she**. For a thing or an animal we say **it**. For many people or things we say **they**."
+            },
+            {
+              "type": "example",
+              "problem": "Ravi is my brother. ___ is seven.",
+              "steps": ["Ravi is a boy.", "Use he."],
+              "answer": "He is seven.",
+              "no_calc": "grammar"
+            },
+            {
+              "type": "example",
+              "problem": "Meena and Lata are friends. ___ play together.",
+              "steps": ["Two people.", "Use they."],
+              "answer": "They play together.",
+              "no_calc": "grammar"
+            },
+            {
+              "type": "tip",
+              "text": "Ask: one boy? he. One girl? she. A thing? it. Many? they."
+            },
+            {
+              "type": "activity",
+              "title": "Point and say",
+              "text": "Point to people and things in your class. Say a sentence with he, she, it or they."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "he",
+              "meaning": "for a boy or a man"
+            },
+            {
+              "term": "she",
+              "meaning": "for a girl or a woman"
+            },
+            {
+              "term": "they",
+              "meaning": "for many"
+            }
+          ],
+          "common_mistakes": ["Saying 'she' for a boy.", "Using 'it' for a person."],
+          "local_example": "Grandfather goes to the field. He feeds the cows. They moo when they see him."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Sita is my sister. ___ is kind.",
+              "options": [
+                {
+                  "text": "She",
+                  "correct": true
+                },
+                {
+                  "text": "He",
+                  "correct": false
+                },
+                {
+                  "text": "It",
+                  "correct": false
+                }
+              ],
+              "hint": "A girl.",
+              "explanation": "She."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The cat is black. ___ is sleeping.",
+              "options": [
+                {
+                  "text": "It",
+                  "correct": true
+                },
+                {
+                  "text": "She",
+                  "correct": false
+                },
+                {
+                  "text": "They",
+                  "correct": false
+                }
+              ],
+              "hint": "An animal.",
+              "explanation": "It."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Ravi and Ali are friends. ___ go to school.",
+              "options": [
+                {
+                  "text": "They",
+                  "correct": true
+                },
+                {
+                  "text": "He",
+                  "correct": false
+                },
+                {
+                  "text": "It",
+                  "correct": false
+                }
+              ],
+              "hint": "Two boys.",
+              "explanation": "They."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "We use 'he' for a boy.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Boy.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "My father is a farmer. ___ works hard.",
+              "options": [
+                {
+                  "text": "He",
+                  "correct": true
+                },
+                {
+                  "text": "She",
+                  "correct": false
+                }
+              ],
+              "hint": "A man.",
+              "explanation": "He."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "We use 'it' for a girl.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Girl.",
+              "explanation": "We use she."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "The cows are in the field. ___ are eating grass.",
+              "answer": "They",
+              "accept": ["they"],
+              "hint": "Many cows.",
+              "explanation": "They."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which word do we use for 'my mother'?",
+              "answer": "she",
+              "accept": ["She"],
+              "hint": "A woman.",
+              "explanation": "She."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which word is for many?",
+              "options": [
+                {
+                  "text": "they",
+                  "correct": true
+                },
+                {
+                  "text": "he",
+                  "correct": false
+                }
+              ],
+              "hint": "More than one.",
+              "explanation": "They."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "'Raju has a ball. ___ is red.' The missing word is…",
+              "options": [
+                {
+                  "text": "It",
+                  "correct": true
+                },
+                {
+                  "text": "He",
+                  "correct": false
+                }
+              ],
+              "hint": "What is red?",
+              "explanation": "The ball: it."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Grandmother tells stories. ___ tells them at night.",
+              "answer": "She",
+              "accept": ["she"],
+              "hint": "A woman.",
+              "explanation": "She."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which sentence is right?",
+              "options": [
+                {
+                  "text": "The birds sing. They are happy.",
+                  "correct": true
+                },
+                {
+                  "text": "The birds sing. It are happy.",
+                  "correct": false
+                }
+              ],
+              "hint": "Many birds.",
+              "explanation": "They are happy."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-english-reading-our-sunday",
+      "title": {
+        "en": "Reading: Our Sunday",
+        "hi": "पढ़ना: हमारा रविवार",
+        "gu": "વાંચન: અમારો રવિવાર"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g2-english-he-she-they"],
+      "lesson": {
+        "en": {
+          "objectives": ["Read a short passage", "Answer who, what and where questions"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Read this passage (written for EduReach):\n\nIt is Sunday. Asha's family is at home. Father is cooking dal. Mother is reading the newspaper. Grandmother is telling a story to little Raju. Asha is watering the plants. After lunch, they all go to the fair."
+            },
+            {
+              "type": "example",
+              "problem": "Who is cooking dal?",
+              "steps": ["Find 'cooking' in the passage."],
+              "answer": "Father",
+              "no_calc": "reading"
+            },
+            {
+              "type": "example",
+              "problem": "Where do they go after lunch?",
+              "steps": ["Read the last line."],
+              "answer": "to the fair",
+              "no_calc": "reading"
+            },
+            {
+              "type": "tip",
+              "text": "Read the question first. Then look for the key word in the passage."
+            },
+            {
+              "type": "activity",
+              "title": "My Sunday",
+              "text": "Tell what your family does on a Sunday. Say three sentences."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "passage",
+              "meaning": "a short piece of writing"
+            },
+            {
+              "term": "fair",
+              "meaning": "a mela with stalls and rides"
+            }
+          ],
+          "common_mistakes": [
+            "Answering from memory instead of the passage.",
+            "Mixing up who did what."
+          ],
+          "local_example": "Many families go to the village fair on a holiday. There are swings, bangles and sweets."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which day is it?",
+              "options": [
+                {
+                  "text": "Sunday",
+                  "correct": true
+                },
+                {
+                  "text": "Monday",
+                  "correct": false
+                }
+              ],
+              "hint": "First line.",
+              "explanation": "Sunday."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What is Mother doing?",
+              "options": [
+                {
+                  "text": "Reading the newspaper",
+                  "correct": true
+                },
+                {
+                  "text": "Cooking dal",
+                  "correct": false
+                }
+              ],
+              "hint": "Line 3.",
+              "explanation": "Reading the newspaper."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Asha is watering the ___.",
+              "answer": "plants",
+              "hint": "Garden.",
+              "explanation": "Plants."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Grandmother tells a story.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Line 4.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Who is little?",
+              "options": [
+                {
+                  "text": "Raju",
+                  "correct": true
+                },
+                {
+                  "text": "Asha",
+                  "correct": false
+                }
+              ],
+              "hint": "Little ___.",
+              "explanation": "Raju."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Father is reading.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "He is cooking.",
+              "explanation": "Father is cooking dal."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Father is cooking ___.",
+              "answer": "dal",
+              "hint": "Food.",
+              "explanation": "Dal."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Where do they go after lunch?",
+              "answer": "fair",
+              "accept": ["the fair", "to the fair", "mela"],
+              "hint": "Last line.",
+              "explanation": "To the fair."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Who listens to the story?",
+              "options": [
+                {
+                  "text": "Raju",
+                  "correct": true
+                },
+                {
+                  "text": "Father",
+                  "correct": false
+                }
+              ],
+              "hint": "Line 4.",
+              "explanation": "Raju."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Is the family busy or sad?",
+              "options": [
+                {
+                  "text": "Busy and happy",
+                  "correct": true
+                },
+                {
+                  "text": "Sad",
+                  "correct": false
+                }
+              ],
+              "hint": "Everyone is doing something.",
+              "explanation": "Busy and happy."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "counting",
+          "body": {
+            "en": {
+              "stem": "How many family members are in the passage?",
+              "answer": "5",
+              "accept": ["five"],
+              "hint": "Father, Mother, …",
+              "explanation": "Father, Mother, Grandmother, Raju and Asha: 5."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "What do they do first?",
+              "options": [
+                {
+                  "text": "Work at home",
+                  "correct": true
+                },
+                {
+                  "text": "Go to the fair",
+                  "correct": false
+                }
+              ],
+              "hint": "Order.",
+              "explanation": "Work at home first."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-english-ee-oo",
+      "title": {
+        "en": "Sounds: ee and oo",
+        "hi": "ध्वनियाँ: ee और oo",
+        "gu": "અવાજ: ee અને oo"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-english-short-i-o"],
+      "lesson": {
+        "en": {
+          "objectives": ["Read words with ee (tree) and oo (moon)", "Sort words by sound"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Two letters can make one sound.\n\n**ee** says the long e in tr**ee**, s**ee**, thr**ee**, f**ee**t.\n**oo** says the sound in m**oo**n, f**oo**d, sch**oo**l, r**oo**f."
+            },
+            {
+              "type": "example",
+              "problem": "Read: b-ee.",
+              "steps": ["ee says one long sound."],
+              "answer": "bee",
+              "no_calc": "phonics"
+            },
+            {
+              "type": "example",
+              "problem": "Which has the oo sound: spoon or seed?",
+              "steps": ["sp-oo-n."],
+              "answer": "spoon",
+              "no_calc": "phonics"
+            },
+            {
+              "type": "tip",
+              "text": "ee makes you smile; oo makes your lips round."
+            },
+            {
+              "type": "activity",
+              "title": "Two lists",
+              "text": "Make two lists: ee words and oo words. Find three of each in your book."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ee",
+              "meaning": "the long e sound as in tree"
+            },
+            {
+              "term": "oo",
+              "meaning": "the sound in moon"
+            }
+          ],
+          "common_mistakes": [
+            "Reading 'ee' as two separate e sounds.",
+            "Mixing 'food' and 'feed'."
+          ],
+          "local_example": "A tall tree stands near the school. The moon rises over the roof at night."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which has ee?",
+              "options": [
+                {
+                  "text": "tree",
+                  "correct": true
+                },
+                {
+                  "text": "moon",
+                  "correct": false
+                }
+              ],
+              "hint": "Smile sound.",
+              "explanation": "tree."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which has oo?",
+              "options": [
+                {
+                  "text": "school",
+                  "correct": true
+                },
+                {
+                  "text": "sheep",
+                  "correct": false
+                }
+              ],
+              "hint": "Round lips.",
+              "explanation": "school."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "m___n (fill oo or ee)",
+              "answer": "oo",
+              "hint": "In the night sky.",
+              "explanation": "moon."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'feet' has ee.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "f-ee-t.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "b-ee makes…",
+              "options": [
+                {
+                  "text": "bee",
+                  "correct": true
+                },
+                {
+                  "text": "boo",
+                  "correct": false
+                }
+              ],
+              "hint": "Blend.",
+              "explanation": "bee."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'food' has ee.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "f-oo-d.",
+              "explanation": "It has oo."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "thr___ (the number 3)",
+              "answer": "ee",
+              "accept": ["three"],
+              "hint": "Smile sound.",
+              "explanation": "three."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write a word with oo.",
+              "answer": "moon",
+              "accept": ["food", "roof", "spoon", "school", "zoo", "book", "cool"],
+              "hint": "Night sky.",
+              "explanation": "moon, food, roof, spoon…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which pair rhymes?",
+              "options": [
+                {
+                  "text": "see, tree",
+                  "correct": true
+                },
+                {
+                  "text": "see, moon",
+                  "correct": false
+                }
+              ],
+              "hint": "Same ending.",
+              "explanation": "see and tree."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Change ee in 'feed' to oo. The new word is…",
+              "options": [
+                {
+                  "text": "food",
+                  "correct": true
+                },
+                {
+                  "text": "fed",
+                  "correct": false
+                }
+              ],
+              "hint": "f-oo-d.",
+              "explanation": "food."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which sound is in 'green': ee or oo?",
+              "answer": "ee",
+              "hint": "Smile.",
+              "explanation": "ee."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which group has only oo words?",
+              "options": [
+                {
+                  "text": "moon, spoon, roof",
+                  "correct": true
+                },
+                {
+                  "text": "moon, tree, roof",
+                  "correct": false
+                }
+              ],
+              "hint": "Tree has ee.",
+              "explanation": "moon, spoon, roof."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

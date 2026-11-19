@@ -312,7 +312,7 @@
       "id": "4421154a-5b03-5f2e-98f3-47f310f53367",
       "slug": "g2-english-my-family-and-me",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g2-english-my-family-and-me.json"
     },
     {
       "class": 2,
@@ -328,7 +328,7 @@
       "id": "f87861dc-2747-58d9-9aab-aadaceacc603",
       "slug": "g2-english-life-around-us",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g2-english-life-around-us.json"
     },
     {
       "class": 2,
@@ -344,7 +344,7 @@
       "id": "da124bcc-e5e9-5bfa-ace1-86c04103762c",
       "slug": "g2-english-going-places",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g2-english-going-places.json"
     },
     {
       "class": 2,
@@ -360,7 +360,7 @@
       "id": "d7a5ec9f-666d-5db5-958a-0bf32c389459",
       "slug": "g2-english-stories-and-poems",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g2-english-stories-and-poems.json"
     },
     {
       "class": 2,

@@ -1,0 +1,1104 @@
+{
+  "key": "g2-english-going-places",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "english",
+  "number": 3,
+  "title": {
+    "en": "Going Places",
+    "hi": "कहीं जाना",
+    "gu": "ક્યાંક જવું"
+  },
+  "ncert_ref": "Mridang (English, Class 2): theme-based learning outcomes",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "en",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "Where (place), what (thing), who (person), when (time).",
+        "A question ends with ?",
+        "Sentences start with a capital and end with a full stop.",
+        "Directions: go straight, turn left, turn right, stop."
+      ],
+      "glossary": [
+        {
+          "term": "question mark",
+          "meaning": "?"
+        },
+        {
+          "term": "full stop",
+          "meaning": "."
+        },
+        {
+          "term": "left",
+          "meaning": "the L-hand side"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Place question word?",
+          "back": "Where"
+        },
+        {
+          "front": "Person question word?",
+          "back": "Who"
+        },
+        {
+          "front": "End of a question?",
+          "back": "?"
+        },
+        {
+          "front": "Write 'i' as?",
+          "back": "I"
+        },
+        {
+          "front": "Names start with?",
+          "back": "a capital"
+        },
+        {
+          "front": "Opposite of left?",
+          "back": "right"
+        },
+        {
+          "front": "Go forward?",
+          "back": "Go straight"
+        },
+        {
+          "front": "Left hand makes?",
+          "back": "L"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g2-english-question-words",
+      "title": {
+        "en": "Asking questions: where, what, who",
+        "hi": "प्रश्न पूछना (अंग्रेज़ी)",
+        "gu": "પ્રશ્ન પૂછવા (અંગ્રેજી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g2-english-reading-our-sunday"],
+      "lesson": {
+        "en": {
+          "objectives": ["Use where, what, who and when", "End a question with a question mark"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We ask questions with these words:\n\n**Where** asks about a place: Where is the bus stand?\n**What** asks about a thing: What is this?\n**Who** asks about a person: Who is your teacher?\n**When** asks about time: When does the train come?"
+            },
+            {
+              "type": "example",
+              "problem": "You want to know the place of the post office. Ask a question.",
+              "steps": ["Place → where."],
+              "answer": "Where is the post office?",
+              "no_calc": "grammar"
+            },
+            {
+              "type": "example",
+              "problem": "Which word asks about a person?",
+              "steps": ["Person → who."],
+              "answer": "who",
+              "no_calc": "grammar"
+            },
+            {
+              "type": "tip",
+              "text": "A question ends with a question mark: ?"
+            },
+            {
+              "type": "activity",
+              "title": "Question game",
+              "text": "Ask your friend three questions using where, what and who."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "question mark",
+              "meaning": "the sign ? at the end of a question"
+            },
+            {
+              "term": "where",
+              "meaning": "asks about a place"
+            }
+          ],
+          "common_mistakes": [
+            "Ending a question with a full stop.",
+            "Using 'what' to ask about a person."
+          ],
+          "local_example": "At the bus stand, ask politely: 'Where does this bus go?' 'When will it leave?'"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "___ is the railway station? (place)",
+              "options": [
+                {
+                  "text": "Where",
+                  "correct": true
+                },
+                {
+                  "text": "Who",
+                  "correct": false
+                }
+              ],
+              "hint": "Place.",
+              "explanation": "Where."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "___ is your best friend? (person)",
+              "options": [
+                {
+                  "text": "Who",
+                  "correct": true
+                },
+                {
+                  "text": "Where",
+                  "correct": false
+                }
+              ],
+              "hint": "Person.",
+              "explanation": "Who."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A question ends with…",
+              "options": [
+                {
+                  "text": "?",
+                  "correct": true
+                },
+                {
+                  "text": ".",
+                  "correct": false
+                }
+              ],
+              "hint": "Question mark.",
+              "explanation": "?"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'When' asks about time.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Time.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "___ is in your bag? (thing)",
+              "options": [
+                {
+                  "text": "What",
+                  "correct": true
+                },
+                {
+                  "text": "Who",
+                  "correct": false
+                }
+              ],
+              "hint": "Thing.",
+              "explanation": "What."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'Who' asks about a place.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Person.",
+              "explanation": "Who asks about a person."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "___ does the bus leave? (time)",
+              "answer": "When",
+              "accept": ["when"],
+              "hint": "Time.",
+              "explanation": "When."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which question word asks about a place?",
+              "answer": "where",
+              "accept": ["Where"],
+              "hint": "Place.",
+              "explanation": "where."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which is a question?",
+              "options": [
+                {
+                  "text": "Where is my pen?",
+                  "correct": true
+                },
+                {
+                  "text": "My pen is here.",
+                  "correct": false
+                }
+              ],
+              "hint": "Question mark.",
+              "explanation": "Where is my pen?"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "'What is your name' is missing…",
+              "options": [
+                {
+                  "text": "a question mark",
+                  "correct": true
+                },
+                {
+                  "text": "a full stop",
+                  "correct": false
+                }
+              ],
+              "hint": "It asks.",
+              "explanation": "?"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "___ is knocking at the door? (person)",
+              "answer": "Who",
+              "accept": ["who"],
+              "hint": "Person.",
+              "explanation": "Who."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which question word fits: '___ do you go to school?' (by bus)",
+              "options": [
+                {
+                  "text": "How",
+                  "correct": true
+                },
+                {
+                  "text": "Who",
+                  "correct": false
+                }
+              ],
+              "hint": "Way of going.",
+              "explanation": "How."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-english-capitals-full-stops",
+      "title": {
+        "en": "Capital letters and full stops",
+        "hi": "बड़े अक्षर और पूर्ण विराम (अंग्रेज़ी)",
+        "gu": "મોટા અક્ષર અને પૂર્ણવિરામ (અંગ્રેજી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-english-capital-small"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Start a sentence with a capital letter",
+            "End a sentence with a full stop",
+            "Use capitals for names and I"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A sentence starts with a **capital letter**. It ends with a **full stop** (.).\n\nNames of people and places start with a capital: Asha, Delhi. The word **I** is always a capital."
+            },
+            {
+              "type": "example",
+              "problem": "Correct: 'we go to the market'",
+              "steps": ["Capital W at the start.", "Full stop at the end."],
+              "answer": "We go to the market.",
+              "no_calc": "punctuation"
+            },
+            {
+              "type": "example",
+              "problem": "Correct: 'ravi lives in patna'",
+              "steps": ["Ravi and Patna are names."],
+              "answer": "Ravi lives in Patna.",
+              "no_calc": "punctuation"
+            },
+            {
+              "type": "tip",
+              "text": "Check each sentence: capital at the start? Full stop at the end?"
+            },
+            {
+              "type": "activity",
+              "title": "Check and circle",
+              "text": "Write two sentences about your village. Circle the capitals and full stops."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "capital letter",
+              "meaning": "a big letter like A"
+            },
+            {
+              "term": "full stop",
+              "meaning": "the dot at the end of a sentence"
+            }
+          ],
+          "common_mistakes": ["Writing 'i' as small.", "Forgetting the full stop."],
+          "local_example": "On a signboard: 'Rampur Railway Station'. Each name word starts with a capital."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which is correct?",
+              "options": [
+                {
+                  "text": "The sun is hot.",
+                  "correct": true
+                },
+                {
+                  "text": "the sun is hot",
+                  "correct": false
+                }
+              ],
+              "hint": "Capital and full stop.",
+              "explanation": "The sun is hot."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which word needs a capital?",
+              "options": [
+                {
+                  "text": "meena",
+                  "correct": true
+                },
+                {
+                  "text": "girl",
+                  "correct": false
+                }
+              ],
+              "hint": "A name.",
+              "explanation": "Meena."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which is correct?",
+              "options": [
+                {
+                  "text": "I like mangoes.",
+                  "correct": true
+                },
+                {
+                  "text": "i like mangoes.",
+                  "correct": false
+                }
+              ],
+              "hint": "I is a capital.",
+              "explanation": "I like mangoes."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A sentence ends with a full stop.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "The dot.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A sentence starts with a…",
+              "options": [
+                {
+                  "text": "capital letter",
+                  "correct": true
+                },
+                {
+                  "text": "small letter",
+                  "correct": false
+                }
+              ],
+              "hint": "Big.",
+              "explanation": "Capital."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'delhi' is written correctly.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "A name.",
+              "explanation": "Delhi."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write correctly: 'india'",
+              "answer": "India",
+              "hint": "A name.",
+              "explanation": "India."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "my dog is brown___ (add the end mark)",
+              "answer": ".",
+              "accept": ["full stop"],
+              "hint": "Full stop.",
+              "explanation": "My dog is brown."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "How many capitals in 'Asha and Ravi play.'?",
+              "options": [
+                {
+                  "text": "2",
+                  "correct": true
+                },
+                {
+                  "text": "3",
+                  "correct": false
+                },
+                {
+                  "text": "1",
+                  "correct": false
+                }
+              ],
+              "hint": "Asha, Ravi.",
+              "explanation": "2."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which has a mistake?",
+              "options": [
+                {
+                  "text": "we live in Pune.",
+                  "correct": true
+                },
+                {
+                  "text": "We live in Pune.",
+                  "correct": false
+                }
+              ],
+              "hint": "Start of sentence.",
+              "explanation": "'we' needs a capital."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write correctly: 'i am ravi'",
+              "answer": "I am Ravi.",
+              "accept": ["I am Ravi"],
+              "hint": "Two capitals and a full stop.",
+              "explanation": "I am Ravi."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which needs a capital?",
+              "options": [
+                {
+                  "text": "monday",
+                  "correct": true
+                },
+                {
+                  "text": "day",
+                  "correct": false
+                }
+              ],
+              "hint": "Days of the week.",
+              "explanation": "Monday."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-english-directions",
+      "title": {
+        "en": "Left, right, straight",
+        "hi": "बाएँ, दाएँ, सीधे (अंग्रेज़ी)",
+        "gu": "ડાબે, જમણે, સીધા (અંગ્રેજી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g2-english-in-on-under"],
+      "lesson": {
+        "en": {
+          "objectives": ["Follow and give simple directions", "Use left, right, straight and turn"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Directions help us go places.\n\n**Go straight**: keep going forward. **Turn left**. **Turn right**. **Stop**."
+            },
+            {
+              "type": "example",
+              "problem": "The school is ahead of you. What do you say?",
+              "steps": ["Ahead means forward."],
+              "answer": "Go straight.",
+              "no_calc": "directions"
+            },
+            {
+              "type": "example",
+              "problem": "Raise your writing hand. Which side is that for most people?",
+              "steps": ["Most people write with the right hand."],
+              "answer": "right",
+              "no_calc": "directions"
+            },
+            {
+              "type": "tip",
+              "text": "Hold up both hands. Your left thumb and first finger make an L."
+            },
+            {
+              "type": "activity",
+              "title": "Direction game",
+              "text": "Guide a friend with closed eyes across the room: 'Go straight. Turn left. Stop.'"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "left",
+              "meaning": "the side of your L hand"
+            },
+            {
+              "term": "right",
+              "meaning": "the other side"
+            },
+            {
+              "term": "straight",
+              "meaning": "forward without turning"
+            }
+          ],
+          "common_mistakes": [
+            "Mixing up left and right.",
+            "Saying 'turn straight'. Straight means do not turn."
+          ],
+          "local_example": "To reach the panchayat office, go straight past the well, then turn right at the big neem tree."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "'Go straight' means…",
+              "options": [
+                {
+                  "text": "go forward",
+                  "correct": true
+                },
+                {
+                  "text": "turn",
+                  "correct": false
+                }
+              ],
+              "hint": "Ahead.",
+              "explanation": "Forward."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Your left thumb and finger make the letter…",
+              "options": [
+                {
+                  "text": "L",
+                  "correct": true
+                },
+                {
+                  "text": "R",
+                  "correct": false
+                }
+              ],
+              "hint": "L for left.",
+              "explanation": "L."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Turn ___ at the tree. (the opposite of left)",
+              "answer": "right",
+              "hint": "Opposite.",
+              "explanation": "right."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'Stop' means do not move.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Red light.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Opposite of left?",
+              "options": [
+                {
+                  "text": "right",
+                  "correct": true
+                },
+                {
+                  "text": "up",
+                  "correct": false
+                }
+              ],
+              "hint": "Two sides.",
+              "explanation": "right."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'Go straight' means turn left.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Forward.",
+              "explanation": "It means go forward."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Go ___ till the shop, then turn left. (straight / stop)",
+              "answer": "straight",
+              "hint": "Forward.",
+              "explanation": "straight."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which word means 'do not turn, keep going forward'?",
+              "answer": "straight",
+              "hint": "Ahead.",
+              "explanation": "straight."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "You face north and turn right. You now face…",
+              "options": [
+                {
+                  "text": "east",
+                  "correct": true
+                },
+                {
+                  "text": "west",
+                  "correct": false
+                }
+              ],
+              "hint": "Right of north.",
+              "explanation": "east."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Turn left two times. You face…",
+              "options": [
+                {
+                  "text": "backwards",
+                  "correct": true
+                },
+                {
+                  "text": "the same way",
+                  "correct": false
+                }
+              ],
+              "hint": "Two quarter turns.",
+              "explanation": "Backwards."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Say the opposite of 'turn left'.",
+              "answer": "turn right",
+              "accept": ["right"],
+              "hint": "Other side.",
+              "explanation": "Turn right."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which set of directions is clear?",
+              "options": [
+                {
+                  "text": "Go straight, turn right at the well, stop at the shop.",
+                  "correct": true
+                },
+                {
+                  "text": "Go there.",
+                  "correct": false
+                }
+              ],
+              "hint": "Details.",
+              "explanation": "The first one."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

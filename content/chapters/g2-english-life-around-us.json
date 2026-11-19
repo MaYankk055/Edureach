@@ -1,0 +1,1072 @@
+{
+  "key": "g2-english-life-around-us",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "english",
+  "number": 2,
+  "title": {
+    "en": "Life Around Us",
+    "hi": "हमारे आसपास का जीवन",
+    "gu": "આપણી આસપાસનું જીવન"
+  },
+  "ncert_ref": "Mridang (English, Class 2): theme-based learning outcomes",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "en",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "in, on, under, near, behind tell where things are.",
+        "sh as in ship; ch as in chair.",
+        "Add -s for many: cows, trees.",
+        "is for one, are for many."
+      ],
+      "glossary": [
+        {
+          "term": "under",
+          "meaning": "below"
+        },
+        {
+          "term": "sh",
+          "meaning": "sound in ship"
+        },
+        {
+          "term": "many",
+          "meaning": "more than one"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Book on top of table?",
+          "back": "on"
+        },
+        {
+          "front": "Milk inside glass?",
+          "back": "in"
+        },
+        {
+          "front": "sh word?",
+          "back": "fish"
+        },
+        {
+          "front": "ch word?",
+          "back": "chair"
+        },
+        {
+          "front": "one hen, two …?",
+          "back": "hens"
+        },
+        {
+          "front": "The cows … in the field?",
+          "back": "are"
+        },
+        {
+          "front": "The cat … black?",
+          "back": "is"
+        },
+        {
+          "front": "shin → ch?",
+          "back": "chin"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g2-english-in-on-under",
+      "title": {
+        "en": "In, on, under",
+        "hi": "in, on, under",
+        "gu": "in, on, under"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-english-this-is"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Use in, on, under, near and behind",
+            "Say where things are in a sentence"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Little words tell where things are.\n\nThe book is **on** the table. The ball is **in** the box. The cat is **under** the bed. The tree is **near** the house. The dog is **behind** the door."
+            },
+            {
+              "type": "example",
+              "problem": "A fish is ___ the pond.",
+              "steps": ["The fish is inside the water."],
+              "answer": "in",
+              "no_calc": "grammar"
+            },
+            {
+              "type": "example",
+              "problem": "The fan is above us. The mat is ___ our feet.",
+              "steps": ["Lower than our feet? No — our feet are on it."],
+              "answer": "under",
+              "no_calc": "grammar"
+            },
+            {
+              "type": "tip",
+              "text": "Act it out with a pencil and a box: in, on, under, near, behind."
+            },
+            {
+              "type": "activity",
+              "title": "Hide and find",
+              "text": "Hide a toy. Give a friend a clue: 'It is under the chair.'"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "in",
+              "meaning": "inside"
+            },
+            {
+              "term": "on",
+              "meaning": "touching the top"
+            },
+            {
+              "term": "under",
+              "meaning": "below"
+            }
+          ],
+          "common_mistakes": [
+            "Saying 'in the table' for something on top of it.",
+            "Mixing up behind and in front."
+          ],
+          "local_example": "The hen is under the cart. The sacks are on the cart. The farmer is near the well."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The book is ___ the table (on top).",
+              "options": [
+                {
+                  "text": "on",
+                  "correct": true
+                },
+                {
+                  "text": "under",
+                  "correct": false
+                }
+              ],
+              "hint": "On top.",
+              "explanation": "on."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The shoes are ___ the bed (below).",
+              "options": [
+                {
+                  "text": "under",
+                  "correct": true
+                },
+                {
+                  "text": "on",
+                  "correct": false
+                }
+              ],
+              "hint": "Below.",
+              "explanation": "under."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The milk is ___ the glass.",
+              "answer": "in",
+              "hint": "Inside.",
+              "explanation": "in."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'under' means below.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Below.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "The bird is ___ its nest.",
+              "options": [
+                {
+                  "text": "in",
+                  "correct": true
+                },
+                {
+                  "text": "under",
+                  "correct": false
+                }
+              ],
+              "hint": "Inside.",
+              "explanation": "in."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'on' means inside.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "On top.",
+              "explanation": "on means on top."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "The cat hides ___ the door. (behind / on)",
+              "answer": "behind",
+              "hint": "Back side.",
+              "explanation": "behind."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Fill in: 'The clock is ___ the wall.'",
+              "answer": "on",
+              "accept": ["On"],
+              "hint": "Touching the wall.",
+              "explanation": "on."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "The shop is close to my house. It is ___ my house.",
+              "options": [
+                {
+                  "text": "near",
+                  "correct": true
+                },
+                {
+                  "text": "under",
+                  "correct": false
+                }
+              ],
+              "hint": "Close.",
+              "explanation": "near."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which sentence is right?",
+              "options": [
+                {
+                  "text": "The pen is in the bag.",
+                  "correct": true
+                },
+                {
+                  "text": "The pen is on the bag (inside it).",
+                  "correct": false
+                }
+              ],
+              "hint": "Inside.",
+              "explanation": "in the bag."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Roots grow ___ the ground.",
+              "answer": "under",
+              "accept": ["in", "below"],
+              "hint": "Below.",
+              "explanation": "under."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "The well is close to the tree. The tree is ___ the well.",
+              "options": [
+                {
+                  "text": "near",
+                  "correct": true
+                },
+                {
+                  "text": "on",
+                  "correct": false
+                }
+              ],
+              "hint": "Close.",
+              "explanation": "near."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-english-sh-ch",
+      "title": {
+        "en": "Sounds: sh and ch",
+        "hi": "ध्वनियाँ: sh और ch",
+        "gu": "અવાજ: sh અને ch"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g2-english-ee-oo"],
+      "lesson": {
+        "en": {
+          "objectives": ["Read words with sh and ch", "Hear the difference"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**sh** is the sound in **sh**ip, fi**sh**, **sh**op. Put a finger on your lips: shhh!\n**ch** is the sound in **ch**air, **ch**ick, lun**ch**."
+            },
+            {
+              "type": "example",
+              "problem": "Read: sh-o-p.",
+              "steps": ["sh is one sound."],
+              "answer": "shop",
+              "no_calc": "phonics"
+            },
+            {
+              "type": "example",
+              "problem": "Which has ch: chair or shoe?",
+              "steps": ["ch-air."],
+              "answer": "chair",
+              "no_calc": "phonics"
+            },
+            {
+              "type": "tip",
+              "text": "sh is a soft, long sound. ch is short, like a sneeze: ch!"
+            },
+            {
+              "type": "activity",
+              "title": "I spy",
+              "text": "Play 'I spy' with sh and ch: 'I spy something that starts with ch.'"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "sh",
+              "meaning": "the sound in ship"
+            },
+            {
+              "term": "ch",
+              "meaning": "the sound in chair"
+            }
+          ],
+          "common_mistakes": ["Reading 'sh' as s + h.", "Writing 'chip' for 'ship'."],
+          "local_example": "In the market: fish (sh) and chillies (ch). Say the sounds."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which has sh?",
+              "options": [
+                {
+                  "text": "fish",
+                  "correct": true
+                },
+                {
+                  "text": "chick",
+                  "correct": false
+                }
+              ],
+              "hint": "Shhh.",
+              "explanation": "fish."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which has ch?",
+              "options": [
+                {
+                  "text": "chair",
+                  "correct": true
+                },
+                {
+                  "text": "ship",
+                  "correct": false
+                }
+              ],
+              "hint": "Sneeze sound.",
+              "explanation": "chair."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "___ip goes on water. (sh / ch)",
+              "answer": "sh",
+              "hint": "Boat.",
+              "explanation": "ship."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'shop' starts with sh.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Shhh.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "ch-i-ck makes…",
+              "options": [
+                {
+                  "text": "chick",
+                  "correct": true
+                },
+                {
+                  "text": "shick",
+                  "correct": false
+                }
+              ],
+              "hint": "Blend.",
+              "explanation": "chick."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'lunch' ends with sh.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "lun-ch.",
+              "explanation": "It ends with ch."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "fi___ (it swims)",
+              "answer": "sh",
+              "hint": "Water animal.",
+              "explanation": "fish."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write a word that starts with ch.",
+              "answer": "chair",
+              "accept": ["chick", "chalk", "cheese", "chin", "chat", "chop"],
+              "hint": "Sit on it.",
+              "explanation": "chair, chick, chalk…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which pair has the same first sound?",
+              "options": [
+                {
+                  "text": "ship, shop",
+                  "correct": true
+                },
+                {
+                  "text": "ship, chip",
+                  "correct": false
+                }
+              ],
+              "hint": "First sound.",
+              "explanation": "ship and shop."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Change sh in 'shin' to ch. New word?",
+              "options": [
+                {
+                  "text": "chin",
+                  "correct": true
+                },
+                {
+                  "text": "sin",
+                  "correct": false
+                }
+              ],
+              "hint": "ch-i-n.",
+              "explanation": "chin."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which sound ends 'brush': sh or ch?",
+              "answer": "sh",
+              "hint": "Shhh at the end.",
+              "explanation": "sh."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which group has only ch words?",
+              "options": [
+                {
+                  "text": "chair, chick, lunch",
+                  "correct": true
+                },
+                {
+                  "text": "chair, ship, lunch",
+                  "correct": false
+                }
+              ],
+              "hint": "Ship has sh.",
+              "explanation": "chair, chick, lunch."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-english-one-many",
+      "title": {
+        "en": "One and many",
+        "hi": "एक और अनेक (अंग्रेज़ी)",
+        "gu": "એક અને અનેક (અંગ્રેજી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-english-animal-words"],
+      "lesson": {
+        "en": {
+          "objectives": ["Add -s to make many", "Use 'is' for one and 'are' for many"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "For many, we usually add **-s**: one cow, two cow**s**. One tree, many tree**s**.\n\nFor one, we say **is**. For many, we say **are**: The cow is brown. The cows are brown."
+            },
+            {
+              "type": "example",
+              "problem": "one goat, three ___",
+              "steps": ["Add -s."],
+              "answer": "goats",
+              "no_calc": "grammar"
+            },
+            {
+              "type": "example",
+              "problem": "The birds ___ singing. (is / are)",
+              "steps": ["Birds = many."],
+              "answer": "are",
+              "no_calc": "grammar"
+            },
+            {
+              "type": "tip",
+              "text": "Count first. One? is. More than one? are, and add -s."
+            },
+            {
+              "type": "activity",
+              "title": "Count and say",
+              "text": "Count things in your room. Say 'one chair', 'two windows', 'four walls'."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "one",
+              "meaning": "a single thing"
+            },
+            {
+              "term": "many",
+              "meaning": "more than one"
+            }
+          ],
+          "common_mistakes": [
+            "Saying 'two cow'. Add -s: two cows.",
+            "Saying 'the cows is'. Use are."
+          ],
+          "local_example": "There is one well in the village. There are many trees around it."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "one hen, two ___",
+              "options": [
+                {
+                  "text": "hens",
+                  "correct": true
+                },
+                {
+                  "text": "hen",
+                  "correct": false
+                }
+              ],
+              "hint": "Add -s.",
+              "explanation": "hens."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The cows ___ in the field.",
+              "options": [
+                {
+                  "text": "are",
+                  "correct": true
+                },
+                {
+                  "text": "is",
+                  "correct": false
+                }
+              ],
+              "hint": "Many cows.",
+              "explanation": "are."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "one book, five ___",
+              "answer": "books",
+              "hint": "Add -s.",
+              "explanation": "books."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'two dogs' is right.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Add -s.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "The cat ___ black.",
+              "options": [
+                {
+                  "text": "is",
+                  "correct": true
+                },
+                {
+                  "text": "are",
+                  "correct": false
+                }
+              ],
+              "hint": "One cat.",
+              "explanation": "is."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'three tree' is right.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Add -s.",
+              "explanation": "three trees."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "The pens ___ blue. (is / are)",
+              "answer": "are",
+              "hint": "Many pens.",
+              "explanation": "are."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Make 'kite' many: two ___",
+              "answer": "kites",
+              "hint": "Add -s.",
+              "explanation": "kites."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which is right?",
+              "options": [
+                {
+                  "text": "The apples are red.",
+                  "correct": true
+                },
+                {
+                  "text": "The apples is red.",
+                  "correct": false
+                }
+              ],
+              "hint": "Many.",
+              "explanation": "are."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which is wrong?",
+              "options": [
+                {
+                  "text": "The bus are late.",
+                  "correct": true
+                },
+                {
+                  "text": "The bus is late.",
+                  "correct": false
+                }
+              ],
+              "hint": "One bus.",
+              "explanation": "The bus is late."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "There ___ one well and many trees. (is / are)",
+              "answer": "is",
+              "accept": ["Is"],
+              "hint": "One well.",
+              "explanation": "There is one well."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "counting letters",
+          "body": {
+            "en": {
+              "stem": "How many letters do you add to 'cow' to make 'cows'?",
+              "answer": "1",
+              "accept": ["one"],
+              "hint": "Just s.",
+              "explanation": "1 letter: s."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

@@ -3,9 +3,9 @@
   "updated": "2026-11-19",
   "order": "Classes 1–2, then 3–5, 6–8, 9–10, 11–12; one class + one subject per batch",
   "planned_chapters": 634,
-  "done_count": 24,
+  "done_count": 28,
   "legacy_count": 57,
-  "pending_count": 553,
+  "pending_count": 549,
   "batches": [
     {
       "batch": "Class 1 Mathematics",
@@ -21,6 +21,10 @@
     },
     {
       "batch": "Class 2 Mathematics",
+      "date": "2026-11-19"
+    },
+    {
+      "batch": "Class 2 English",
       "date": "2026-11-19"
     }
   ],
@@ -249,6 +253,42 @@
       "questions": 36
     },
     {
+      "key": "g2-english-my-family-and-me",
+      "schema_version": 2,
+      "languages": [
+        "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g2-english-life-around-us",
+      "schema_version": 2,
+      "languages": [
+        "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g2-english-going-places",
+      "schema_version": 2,
+      "languages": [
+        "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g2-english-stories-and-poems",
+      "schema_version": 2,
+      "languages": [
+        "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
       "key": "g2-maths-shapes-and-space",
       "schema_version": 2,
       "languages": [
@@ -399,10 +439,6 @@
     "g12-physics-electric-charges-fields"
   ],
   "pending": [
-    "g2-english-my-family-and-me",
-    "g2-english-life-around-us",
-    "g2-english-going-places",
-    "g2-english-stories-and-poems",
     "g2-hindi-parivar",
     "g2-hindi-jeev-jantu",
     "g2-hindi-khel-kood",

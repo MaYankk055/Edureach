@@ -1,0 +1,1090 @@
+{
+  "key": "g2-english-stories-and-poems",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "english",
+  "number": 4,
+  "title": {
+    "en": "Stories and Poems",
+    "hi": "कहानियाँ और कविताएँ",
+    "gu": "વાર્તાઓ અને કવિતાઓ"
+  },
+  "ncert_ref": "Mridang (English, Class 2): theme-based learning outcomes",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "en",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "Poems use rhyming pairs like kite–light and tree–me.",
+        "Fables teach a lesson: even small friends can help.",
+        "Feeling words: happy, sad, angry, scared, surprised.",
+        "Characters' feelings can change in a story."
+      ],
+      "glossary": [
+        {
+          "term": "fable",
+          "meaning": "old story with a lesson"
+        },
+        {
+          "term": "rhyming pair",
+          "meaning": "words with the same ending sound"
+        },
+        {
+          "term": "feeling",
+          "meaning": "how we feel inside"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Kite colour?",
+          "back": "yellow"
+        },
+        {
+          "front": "Rhymes with tree?",
+          "back": "me"
+        },
+        {
+          "front": "Who cut the net?",
+          "back": "the mouse"
+        },
+        {
+          "front": "Lesson of the lion story?",
+          "back": "Small friends can help"
+        },
+        {
+          "front": "Word for afraid?",
+          "back": "scared"
+        },
+        {
+          "front": "A smile shows?",
+          "back": "happy"
+        },
+        {
+          "front": "Who caught the lion?",
+          "back": "hunters"
+        },
+        {
+          "front": "Unexpected gift makes you?",
+          "back": "surprised"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g2-english-kite-poem",
+      "title": {
+        "en": "A poem: My Yellow Kite",
+        "hi": "कविता: मेरी पीली पतंग",
+        "gu": "કવિતા: મારો પીળો પતંગ"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-english-rain-poem"],
+      "lesson": {
+        "en": {
+          "objectives": ["Read a poem with expression", "Find rhyming pairs"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Read this poem (written for EduReach):\n\nUp, up, my yellow kite,\nFly so high and fly so light.\nOver the field and over the tree,\nCome back down, come back to me!"
+            },
+            {
+              "type": "example",
+              "problem": "Which word rhymes with 'kite'?",
+              "steps": ["Look at the end of line 2."],
+              "answer": "light",
+              "no_calc": "reading"
+            },
+            {
+              "type": "example",
+              "problem": "What colour is the kite?",
+              "steps": ["Read line 1."],
+              "answer": "yellow",
+              "no_calc": "reading"
+            },
+            {
+              "type": "tip",
+              "text": "Read slowly. Make your voice go up for 'Up, up'."
+            },
+            {
+              "type": "activity",
+              "title": "Kite day",
+              "text": "Make a paper kite. Say the poem as you fly it."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "rhyming pair",
+              "meaning": "two words that end with the same sound"
+            }
+          ],
+          "common_mistakes": ["Rushing through the lines.", "Thinking 'tree' and 'kite' rhyme."],
+          "local_example": "On Makar Sankranti, the sky is full of kites in many villages and towns."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What colour is the kite?",
+              "options": [
+                {
+                  "text": "yellow",
+                  "correct": true
+                },
+                {
+                  "text": "red",
+                  "correct": false
+                }
+              ],
+              "hint": "Line 1.",
+              "explanation": "yellow."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "'tree' rhymes with…",
+              "options": [
+                {
+                  "text": "me",
+                  "correct": true
+                },
+                {
+                  "text": "kite",
+                  "correct": false
+                }
+              ],
+              "hint": "Line 3 and 4.",
+              "explanation": "me."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Fly so high and fly so ___.",
+              "answer": "light",
+              "hint": "Line 2.",
+              "explanation": "light."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "The kite flies over the field.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Line 3.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Where does the kite fly?",
+              "options": [
+                {
+                  "text": "over the tree",
+                  "correct": true
+                },
+                {
+                  "text": "under the bed",
+                  "correct": false
+                }
+              ],
+              "hint": "Line 3.",
+              "explanation": "over the tree."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'kite' and 'light' rhyme.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "-ite / -ight sound.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Come back down, come back to ___!",
+              "answer": "me",
+              "hint": "Last word.",
+              "explanation": "me."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write a word that rhymes with 'high'.",
+              "answer": "sky",
+              "accept": ["fly", "my", "by", "pie", "why", "dry"],
+              "hint": "Up there.",
+              "explanation": "sky, fly, my…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "How does the child feel?",
+              "options": [
+                {
+                  "text": "happy",
+                  "correct": true
+                },
+                {
+                  "text": "angry",
+                  "correct": false
+                }
+              ],
+              "hint": "Flying a kite.",
+              "explanation": "happy."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which two lines rhyme with each other?",
+              "options": [
+                {
+                  "text": "lines 3 and 4",
+                  "correct": true
+                },
+                {
+                  "text": "lines 1 and 3",
+                  "correct": false
+                }
+              ],
+              "hint": "tree, me.",
+              "explanation": "lines 3 and 4."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "counting lines",
+          "body": {
+            "en": {
+              "stem": "How many lines are in the poem?",
+              "answer": "4",
+              "hint": "Count.",
+              "explanation": "4."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "What does the child want at the end?",
+              "options": [
+                {
+                  "text": "the kite to come back",
+                  "correct": true
+                },
+                {
+                  "text": "the kite to fly away",
+                  "correct": false
+                }
+              ],
+              "hint": "Last line.",
+              "explanation": "To come back."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-english-lion-mouse",
+      "title": {
+        "en": "A story: The Lion and the Mouse",
+        "hi": "कहानी: शेर और चूहा",
+        "gu": "વાર્તા: સિંહ અને ઉંદર"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-english-thirsty-crow"],
+      "lesson": {
+        "en": {
+          "objectives": ["Read a story and answer questions", "Find the lesson of a story"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "An old fable, told here in new words:\n\nA lion was sleeping under a tree. A little mouse ran over his face. The lion woke up and caught the mouse. 'Please let me go,' said the mouse. 'One day I will help you.' The lion laughed and let it go. Some days later, hunters caught the lion in a net. The mouse heard him roar. It cut the net with its sharp teeth. The lion was free. 'Thank you, little friend,' said the lion."
+            },
+            {
+              "type": "example",
+              "problem": "How did the mouse help the lion?",
+              "steps": ["Read the end."],
+              "answer": "It cut the net with its teeth.",
+              "no_calc": "reading"
+            },
+            {
+              "type": "example",
+              "problem": "What is the lesson?",
+              "steps": ["The small mouse helped the big lion."],
+              "answer": "Even a small friend can help.",
+              "no_calc": "reading"
+            },
+            {
+              "type": "tip",
+              "text": "Every fable has a lesson. Ask: what did the character learn?"
+            },
+            {
+              "type": "activity",
+              "title": "Act it out",
+              "text": "Act out the story with a friend: one is the lion, one is the mouse."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "hunter",
+              "meaning": "a person who catches animals"
+            },
+            {
+              "term": "net",
+              "meaning": "a mesh of ropes"
+            },
+            {
+              "term": "free",
+              "meaning": "not caught"
+            }
+          ],
+          "common_mistakes": [
+            "Thinking the lion helped the mouse at the end. The mouse helped the lion.",
+            "Missing the lesson."
+          ],
+          "local_example": "In a village, a small boy warns his elders about a snake in the field. Small helpers matter too."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Where was the lion sleeping?",
+              "options": [
+                {
+                  "text": "under a tree",
+                  "correct": true
+                },
+                {
+                  "text": "in a cave",
+                  "correct": false
+                }
+              ],
+              "hint": "First line.",
+              "explanation": "under a tree."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Who caught the lion?",
+              "options": [
+                {
+                  "text": "hunters",
+                  "correct": true
+                },
+                {
+                  "text": "the mouse",
+                  "correct": false
+                }
+              ],
+              "hint": "In a net.",
+              "explanation": "hunters."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The mouse cut the net with its sharp ___.",
+              "answer": "teeth",
+              "hint": "In its mouth.",
+              "explanation": "teeth."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "The lion let the mouse go.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "He laughed.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "What ran over the lion's face?",
+              "options": [
+                {
+                  "text": "a mouse",
+                  "correct": true
+                },
+                {
+                  "text": "a cat",
+                  "correct": false
+                }
+              ],
+              "hint": "Little.",
+              "explanation": "a mouse."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "The lion helped the mouse cut the net.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Who cut it?",
+              "explanation": "The mouse cut the net."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "'Thank you, little ___,' said the lion.",
+              "answer": "friend",
+              "hint": "Last line.",
+              "explanation": "friend."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Why did the lion laugh?",
+              "answer": "the mouse was small",
+              "accept": ["mouse is small", "it was small", "small"],
+              "hint": "Could a tiny mouse help?",
+              "explanation": "He thought the small mouse could never help him."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "How did the mouse know the lion was in trouble?",
+              "options": [
+                {
+                  "text": "It heard him roar",
+                  "correct": true
+                },
+                {
+                  "text": "It saw the hunters",
+                  "correct": false
+                }
+              ],
+              "hint": "Sound.",
+              "explanation": "It heard him roar."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "The lesson of the story is…",
+              "options": [
+                {
+                  "text": "even small friends can help",
+                  "correct": true
+                },
+                {
+                  "text": "lions are always kind",
+                  "correct": false
+                }
+              ],
+              "hint": "Mouse helped lion.",
+              "explanation": "Small friends can help."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "What happened first?",
+              "options": [
+                {
+                  "text": "The lion caught the mouse",
+                  "correct": true
+                },
+                {
+                  "text": "Hunters caught the lion",
+                  "correct": false
+                }
+              ],
+              "hint": "Order.",
+              "explanation": "The lion caught the mouse first."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Who kept a promise in the story?",
+              "answer": "the mouse",
+              "accept": ["mouse"],
+              "hint": "'One day I will help you.'",
+              "explanation": "The mouse."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        },
+        {
+          "title": "Wikipedia: The Lion and the Mouse (Aesop, public domain fable)",
+          "url": "https://en.wikipedia.org/wiki/The_Lion_and_the_Mouse",
+          "licence": "Public-domain story; Wikipedia page CC BY-SA 4.0",
+          "author": "Aesop (traditional)",
+          "attribution": "Retold in new words by EduReach; the fable itself is public domain.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-english-feelings",
+      "title": {
+        "en": "Feeling words",
+        "hi": "भावनाओं के शब्द (अंग्रेज़ी)",
+        "gu": "લાગણીના શબ્દો (અંગ્રેજી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g2-english-lion-mouse"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Name feelings: happy, sad, angry, scared, surprised",
+            "Say how a character feels and why"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We have feelings: **happy**, **sad**, **angry**, **scared**, **surprised**.\n\nWhen the mouse was caught, it was **scared**. When the lion was free, he was **happy**."
+            },
+            {
+              "type": "example",
+              "problem": "You get a gift you did not expect. You feel…",
+              "steps": ["Not expected."],
+              "answer": "surprised",
+              "no_calc": "vocabulary"
+            },
+            {
+              "type": "example",
+              "problem": "Your kite string breaks and the kite flies away. You feel…",
+              "steps": ["You lost it."],
+              "answer": "sad",
+              "no_calc": "vocabulary"
+            },
+            {
+              "type": "tip",
+              "text": "Look at a face: a smile is happy; tears are sad; a frown can be angry."
+            },
+            {
+              "type": "activity",
+              "title": "Feeling faces",
+              "text": "Make faces for each feeling. Your friend guesses the word."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "happy",
+              "meaning": "feeling good"
+            },
+            {
+              "term": "scared",
+              "meaning": "afraid"
+            },
+            {
+              "term": "surprised",
+              "meaning": "feeling something unexpected happened"
+            }
+          ],
+          "common_mistakes": [
+            "Thinking only one feeling is allowed in a story. Characters' feelings change."
+          ],
+          "local_example": "When the monsoon rain finally comes after a hot summer, farmers feel happy and relieved."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A smile shows you are…",
+              "options": [
+                {
+                  "text": "happy",
+                  "correct": true
+                },
+                {
+                  "text": "sad",
+                  "correct": false
+                }
+              ],
+              "hint": "Good feeling.",
+              "explanation": "happy."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The mouse was caught by the lion. It felt…",
+              "options": [
+                {
+                  "text": "scared",
+                  "correct": true
+                },
+                {
+                  "text": "happy",
+                  "correct": false
+                }
+              ],
+              "hint": "Afraid.",
+              "explanation": "scared."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "When the lion was free, he felt ___.",
+              "answer": "happy",
+              "accept": ["glad", "thankful", "grateful"],
+              "hint": "Good.",
+              "explanation": "happy."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'sad' is a feeling.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Feeling.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Tears often show…",
+              "options": [
+                {
+                  "text": "sadness",
+                  "correct": true
+                },
+                {
+                  "text": "happiness",
+                  "correct": false
+                }
+              ],
+              "hint": "Crying.",
+              "explanation": "sadness."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'table' is a feeling word.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "It is a thing.",
+              "explanation": "No."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Someone breaks your toy on purpose. You may feel ___.",
+              "answer": "angry",
+              "accept": ["sad", "upset"],
+              "hint": "Upset.",
+              "explanation": "angry."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which word means 'afraid'?",
+              "answer": "scared",
+              "accept": ["frightened", "afraid"],
+              "hint": "Fear.",
+              "explanation": "scared."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "A surprise party makes you…",
+              "options": [
+                {
+                  "text": "surprised",
+                  "correct": true
+                },
+                {
+                  "text": "sleepy",
+                  "correct": false
+                }
+              ],
+              "hint": "Unexpected.",
+              "explanation": "surprised."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "The lion laughed at the mouse. Later he said thank you. His feeling changed from…",
+              "options": [
+                {
+                  "text": "proud to thankful",
+                  "correct": true
+                },
+                {
+                  "text": "sad to angry",
+                  "correct": false
+                }
+              ],
+              "hint": "Before and after.",
+              "explanation": "proud to thankful."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "How do farmers feel when rain comes after a long hot summer?",
+              "answer": "happy",
+              "accept": ["glad", "relieved"],
+              "hint": "Good for crops.",
+              "explanation": "happy."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which sentence shows 'scared'?",
+              "options": [
+                {
+                  "text": "Ravi hid behind his mother when the dog barked.",
+                  "correct": true
+                },
+                {
+                  "text": "Ravi laughed at the joke.",
+                  "correct": false
+                }
+              ],
+              "hint": "Hiding.",
+              "explanation": "The first one."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}
