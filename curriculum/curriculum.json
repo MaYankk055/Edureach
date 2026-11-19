@@ -116,7 +116,7 @@
       "id": "8ffa07a3-5ba5-5262-b1ba-5a7e938ec3a4",
       "slug": "g1-hindi-parivar",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-hindi-parivar.json"
     },
     {
       "class": 1,
@@ -132,7 +132,7 @@
       "id": "651559ef-a9fc-5fb9-abe2-1e0020f3e071",
       "slug": "g1-hindi-jeev-jantu",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-hindi-jeev-jantu.json"
     },
     {
       "class": 1,
@@ -148,7 +148,7 @@
       "id": "0522e168-b7d6-50b2-8ee0-4f95d913c14c",
       "slug": "g1-hindi-khel-kood",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-hindi-khel-kood.json"
     },
     {
       "class": 1,
@@ -164,7 +164,7 @@
       "id": "ff02f14d-5679-5ffc-a5a0-9f7b777287cd",
       "slug": "g1-hindi-hamari-duniya",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-hindi-hamari-duniya.json"
     },
     {
       "class": 1,

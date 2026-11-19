@@ -1,0 +1,1093 @@
+{
+  "key": "g1-hindi-khel-kood",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "hindi",
+  "number": 3,
+  "title": {
+    "en": "Games (Khel-Kood)",
+    "hi": "खेल-कूद",
+    "gu": "રમત-ગમત"
+  },
+  "ncert_ref": "सारंगी (हिंदी, कक्षा 1): विषय-आधारित सीखने के प्रतिफल",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "machine",
+    "hi": "original",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "hi",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "hi": {
+      "key_points": [
+        "खेल: कबड्डी, खो-खो, गिल्ली-डंडा, रस्सी कूद।",
+        "खेल में बारी का इंतज़ार करो; हार-जीत में हँसो।",
+        "काम वाले शब्द: दौड़ना, कूदना, फेंकना, पकड़ना।",
+        "बिना मात्रा के शब्द: जल, नल, घर, बस, कमल।"
+      ],
+      "glossary": [
+        {
+          "term": "खेल",
+          "meaning": "मज़े के लिए कुछ करना"
+        },
+        {
+          "term": "टोली",
+          "meaning": "खिलाड़ियों का समूह"
+        },
+        {
+          "term": "मात्रा",
+          "meaning": "स्वर का चिह्न"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "रस्सी से कौन-सा खेल?",
+          "back": "रस्सी कूद"
+        },
+        {
+          "front": "गेंद दूर भेजना?",
+          "back": "फेंकना"
+        },
+        {
+          "front": "ज + ल?",
+          "back": "जल"
+        },
+        {
+          "front": "घ + र?",
+          "back": "घर"
+        },
+        {
+          "front": "क + म + ल?",
+          "back": "कमल"
+        },
+        {
+          "front": "कबड्डी में दो टोलियाँ × 7?",
+          "back": "14"
+        },
+        {
+          "front": "लाल बत्ती पर?",
+          "back": "रुकना"
+        },
+        {
+          "front": "'माँ' में मात्रा है?",
+          "back": "हाँ, ा"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g1-hindi-khel-naam",
+      "title": {
+        "en": "Names of games",
+        "hi": "खेलों के नाम",
+        "gu": "રમતોનાં નામ (હિન્દી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "hi": {
+          "objectives": ["खेलों के नाम पढ़ना और बोलना", "खेल का सामान पहचानना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "हम कई खेल खेलते हैं: **कबड्डी**, **खो-खो**, **गिल्ली-डंडा**, **रस्सी कूद**, **गेंद**।"
+            },
+            {
+              "type": "example",
+              "problem": "किस खेल में रस्सी चाहिए?",
+              "steps": ["रस्सी के ऊपर से कूदते हैं।"],
+              "answer": "रस्सी कूद",
+              "no_calc": "समझ"
+            },
+            {
+              "type": "example",
+              "problem": "गिल्ली-डंडा में कितनी चीज़ें चाहिए?",
+              "steps": ["एक गिल्ली।", "एक डंडा।"],
+              "answer": "दो",
+              "calc": [
+                {
+                  "expr": "1+1",
+                  "equals": "2"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "खेल में बारी का इंतज़ार करो और हार-जीत दोनों में हँसो।"
+            },
+            {
+              "type": "activity",
+              "title": "खेलो और लिखो",
+              "text": "अपने दोस्तों के साथ खो-खो खेलो। खेल के बाद उसका नाम लिखो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "खेल",
+              "meaning": "मज़े के लिए कुछ करना"
+            },
+            {
+              "term": "टोली",
+              "meaning": "खिलाड़ियों का समूह"
+            }
+          ],
+          "common_mistakes": ["सोचना कि खेल में सिर्फ़ जीतना ज़रूरी है।", "'खो-खो' को 'को-को' लिखना।"],
+          "local_example": "गाँव के मैदान में शाम को बच्चे कबड्डी और खो-खो खेलते हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "किस खेल में रस्सी चाहिए?",
+              "options": [
+                {
+                  "text": "रस्सी कूद",
+                  "correct": true
+                },
+                {
+                  "text": "कबड्डी",
+                  "correct": false
+                }
+              ],
+              "hint": "रस्सी।",
+              "explanation": "रस्सी कूद।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "गिल्ली-डंडा एक खेल है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "गिल्ली और डंडा।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "कब___डी (बीच का अक्षर भरो)",
+              "answer": "ड्",
+              "accept": ["ड", "ड्ड"],
+              "hint": "कबड्डी।",
+              "explanation": "कबड्डी।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा खेल है?",
+              "options": [
+                {
+                  "text": "खो-खो",
+                  "correct": true
+                },
+                {
+                  "text": "रोटी",
+                  "correct": false
+                }
+              ],
+              "hint": "दौड़कर खेलते हैं।",
+              "explanation": "खो-खो।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "खेल में हारने पर रोना चाहिए।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "हँसो।",
+              "explanation": "हार-जीत दोनों में हँसो।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "गेंद से कौन-सा खेल खेलते हैं?",
+              "options": [
+                {
+                  "text": "क्रिकेट",
+                  "correct": true
+                },
+                {
+                  "text": "रस्सी कूद",
+                  "correct": false
+                }
+              ],
+              "hint": "बल्ला और गेंद।",
+              "explanation": "क्रिकेट।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "गिल्ली-___ (खेल का नाम पूरा करो)",
+              "answer": "डंडा",
+              "hint": "लकड़ी।",
+              "explanation": "गिल्ली-डंडा।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "एक ऐसे खेल का नाम लिखो जो मैदान में खेलते हैं।",
+              "answer": "कबड्डी",
+              "accept": ["खो-खो", "क्रिकेट", "फ़ुटबॉल", "गिल्ली-डंडा"],
+              "hint": "गाँव का खेल।",
+              "explanation": "कबड्डी, खो-खो…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "खेल में कौन-सी बात अच्छी है?",
+              "options": [
+                {
+                  "text": "बारी का इंतज़ार करना",
+                  "correct": true
+                },
+                {
+                  "text": "धक्का देना",
+                  "correct": false
+                }
+              ],
+              "hint": "अच्छा खिलाड़ी।",
+              "explanation": "बारी का इंतज़ार।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा खेल अलग है?",
+              "options": [
+                {
+                  "text": "शतरंज",
+                  "correct": true
+                },
+                {
+                  "text": "कबड्डी",
+                  "correct": false
+                },
+                {
+                  "text": "खो-खो",
+                  "correct": false
+                }
+              ],
+              "hint": "कौन-सा बैठकर खेलते हैं?",
+              "explanation": "शतरंज बैठकर खेलते हैं।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "7+7",
+              "equals": "14"
+            }
+          ],
+          "body": {
+            "hi": {
+              "stem": "कबड्डी में दो टोलियाँ होती हैं। हर टोली में 7 खिलाड़ी हों तो कुल कितने खिलाड़ी?",
+              "answer": "14",
+              "hint": "7 + 7।",
+              "explanation": "7 + 7 = 14।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "रस्सी कूद से क्या होता है?",
+              "options": [
+                {
+                  "text": "शरीर मज़बूत होता है",
+                  "correct": true
+                },
+                {
+                  "text": "भूख ख़त्म होती है",
+                  "correct": false
+                }
+              ],
+              "hint": "व्यायाम।",
+              "explanation": "शरीर मज़बूत होता है।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-hindi-kaam-shabd",
+      "title": {
+        "en": "Action words in Hindi",
+        "hi": "काम बताने वाले शब्द",
+        "gu": "ક્રિયા દર્શાવતા શબ્દો (હિન્દી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-hindi-khel-naam"],
+      "lesson": {
+        "hi": {
+          "objectives": ["काम बताने वाले शब्द पहचानना", "निर्देश सुनकर काम करना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "कुछ शब्द काम बताते हैं: **दौड़ना**, **कूदना**, **फेंकना**, **पकड़ना**, **बैठना**, **रुकना**।"
+            },
+            {
+              "type": "example",
+              "problem": "गेंद हाथ में लेने को क्या कहते हैं?",
+              "steps": ["गेंद आई, हमने ली।"],
+              "answer": "पकड़ना",
+              "no_calc": "समझ"
+            },
+            {
+              "type": "example",
+              "problem": "तेज़ी से पैरों से चलने को क्या कहते हैं?",
+              "steps": ["चलने से तेज़।"],
+              "answer": "दौड़ना",
+              "no_calc": "समझ"
+            },
+            {
+              "type": "tip",
+              "text": "हर शब्द पढ़ते समय वह काम करके दिखाओ।"
+            },
+            {
+              "type": "activity",
+              "title": "शिक्षक कहें",
+              "text": "'शिक्षक कहें' खेलो: दौड़ो, रुको, कूदो, बैठो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "दौड़ना",
+              "meaning": "तेज़ चलना"
+            },
+            {
+              "term": "फेंकना",
+              "meaning": "हाथ से दूर भेजना"
+            },
+            {
+              "term": "पकड़ना",
+              "meaning": "हाथ में ले लेना"
+            }
+          ],
+          "common_mistakes": ["'कुर्सी' को काम वाला शब्द समझना। कुर्सी एक चीज़ है।"],
+          "local_example": "खेत में किसान बीज फेंकता (छिड़कता) है और पक्षियों को उड़ाता है।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "कौन-सा काम बताने वाला शब्द है?",
+              "options": [
+                {
+                  "text": "दौड़ना",
+                  "correct": true
+                },
+                {
+                  "text": "पेड़",
+                  "correct": false
+                }
+              ],
+              "hint": "क्या हम यह करते हैं?",
+              "explanation": "दौड़ना काम है।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "गेंद को दूर भेजना…",
+              "options": [
+                {
+                  "text": "फेंकना",
+                  "correct": true
+                },
+                {
+                  "text": "पकड़ना",
+                  "correct": false
+                }
+              ],
+              "hint": "हाथ से दूर।",
+              "explanation": "फेंकना।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "मेंढक ___ है। (कूदता / सोता)",
+              "answer": "कूदता",
+              "hint": "उछलता है।",
+              "explanation": "मेंढक कूदता है।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'बैठना' काम बताने वाला शब्द है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "हम बैठते हैं।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "लाल बत्ती पर हम…",
+              "options": [
+                {
+                  "text": "रुकते हैं",
+                  "correct": true
+                },
+                {
+                  "text": "दौड़ते हैं",
+                  "correct": false
+                }
+              ],
+              "hint": "रुकना।",
+              "explanation": "रुकते हैं।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'कलम' काम बताने वाला शब्द है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "कलम चीज़ है।",
+              "explanation": "कलम एक चीज़ है।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "बच्चे मैदान में ___ हैं। (दौड़ते / पेड़)",
+              "answer": "दौड़ते",
+              "hint": "काम।",
+              "explanation": "दौड़ते हैं।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "'रुकना' का उल्टा क्या है?",
+              "answer": "चलना",
+              "accept": ["दौड़ना", "जाना"],
+              "hint": "हरी बत्ती।",
+              "explanation": "चलना।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा तेज़ है?",
+              "options": [
+                {
+                  "text": "दौड़ना",
+                  "correct": true
+                },
+                {
+                  "text": "चलना",
+                  "correct": false
+                }
+              ],
+              "hint": "तेज़ पैर।",
+              "explanation": "दौड़ना।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "किस वाक्य में काम वाला शब्द है?",
+              "options": [
+                {
+                  "text": "रवि दौड़ता है।",
+                  "correct": true
+                },
+                {
+                  "text": "रवि लंबा है।",
+                  "correct": false
+                }
+              ],
+              "hint": "रवि क्या करता है?",
+              "explanation": "दौड़ता।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "'गेंद ___' — गेंद हाथ में लेने का शब्द लिखो।",
+              "answer": "पकड़ो",
+              "accept": ["पकड़ना", "पकड़"],
+              "hint": "हाथ में।",
+              "explanation": "गेंद पकड़ो।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा काम वाला शब्द नहीं है?",
+              "options": [
+                {
+                  "text": "गेंद",
+                  "correct": true
+                },
+                {
+                  "text": "फेंकना",
+                  "correct": false
+                },
+                {
+                  "text": "कूदना",
+                  "correct": false
+                }
+              ],
+              "hint": "चीज़।",
+              "explanation": "गेंद एक चीज़ है।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-hindi-bina-matra",
+      "title": {
+        "en": "Words without vowel signs",
+        "hi": "बिना मात्रा वाले शब्द",
+        "gu": "માત્રા વગરના શબ્દો (હિન્દી)"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-hindi-varn-m-p-b", "g1-hindi-varn-g-k"],
+      "lesson": {
+        "hi": {
+          "objectives": ["दो-तीन वर्णों के बिना मात्रा वाले शब्द पढ़ना", "वर्ण मिलाकर शब्द बनाना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "बिना मात्रा के भी शब्द बनते हैं।\n\nज + ल = **जल**। क + म + ल = **कमल**। घ + र = **घर**। ब + स = **बस**।"
+            },
+            {
+              "type": "example",
+              "problem": "न + ल = ?",
+              "steps": ["दोनों वर्ण मिलाकर बोलो।"],
+              "answer": "नल",
+              "no_calc": "ध्वनि मिलाना"
+            },
+            {
+              "type": "example",
+              "problem": "क + ल + म = ?",
+              "steps": ["क-ल-म को जल्दी बोलो।"],
+              "answer": "कलम",
+              "no_calc": "ध्वनि मिलाना"
+            },
+            {
+              "type": "tip",
+              "text": "हर वर्ण के नीचे उँगली रखो, ध्वनि बोलो, फिर जल्दी-जल्दी मिलाओ।"
+            },
+            {
+              "type": "activity",
+              "title": "शब्द बनाओ",
+              "text": "कार्ड पर वर्ण लिखो: क, म, ल, ज, घ, र। इन्हें मिलाकर शब्द बनाओ।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "मात्रा",
+              "meaning": "स्वर का चिह्न"
+            },
+            {
+              "term": "शब्द",
+              "meaning": "वर्णों का मेल जिसका अर्थ हो"
+            }
+          ],
+          "common_mistakes": ["वर्णों को अलग-अलग बोलना और मिलाना भूल जाना।", "'घर' को 'गर' पढ़ना।"],
+          "local_example": "गाँव में नल से जल भरते हैं। 'नल' और 'जल' दोनों बिना मात्रा के शब्द हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "ज + ल = ?",
+              "options": [
+                {
+                  "text": "जल",
+                  "correct": true
+                },
+                {
+                  "text": "नल",
+                  "correct": false
+                }
+              ],
+              "hint": "मिलाओ।",
+              "explanation": "जल।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "क + म + ल = ?",
+              "options": [
+                {
+                  "text": "कमल",
+                  "correct": true
+                },
+                {
+                  "text": "कलम",
+                  "correct": false
+                }
+              ],
+              "hint": "क्रम से मिलाओ।",
+              "explanation": "कमल।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "घ + र = ___",
+              "answer": "घर",
+              "hint": "मिलाओ।",
+              "explanation": "घर।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'बस' में कोई मात्रा नहीं है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "ब + स।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "न + ल = ?",
+              "options": [
+                {
+                  "text": "नल",
+                  "correct": true
+                },
+                {
+                  "text": "जल",
+                  "correct": false
+                }
+              ],
+              "hint": "मिलाओ।",
+              "explanation": "नल।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'माँ' बिना मात्रा का शब्द है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "ा की मात्रा है।",
+              "explanation": "माँ में ा मात्रा है।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "ब + स = ___",
+              "answer": "बस",
+              "hint": "सवारी।",
+              "explanation": "बस।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "क + ल + म से कौन-सा शब्द बनता है?",
+              "answer": "कलम",
+              "hint": "लिखने की चीज़।",
+              "explanation": "कलम।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा शब्द बिना मात्रा का है?",
+              "options": [
+                {
+                  "text": "घर",
+                  "correct": true
+                },
+                {
+                  "text": "गाय",
+                  "correct": false
+                }
+              ],
+              "hint": "ा देखो।",
+              "explanation": "घर।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "'कमल' और 'कलम' में क्या फ़र्क़ है?",
+              "options": [
+                {
+                  "text": "म और ल की जगह बदली है",
+                  "correct": true
+                },
+                {
+                  "text": "कोई फ़र्क़ नहीं",
+                  "correct": false
+                }
+              ],
+              "hint": "क्रम देखो।",
+              "explanation": "म और ल की जगह बदली है।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "'नल' में 'न' की जगह 'ज' रखो। नया शब्द?",
+              "answer": "जल",
+              "hint": "ज + ल।",
+              "explanation": "जल।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "किस शब्द में तीन वर्ण हैं?",
+              "options": [
+                {
+                  "text": "कमल",
+                  "correct": true
+                },
+                {
+                  "text": "घर",
+                  "correct": false
+                },
+                {
+                  "text": "बस",
+                  "correct": false
+                }
+              ],
+              "hint": "गिनो।",
+              "explanation": "क-म-ल: तीन।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

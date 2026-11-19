@@ -1,0 +1,1086 @@
+{
+  "key": "g1-hindi-jeev-jantu",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "hindi",
+  "number": 2,
+  "title": {
+    "en": "Animals (Jeev-Jantu)",
+    "hi": "जीव-जंतु",
+    "gu": "જીવ-જંતુ"
+  },
+  "ncert_ref": "सारंगी (हिंदी, कक्षा 1): विषय-आधारित सीखने के प्रतिफल",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "machine",
+    "hi": "original",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "hi",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "hi": {
+      "key_points": [
+        "गाय रँभाती है, कुत्ता भौंकता है, बिल्ली म्याऊँ करती है।",
+        "मुर्गी अंडे देती है; गाय दूध देती है।",
+        "ग और क गले से बोले जाते हैं।",
+        "चिड़िया घोंसले में, गाय गोशाला में, मछली पानी में रहती है।"
+      ],
+      "glossary": [
+        {
+          "term": "जीव-जंतु",
+          "meaning": "जीवित प्राणी"
+        },
+        {
+          "term": "घोंसला",
+          "meaning": "चिड़िया का घर"
+        },
+        {
+          "term": "गोशाला",
+          "meaning": "गायों का घर"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "दूध कौन देती है?",
+          "back": "गाय"
+        },
+        {
+          "front": "अंडे कौन देती है?",
+          "back": "मुर्गी"
+        },
+        {
+          "front": "कुत्ता क्या करता है?",
+          "back": "भौंकता है"
+        },
+        {
+          "front": "कमल किस वर्ण से?",
+          "back": "क"
+        },
+        {
+          "front": "गाय किस वर्ण से?",
+          "back": "ग"
+        },
+        {
+          "front": "चिड़िया का घर?",
+          "back": "घोंसला"
+        },
+        {
+          "front": "मछली कहाँ रहती है?",
+          "back": "पानी में"
+        },
+        {
+          "front": "गाय क्या खाती है?",
+          "back": "घास"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g1-hindi-janvar-naam",
+      "title": {
+        "en": "Animal names in Hindi",
+        "hi": "जानवरों के नाम",
+        "gu": "પ્રાણીઓનાં નામ (હિન્દી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "hi": {
+          "objectives": ["आस-पास के जानवरों के नाम पढ़ना", "जानवर को उसकी बोली से पहचानना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "हमारे आस-पास कई जानवर हैं।\n\n**गाय** रँभाती है। **कुत्ता** भौंकता है। **बिल्ली** म्याऊँ करती है। **बकरी** मैं-मैं करती है। **मुर्गा** कुकड़ूँ-कूँ करता है।"
+            },
+            {
+              "type": "example",
+              "problem": "कौन-सा जानवर म्याऊँ करता है?",
+              "steps": ["छोटा जानवर।", "चूहे पकड़ता है।"],
+              "answer": "बिल्ली",
+              "no_calc": "शब्द पहचान"
+            },
+            {
+              "type": "example",
+              "problem": "सुबह कुकड़ूँ-कूँ कौन करता है?",
+              "steps": ["गाँव में सुबह जगाता है।"],
+              "answer": "मुर्गा",
+              "no_calc": "शब्द पहचान"
+            },
+            {
+              "type": "tip",
+              "text": "जानवर की बोली निकालो और दोस्त से उसका नाम पूछो।"
+            },
+            {
+              "type": "activity",
+              "title": "चित्र बनाओ",
+              "text": "अपने पसंदीदा जानवर का चित्र बनाओ और नीचे उसका नाम लिखो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "गाय",
+              "meaning": "दूध देती है"
+            },
+            {
+              "term": "मुर्गी",
+              "meaning": "अंडे देती है"
+            },
+            {
+              "term": "कुत्ता",
+              "meaning": "घर की रखवाली करता है"
+            }
+          ],
+          "common_mistakes": ["मुर्गा और मुर्गी में उलझना। अंडे मुर्गी देती है।", "हर पक्षी को चिड़िया कहना।"],
+          "local_example": "गाँव के आँगन में गाय, बकरी, मुर्गी और कुत्ता सब दिख जाते हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "कौन दूध देती है?",
+              "options": [
+                {
+                  "text": "गाय",
+                  "correct": true
+                },
+                {
+                  "text": "बिल्ली",
+                  "correct": false
+                },
+                {
+                  "text": "मुर्गी",
+                  "correct": false
+                }
+              ],
+              "hint": "बड़ी, सींग वाली।",
+              "explanation": "गाय दूध देती है।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "कुत्ता क्या करता है?",
+              "options": [
+                {
+                  "text": "भौंकता है",
+                  "correct": true
+                },
+                {
+                  "text": "म्याऊँ करता है",
+                  "correct": false
+                }
+              ],
+              "hint": "भौं-भौं।",
+              "explanation": "कुत्ता भौंकता है।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "बकरी ___ करती है।",
+              "answer": "मैं-मैं",
+              "accept": ["में-में", "मैं मैं"],
+              "hint": "उसकी बोली।",
+              "explanation": "बकरी मैं-मैं करती है।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "बिल्ली म्याऊँ करती है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "छोटा जानवर।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "अंडे कौन देती है?",
+              "options": [
+                {
+                  "text": "मुर्गी",
+                  "correct": true
+                },
+                {
+                  "text": "गाय",
+                  "correct": false
+                }
+              ],
+              "hint": "पंख वाली।",
+              "explanation": "मुर्गी।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "गाय भौंकती है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "गाय रँभाती है।",
+              "explanation": "कुत्ता भौंकता है।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "सुबह ___ बाँग देता है।",
+              "answer": "मुर्गा",
+              "hint": "कुकड़ूँ-कूँ।",
+              "explanation": "मुर्गा।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "घर की रखवाली कौन-सा जानवर करता है?",
+              "answer": "कुत्ता",
+              "hint": "भौंकता है।",
+              "explanation": "कुत्ता।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "इनमें से जानवर कौन-सा है?",
+              "options": [
+                {
+                  "text": "बकरी",
+                  "correct": true
+                },
+                {
+                  "text": "कुर्सी",
+                  "correct": false
+                },
+                {
+                  "text": "कलम",
+                  "correct": false
+                }
+              ],
+              "hint": "क्या वह जीवित है?",
+              "explanation": "बकरी जानवर है।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा अलग है?",
+              "options": [
+                {
+                  "text": "मछली",
+                  "correct": true
+                },
+                {
+                  "text": "गाय",
+                  "correct": false
+                },
+                {
+                  "text": "बकरी",
+                  "correct": false
+                }
+              ],
+              "hint": "कहाँ रहती है?",
+              "explanation": "मछली पानी में रहती है।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "अक्षर गिनना",
+          "body": {
+            "hi": {
+              "stem": "'गाय' शब्द में कितने अक्षर हैं?",
+              "answer": "2",
+              "accept": ["दो"],
+              "hint": "गा + य।",
+              "explanation": "2 अक्षर।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "बिल्ली ___ पकड़ती है।",
+              "answer": "चूहे",
+              "accept": ["चूहा"],
+              "hint": "छोटे जीव।",
+              "explanation": "बिल्ली चूहे पकड़ती है।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-hindi-varn-g-k",
+      "title": {
+        "en": "Hindi letters ग, क",
+        "hi": "वर्ण: ग, क",
+        "gu": "હિન્દી અક્ષર ग, क"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-hindi-varn-m-p-b"],
+      "lesson": {
+        "hi": {
+          "objectives": ["ग और क की ध्वनि पहचानना", "इन वर्णों से शब्द बनाना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**ग** से **ग**ाय, **ग**मला।\n**क** से **क**बूतर, **क**मल।\n\nग और क गले से बोले जाते हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "'कमल' की पहली ध्वनि?",
+              "steps": ["क-म-ल।"],
+              "answer": "क",
+              "no_calc": "ध्वनि पहचान"
+            },
+            {
+              "type": "example",
+              "problem": "'गमला' किस वर्ण से शुरू होता है?",
+              "steps": ["ग-म-ला।"],
+              "answer": "ग",
+              "no_calc": "ध्वनि पहचान"
+            },
+            {
+              "type": "tip",
+              "text": "क में हवा हल्की, ग में आवाज़ भारी लगती है। बोलकर फ़र्क़ सुनो।"
+            },
+            {
+              "type": "activity",
+              "title": "चीज़ें ढूँढो",
+              "text": "घर में क और ग से शुरू होने वाली दो-दो चीज़ें ढूँढो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "कबूतर",
+              "meaning": "एक पक्षी"
+            },
+            {
+              "term": "गमला",
+              "meaning": "जिसमें पौधा लगता है"
+            }
+          ],
+          "common_mistakes": ["क और ग को एक जैसा बोलना।", "क को फ से उलझाना (दोनों में मिलती रेखाएँ हैं)।"],
+          "local_example": "किसान खेत में कद्दू (क) और गन्ना (ग) उगाते हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "'गाय' किस वर्ण से शुरू होता है?",
+              "options": [
+                {
+                  "text": "ग",
+                  "correct": true
+                },
+                {
+                  "text": "क",
+                  "correct": false
+                }
+              ],
+              "hint": "ग-ाय।",
+              "explanation": "ग।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "कौन-सा शब्द क से शुरू होता है?",
+              "options": [
+                {
+                  "text": "कबूतर",
+                  "correct": true
+                },
+                {
+                  "text": "गमला",
+                  "correct": false
+                }
+              ],
+              "hint": "पक्षी।",
+              "explanation": "कबूतर।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "___मल (पहला वर्ण)",
+              "answer": "क",
+              "hint": "पानी में खिलने वाला फूल।",
+              "explanation": "कमल।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'गन्ना' ग से शुरू होता है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "धीरे बोलो।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'कद्दू' किससे शुरू होता है?",
+              "options": [
+                {
+                  "text": "क",
+                  "correct": true
+                },
+                {
+                  "text": "ग",
+                  "correct": false
+                }
+              ],
+              "hint": "क-द्दू।",
+              "explanation": "क।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'कमल' ग से शुरू होता है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "क-म-ल।",
+              "explanation": "क से।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "___मला (पहला वर्ण)",
+              "answer": "ग",
+              "hint": "पौधा लगता है।",
+              "explanation": "गमला।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "क से शुरू होने वाला एक शब्द लिखो।",
+              "answer": "कमल",
+              "accept": ["कबूतर", "कद्दू", "किताब", "केला", "कलम", "कौआ"],
+              "hint": "फूल या पक्षी।",
+              "explanation": "कमल, कबूतर, कद्दू…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "किन दो शब्दों की पहली ध्वनि एक है?",
+              "options": [
+                {
+                  "text": "गाय और गन्ना",
+                  "correct": true
+                },
+                {
+                  "text": "गाय और कमल",
+                  "correct": false
+                }
+              ],
+              "hint": "पहली ध्वनि।",
+              "explanation": "दोनों ग से।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा शब्द क से शुरू नहीं होता?",
+              "options": [
+                {
+                  "text": "गमला",
+                  "correct": true
+                },
+                {
+                  "text": "केला",
+                  "correct": false
+                },
+                {
+                  "text": "कलम",
+                  "correct": false
+                }
+              ],
+              "hint": "पहली ध्वनि।",
+              "explanation": "गमला ग से।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "'केला' का पहला वर्ण लिखो।",
+              "answer": "क",
+              "hint": "के = क + े।",
+              "explanation": "क।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "'कौआ' और 'कबूतर' में क्या समान है?",
+              "options": [
+                {
+                  "text": "दोनों क से शुरू होते हैं",
+                  "correct": true
+                },
+                {
+                  "text": "दोनों फूल हैं",
+                  "correct": false
+                }
+              ],
+              "hint": "पहला वर्ण।",
+              "explanation": "दोनों क से शुरू होते हैं; दोनों पक्षी हैं।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-hindi-janvar-ghar-khana",
+      "title": {
+        "en": "Where animals live and what they eat",
+        "hi": "जानवर कहाँ रहते हैं, क्या खाते हैं",
+        "gu": "પ્રાણીઓ ક્યાં રહે છે, શું ખાય છે (હિન્દી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-hindi-janvar-naam"],
+      "lesson": {
+        "hi": {
+          "objectives": ["जानवरों के घर के नाम बताना", "जानवर क्या खाते हैं, यह बताना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "हर जानवर का घर होता है।\n\nचिड़िया **घोंसले** में रहती है। गाय **गोशाला** में रहती है। मछली **पानी** में रहती है। शेर **जंगल** में रहता है।"
+            },
+            {
+              "type": "text",
+              "title": "भोजन",
+              "text": "गाय और बकरी **घास** खाती हैं। बिल्ली **दूध** पीती है। चिड़िया **दाना** खाती है।"
+            },
+            {
+              "type": "example",
+              "problem": "चिड़िया कहाँ रहती है?",
+              "steps": ["वह पेड़ पर तिनकों से घर बनाती है।"],
+              "answer": "घोंसले में",
+              "no_calc": "समझ"
+            },
+            {
+              "type": "example",
+              "problem": "गाय क्या खाती है?",
+              "steps": ["खेत में चरती है।"],
+              "answer": "घास",
+              "no_calc": "समझ"
+            },
+            {
+              "type": "activity",
+              "title": "पक्षियों के लिए पानी",
+              "text": "गर्मी में छत पर पक्षियों के लिए पानी का बर्तन रखो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "घोंसला",
+              "meaning": "चिड़िया का घर"
+            },
+            {
+              "term": "गोशाला",
+              "meaning": "गायों का घर"
+            },
+            {
+              "term": "चरना",
+              "meaning": "घास खाना"
+            }
+          ],
+          "common_mistakes": ["सोचना कि मछली ज़मीन पर रह सकती है।", "सोचना कि सभी जानवर घास खाते हैं।"],
+          "local_example": "गाँव में शाम को गाएँ खेतों से चरकर गोशाला लौटती हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "मछली कहाँ रहती है?",
+              "options": [
+                {
+                  "text": "पानी में",
+                  "correct": true
+                },
+                {
+                  "text": "पेड़ पर",
+                  "correct": false
+                }
+              ],
+              "hint": "तैरती है।",
+              "explanation": "पानी में।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "चिड़िया का घर क्या कहलाता है?",
+              "options": [
+                {
+                  "text": "घोंसला",
+                  "correct": true
+                },
+                {
+                  "text": "गोशाला",
+                  "correct": false
+                }
+              ],
+              "hint": "तिनकों से बना।",
+              "explanation": "घोंसला।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "गाय ___ खाती है।",
+              "answer": "घास",
+              "hint": "खेत में।",
+              "explanation": "घास।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "शेर जंगल में रहता है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "बड़ा जंगली जानवर।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "बिल्ली क्या पीती है?",
+              "options": [
+                {
+                  "text": "दूध",
+                  "correct": true
+                },
+                {
+                  "text": "तेल",
+                  "correct": false
+                }
+              ],
+              "hint": "सफ़ेद।",
+              "explanation": "दूध।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "मछली पेड़ पर रहती है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "पानी।",
+              "explanation": "मछली पानी में रहती है।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "गायें ___ में रहती हैं।",
+              "answer": "गोशाला",
+              "accept": ["गौशाला"],
+              "hint": "गायों का घर।",
+              "explanation": "गोशाला।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "चिड़िया क्या खाती है?",
+              "answer": "दाना",
+              "accept": ["दाने", "अनाज", "कीड़े"],
+              "hint": "छोटे बीज।",
+              "explanation": "दाना।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "बकरी क्या खाती है?",
+              "options": [
+                {
+                  "text": "घास और पत्ते",
+                  "correct": true
+                },
+                {
+                  "text": "मछली",
+                  "correct": false
+                }
+              ],
+              "hint": "गाय जैसा।",
+              "explanation": "घास और पत्ते।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "गर्मी में पक्षियों के लिए हम क्या कर सकते हैं?",
+              "options": [
+                {
+                  "text": "पानी रखना",
+                  "correct": true
+                },
+                {
+                  "text": "घोंसले तोड़ना",
+                  "correct": false
+                }
+              ],
+              "hint": "उन्हें प्यास लगती है।",
+              "explanation": "पानी रखना।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "शेर कहाँ रहता है?",
+              "answer": "जंगल",
+              "accept": ["जंगल में"],
+              "hint": "बड़े पेड़ों वाली जगह।",
+              "explanation": "जंगल में।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा जोड़ा सही है?",
+              "options": [
+                {
+                  "text": "मछली — पानी",
+                  "correct": true
+                },
+                {
+                  "text": "गाय — घोंसला",
+                  "correct": false
+                }
+              ],
+              "hint": "घर मिलाओ।",
+              "explanation": "मछली पानी में रहती है।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

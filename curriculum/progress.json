@@ -3,9 +3,9 @@
   "updated": "2026-11-19",
   "order": "Classes 1–2, then 3–5, 6–8, 9–10, 11–12; one class + one subject per batch",
   "planned_chapters": 634,
-  "done_count": 15,
+  "done_count": 19,
   "legacy_count": 57,
-  "pending_count": 562,
+  "pending_count": 558,
   "batches": [
     {
       "batch": "Class 1 Mathematics",
@@ -13,6 +13,10 @@
     },
     {
       "batch": "Class 1 English",
+      "date": "2026-11-19"
+    },
+    {
+      "batch": "Class 1 Hindi",
       "date": "2026-11-19"
     }
   ],
@@ -146,6 +150,42 @@
       "schema_version": 2,
       "languages": [
         "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g1-hindi-parivar",
+      "schema_version": 2,
+      "languages": [
+        "hi"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g1-hindi-jeev-jantu",
+      "schema_version": 2,
+      "languages": [
+        "hi"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g1-hindi-khel-kood",
+      "schema_version": 2,
+      "languages": [
+        "hi"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g1-hindi-hamari-duniya",
+      "schema_version": 2,
+      "languages": [
+        "hi"
       ],
       "concepts": 3,
       "questions": 36
@@ -310,10 +350,6 @@
     "g12-physics-electric-charges-fields"
   ],
   "pending": [
-    "g1-hindi-parivar",
-    "g1-hindi-jeev-jantu",
-    "g1-hindi-khel-kood",
-    "g1-hindi-hamari-duniya",
     "g2-english-my-family-and-me",
     "g2-english-life-around-us",
     "g2-english-going-places",

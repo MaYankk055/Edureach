@@ -1,0 +1,1086 @@
+{
+  "key": "g1-hindi-hamari-duniya",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "hindi",
+  "number": 4,
+  "title": {
+    "en": "Our World (Hamari Duniya)",
+    "hi": "हमारी दुनिया",
+    "gu": "આપણી દુનિયા"
+  },
+  "ncert_ref": "सारंगी (हिंदी, कक्षा 1): विषय-आधारित सीखने के प्रतिफल",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "machine",
+    "hi": "original",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "hi",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "hi": {
+      "key_points": [
+        "सूरज दिन में चमकता है; रात में चाँद और तारे दिखते हैं।",
+        "बारिश बादलों से होती है।",
+        "रंग: लाल टमाटर, पीला केला, हरा पत्ता, नीला आसमान।",
+        "ा आ की मात्रा है: नाना, काका, राजा।"
+      ],
+      "glossary": [
+        {
+          "term": "बादल",
+          "meaning": "जिनसे बारिश होती है"
+        },
+        {
+          "term": "रंग",
+          "meaning": "जैसे लाल, हरा"
+        },
+        {
+          "term": "तुक",
+          "meaning": "मिलती ध्वनि"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "दिन में क्या चमकता है?",
+          "back": "सूरज"
+        },
+        {
+          "front": "बारिश किससे?",
+          "back": "बादल"
+        },
+        {
+          "front": "टमाटर का रंग?",
+          "back": "लाल"
+        },
+        {
+          "front": "पत्ते का रंग?",
+          "back": "हरा"
+        },
+        {
+          "front": "आया से तुक?",
+          "back": "लाया"
+        },
+        {
+          "front": "र + ा + ज + ा?",
+          "back": "राजा"
+        },
+        {
+          "front": "कविता में कौन गाती है?",
+          "back": "चिड़िया"
+        },
+        {
+          "front": "रात में क्या दिखता है?",
+          "back": "चाँद और तारे"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g1-hindi-aaspaas",
+      "title": {
+        "en": "Things around us",
+        "hi": "हमारे आस-पास",
+        "gu": "આપણી આસપાસ (હિન્દી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "hi": {
+          "objectives": ["आस-पास की चीज़ों के नाम पढ़ना", "दिन और रात की चीज़ें पहचानना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "हमारी दुनिया में **सूरज**, **चाँद**, **तारे**, **बादल**, **पेड़** और **नदी** हैं।\n\nदिन में सूरज चमकता है। रात में चाँद और तारे दिखते हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "रात में आसमान में क्या दिखता है?",
+              "steps": ["अँधेरा होता है।", "चमकती रोशनी।"],
+              "answer": "चाँद और तारे",
+              "no_calc": "समझ"
+            },
+            {
+              "type": "example",
+              "problem": "बारिश कहाँ से आती है?",
+              "steps": ["आसमान में काले…"],
+              "answer": "बादलों से",
+              "no_calc": "समझ"
+            },
+            {
+              "type": "tip",
+              "text": "आसमान की चीज़ें और ज़मीन की चीज़ें अलग-अलग सूची में लिखो।"
+            },
+            {
+              "type": "activity",
+              "title": "तारे गिनो",
+              "text": "रात को आसमान देखो। कितने तारे गिन पाए?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "सूरज",
+              "meaning": "दिन में रोशनी देता है"
+            },
+            {
+              "term": "बादल",
+              "meaning": "जिनसे बारिश होती है"
+            },
+            {
+              "term": "नदी",
+              "meaning": "बहता हुआ पानी"
+            }
+          ],
+          "common_mistakes": ["सोचना कि सूरज रात में भी दिखता है।"],
+          "local_example": "बरसात में काले बादल आते हैं, खेतों में पानी भरता है और किसान ख़ुश होते हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "दिन में क्या चमकता है?",
+              "options": [
+                {
+                  "text": "सूरज",
+                  "correct": true
+                },
+                {
+                  "text": "चाँद",
+                  "correct": false
+                }
+              ],
+              "hint": "बहुत गर्म।",
+              "explanation": "सूरज।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "बारिश किससे होती है?",
+              "options": [
+                {
+                  "text": "बादल",
+                  "correct": true
+                },
+                {
+                  "text": "पेड़",
+                  "correct": false
+                }
+              ],
+              "hint": "आसमान में।",
+              "explanation": "बादल।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "रात में ___ और तारे दिखते हैं।",
+              "answer": "चाँद",
+              "accept": ["चन्द्रमा"],
+              "hint": "गोल और सफ़ेद।",
+              "explanation": "चाँद।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "नदी में पानी बहता है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "बहता पानी।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "कौन ज़मीन पर उगता है?",
+              "options": [
+                {
+                  "text": "पेड़",
+                  "correct": true
+                },
+                {
+                  "text": "तारा",
+                  "correct": false
+                }
+              ],
+              "hint": "जड़ें।",
+              "explanation": "पेड़।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "सूरज रात में चमकता है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "रात में अँधेरा।",
+              "explanation": "सूरज दिन में चमकता है।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "बहते हुए पानी को ___ कहते हैं।",
+              "answer": "नदी",
+              "hint": "गंगा एक…",
+              "explanation": "नदी।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "आसमान की एक चीज़ का नाम लिखो।",
+              "answer": "सूरज",
+              "accept": ["चाँद", "तारे", "तारा", "बादल"],
+              "hint": "ऊपर देखो।",
+              "explanation": "सूरज, चाँद, तारे, बादल।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "बरसात में किसान क्यों ख़ुश होते हैं?",
+              "options": [
+                {
+                  "text": "खेतों को पानी मिलता है",
+                  "correct": true
+                },
+                {
+                  "text": "स्कूल बंद होता है",
+                  "correct": false
+                }
+              ],
+              "hint": "फ़सल को क्या चाहिए?",
+              "explanation": "खेतों को पानी।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कौन-सी चीज़ अलग है?",
+              "options": [
+                {
+                  "text": "पत्थर",
+                  "correct": true
+                },
+                {
+                  "text": "सूरज",
+                  "correct": false
+                },
+                {
+                  "text": "चाँद",
+                  "correct": false
+                }
+              ],
+              "hint": "आसमान या ज़मीन?",
+              "explanation": "पत्थर ज़मीन पर है।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "वर्ण गिनना",
+          "body": {
+            "hi": {
+              "stem": "'बादल' शब्द में कितने वर्ण हैं? (मात्रा को अलग मत गिनो)",
+              "answer": "3",
+              "accept": ["तीन"],
+              "hint": "बा-द-ल।",
+              "explanation": "ब, द, ल: 3।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "सूरज न हो तो क्या होगा?",
+              "options": [
+                {
+                  "text": "रोशनी और गर्मी नहीं मिलेगी",
+                  "correct": true
+                },
+                {
+                  "text": "कुछ नहीं बदलेगा",
+                  "correct": false
+                }
+              ],
+              "hint": "सूरज क्या देता है?",
+              "explanation": "सूरज रोशनी और गर्मी देता है।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-hindi-rang",
+      "title": {
+        "en": "Colours in Hindi",
+        "hi": "रंग",
+        "gu": "રંગો (હિન્દી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-hindi-aaspaas"],
+      "lesson": {
+        "hi": {
+          "objectives": ["रंगों के नाम पढ़ना", "चीज़ों को उनके रंग से पहचानना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "दुनिया रंगों से भरी है।\n\n**लाल** टमाटर। **पीला** केला। **हरा** पत्ता। **नीला** आसमान। **सफ़ेद** दूध। **काला** बादल।"
+            },
+            {
+              "type": "example",
+              "problem": "पत्ते का रंग क्या है?",
+              "steps": ["पेड़ के पत्ते।"],
+              "answer": "हरा",
+              "no_calc": "समझ"
+            },
+            {
+              "type": "example",
+              "problem": "दूध किस रंग का होता है?",
+              "steps": ["गिलास में दूध।"],
+              "answer": "सफ़ेद",
+              "no_calc": "समझ"
+            },
+            {
+              "type": "tip",
+              "text": "हर रंग के लिए घर की एक चीज़ याद रखो।"
+            },
+            {
+              "type": "activity",
+              "title": "रंग ढूँढो",
+              "text": "घर में लाल, पीली और हरी एक-एक चीज़ ढूँढो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "रंग",
+              "meaning": "चीज़ें कैसी दिखती हैं, जैसे लाल या हरा"
+            }
+          ],
+          "common_mistakes": ["पका और कच्चा आम एक रंग का समझना। कच्चा आम हरा, पका पीला होता है।"],
+          "local_example": "सरसों के खेत पीले फूलों से भर जाते हैं, और धान के खेत हरे दिखते हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "टमाटर का रंग?",
+              "options": [
+                {
+                  "text": "लाल",
+                  "correct": true
+                },
+                {
+                  "text": "नीला",
+                  "correct": false
+                }
+              ],
+              "hint": "पका टमाटर।",
+              "explanation": "लाल।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "आसमान का रंग?",
+              "options": [
+                {
+                  "text": "नीला",
+                  "correct": true
+                },
+                {
+                  "text": "काला",
+                  "correct": false
+                }
+              ],
+              "hint": "दिन में।",
+              "explanation": "नीला।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "केला ___ होता है।",
+              "answer": "पीला",
+              "hint": "पका केला।",
+              "explanation": "पीला।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "पत्ते हरे होते हैं।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "पेड़।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "दूध का रंग?",
+              "options": [
+                {
+                  "text": "सफ़ेद",
+                  "correct": true
+                },
+                {
+                  "text": "लाल",
+                  "correct": false
+                }
+              ],
+              "hint": "गिलास।",
+              "explanation": "सफ़ेद।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "कोयला सफ़ेद होता है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "रसोई का कोयला।",
+              "explanation": "कोयला काला होता है।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "बरसात के बादल ___ होते हैं।",
+              "answer": "काले",
+              "accept": ["काला"],
+              "hint": "गहरे।",
+              "explanation": "काले।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "सरसों के फूल किस रंग के होते हैं?",
+              "answer": "पीले",
+              "accept": ["पीला"],
+              "hint": "खेत।",
+              "explanation": "पीले।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "कच्चा आम किस रंग का होता है?",
+              "options": [
+                {
+                  "text": "हरा",
+                  "correct": true
+                },
+                {
+                  "text": "नीला",
+                  "correct": false
+                }
+              ],
+              "hint": "पेड़ पर कच्चा।",
+              "explanation": "हरा।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा जोड़ा ग़लत है?",
+              "options": [
+                {
+                  "text": "दूध — काला",
+                  "correct": true
+                },
+                {
+                  "text": "केला — पीला",
+                  "correct": false
+                }
+              ],
+              "hint": "मिलाकर देखो।",
+              "explanation": "दूध सफ़ेद होता है।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "धान के खेत किस रंग के दिखते हैं?",
+              "answer": "हरे",
+              "accept": ["हरा"],
+              "hint": "पौधे।",
+              "explanation": "हरे।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "पका आम किस रंग का होता है?",
+              "options": [
+                {
+                  "text": "पीला",
+                  "correct": true
+                },
+                {
+                  "text": "नीला",
+                  "correct": false
+                }
+              ],
+              "hint": "मीठा आम।",
+              "explanation": "पीला।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-hindi-kavita-suraj",
+      "title": {
+        "en": "A poem and the आ sign",
+        "hi": "कविता: सूरज आया (ा की मात्रा)",
+        "gu": "કવિતા: सूरज आया (ા માત્રા)"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-hindi-bina-matra"],
+      "lesson": {
+        "hi": {
+          "objectives": ["एक छोटी कविता पढ़ना", "ा की मात्रा वाले शब्द पहचानना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "यह कविता EduReach के लिए लिखी गई है:\n\nसूरज आया, उजियाला लाया,\nपेड़ों ने सिर हिलाया।\nचिड़िया गाए, गाय रँभाए,\nसब ने मिलकर दिन मनाया।"
+            },
+            {
+              "type": "text",
+              "title": "ा की मात्रा",
+              "text": "**ा** आ की मात्रा है। आया, लाया, गाए, नाना, काका, राजा में ा है।"
+            },
+            {
+              "type": "example",
+              "problem": "कविता में 'आया' से कौन-सा शब्द मेल खाता है?",
+              "steps": ["पहली पंक्ति का अंत देखो।"],
+              "answer": "लाया",
+              "no_calc": "पढ़ना"
+            },
+            {
+              "type": "example",
+              "problem": "क + ा + क + ा = ?",
+              "steps": ["का + का।"],
+              "answer": "काका",
+              "no_calc": "ध्वनि मिलाना"
+            },
+            {
+              "type": "activity",
+              "title": "ताली के साथ गाओ",
+              "text": "कविता को ताली बजाकर गाओ।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "कविता",
+              "meaning": "छोटी पंक्तियाँ जिनमें अक्सर तुक होती है"
+            },
+            {
+              "term": "तुक",
+              "meaning": "पंक्ति के अंत की मिलती ध्वनि"
+            },
+            {
+              "term": "ा",
+              "meaning": "आ की मात्रा"
+            }
+          ],
+          "common_mistakes": ["ा की मात्रा को अलग अक्षर समझना। यह वर्ण के साथ जुड़ती है।"],
+          "local_example": "गाँव में सुबह सूरज निकलते ही चिड़ियाँ गाती हैं और गायें खेतों की ओर जाती हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "कविता में कौन आया?",
+              "options": [
+                {
+                  "text": "सूरज",
+                  "correct": true
+                },
+                {
+                  "text": "चाँद",
+                  "correct": false
+                }
+              ],
+              "hint": "पहली पंक्ति।",
+              "explanation": "सूरज।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "'आया' और ___ में तुक है।",
+              "options": [
+                {
+                  "text": "लाया",
+                  "correct": true
+                },
+                {
+                  "text": "पेड़",
+                  "correct": false
+                }
+              ],
+              "hint": "पहली पंक्ति।",
+              "explanation": "आया–लाया।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "र + ा + ज + ा = ___",
+              "answer": "राजा",
+              "hint": "मिलाओ।",
+              "explanation": "राजा।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "कविता में चिड़िया गाती है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "तीसरी पंक्ति।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "पेड़ों ने क्या किया?",
+              "options": [
+                {
+                  "text": "सिर हिलाया",
+                  "correct": true
+                },
+                {
+                  "text": "पानी पिया",
+                  "correct": false
+                }
+              ],
+              "hint": "दूसरी पंक्ति।",
+              "explanation": "सिर हिलाया।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'नाना' में ा की मात्रा है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "ना + ना।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "गाय ___। (कविता से)",
+              "answer": "रँभाए",
+              "accept": ["रंभाए", "रँभाती"],
+              "hint": "तीसरी पंक्ति।",
+              "explanation": "गाय रँभाए।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "ा की मात्रा वाला एक शब्द लिखो।",
+              "answer": "नाना",
+              "accept": ["काका", "राजा", "आम", "माला", "दादा", "पापा"],
+              "hint": "ना + ना।",
+              "explanation": "नाना, काका, राजा, आम…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "कविता किस समय की है?",
+              "options": [
+                {
+                  "text": "सुबह",
+                  "correct": true
+                },
+                {
+                  "text": "रात",
+                  "correct": false
+                }
+              ],
+              "hint": "सूरज आया।",
+              "explanation": "सुबह।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कविता में कौन-सा जानवर है?",
+              "options": [
+                {
+                  "text": "गाय",
+                  "correct": true
+                },
+                {
+                  "text": "शेर",
+                  "correct": false
+                }
+              ],
+              "hint": "तीसरी पंक्ति।",
+              "explanation": "गाय।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "पंक्तियाँ गिनना",
+          "body": {
+            "hi": {
+              "stem": "कविता में कितनी पंक्तियाँ हैं?",
+              "answer": "4",
+              "accept": ["चार"],
+              "hint": "गिनो।",
+              "explanation": "4 पंक्तियाँ।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "किस शब्द में ा की मात्रा नहीं है?",
+              "options": [
+                {
+                  "text": "घर",
+                  "correct": true
+                },
+                {
+                  "text": "आया",
+                  "correct": false
+                },
+                {
+                  "text": "लाया",
+                  "correct": false
+                }
+              ],
+              "hint": "ा खोजो।",
+              "explanation": "घर में ा नहीं है।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}
