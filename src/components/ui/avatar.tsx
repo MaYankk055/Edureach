@@ -1,19 +1,23 @@
 import {
   Bird,
+  Cat,
   Fish,
   Flower2,
   Leaf,
-  Moon,
+  Rabbit,
   Star,
-  Sun,
   TreePine,
   type LucideIcon,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
+/**
+ * Keys are stored in profiles, so they never change. "sun" and "moon" now draw a cat and a
+ * rabbit: a sun or moon next to the dark-mode switch looked like part of it.
+ */
 export const AVATAR_ICONS: Record<string, LucideIcon> = {
-  sun: Sun,
-  moon: Moon,
+  sun: Cat,
+  moon: Rabbit,
   star: Star,
   leaf: Leaf,
   fish: Fish,
@@ -49,7 +53,7 @@ export function Avatar({
   size?: keyof typeof SIZES;
   className?: string;
 }) {
-  const Icon = AVATAR_ICONS[avatar] ?? Sun;
+  const Icon = AVATAR_ICONS[avatar] ?? Cat;
   return (
     <span
       aria-hidden
