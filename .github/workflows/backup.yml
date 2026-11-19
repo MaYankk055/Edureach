@@ -52,7 +52,7 @@ jobs:
           gpg --batch --yes --pinentry-mode loopback --passphrase "$PASS" \
               --symmetric --cipher-algo AES256 -o backup.tgz.gpg backup.tgz
           rm -rf dump backup.tgz
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: edureach-db-${{ github.run_id }}
           path: backup.tgz.gpg
