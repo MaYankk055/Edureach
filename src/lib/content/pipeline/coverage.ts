@@ -53,7 +53,7 @@ export async function queryCoverage(db: PGlite): Promise<CoverageRow[]> {
 
 const pct = (n: number, d: number) => (d ? `${Math.round((100 * n) / d)} %` : "–");
 
-/** Markdown coverage report (docs/coverage.md). */
+/** Markdown coverage report (docs/content/coverage.md). */
 export function renderCoverage(rows: CoverageRow[], curriculum: Curriculum, date: string): string {
   const names = new Map(curriculum.subjects.map((s) => [`${s.grade}:${s.code}`, s.name.en]));
   const groups = new Map<string, CoverageRow[]>();

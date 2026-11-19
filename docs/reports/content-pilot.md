@@ -55,7 +55,7 @@ empty until reference text is added). During the pilot the gates caught 8 real p
 ## Known issues to decide
 
 1. **Class 8 "Force and Pressure" is from the older textbook.** The current NCERT book (Curiosity 8)
-   may not have a chapter by that name; see [curriculum_discrepancies.md](../../curriculum_discrepancies.md) §1.
+   may not have a chapter by that name; see [curriculum/discrepancies.md](../../curriculum/discrepancies.md) §1.
 2. **Short-answer questions** are marked by matching the typed answer (with accepted alternatives), so
    they are written to have a one-word or one-number answer. Open-ended answers would need AI or teacher marking.
 3. **Class 2** uses dot, square and number-line diagrams drawn by the app; there are no picture

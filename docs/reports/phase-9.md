@@ -11,17 +11,17 @@ Date: 2026-11-19
 
 ## Documents
 
-| Document                                                            | For                                                                                                                                                        |
-| ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [evaluation/pilot-plan.md](../evaluation/pilot-plan.md)             | 4-week supervised pilot: questions Q1–Q6, design, consent and ethics, procedure, usability tasks, data collected, risks                                    |
-| [evaluation/rubrics.md](../evaluation/rubrics.md)                   | R1 task success, R2 AI answer quality (with inter-rater check), R3 content quality (the approval checklist), R4 child questionnaire and SUS, R5 interviews |
-| [evaluation/results-template.md](../evaluation/results-template.md) | Tables to fill in after the pilot                                                                                                                          |
-| [guides/learner-and-parent.md](../guides/learner-and-parent.md)     | Learners and parents: setup, learning, study tools, offline, consent and privacy                                                                           |
-| [guides/teacher.md](../guides/teacher.md)                           | Teachers: classes, codes, dashboard, heatmap, practice sets, CSV                                                                                           |
-| [guides/admin-and-reviewer.md](../guides/admin-and-reviewer.md)     | Roles, content review, admin screen, operations                                                                                                            |
-| [api.md](../api.md)                                                 | HTTP endpoints and database functions                                                                                                                      |
-| [limitations-and-roadmap.md](../limitations-and-roadmap.md)         | What the MVP doesn't do, and what comes next                                                                                                               |
-| [deployment.md](../deployment.md), [security.md](../security.md)    | Operations and the security review (phases 7–8)                                                                                                            |
+| Document                                                                               | For                                                                                                                                                        |
+| -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [evaluation/pilot-plan.md](../evaluation/pilot-plan.md)                                | 4-week supervised pilot: questions Q1–Q6, design, consent and ethics, procedure, usability tasks, data collected, risks                                    |
+| [evaluation/rubrics.md](../evaluation/rubrics.md)                                      | R1 task success, R2 AI answer quality (with inter-rater check), R3 content quality (the approval checklist), R4 child questionnaire and SUS, R5 interviews |
+| [evaluation/results-template.md](../evaluation/results-template.md)                    | Tables to fill in after the pilot                                                                                                                          |
+| [guides/learner-and-parent.md](../guides/learner-and-parent.md)                        | Learners and parents: setup, learning, study tools, offline, consent and privacy                                                                           |
+| [guides/teacher.md](../guides/teacher.md)                                              | Teachers: classes, codes, dashboard, heatmap, practice sets, CSV                                                                                           |
+| [guides/admin-and-reviewer.md](../guides/admin-and-reviewer.md)                        | Roles, content review, admin screen, operations                                                                                                            |
+| [api.md](../architecture/api.md)                                                       | HTTP endpoints and database functions                                                                                                                      |
+| [limitations-and-roadmap.md](../project/limitations-and-roadmap.md)                    | What the MVP doesn't do, and what comes next                                                                                                               |
+| [deployment.md](../operations/deployment.md), [security.md](../operations/security.md) | Operations and the security review (phases 7–8)                                                                                                            |
 
 ## MVP acceptance criteria (requirements §6)
 

@@ -61,7 +61,7 @@
 
 1. A teacher spot-checks the pilot topics, and native speakers check Hindi and Gujarati (lessons
    and app text); fix anything found with `pnpm content` (an edited lesson goes back to review).
-2. Deploy to Vercel, set up backups, and run the first restore drill ([deployment.md](deployment.md)).
+2. Deploy to Vercel, set up backups, and run the first restore drill ([deployment.md](../operations/deployment.md)).
 3. Data export and account deletion screens (Settings → Account).
 4. Test on two real low-end Android phones and on Safari (iPhone) if pilot families use them.
 

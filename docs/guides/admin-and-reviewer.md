@@ -41,5 +41,5 @@ lesson sends it back to review.
 
 ## Operations
 
-Deployment, monitoring, backups, restore and rollback: [deployment.md](../deployment.md).
-Security review: [security.md](../security.md).
+Deployment, monitoring, backups, restore and rollback: [deployment.md](../operations/deployment.md).
+Security review: [security.md](../operations/security.md).

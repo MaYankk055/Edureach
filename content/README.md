@@ -2,7 +2,7 @@
 
 Lessons and questions for EduReach AI. Everything a learner reads comes from the files in this
 folder, through the content pipeline (`pnpm content …`, see ADR-0016 in
-[docs/03-tech-decisions.md](../docs/03-tech-decisions.md)).
+[docs/architecture/tech-decisions.md](../docs/architecture/tech-decisions.md)).
 
 | Path                  | What it holds                                                                |
 | --------------------- | ---------------------------------------------------------------------------- |
@@ -92,4 +92,4 @@ review decisions made in the app unless the text changed. Apply it after the mig
 `psql "$DB_URL" -f supabase/content/content.sql` or the Supabase SQL editor.
 
 `pnpm content coverage` loads the migrations and that SQL into an in-process Postgres (PGlite) and
-writes [docs/coverage.md](../docs/coverage.md).
+writes [docs/content/coverage.md](../docs/content/coverage.md).

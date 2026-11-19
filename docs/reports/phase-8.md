@@ -6,9 +6,9 @@ Date: 2026-11-19
 
 | Criterion                | Status                    | Evidence                                                                                                                                                                                                                      |
 | ------------------------ | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Live URL                 | **Waiting for the owner** | The code is on GitHub (`feat/phases-2-8`). Importing the repo in Vercel and adding six environment variables is a dashboard step: [deployment.md §1](../deployment.md#1-first-deployment-owner-about-10-minutes).             |
+| Live URL                 | **Waiting for the owner** | The code is on GitHub (`feat/phases-2-8`). Importing the repo in Vercel and adding six environment variables is a dashboard step: [deployment.md §1](../operations/deployment.md#1-first-deployment-owner-about-10-minutes).  |
 | Smoke tests green        | Ready; green locally      | `pnpm smoke` (11 checks: pages, security headers, PWA files, published catalog, database health, AI auth and size limits) passes against the production build on this Mac. `smoke.yml` runs it after every Vercel deployment. |
-| Restore drill documented | Met                       | [deployment.md §6](../deployment.md#6-restore-drill): decrypt, restore into a scratch project, verify counts and RLS, run the smoke test, record the result. The first drill is due once backups are set up.                  |
+| Restore drill documented | Met                       | [deployment.md §6](../operations/deployment.md#6-restore-drill): decrypt, restore into a scratch project, verify counts and RLS, run the smoke test, record the result. The first drill is due once backups are set up.       |
 
 ## What was built
 
@@ -20,9 +20,9 @@ Date: 2026-11-19
 | CD                 | Vercel Git integration: `main` → production, other branches → preview URLs. CI must pass before production (Vercel "wait for checks" or branch protection).                              |
 | Health             | `GET /api/health`: server configured, database reachable (503 otherwise), commit and region. For uptime monitors.                                                                        |
 | Logs               | One JSON line per event (`ai.request` with tool, status and timing; `ai.crash`; `mastery.recompute`; `health.degraded`), never message text or personal data. Readable in Vercel → Logs. |
-| Smoke tests        | `scripts/smoke.mjs` / `pnpm smoke`; `.github/workflows/smoke.yml` on every successful deployment, or by hand for any URL.                                                                |
+| Smoke tests        | `scripts/qa/smoke.mjs` / `pnpm smoke`; `.github/workflows/smoke.yml` on every successful deployment, or by hand for any URL.                                                             |
 | Backups            | `.github/workflows/backup.yml`: weekly `pg_dump` 17 of the app schemas and sign-in accounts, AES-256 encrypted with the owner's passphrase, kept 30 days.                                |
-| Docs               | [deployment.md](../deployment.md): first deployment, CD, content updates, monitoring, backups, restore drill, disaster recovery, rollback.                                               |
+| Docs               | [deployment.md](../operations/deployment.md): first deployment, CD, content updates, monitoring, backups, restore drill, disaster recovery, rollback.                                    |
 
 Sentry is not used (owner decision, 2026-11-19): JSON logs and the health endpoint instead.
 

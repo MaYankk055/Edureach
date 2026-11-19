@@ -5,7 +5,7 @@
   "subject": "science",
   "number": 7,
   "title": { "en": "Force and Pressure", "hi": "बल तथा दाब", "gu": "બળ અને દબાણ" },
-  "ncert_ref": "Science (Class 8): Force and Pressure (older textbook; see curriculum_discrepancies.md)",
+  "ncert_ref": "Science (Class 8): Force and Pressure (older textbook; see curriculum/discrepancies.md)",
   "source": "ncert-curiosity",
   "origin": "ai_generated",
   "translation": { "en": "original", "hi": "machine", "gu": "machine" },

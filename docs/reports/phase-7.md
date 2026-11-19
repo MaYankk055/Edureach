@@ -4,10 +4,10 @@ Date: 2026-11-19
 
 ## Exit criteria
 
-| Criterion                                             | Status               | Evidence                                                                                                                                                                            |
-| ----------------------------------------------------- | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Lighthouse ≥ 90 across categories on throttled mobile | Met                  | `pnpm lighthouse` (default mobile profile: slow 4G, 4× CPU slowdown, devtools throttling) on 11 screens, guest and learner. Every category scores 99–100 (table below).             |
-| OWASP checklist complete                              | Met (A09 in Phase 8) | [docs/security.md](../security.md): Top 10 with controls and the test that guards each one. Logging/monitoring (A09) is Sentry and structured logs, which the plan puts in Phase 8. |
+| Criterion                                             | Status               | Evidence                                                                                                                                                                                                  |
+| ----------------------------------------------------- | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Lighthouse ≥ 90 across categories on throttled mobile | Met                  | `pnpm lighthouse` (default mobile profile: slow 4G, 4× CPU slowdown, devtools throttling) on 11 screens, guest and learner. Every category scores 99–100 (table below).                                   |
+| OWASP checklist complete                              | Met (A09 in Phase 8) | [docs/operations/security.md](../operations/security.md): Top 10 with controls and the test that guards each one. Logging/monitoring (A09) is Sentry and structured logs, which the plan puts in Phase 8. |
 
 ### Lighthouse (2026-11-19, production build, `pnpm lighthouse`)
 
@@ -52,13 +52,13 @@ changes below (71–97 before).
 
 ## Tests added
 
-| Test                     | What it checks                                                               |
-| ------------------------ | ---------------------------------------------------------------------------- |
-| `e2e/security.spec.ts`   | Security headers; no CSP violation on 14 screens; oversized requests refused |
-| `e2e/a11y.spec.ts`       | axe (WCAG 2.1 AA) now on 18 screens in Hindi (was 5)                         |
-| `e2e/onboarding.spec.ts` | Start page: sign-in for a first visit, Home for a returning learner          |
-| `src/lib/http.test.ts`   | Capped body reader (declared size, streamed size, bad JSON)                  |
-| `scripts/lighthouse.mjs` | Repeatable Lighthouse run with a ≥ 90 gate                                   |
+| Test                        | What it checks                                                               |
+| --------------------------- | ---------------------------------------------------------------------------- |
+| `e2e/security.spec.ts`      | Security headers; no CSP violation on 14 screens; oversized requests refused |
+| `e2e/a11y.spec.ts`          | axe (WCAG 2.1 AA) now on 18 screens in Hindi (was 5)                         |
+| `e2e/onboarding.spec.ts`    | Start page: sign-in for a first visit, Home for a returning learner          |
+| `src/lib/http.test.ts`      | Capped body reader (declared size, streamed size, bad JSON)                  |
+| `scripts/qa/lighthouse.mjs` | Repeatable Lighthouse run with a ≥ 90 gate                                   |
 
 ## Test results (local, 2026-11-19)
 

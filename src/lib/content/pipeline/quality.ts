@@ -223,7 +223,9 @@ export function calcIssues(ch: ChapterFile): QualityIssue[] {
         const n = numericAnswer(q.body[ch.primary_lang]!.answer);
         if (n !== null) {
           try {
-            if (!q.calc.some((k) => matchesAnswer(evaluate(k.expr), q.body[ch.primary_lang]!.answer)))
+            if (
+              !q.calc.some((k) => matchesAnswer(evaluate(k.expr), q.body[ch.primary_lang]!.answer))
+            )
               out.push({
                 level: "error",
                 message: `${c.slug}/${q.id}: answer ${q.body[ch.primary_lang]!.answer} does not match its calc`,

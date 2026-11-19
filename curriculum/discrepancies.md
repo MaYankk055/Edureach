@@ -1,6 +1,6 @@
 # Curriculum discrepancies
 
-Mismatches between the owner's curriculum list ([curriculum/source-list.md](curriculum/source-list.md))
+Mismatches between the owner's curriculum list ([curriculum/source-list.md](source-list.md))
 and the official NCERT/CBSE syllabus. **Nothing below has been fixed silently**: the tree in
 `curriculum/curriculum.json` follows the owner's list exactly, plus EduReach-designed language units
 where the list gives only strands. Each item needs a decision from the owner.

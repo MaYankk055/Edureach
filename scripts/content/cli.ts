@@ -9,7 +9,7 @@
  *   reject <target> …        (target = all | chapter key | concept slug)
  *   publish [--dry-run]      upsert everything into the Supabase project (service key, .env.local)
  *   pull-reviews             copy decisions made in the app's review queue into the files
- *   coverage                 load everything into Postgres (PGlite) and write docs/coverage.md
+ *   coverage                 load everything into Postgres (PGlite) and write docs/content/coverage.md
  */
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
@@ -205,7 +205,7 @@ async function main() {
       const rows = await queryCoverage(db);
       await db.close();
       const md = renderCoverage(rows, repo.curriculum, today());
-      const out = join(ROOT, "docs/coverage.md");
+      const out = join(ROOT, "docs/content/coverage.md");
       writeFileSync(
         out,
         await prettier.format(md, { ...(await prettier.resolveConfig(out)), filepath: out }),

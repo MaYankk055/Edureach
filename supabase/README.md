@@ -5,9 +5,9 @@ reference data (grades, boards, badges, feature flags) and is also applied to th
 
 ## Cloud project (`lkslumhmisunukwcybsf`)
 
-**Status (2026-11-19):** all six migrations and `seed.sql` are applied (the last two pasted into
-the SQL Editor by the owner), content is published with `pnpm content publish` (96 lessons, 6
-approved and live), and the owner's account is admin. Security advisor: no table without RLS;
+**Status (2026-11-19):** all seven migrations and `seed.sql` are applied (the last two pasted into
+the SQL Editor by the owner), content is published with `pnpm content publish` (339 lessons and
+2,367 questions, all published), and the owner's account is admin. Security advisor: no table without RLS;
 the remaining notices are the intended RPCs callable by signed-in users and the
 leaked-password-protection setting (password sign-in isn't used).
 The steps below are for re-creating the project.

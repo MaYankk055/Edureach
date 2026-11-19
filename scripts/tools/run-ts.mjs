@@ -14,7 +14,7 @@ await build({
   packages: "external",
   outfile,
   logLevel: "warning",
-  alias: { "server-only": "./scripts/empty.mjs" },
+  alias: { "server-only": "./scripts/tools/empty.mjs" },
 });
 process.argv.splice(2, 1);
 await import(pathToFileURL(outfile).href);

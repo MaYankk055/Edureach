@@ -1,6 +1,6 @@
 # EduReach AI — Architecture
 
-Rendered diagrams: [system](diagrams/system-architecture.svg) · [chat tutor](diagrams/chat-tutor-sequence.svg) · [sync](diagrams/sync-sequence.svg). Sources are the Mermaid blocks below; re-render with `scripts/render-diagrams.sh`.
+Rendered diagrams: [system](diagrams/system-architecture.svg) · [chat tutor](diagrams/chat-tutor-sequence.svg) · [sync](diagrams/sync-sequence.svg). Sources are the Mermaid blocks below; re-render with `scripts/tools/render-diagrams.sh`.
 
 ## 1. System context
 
@@ -125,31 +125,36 @@ sequenceDiagram
 | Claude API              | Optional provider behind the adapter | No free tier; off by default                                                              |
 | SMS OTP                 | —                                    | Deferred (no free option)                                                                 |
 
-Free-tier limits change. They will be re-checked against the vendors' pricing pages in Phase 8 and recorded in `docs/04-cost-and-free-tiers.md`.
+Free-tier limits change. Check the vendors' pricing pages before relying on them; the current notes are in [deployment.md](../operations/deployment.md).
 
 ## 4. Repository layout
 
 ```
-edureach-ai/
+Edureach/
 ├─ src/
-│  ├─ app/                 # Next.js App Router (routes, layouts, route handlers in app/api)
-│  ├─ components/          # UI (shadcn/ui based)
-│  ├─ features/            # feature modules: tutor, quiz, lessons, downloads, teacher …
+│  ├─ app/                 # Next.js App Router: screens, layouts, API routes (ai, health, sync), service worker
+│  ├─ components/          # UI grouped by feature: ai, content, learning, offline, roles, shell, ui …
 │  ├─ lib/
-│  │  ├─ adaptive/         # BKT, prerequisite graph, spaced repetition (pure TS, shared)
-│  │  ├─ ai/               # provider adapter, prompts, guardrails (server-only)
-│  │  ├─ db/               # Drizzle schema + queries (server-only)
-│  │  ├─ offline/          # Dexie schema, sync queue, BM25 index
-│  │  └─ env.ts            # Zod-validated environment
-│  ├─ i18n/                # next-intl config
-│  └─ messages/            # en.json, hi.json, gu.json
-├─ public/brand/           # logo mark and brand assets (original artwork)
-├─ supabase/               # migrations (SQL, incl. RLS), seed.sql, config.toml
-├─ scripts/content/        # content pipeline CLI (validate, build, review, coverage), ADR-0016
-├─ content/                # chapter JSON, sources and licences, curriculum tree
-├─ e2e/                    # Playwright tests (incl. offline)
-├─ docs/                   # requirements, architecture, ER, ADRs, guides
-└─ .github/workflows/      # CI
+│  │  ├─ ai/               # provider adapter (Gemini/Claude/mock), prompts, guardrails, retrieval
+│  │  ├─ content/          # schemas, pack loading; pipeline/ = validate, build, quality gates, review
+│  │  ├─ engine/           # BKT, spaced repetition, recommendations, badges (pure TS, shared)
+│  │  ├─ offline/          # Dexie database, downloads, sync queue
+│  │  ├─ profiles/ roles/  # learner profiles and PINs; teacher/parent/admin data
+│  │  └─ env.ts …          # validated environment and small shared helpers
+│  ├─ messages/            # en.json, hi.json, gu.json
+│  └─ stores/              # zustand app store (theme, language, beta switch)
+├─ content/                # lesson chapters (JSON), sources and licences, subject list
+├─ curriculum/             # planned chapter tree (Classes 1–12), coverage, discrepancies
+├─ supabase/               # migrations (SQL + RLS), seed, database tests
+├─ public/                 # icons, brand; content/ and content-beta/ are built packs (git-ignored)
+├─ scripts/
+│  ├─ content/             # `pnpm content …` pipeline CLI
+│  ├─ curriculum/          # build the chapter tree and progress report
+│  ├─ qa/                  # smoke test, Lighthouse, live AI check
+│  └─ tools/               # TypeScript runner, diagram renderer
+├─ e2e/                    # Playwright tests (phone + desktop, offline, axe)
+├─ docs/                   # see docs/README.md
+└─ .github/workflows/      # CI, post-deploy smoke test, weekly backup
 ```
 
 ## 5. Security boundaries

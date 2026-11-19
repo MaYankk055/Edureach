@@ -1,6 +1,6 @@
 # Weekly database backup (Phase 8). The Supabase free plan has no point-in-time recovery, so a
 # logical dump is taken with pg_dump, encrypted with a passphrase (it contains learner
-# data), and kept as a workflow artifact for 30 days. Restore steps: docs/deployment.md.
+# data), and kept as a workflow artifact for 30 days. Restore steps: docs/operations/deployment.md.
 #
 # Repository secrets needed:
 #   SUPABASE_DB_URL     Dashboard → Connect → Session pooler connection string (with password)

@@ -25,4 +25,4 @@ jobs:
       - name: Smoke test
         env:
           BASE_URL: ${{ github.event.inputs.url || github.event.deployment_status.environment_url || github.event.deployment_status.target_url }}
-        run: node scripts/smoke.mjs
+        run: node scripts/qa/smoke.mjs

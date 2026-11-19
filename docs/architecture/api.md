@@ -2,7 +2,7 @@
 
 EduReach has three HTTP endpoints of its own. Everything else is Supabase (PostgREST and Auth)
 called directly from the browser with the user's session, where Row Level Security decides what
-each user may read or write (see [security.md](security.md)).
+each user may read or write (see [security.md](../operations/security.md)).
 
 All endpoints return JSON with `cache-control: no-store`. Authentication, where needed, is the
 Supabase access token in `Authorization: Bearer <token>`; the browser never attaches it on its

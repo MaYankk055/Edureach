@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Design tokens (docs/06-design-system.md). Use the generated utilities
+/* Design tokens (docs/design/design-system.md). Use the generated utilities
    (bg-primary, text-muted, border-line …), never raw hex in components. */
 @theme inline {
   --color-primary: var(--primary);

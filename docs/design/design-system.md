@@ -1,7 +1,7 @@
 # EduReach AI — Design system (v1.1)
 
 Status: **Accepted** (owner, 2026-11-18: professional palette requested; v1.0 teal/turmeric palette replaced).
-Mockup: [`design/mockup.html`](design/mockup.html) (open from the repo root after `pnpm install` so fonts load) and the PNGs in [`design/`](design/).
+Mockup: [`mockup.html`](mockup.html) (open from the repo root after `pnpm install` so fonts load) and the PNGs in this folder.
 
 ## 1. Principles
 

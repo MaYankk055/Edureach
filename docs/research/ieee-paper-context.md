@@ -117,7 +117,7 @@ Do not cite from memory; find and check each source. Topics to cover:
 
 Figures to draw: (1) system context diagram (device / Vercel / Supabase / LLM API), (2) the AI
 request pipeline, (3) the content pipeline from authoring to learner, (4) the offline sync sequence.
-Mermaid sources exist in `docs/01-architecture.md` and `docs/diagrams/`.
+Mermaid sources exist in `docs/architecture/overview.md` and `docs/architecture/diagrams/`.
 
 ## 7. Methods
 
@@ -282,7 +282,7 @@ AI answers, refusal and false-refusal rates, AI availability/latency, and data u
 - No learner-outcome data yet; all results are system and test-suite measurements.
 - Content is broad but shallow: 634 chapters planned, ~89 with content; most is AI-written and
   awaits human review; Hindi and Gujarati are machine-written.
-- The owner's curriculum list mixes old and new NCERT textbooks (see `curriculum_discrepancies.md`).
+- The owner's curriculum list mixes old and new NCERT textbooks (see `curriculum/discrepancies.md`).
 - Free-tier LLMs: quotas are per project per day; free-tier inputs may be used by the provider to
   improve its products (disclosed in the privacy policy; a paid tier is advised for a real pilot).
 - Retrieval is lexical (BM25-style); embeddings/pgvector are in the schema but not used.
@@ -315,15 +315,15 @@ AI answers, refusal and false-refusal rates, AI availability/latency, and data u
 
 | Topic                             | Files                                                                 |
 | --------------------------------- | --------------------------------------------------------------------- |
-| Requirements                      | `docs/00-requirements.md`                                             |
-| Architecture and diagrams         | `docs/01-architecture.md`, `docs/diagrams/`                           |
-| Design decisions (ADR-0001…0019)  | `docs/03-tech-decisions.md`                                           |
+| Requirements                      | `docs/project/requirements.md`                                        |
+| Architecture and diagrams         | `docs/architecture/overview.md`, `docs/architecture/diagrams/`        |
+| Design decisions (ADR-0001…0019)  | `docs/architecture/tech-decisions.md`                                 |
 | Phase reports with measurements   | `docs/reports/phase-*.md`, `docs/reports/content-pilot.md`            |
-| Security                          | `docs/security.md`                                                    |
+| Security                          | `docs/operations/security.md`                                         |
 | Evaluation plan and rubrics       | `docs/evaluation/`                                                    |
-| Limitations                       | `docs/limitations-and-roadmap.md`                                     |
+| Limitations                       | `docs/project/limitations-and-roadmap.md`                             |
 | Engine                            | `src/lib/engine/`                                                     |
 | AI pipeline                       | `src/lib/ai/` (handler, guardrails, prompts, providers, redteam)      |
 | Content pipeline and gates        | `src/lib/content/pipeline/` (validate, quality, build)                |
-| Curriculum tree and discrepancies | `curriculum/`, `curriculum_discrepancies.md`                          |
+| Curriculum tree and discrepancies | `curriculum/`, `curriculum/discrepancies.md`                          |
 | Live system                       | https://edureach.vercel.app (`/api/health` shows the deployed commit) |

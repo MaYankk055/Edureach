@@ -19,9 +19,9 @@
     "db:push": "supabase db push",
     "db:test": "supabase/ci/run-db-tests.sh",
     "content": "node scripts/content/run.mjs",
-    "ai:smoke": "node scripts/run-ts.mjs scripts/ai-smoke.ts",
-    "lighthouse": "node scripts/lighthouse.mjs",
-    "smoke": "node scripts/smoke.mjs"
+    "ai:smoke": "node scripts/tools/run-ts.mjs scripts/qa/ai-smoke.ts",
+    "lighthouse": "node scripts/qa/lighthouse.mjs",
+    "smoke": "node scripts/qa/smoke.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "1.4.0",

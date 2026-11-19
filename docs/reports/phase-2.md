@@ -4,10 +4,10 @@ Date: 2026-11-18
 
 ## Exit criteria
 
-| Criterion                                    | Status | Evidence                                                                                                                                                                                                        |
-| -------------------------------------------- | ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Every seeded item has a source and a licence | Met    | Enforced four times: Zod schema, `pnpm content validate`, a non-null foreign key in Postgres, and a database test. [docs/coverage.md](../coverage.md) reports **0** items without licence and attribution.      |
-| Coverage table generated from the DB         | Met    | `pnpm content coverage` loads the real migrations, seed and generated SQL into Postgres (PGlite) and queries `public.content_coverage()` as the anonymous role, then writes [docs/coverage.md](../coverage.md). |
+| Criterion                                    | Status | Evidence                                                                                                                                                                                                                        |
+| -------------------------------------------- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Every seeded item has a source and a licence | Met    | Enforced four times: Zod schema, `pnpm content validate`, a non-null foreign key in Postgres, and a database test. [docs/content/coverage.md](../content/coverage.md) reports **0** items without licence and attribution.      |
+| Coverage table generated from the DB         | Met    | `pnpm content coverage` loads the real migrations, seed and generated SQL into Postgres (PGlite) and queries `public.content_coverage()` as the anonymous role, then writes [docs/content/coverage.md](../content/coverage.md). |
 
 ## What was built
 
@@ -67,7 +67,7 @@ pnpm install
 pnpm content validate && pnpm content status
 pnpm test
 pnpm build && pnpm test:e2e
-pnpm content coverage               # rewrites docs/coverage.md from the database
+pnpm content coverage               # rewrites docs/content/coverage.md from the database
 pnpm content build --preview && pnpm dev   # then open http://localhost:3000/review
 ```
 
@@ -105,5 +105,5 @@ Screenshots: `docs/reports/phase-2/`.
 
 - Answer keys re-checked; one grammar fix (Class 7 neutralisation) and one odd accepted answer removed (Class 3 water, Hindi).
 - Options are now shown in a fixed shuffled order per question, because the right answer was usually first.
-- The owner approved Class 6 "Prime time" in all three languages; [coverage](../coverage.md) now shows 2 of 32 lessons published per language.
+- The owner approved Class 6 "Prime time" in all three languages; [coverage](../content/coverage.md) now shows 2 of 32 lessons published per language.
 - The E2E fixture now publishes both Class 6 Maths concepts (used by the Phase 3 tests).

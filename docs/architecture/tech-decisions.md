@@ -137,7 +137,7 @@ Client-generated UUIDv7 ids. Attempts, xp_events and feedback are append-only (`
 - **Type.** Baloo 2 (Latin + Devanagari) and Baloo Bhai 2 (Gujarati) for headings; Noto Sans family for body; Atkinson Hyperlegible as the easy-read option. All SIL OFL, self-hosted via `@fontsource`, so no requests to Google Fonts (privacy and offline).
 - **Wording.** Our own copy ("Namaste! Ready to learn?", "Start without an account"); no "topper" or competitive language.
   **Consequences.** Two display families add about 60–90 KB of woff2 per script; only the active script's files are loaded (unicode-range). Colour pairs are checked for WCAG AA in Phase 1 with an automated contrast test.
-  Spec: `docs/06-design-system.md`; mockup: `docs/design/`.
+  Spec: `docs/design/design-system.md`; mockup: `docs/design/`.
 
 ## ADR-0016 — Content pipeline, delivery and review (Phase 2)
 
@@ -148,7 +148,7 @@ Client-generated UUIDv7 ids. Attempts, xp_events and feedback are append-only (`
 - **Pipeline in TypeScript.** `pnpm content validate | build | status | approve | reject | pull-reviews | coverage` (`scripts/content/cli.ts`, bundled by esbuild). It shares types with the app, so there is one schema. Python stays reserved for PDF ingestion and batch embedding when those are needed (ADR-0001), not for the Phase 2 stages.
 - **Delivery.** `build` writes static packs to `public/content/` (a catalog plus one JSON per chapter and language, published concepts only) and `supabase/content/content.sql` (an idempotent upsert of everything, with deterministic UUIDv5 ids). The app reads the packs from its own origin; the service worker caches them (network first). Supabase holds the same rows for the review queue, attempts, RAG chunks and coverage. Phase 5 adds explicit pack downloads on top of the same files.
 - **Review.** The reviewed unit is one concept in one language: the lesson and its questions. A decision is stored in the chapter file with the reviewer, the date and a hash of the reviewed text, so any later edit puts it back into review. Reviewers decide either with `pnpm content approve/reject` or in the app (`/review`, `review_decide()` RPC), and `pnpm content pull-reviews` copies in-app decisions into the files. AI-written rows are always inserted as `pending_review` and promoted afterwards, so the insert guard still holds.
-- **Coverage.** `content_coverage()` returns counts only (no text), so anyone may call it. `pnpm content coverage` loads the real migrations and content SQL into PGlite and writes `docs/coverage.md`.
+- **Coverage.** `content_coverage()` returns counts only (no text), so anyone may call it. `pnpm content coverage` loads the real migrations and content SQL into PGlite and writes `docs/content/coverage.md`.
 
 **Consequences.** Content changes go through git review, and builds fail on invalid content. Publishing needs a build and deploy. Unreviewed preview packs exist only locally (`build --preview`) and every normal build deletes them.
 

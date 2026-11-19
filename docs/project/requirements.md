@@ -60,7 +60,7 @@ IDs are used in tests and in the traceability matrix (`docs/traceability.md`, Ph
 - FR-AUTH-5 Parental consent for users under 18 (DPDP Act 2023, s.9): verifiable consent recorded before any personal data leaves the device.
 - FR-AUTH-6 Multiple student profiles per device with PIN switch.
 
-### FR-SHELL: App shell (layout follows the reference screenshots; brand is original, see `docs/06-design-system.md`)
+### FR-SHELL: App shell (layout follows the reference screenshots; brand is original, see `docs/design/design-system.md`)
 
 - FR-SHELL-1 **Desktop/tablet (≥ 1024 px):** persistent left sidebar with "Learn" (Home, Courses), "Study tools" (Ask Tutor, Homework Help, Quiz Maker, Photo Solve, Chapter Notes, Downloads) and "My progress" (My Badges, Class Board). Tools with history (Tutor, Homework, Photo) open a second column listing past conversations grouped by date, with a "New question" button.
 - FR-SHELL-2 **Phone (< 1024 px):** top bar with a Menu button that opens the same sidebar as a drawer, plus a bottom tab bar (Home, Learn, Ask, Badges, Me) with icon and word, sized for small hands. History is a sheet inside the tool.
@@ -158,4 +158,4 @@ IDs are used in tests and in the traceability matrix (`docs/traceability.md`, Ph
 
 ## 8. Open questions (need the product owner's decision)
 
-Tracked in `docs/05-open-questions.md`.
+Tracked in `docs/project/open-questions.md`.
