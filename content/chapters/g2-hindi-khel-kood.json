@@ -1,0 +1,1075 @@
+{
+  "key": "g2-hindi-khel-kood",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "hindi",
+  "number": 3,
+  "title": {
+    "en": "Games (Khel-Kood)",
+    "hi": "खेल-कूद",
+    "gu": "રમત-ગમત"
+  },
+  "ncert_ref": "सारंगी (हिंदी, कक्षा 2): विषय-आधारित सीखने के प्रतिफल",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "machine",
+    "hi": "original",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "hi",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "hi": {
+      "key_points": [
+        "हर खेल के नियम होते हैं, जो सबके लिए एक जैसे हैं।",
+        "े में एक रेखा, ै में दो।",
+        "आ वाले शब्द अनेक में ए बनते हैं: पत्ता → पत्ते।",
+        "कुछ शब्द नहीं बदलते: घर, खिलाड़ी।"
+      ],
+      "glossary": [
+        {
+          "term": "नियम",
+          "meaning": "माननी वाली बातें"
+        },
+        {
+          "term": "े",
+          "meaning": "ए की मात्रा"
+        },
+        {
+          "term": "अनेक",
+          "meaning": "एक से ज़्यादा"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "खो-खो में टोलियाँ?",
+          "back": "दो"
+        },
+        {
+          "front": "खेल में मात्रा?",
+          "back": "े"
+        },
+        {
+          "front": "पैसा में मात्रा?",
+          "back": "ै"
+        },
+        {
+          "front": "एक पत्ता, कई?",
+          "back": "पत्ते"
+        },
+        {
+          "front": "एक गेंद, दो?",
+          "back": "गेंदें"
+        },
+        {
+          "front": "9 + 9 खिलाड़ी?",
+          "back": "18"
+        },
+        {
+          "front": "म + े + ल + ा?",
+          "back": "मेला"
+        },
+        {
+          "front": "नियम क्यों?",
+          "back": "बराबरी के लिए"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g2-hindi-khel-niyam",
+      "title": {
+        "en": "Rules of a game",
+        "hi": "खेल के नियम",
+        "gu": "રમતના નિયમો (હિન્દી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-hindi-khel-naam"],
+      "lesson": {
+        "hi": {
+          "objectives": ["खेल के नियम पढ़ना और समझना", "निर्देश वाले वाक्य बोलना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "हर खेल के **नियम** होते हैं।\n\nखो-खो के नियम: एक टोली बैठती है, दूसरी दौड़ती है। बैठे खिलाड़ी को पीछे से छूकर 'खो' बोलते हैं। तभी वह उठकर दौड़ता है।"
+            },
+            {
+              "type": "example",
+              "problem": "खो-खो में खिलाड़ी को कब उठना चाहिए?",
+              "steps": ["जब कोई पीछे से छूकर 'खो' बोले।"],
+              "answer": "जब उसे 'खो' मिले",
+              "no_calc": "समझ"
+            },
+            {
+              "type": "example",
+              "problem": "खेल में बेईमानी करने पर क्या होता है?",
+              "steps": ["नियम टूटता है।", "मज़ा ख़राब होता है।"],
+              "answer": "खेल का मज़ा ख़राब होता है",
+              "no_calc": "समझ"
+            },
+            {
+              "type": "tip",
+              "text": "नियम सबके लिए एक जैसे होते हैं। तभी खेल अच्छा होता है।"
+            },
+            {
+              "type": "activity",
+              "title": "मेरे खेल के नियम",
+              "text": "अपने पसंदीदा खेल के तीन नियम लिखो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "नियम",
+              "meaning": "जो बातें खेल में माननी होती हैं"
+            },
+            {
+              "term": "निर्देश",
+              "meaning": "करने का तरीक़ा बताने वाला वाक्य"
+            }
+          ],
+          "common_mistakes": ["सोचना कि जीतने के लिए नियम तोड़ सकते हैं।"],
+          "local_example": "गाँव के मैदान में बड़े बच्चे छोटों को खो-खो के नियम सिखाते हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "हर खेल में क्या होते हैं?",
+              "options": [
+                {
+                  "text": "नियम",
+                  "correct": true
+                },
+                {
+                  "text": "पत्थर",
+                  "correct": false
+                }
+              ],
+              "hint": "जो मानने होते हैं।",
+              "explanation": "नियम।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "खो-खो में 'खो' कैसे देते हैं?",
+              "options": [
+                {
+                  "text": "पीछे से छूकर",
+                  "correct": true
+                },
+                {
+                  "text": "चिल्लाकर दूर से",
+                  "correct": false
+                }
+              ],
+              "hint": "पाठ देखो।",
+              "explanation": "पीछे से छूकर।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "नियम सबके लिए ___ होते हैं। (एक जैसे / अलग)",
+              "answer": "एक जैसे",
+              "hint": "बराबरी।",
+              "explanation": "एक जैसे।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "खेल में बेईमानी नहीं करनी चाहिए।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "नियम।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "खो-खो में कितनी टोलियाँ होती हैं?",
+              "options": [
+                {
+                  "text": "दो",
+                  "correct": true
+                },
+                {
+                  "text": "पाँच",
+                  "correct": false
+                }
+              ],
+              "hint": "एक बैठती, एक दौड़ती।",
+              "explanation": "दो।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "जीतने के लिए नियम तोड़ना ठीक है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "नियम।",
+              "explanation": "नहीं।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "बैठा खिलाड़ी 'खो' मिलने पर ___ है। (दौड़ता / सोता)",
+              "answer": "दौड़ता",
+              "hint": "खेल।",
+              "explanation": "दौड़ता।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "खेल की बातें जो माननी होती हैं, उन्हें क्या कहते हैं?",
+              "answer": "नियम",
+              "hint": "न से।",
+              "explanation": "नियम।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा अच्छा नियम है?",
+              "options": [
+                {
+                  "text": "सब बारी से खेलें",
+                  "correct": true
+                },
+                {
+                  "text": "बड़ा बच्चा ही खेले",
+                  "correct": false
+                }
+              ],
+              "hint": "बराबरी।",
+              "explanation": "बारी से।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "रवि ने बिना 'खो' मिले दौड़ लगाई। क्या हुआ?",
+              "options": [
+                {
+                  "text": "उसने नियम तोड़ा",
+                  "correct": true
+                },
+                {
+                  "text": "उसने नियम माना",
+                  "correct": false
+                }
+              ],
+              "hint": "पहले 'खो' चाहिए।",
+              "explanation": "नियम तोड़ा।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "9+9",
+              "equals": "18"
+            }
+          ],
+          "body": {
+            "hi": {
+              "stem": "दो टोलियों में 9-9 खिलाड़ी हैं। कुल खिलाड़ी?",
+              "answer": "18",
+              "hint": "9 + 9।",
+              "explanation": "18।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "नियम क्यों ज़रूरी हैं?",
+              "options": [
+                {
+                  "text": "खेल बराबरी से हो",
+                  "correct": true
+                },
+                {
+                  "text": "खेल जल्दी ख़त्म हो",
+                  "correct": false
+                }
+              ],
+              "hint": "सबके लिए।",
+              "explanation": "बराबरी के लिए।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-hindi-e-ai-matra",
+      "title": {
+        "en": "Matras े and ै",
+        "hi": "े और ै की मात्रा",
+        "gu": "े અને ै માત્રા"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g2-hindi-u-uu-matra"],
+      "lesson": {
+        "hi": {
+          "objectives": ["ए (े) और ऐ (ै) की मात्रा पहचानना", "इन मात्राओं वाले शब्द पढ़ना और लिखना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**े** ए की मात्रा है, ऊपर एक रेखा: ख + े = **खे**, खेल, केला, मेला।\n**ै** ऐ की मात्रा है, ऊपर दो रेखाएँ: ब + ै = **बै**, बैल, पैसा, थैला।"
+            },
+            {
+              "type": "example",
+              "problem": "ख + े + ल = ?",
+              "steps": ["खे + ल।"],
+              "answer": "खेल",
+              "no_calc": "ध्वनि मिलाना"
+            },
+            {
+              "type": "example",
+              "problem": "'बैल' में कौन-सी मात्रा है?",
+              "steps": ["बै = ब + ै।"],
+              "answer": "ै",
+              "no_calc": "मात्रा पहचान"
+            },
+            {
+              "type": "tip",
+              "text": "े में एक रेखा, ै में दो। गिनकर देखो।"
+            },
+            {
+              "type": "activity",
+              "title": "मेले के शब्द",
+              "text": "मेले की चीज़ों के नाम लिखो जिनमें े या ै हो: मेला, केला, थैला, पैसा।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "े",
+              "meaning": "ए की मात्रा (एक रेखा)"
+            },
+            {
+              "term": "ै",
+              "meaning": "ऐ की मात्रा (दो रेखाएँ)"
+            }
+          ],
+          "common_mistakes": ["े और ै में रेखाएँ गिनना भूल जाना।"],
+          "local_example": "मेले में बैलगाड़ी से आए। थैले में केले और पैसे थे।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "'खेल' में कौन-सी मात्रा है?",
+              "options": [
+                {
+                  "text": "े",
+                  "correct": true
+                },
+                {
+                  "text": "ै",
+                  "correct": false
+                }
+              ],
+              "hint": "एक रेखा।",
+              "explanation": "े।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "'पैसा' में कौन-सी मात्रा है?",
+              "options": [
+                {
+                  "text": "ै",
+                  "correct": true
+                },
+                {
+                  "text": "े",
+                  "correct": false
+                }
+              ],
+              "hint": "दो रेखाएँ।",
+              "explanation": "ै।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "म + े + ल + ा = ___",
+              "answer": "मेला",
+              "hint": "उत्सव की जगह।",
+              "explanation": "मेला।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "ै में दो रेखाएँ होती हैं।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "गिनो।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "क + े + ल + ा = ?",
+              "options": [
+                {
+                  "text": "केला",
+                  "correct": true
+                },
+                {
+                  "text": "कैला",
+                  "correct": false
+                }
+              ],
+              "hint": "फल।",
+              "explanation": "केला।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'बैल' में े है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "दो रेखाएँ।",
+              "explanation": "बैल में ै है।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "थ + ै + ल + ा = ___",
+              "answer": "थैला",
+              "hint": "सामान रखने का।",
+              "explanation": "थैला।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "े की मात्रा वाला एक शब्द लिखो।",
+              "answer": "खेल",
+              "accept": ["केला", "मेला", "बेटा", "देश", "पेड़", "सेब"],
+              "hint": "एक रेखा।",
+              "explanation": "खेल, केला, मेला…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "किस शब्द में ै है?",
+              "options": [
+                {
+                  "text": "बैलगाड़ी",
+                  "correct": true
+                },
+                {
+                  "text": "बेटा",
+                  "correct": false
+                }
+              ],
+              "hint": "दो रेखाएँ।",
+              "explanation": "बैलगाड़ी।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "सही वर्तनी?",
+              "options": [
+                {
+                  "text": "पैसा",
+                  "correct": true
+                },
+                {
+                  "text": "पेसा",
+                  "correct": false
+                }
+              ],
+              "hint": "ऐ की आवाज़।",
+              "explanation": "पैसा।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "गिनना",
+          "body": {
+            "hi": {
+              "stem": "'मेले' शब्द में कितनी बार े आई है?",
+              "answer": "2",
+              "accept": ["दो"],
+              "hint": "मे + ले।",
+              "explanation": "2 बार।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा शब्द अलग है?",
+              "options": [
+                {
+                  "text": "फूल",
+                  "correct": true
+                },
+                {
+                  "text": "खेल",
+                  "correct": false
+                },
+                {
+                  "text": "मेला",
+                  "correct": false
+                }
+              ],
+              "hint": "मात्रा देखो।",
+              "explanation": "फूल में े नहीं।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-hindi-ek-anek",
+      "title": {
+        "en": "One and many in Hindi",
+        "hi": "एक और अनेक",
+        "gu": "એક અને અનેક (હિન્દી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g2-hindi-khel-niyam"],
+      "lesson": {
+        "hi": {
+          "objectives": ["एक और अनेक के लिए शब्द बदलना", "पहचानना कि कौन-से शब्द नहीं बदलते"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "एक के लिए: **गेंद**, **खिलाड़ी**, **पत्ता**।\nअनेक के लिए: **गेंदें**, **खिलाड़ी**, **पत्ते**।\n\nकुछ शब्द बदलते हैं, कुछ वैसे ही रहते हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "एक पत्ता, कई ___",
+              "steps": ["आ → ए।"],
+              "answer": "पत्ते",
+              "no_calc": "व्याकरण"
+            },
+            {
+              "type": "example",
+              "problem": "एक गेंद, दो ___",
+              "steps": ["एँ लगाओ।"],
+              "answer": "गेंदें",
+              "no_calc": "व्याकरण"
+            },
+            {
+              "type": "tip",
+              "text": "आ वाले शब्दों में अक्सर ए लगता है: लड़का → लड़के।"
+            },
+            {
+              "type": "activity",
+              "title": "गिनो और बोलो",
+              "text": "मैदान में चीज़ें गिनो: एक बल्ला, दो बल्ले, तीन गेंदें।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "एक",
+              "meaning": "एकवचन"
+            },
+            {
+              "term": "अनेक",
+              "meaning": "एक से ज़्यादा"
+            }
+          ],
+          "common_mistakes": ["'दो गेंद' बोलना। सही: दो गेंदें।"],
+          "local_example": "मैदान में दो बल्ले, तीन गेंदें और दस खिलाड़ी हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "एक पत्ता, कई ___",
+              "options": [
+                {
+                  "text": "पत्ते",
+                  "correct": true
+                },
+                {
+                  "text": "पत्ता",
+                  "correct": false
+                }
+              ],
+              "hint": "आ → ए।",
+              "explanation": "पत्ते।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "एक गेंद, दो ___",
+              "options": [
+                {
+                  "text": "गेंदें",
+                  "correct": true
+                },
+                {
+                  "text": "गेंद",
+                  "correct": false
+                }
+              ],
+              "hint": "एँ।",
+              "explanation": "गेंदें।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "एक बल्ला, दो ___",
+              "answer": "बल्ले",
+              "hint": "आ → ए।",
+              "explanation": "बल्ले।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'लड़के' अनेक है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "एक से ज़्यादा।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "एक केला, चार ___",
+              "options": [
+                {
+                  "text": "केले",
+                  "correct": true
+                },
+                {
+                  "text": "केला",
+                  "correct": false
+                }
+              ],
+              "hint": "आ → ए।",
+              "explanation": "केले।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'दो गेंद' सही है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "एँ लगाओ।",
+              "explanation": "दो गेंदें।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "एक कमरा, तीन ___",
+              "answer": "कमरे",
+              "hint": "आ → ए।",
+              "explanation": "कमरे।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "'खिलाड़ी' का अनेक रूप?",
+              "answer": "खिलाड़ी",
+              "hint": "यह नहीं बदलता।",
+              "explanation": "खिलाड़ी।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा अनेक है?",
+              "options": [
+                {
+                  "text": "चिड़ियाँ",
+                  "correct": true
+                },
+                {
+                  "text": "चिड़िया",
+                  "correct": false
+                }
+              ],
+              "hint": "ँ।",
+              "explanation": "चिड़ियाँ।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा ग़लत है?",
+              "options": [
+                {
+                  "text": "तीन केला",
+                  "correct": true
+                },
+                {
+                  "text": "तीन केले",
+                  "correct": false
+                }
+              ],
+              "hint": "अनेक।",
+              "explanation": "तीन केले।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "एक थैला, दो ___",
+              "answer": "थैले",
+              "hint": "आ → ए।",
+              "explanation": "थैले।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "'घर' का अनेक रूप?",
+              "options": [
+                {
+                  "text": "घर",
+                  "correct": true
+                },
+                {
+                  "text": "घरें",
+                  "correct": false
+                }
+              ],
+              "hint": "नहीं बदलता।",
+              "explanation": "दो घर।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

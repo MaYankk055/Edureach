@@ -1,0 +1,1076 @@
+{
+  "key": "g2-hindi-hamari-duniya",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "hindi",
+  "number": 4,
+  "title": {
+    "en": "Our World (Hamari Duniya)",
+    "hi": "हमारी दुनिया",
+    "gu": "આપણી દુનિયા"
+  },
+  "ncert_ref": "सारंगी (हिंदी, कक्षा 2): विषय-आधारित सीखने के प्रतिफल",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "machine",
+    "hi": "original",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "hi",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "hi": {
+      "key_points": [
+        "मुख्य ऋतुएँ: गर्मी, बरसात, सर्दी।",
+        "गर्मी–पंखा, बरसात–छाता, सर्दी–स्वेटर।",
+        "ो में एक रेखा, ौ में दो।",
+        "कविता में तुक: आए–लाए, बरसा–हरषा।"
+      ],
+      "glossary": [
+        {
+          "term": "ऋतु",
+          "meaning": "मौसम"
+        },
+        {
+          "term": "तुक",
+          "meaning": "मिलती ध्वनि"
+        },
+        {
+          "term": "हरषा",
+          "meaning": "ख़ुश हुआ"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "सर्दी में क्या पहनते हैं?",
+          "back": "स्वेटर"
+        },
+        {
+          "front": "छाता किस ऋतु में?",
+          "back": "बरसात"
+        },
+        {
+          "front": "मोर में मात्रा?",
+          "back": "ो"
+        },
+        {
+          "front": "कौआ में मात्रा?",
+          "back": "ौ"
+        },
+        {
+          "front": "आए से तुक?",
+          "back": "लाए"
+        },
+        {
+          "front": "बरसात में कौन नाचा?",
+          "back": "मोर"
+        },
+        {
+          "front": "र + ो + ट + ी?",
+          "back": "रोटी"
+        },
+        {
+          "front": "गेहूँ किस ऋतु में?",
+          "back": "सर्दी"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g2-hindi-ritu",
+      "title": {
+        "en": "Seasons in Hindi",
+        "hi": "ऋतुएँ",
+        "gu": "ઋતુઓ (હિન્દી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-hindi-aaspaas"],
+      "lesson": {
+        "hi": {
+          "objectives": ["तीन मुख्य ऋतुओं के नाम जानना", "हर ऋतु के कपड़े और काम बताना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "हमारे यहाँ मुख्य ऋतुएँ हैं: **गर्मी**, **बरसात** और **सर्दी**।\n\nगर्मी में धूप तेज़ होती है। बरसात में बारिश होती है। सर्दी में ठंड लगती है, हम स्वेटर पहनते हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "सर्दी में हम क्या पहनते हैं?",
+              "steps": ["ठंड से बचने के लिए।"],
+              "answer": "स्वेटर",
+              "no_calc": "समझ"
+            },
+            {
+              "type": "example",
+              "problem": "किस ऋतु में छाता चाहिए?",
+              "steps": ["बारिश।"],
+              "answer": "बरसात",
+              "no_calc": "समझ"
+            },
+            {
+              "type": "tip",
+              "text": "ऋतु के साथ याद करो: गर्मी–पंखा, बरसात–छाता, सर्दी–स्वेटर।"
+            },
+            {
+              "type": "activity",
+              "title": "तीन चित्र",
+              "text": "हर ऋतु का एक चित्र बनाओ।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ऋतु",
+              "meaning": "साल का एक मौसम"
+            },
+            {
+              "term": "बरसात",
+              "meaning": "बारिश वाली ऋतु"
+            }
+          ],
+          "common_mistakes": ["सोचना कि सर्दी में पंखा चाहिए।"],
+          "local_example": "बरसात में किसान धान रोपते हैं; सर्दी में गेहूँ बोते हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "सर्दी में हम क्या पहनते हैं?",
+              "options": [
+                {
+                  "text": "स्वेटर",
+                  "correct": true
+                },
+                {
+                  "text": "बनियान",
+                  "correct": false
+                }
+              ],
+              "hint": "ठंड।",
+              "explanation": "स्वेटर।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "छाता किस ऋतु में चाहिए?",
+              "options": [
+                {
+                  "text": "बरसात",
+                  "correct": true
+                },
+                {
+                  "text": "सर्दी",
+                  "correct": false
+                }
+              ],
+              "hint": "बारिश।",
+              "explanation": "बरसात।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "गर्मी में ___ तेज़ होती है।",
+              "answer": "धूप",
+              "hint": "सूरज।",
+              "explanation": "धूप।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "बरसात में बारिश होती है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "नाम से।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "पंखा किस ऋतु में ज़्यादा चलता है?",
+              "options": [
+                {
+                  "text": "गर्मी",
+                  "correct": true
+                },
+                {
+                  "text": "सर्दी",
+                  "correct": false
+                }
+              ],
+              "hint": "गरम।",
+              "explanation": "गर्मी।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "सर्दी में बहुत पसीना आता है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "ठंड।",
+              "explanation": "गर्मी में पसीना आता है।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "no_calc": "गिनना",
+          "body": {
+            "hi": {
+              "stem": "मुख्य ऋतुएँ ___ हैं। (संख्या)",
+              "answer": "3",
+              "accept": ["तीन"],
+              "hint": "गर्मी, बरसात, सर्दी।",
+              "explanation": "3।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "बरसात में किसान कौन-सी फ़सल रोपते हैं?",
+              "answer": "धान",
+              "accept": ["चावल"],
+              "hint": "चावल वाली।",
+              "explanation": "धान।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "रज़ाई किस ऋतु में चाहिए?",
+              "options": [
+                {
+                  "text": "सर्दी",
+                  "correct": true
+                },
+                {
+                  "text": "गर्मी",
+                  "correct": false
+                }
+              ],
+              "hint": "ठंड।",
+              "explanation": "सर्दी।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा जोड़ा ग़लत है?",
+              "options": [
+                {
+                  "text": "सर्दी — पंखा",
+                  "correct": true
+                },
+                {
+                  "text": "बरसात — छाता",
+                  "correct": false
+                }
+              ],
+              "hint": "मिलाओ।",
+              "explanation": "सर्दी में स्वेटर।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "गेहूँ किस ऋतु में बोया जाता है?",
+              "answer": "सर्दी",
+              "accept": ["सर्दियों में", "जाड़ा"],
+              "hint": "ठंड की ऋतु।",
+              "explanation": "सर्दी।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "बरसात न हो तो खेतों का क्या होगा?",
+              "options": [
+                {
+                  "text": "सूख जाएँगे",
+                  "correct": true
+                },
+                {
+                  "text": "हरे रहेंगे",
+                  "correct": false
+                }
+              ],
+              "hint": "पानी।",
+              "explanation": "सूख जाएँगे।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-hindi-o-au-matra",
+      "title": {
+        "en": "Matras ो and ौ",
+        "hi": "ो और ौ की मात्रा",
+        "gu": "ो અને ौ માત્રા"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g2-hindi-e-ai-matra"],
+      "lesson": {
+        "hi": {
+          "objectives": ["ओ (ो) और औ (ौ) की मात्रा पहचानना", "इन मात्राओं वाले शब्द पढ़ना और लिखना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**ो** ओ की मात्रा है: म + ो = **मो**, मोर, ढोल, रोटी।\n**ौ** औ की मात्रा है: क + ौ = **कौ**, कौआ, नौका, चौकी।"
+            },
+            {
+              "type": "example",
+              "problem": "म + ो + र = ?",
+              "steps": ["मो + र।"],
+              "answer": "मोर",
+              "no_calc": "ध्वनि मिलाना"
+            },
+            {
+              "type": "example",
+              "problem": "'कौआ' में कौन-सी मात्रा है?",
+              "steps": ["कौ = क + ौ।"],
+              "answer": "ौ",
+              "no_calc": "मात्रा पहचान"
+            },
+            {
+              "type": "tip",
+              "text": "ो में ऊपर एक रेखा, ौ में दो — जैसे े और ै।"
+            },
+            {
+              "type": "activity",
+              "title": "रसोई के शब्द",
+              "text": "रसोई में ो और ौ वाले शब्द ढूँढो: रोटी, कटोरी, चौकी।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ो",
+              "meaning": "ओ की मात्रा"
+            },
+            {
+              "term": "ौ",
+              "meaning": "औ की मात्रा"
+            }
+          ],
+          "common_mistakes": ["ो और ौ की रेखाएँ गिनना भूल जाना।"],
+          "local_example": "बरसात में मोर नाचता है और नदी में नौका चलती है।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "'मोर' में कौन-सी मात्रा है?",
+              "options": [
+                {
+                  "text": "ो",
+                  "correct": true
+                },
+                {
+                  "text": "ौ",
+                  "correct": false
+                }
+              ],
+              "hint": "एक रेखा।",
+              "explanation": "ो।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "'नौका' में कौन-सी मात्रा है?",
+              "options": [
+                {
+                  "text": "ौ",
+                  "correct": true
+                },
+                {
+                  "text": "ो",
+                  "correct": false
+                }
+              ],
+              "hint": "दो रेखाएँ।",
+              "explanation": "ौ।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "र + ो + ट + ी = ___",
+              "answer": "रोटी",
+              "hint": "खाने की चीज़।",
+              "explanation": "रोटी।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'ढोल' में ो है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "ढो।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "क + ौ + आ = ?",
+              "options": [
+                {
+                  "text": "कौआ",
+                  "correct": true
+                },
+                {
+                  "text": "कोआ",
+                  "correct": false
+                }
+              ],
+              "hint": "काला पक्षी।",
+              "explanation": "कौआ।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'चौकी' में ो है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "दो रेखाएँ।",
+              "explanation": "चौकी में ौ है।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "ढ + ो + ल = ___",
+              "answer": "ढोल",
+              "hint": "बजाने की चीज़।",
+              "explanation": "ढोल।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "ौ की मात्रा वाला एक शब्द लिखो।",
+              "answer": "कौआ",
+              "accept": ["नौका", "चौकी", "कौन", "पौधा", "मौसी", "सौ"],
+              "hint": "काला पक्षी।",
+              "explanation": "कौआ, नौका, चौकी…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "किसमें ो है?",
+              "options": [
+                {
+                  "text": "कटोरी",
+                  "correct": true
+                },
+                {
+                  "text": "पौधा",
+                  "correct": false
+                }
+              ],
+              "hint": "एक रेखा।",
+              "explanation": "कटोरी।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "सही वर्तनी?",
+              "options": [
+                {
+                  "text": "पौधा",
+                  "correct": true
+                },
+                {
+                  "text": "पोधा",
+                  "correct": false
+                }
+              ],
+              "hint": "औ की आवाज़।",
+              "explanation": "पौधा।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "'मौसी' में कौन-सी मात्राएँ हैं? (दोनों लिखो)",
+              "answer": "ौ ी",
+              "accept": ["ौ और ी", "औ और ई"],
+              "hint": "मौ + सी।",
+              "explanation": "ौ और ी।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा शब्द अलग है?",
+              "options": [
+                {
+                  "text": "खेल",
+                  "correct": true
+                },
+                {
+                  "text": "मोर",
+                  "correct": false
+                },
+                {
+                  "text": "ढोल",
+                  "correct": false
+                }
+              ],
+              "hint": "मात्रा देखो।",
+              "explanation": "खेल में ो नहीं।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-hindi-kavita-badal",
+      "title": {
+        "en": "Poem: Black clouds",
+        "hi": "कविता: काले बादल",
+        "gu": "કવિતા: કાળાં વાદળ"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g2-hindi-ritu"],
+      "lesson": {
+        "hi": {
+          "objectives": ["कविता लय से पढ़ना", "तुक वाले शब्द ढूँढना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "यह कविता EduReach के लिए लिखी गई है:\n\nकाले-काले बादल आए,\nठंडी-ठंडी हवा लाए।\nखेतों में जब पानी बरसा,\nमोर नाचा, किसान हरषा।"
+            },
+            {
+              "type": "example",
+              "problem": "'आए' से तुक मिलाने वाला शब्द?",
+              "steps": ["दूसरी पंक्ति का अंत।"],
+              "answer": "लाए",
+              "no_calc": "पढ़ना"
+            },
+            {
+              "type": "example",
+              "problem": "बारिश में कौन नाचा?",
+              "steps": ["अंतिम पंक्ति।"],
+              "answer": "मोर",
+              "no_calc": "पढ़ना"
+            },
+            {
+              "type": "tip",
+              "text": "दोहराए शब्द (काले-काले, ठंडी-ठंडी) ज़ोर से पढ़ो, कविता में लय आती है।"
+            },
+            {
+              "type": "activity",
+              "title": "लय के साथ",
+              "text": "कविता को ढोल या ताली के साथ गाओ।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "तुक",
+              "meaning": "पंक्ति के अंत में मिलती ध्वनि"
+            },
+            {
+              "term": "हरषा",
+              "meaning": "ख़ुश हुआ"
+            }
+          ],
+          "common_mistakes": ["कविता को जल्दी-जल्दी पढ़ना।"],
+          "local_example": "बरसात आते ही खेत हरे होते हैं और किसान ख़ुश होते हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "कैसे बादल आए?",
+              "options": [
+                {
+                  "text": "काले-काले",
+                  "correct": true
+                },
+                {
+                  "text": "सफ़ेद",
+                  "correct": false
+                }
+              ],
+              "hint": "पहली पंक्ति।",
+              "explanation": "काले-काले।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "'बरसा' से तुक मिलाता शब्द?",
+              "options": [
+                {
+                  "text": "हरषा",
+                  "correct": true
+                },
+                {
+                  "text": "बादल",
+                  "correct": false
+                }
+              ],
+              "hint": "अंतिम पंक्ति।",
+              "explanation": "हरषा।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "ठंडी-ठंडी ___ लाए।",
+              "answer": "हवा",
+              "hint": "दूसरी पंक्ति।",
+              "explanation": "हवा।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "कविता में मोर नाचा।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "अंतिम पंक्ति।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "पानी कहाँ बरसा?",
+              "options": [
+                {
+                  "text": "खेतों में",
+                  "correct": true
+                },
+                {
+                  "text": "घर में",
+                  "correct": false
+                }
+              ],
+              "hint": "तीसरी पंक्ति।",
+              "explanation": "खेतों में।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'आए' और 'लाए' में तुक है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "अंत।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "'हरषा' का अर्थ है ___ हुआ।",
+              "answer": "ख़ुश",
+              "accept": ["खुश", "प्रसन्न"],
+              "hint": "किसान।",
+              "explanation": "ख़ुश।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "कविता किस ऋतु की है?",
+              "answer": "बरसात",
+              "accept": ["वर्षा"],
+              "hint": "बादल, पानी।",
+              "explanation": "बरसात।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "किसान ख़ुश क्यों हुआ?",
+              "options": [
+                {
+                  "text": "खेतों को पानी मिला",
+                  "correct": true
+                },
+                {
+                  "text": "स्कूल की छुट्टी हुई",
+                  "correct": false
+                }
+              ],
+              "hint": "बारिश।",
+              "explanation": "पानी मिला।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कविता में कौन-से शब्द दोहराए गए हैं?",
+              "options": [
+                {
+                  "text": "काले-काले, ठंडी-ठंडी",
+                  "correct": true
+                },
+                {
+                  "text": "मोर, किसान",
+                  "correct": false
+                }
+              ],
+              "hint": "देखो।",
+              "explanation": "काले-काले, ठंडी-ठंडी।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "गिनना",
+          "body": {
+            "hi": {
+              "stem": "कविता में कितनी पंक्तियाँ हैं?",
+              "answer": "4",
+              "accept": ["चार"],
+              "hint": "गिनो।",
+              "explanation": "4।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "'मोर' में कौन-सी मात्रा है?",
+              "options": [
+                {
+                  "text": "ो",
+                  "correct": true
+                },
+                {
+                  "text": "ौ",
+                  "correct": false
+                }
+              ],
+              "hint": "एक रेखा।",
+              "explanation": "ो।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

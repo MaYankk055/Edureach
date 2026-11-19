@@ -1,0 +1,1077 @@
+{
+  "key": "g2-hindi-jeev-jantu",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "hindi",
+  "number": 2,
+  "title": {
+    "en": "Animals (Jeev-Jantu)",
+    "hi": "जीव-जंतु",
+    "gu": "જીવ-જંતુ"
+  },
+  "ncert_ref": "सारंगी (हिंदी, कक्षा 2): विषय-आधारित सीखने के प्रतिफल",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "machine",
+    "hi": "original",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "hi",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "hi": {
+      "key_points": [
+        "गाय–बछड़ा, बकरी–मेमना, कुत्ता–पिल्ला, मुर्गी–चूज़ा।",
+        "ु छोटा उ, ू बड़ा ऊ; दोनों वर्ण के नीचे लगती हैं।",
+        "कहानी में पूछो: कौन, कहाँ, क्या हुआ, अंत।",
+        "डर लगे तो बड़ों के पास जाओ, जैसे मेमना माँ के पास गया।"
+      ],
+      "glossary": [
+        {
+          "term": "बछड़ा",
+          "meaning": "गाय का बच्चा"
+        },
+        {
+          "term": "मेमना",
+          "meaning": "बकरी का बच्चा"
+        },
+        {
+          "term": "पात्र",
+          "meaning": "कहानी में आने वाले"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "बकरी का बच्चा?",
+          "back": "मेमना"
+        },
+        {
+          "front": "गाय का बच्चा?",
+          "back": "बछड़ा"
+        },
+        {
+          "front": "कुत्ते का बच्चा?",
+          "back": "पिल्ला"
+        },
+        {
+          "front": "भालू में मात्रा?",
+          "back": "ू"
+        },
+        {
+          "front": "कुत्ता में मात्रा?",
+          "back": "ु"
+        },
+        {
+          "front": "मेमना क्यों डरा?",
+          "back": "बादल गरजे"
+        },
+        {
+          "front": "च + ू + ह + ा?",
+          "back": "चूहा"
+        },
+        {
+          "front": "मुर्गी का बच्चा?",
+          "back": "चूज़ा"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g2-hindi-janvar-bachche",
+      "title": {
+        "en": "Young ones of animals",
+        "hi": "जानवरों के बच्चे",
+        "gu": "પ્રાણીઓનાં બચ્ચાં (હિન્દી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-hindi-janvar-naam"],
+      "lesson": {
+        "hi": {
+          "objectives": ["जानवरों के बच्चों के नाम जानना", "जानवर और उसके बच्चे का सही जोड़ा बनाना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "जानवरों के बच्चों के अलग नाम होते हैं।\n\nगाय का बच्चा **बछड़ा**। बकरी का बच्चा **मेमना**। कुत्ते का बच्चा **पिल्ला**। मुर्गी का बच्चा **चूज़ा**।"
+            },
+            {
+              "type": "example",
+              "problem": "गाय के बच्चे को क्या कहते हैं?",
+              "steps": ["गाय → बछड़ा।"],
+              "answer": "बछड़ा",
+              "no_calc": "शब्द पहचान"
+            },
+            {
+              "type": "example",
+              "problem": "मुर्गी का बच्चा अंडे से निकलता है। उसे क्या कहते हैं?",
+              "steps": ["छोटा, पीला।"],
+              "answer": "चूज़ा",
+              "no_calc": "शब्द पहचान"
+            },
+            {
+              "type": "tip",
+              "text": "जोड़ी बनाकर याद करो: गाय–बछड़ा, बकरी–मेमना।"
+            },
+            {
+              "type": "activity",
+              "title": "बच्चे देखो",
+              "text": "गाँव में किसी जानवर के बच्चे को देखो और उसका नाम लिखो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "बछड़ा",
+              "meaning": "गाय का बच्चा"
+            },
+            {
+              "term": "मेमना",
+              "meaning": "बकरी का बच्चा"
+            },
+            {
+              "term": "पिल्ला",
+              "meaning": "कुत्ते का बच्चा"
+            }
+          ],
+          "common_mistakes": ["बछड़ा और मेमना में उलझना।"],
+          "local_example": "सुबह गाय के साथ उसका बछड़ा खेतों में जाता है।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "बकरी का बच्चा?",
+              "options": [
+                {
+                  "text": "मेमना",
+                  "correct": true
+                },
+                {
+                  "text": "पिल्ला",
+                  "correct": false
+                }
+              ],
+              "hint": "मैं-मैं।",
+              "explanation": "मेमना।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "कुत्ते का बच्चा?",
+              "options": [
+                {
+                  "text": "पिल्ला",
+                  "correct": true
+                },
+                {
+                  "text": "बछड़ा",
+                  "correct": false
+                }
+              ],
+              "hint": "भौं-भौं।",
+              "explanation": "पिल्ला।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "मुर्गी का बच्चा ___ है।",
+              "answer": "चूज़ा",
+              "accept": ["चूजा"],
+              "hint": "अंडे से।",
+              "explanation": "चूज़ा।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "गाय का बच्चा बछड़ा है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "जोड़ी।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "बछड़ा किसका बच्चा है?",
+              "options": [
+                {
+                  "text": "गाय का",
+                  "correct": true
+                },
+                {
+                  "text": "बकरी का",
+                  "correct": false
+                }
+              ],
+              "hint": "जोड़ी।",
+              "explanation": "गाय का।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "पिल्ला बकरी का बच्चा है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "कुत्ते का।",
+              "explanation": "पिल्ला कुत्ते का बच्चा है।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "बकरी का बच्चा ___ है।",
+              "answer": "मेमना",
+              "hint": "म से।",
+              "explanation": "मेमना।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "चूज़ा किसका बच्चा है?",
+              "answer": "मुर्गी",
+              "accept": ["मुर्गी का"],
+              "hint": "अंडे देती है।",
+              "explanation": "मुर्गी का।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा जोड़ा सही है?",
+              "options": [
+                {
+                  "text": "कुत्ता — पिल्ला",
+                  "correct": true
+                },
+                {
+                  "text": "गाय — मेमना",
+                  "correct": false
+                }
+              ],
+              "hint": "मिलाओ।",
+              "explanation": "कुत्ता–पिल्ला।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा जोड़ा ग़लत है?",
+              "options": [
+                {
+                  "text": "बकरी — बछड़ा",
+                  "correct": true
+                },
+                {
+                  "text": "मुर्गी — चूज़ा",
+                  "correct": false
+                }
+              ],
+              "hint": "मिलाओ।",
+              "explanation": "बकरी का बच्चा मेमना है।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "तीन गायों के तीन बच्चे हैं। उन्हें क्या कहेंगे?",
+              "answer": "बछड़े",
+              "accept": ["बछड़ा", "तीन बछड़े"],
+              "hint": "बहुवचन।",
+              "explanation": "बछड़े।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "जो अंडे से निकलता है, वह कौन है?",
+              "options": [
+                {
+                  "text": "चूज़ा",
+                  "correct": true
+                },
+                {
+                  "text": "बछड़ा",
+                  "correct": false
+                }
+              ],
+              "hint": "पक्षी।",
+              "explanation": "चूज़ा।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-hindi-u-uu-matra",
+      "title": {
+        "en": "Matras ु and ू",
+        "hi": "ु और ू की मात्रा",
+        "gu": "ु અને ू માત્રા"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g2-hindi-i-ii-matra"],
+      "lesson": {
+        "hi": {
+          "objectives": ["छोटा उ (ु) और बड़ा ऊ (ू) पहचानना", "इन मात्राओं वाले शब्द पढ़ना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**ु** छोटे उ की मात्रा है, वर्ण के नीचे लगती है: क + ु = **कु**, कुत्ता, गुड़िया।\n**ू** बड़े ऊ की मात्रा है, वह भी नीचे लगती है: म + ू = **मू**, भालू, चूहा।"
+            },
+            {
+              "type": "example",
+              "problem": "भ + ा + ल + ू = ?",
+              "steps": ["भा + लू।"],
+              "answer": "भालू",
+              "no_calc": "ध्वनि मिलाना"
+            },
+            {
+              "type": "example",
+              "problem": "'कुत्ता' में कौन-सी मात्रा है?",
+              "steps": ["कु = क + ु।"],
+              "answer": "ु (छोटा उ)",
+              "no_calc": "मात्रा पहचान"
+            },
+            {
+              "type": "tip",
+              "text": "ु का मुँह छोटा, ू का लंबा। 'कुत्ता' और 'भालू' बोलकर सुनो।"
+            },
+            {
+              "type": "activity",
+              "title": "जानवरों में मात्रा",
+              "text": "ु और ू वाले जानवरों के नाम ढूँढो: कुत्ता, चूहा, भालू, उल्लू।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ु",
+              "meaning": "छोटे उ की मात्रा"
+            },
+            {
+              "term": "ू",
+              "meaning": "बड़े ऊ की मात्रा"
+            }
+          ],
+          "common_mistakes": ["ु और ू को उल्टा लिखना।", "'चूहा' को 'चुहा' लिखना।"],
+          "local_example": "खेत में चूहा भागा, कुत्ता पीछे दौड़ा। दोनों शब्दों में उ की मात्राएँ हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "'भालू' में कौन-सी मात्रा है?",
+              "options": [
+                {
+                  "text": "ू",
+                  "correct": true
+                },
+                {
+                  "text": "ु",
+                  "correct": false
+                }
+              ],
+              "hint": "लंबी आवाज़।",
+              "explanation": "ू।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "'गुड़िया' में कौन-सी मात्रा पहले आती है?",
+              "options": [
+                {
+                  "text": "ु",
+                  "correct": true
+                },
+                {
+                  "text": "ू",
+                  "correct": false
+                }
+              ],
+              "hint": "गु।",
+              "explanation": "ु।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "च + ू + ह + ा = ___",
+              "answer": "चूहा",
+              "hint": "छोटा जीव।",
+              "explanation": "चूहा।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'कुत्ता' में छोटा उ है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "कु।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "फ + ू + ल = ?",
+              "options": [
+                {
+                  "text": "फूल",
+                  "correct": true
+                },
+                {
+                  "text": "फुल",
+                  "correct": false
+                }
+              ],
+              "hint": "लंबी आवाज़।",
+              "explanation": "फूल।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "ु वर्ण के ऊपर लगती है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "नीचे।",
+              "explanation": "ु नीचे लगती है।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "उ + ल् + ल + ू = ___",
+              "answer": "उल्लू",
+              "hint": "रात का पक्षी।",
+              "explanation": "उल्लू।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "ू की मात्रा वाला एक शब्द लिखो।",
+              "answer": "फूल",
+              "accept": ["भालू", "चूहा", "झूला", "सूरज", "दूध", "जूता"],
+              "hint": "लंबा ऊ।",
+              "explanation": "फूल, भालू, चूहा…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "किस शब्द में ु है?",
+              "options": [
+                {
+                  "text": "गुड़",
+                  "correct": true
+                },
+                {
+                  "text": "दूध",
+                  "correct": false
+                }
+              ],
+              "hint": "छोटा उ।",
+              "explanation": "गुड़।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "सही वर्तनी?",
+              "options": [
+                {
+                  "text": "दूध",
+                  "correct": true
+                },
+                {
+                  "text": "दुध",
+                  "correct": false
+                }
+              ],
+              "hint": "लंबी आवाज़।",
+              "explanation": "दूध।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "'उल्लू' में कौन-सी मात्रा है?",
+              "answer": "ू",
+              "accept": ["बड़ा ऊ", "ऊ"],
+              "hint": "लू।",
+              "explanation": "ू।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा शब्द अलग है?",
+              "options": [
+                {
+                  "text": "नानी",
+                  "correct": true
+                },
+                {
+                  "text": "भालू",
+                  "correct": false
+                },
+                {
+                  "text": "चूहा",
+                  "correct": false
+                }
+              ],
+              "hint": "मात्रा देखो।",
+              "explanation": "नानी में ू नहीं है।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-hindi-kahani-memna",
+      "title": {
+        "en": "Story: The little lamb",
+        "hi": "कहानी: छोटा मेमना",
+        "gu": "વાર્તા: નાનું ઘેટું"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g2-hindi-janvar-bachche"],
+      "lesson": {
+        "hi": {
+          "objectives": ["छोटी कहानी पढ़कर समझना", "पात्र की भावना बताना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "यह कहानी EduReach के लिए लिखी गई है:\n\nएक मेमना नदी किनारे घास खा रहा था। अचानक बादल गरजे। मेमना डर गया और अपनी माँ के पास भागा। माँ बकरी ने उसे प्यार किया। बारिश रुकी तो दोनों ने फिर घास खाई।"
+            },
+            {
+              "type": "example",
+              "problem": "मेमना क्यों डर गया?",
+              "steps": ["दूसरी पंक्ति।"],
+              "answer": "बादल गरजे",
+              "no_calc": "पढ़ना"
+            },
+            {
+              "type": "example",
+              "problem": "मेमना किसके पास भागा?",
+              "steps": ["तीसरी पंक्ति।"],
+              "answer": "अपनी माँ के पास",
+              "no_calc": "पढ़ना"
+            },
+            {
+              "type": "tip",
+              "text": "कहानी में पूछो: कौन? कहाँ? क्या हुआ? अंत में क्या हुआ?"
+            },
+            {
+              "type": "activity",
+              "title": "कहानी सुनाओ",
+              "text": "कहानी को अपने शब्दों में घर पर सुनाओ।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "गरजना",
+              "meaning": "बादलों की ज़ोरदार आवाज़"
+            },
+            {
+              "term": "पात्र",
+              "meaning": "कहानी में आने वाले"
+            }
+          ],
+          "common_mistakes": ["सोचना कि मेमना शेर से डरा। वह बादलों से डरा।"],
+          "local_example": "बरसात में बादल गरजते हैं तो गाँव के जानवर छाँव या घर की ओर भागते हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "मेमना क्या खा रहा था?",
+              "options": [
+                {
+                  "text": "घास",
+                  "correct": true
+                },
+                {
+                  "text": "आम",
+                  "correct": false
+                }
+              ],
+              "hint": "पहली पंक्ति।",
+              "explanation": "घास।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "मेमना कैसा महसूस कर रहा था?",
+              "options": [
+                {
+                  "text": "डरा हुआ",
+                  "correct": true
+                },
+                {
+                  "text": "ख़ुश",
+                  "correct": false
+                }
+              ],
+              "hint": "बादल गरजे।",
+              "explanation": "डरा हुआ।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "मेमना अपनी ___ के पास भागा।",
+              "answer": "माँ",
+              "hint": "बकरी।",
+              "explanation": "माँ।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "मेमना नदी किनारे था।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "पहली पंक्ति।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "क्या गरजे?",
+              "options": [
+                {
+                  "text": "बादल",
+                  "correct": true
+                },
+                {
+                  "text": "शेर",
+                  "correct": false
+                }
+              ],
+              "hint": "आसमान।",
+              "explanation": "बादल।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "माँ बकरी ने मेमने को डाँटा।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "प्यार किया।",
+              "explanation": "प्यार किया।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "बारिश रुकी तो दोनों ने फिर ___ खाई।",
+              "answer": "घास",
+              "hint": "अंतिम पंक्ति।",
+              "explanation": "घास।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "मेमने की माँ कौन थी?",
+              "answer": "बकरी",
+              "hint": "मेमना किसका बच्चा?",
+              "explanation": "बकरी।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "कहानी किस मौसम की है?",
+              "options": [
+                {
+                  "text": "बरसात",
+                  "correct": true
+                },
+                {
+                  "text": "सर्दी",
+                  "correct": false
+                }
+              ],
+              "hint": "बादल, बारिश।",
+              "explanation": "बरसात।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "कहानी के अंत में मेमना कैसा था?",
+              "options": [
+                {
+                  "text": "शांत और ख़ुश",
+                  "correct": true
+                },
+                {
+                  "text": "डरा हुआ",
+                  "correct": false
+                }
+              ],
+              "hint": "बारिश रुकी।",
+              "explanation": "शांत और ख़ुश।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "गिनना",
+          "body": {
+            "hi": {
+              "stem": "कहानी में कितने पात्र हैं?",
+              "answer": "2",
+              "accept": ["दो"],
+              "hint": "मेमना और…",
+              "explanation": "मेमना और माँ बकरी: 2।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "डर लगे तो हमें क्या करना चाहिए?",
+              "options": [
+                {
+                  "text": "बड़ों के पास जाना",
+                  "correct": true
+                },
+                {
+                  "text": "अकेले छिप जाना",
+                  "correct": false
+                }
+              ],
+              "hint": "मेमने ने क्या किया?",
+              "explanation": "बड़ों के पास जाना।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

@@ -1,0 +1,1075 @@
+{
+  "key": "g2-hindi-parivar",
+  "board": "CBSE",
+  "grade": 2,
+  "subject": "hindi",
+  "number": 1,
+  "title": {
+    "en": "Family (Parivar)",
+    "hi": "परिवार",
+    "gu": "કુટુંબ (પરિવાર)"
+  },
+  "ncert_ref": "सारंगी (हिंदी, कक्षा 2): विषय-आधारित सीखने के प्रतिफल",
+  "source": "ncert-hindi-1-10",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "machine",
+    "hi": "original",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "primary_lang": "hi",
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "hi": {
+      "key_points": [
+        "पिता की ओर: चाचा, बुआ। माँ की ओर: मामा, मौसी।",
+        "चाचा की पत्नी चाची, मामा की पत्नी मामी।",
+        "ि वर्ण से पहले लिखी जाती है; ी बाद में।",
+        "पहले प्रश्न पढ़ो, फिर अनुच्छेद में उत्तर ढूँढो।"
+      ],
+      "glossary": [
+        {
+          "term": "चाचा",
+          "meaning": "पिता के भाई"
+        },
+        {
+          "term": "मौसी",
+          "meaning": "माँ की बहन"
+        },
+        {
+          "term": "अनुच्छेद",
+          "meaning": "छोटा भाग"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "पिता के भाई?",
+          "back": "चाचा"
+        },
+        {
+          "front": "माँ की बहन?",
+          "back": "मौसी"
+        },
+        {
+          "front": "पिता की बहन?",
+          "back": "बुआ"
+        },
+        {
+          "front": "माँ के भाई?",
+          "back": "मामा"
+        },
+        {
+          "front": "नानी में मात्रा?",
+          "back": "ी"
+        },
+        {
+          "front": "ि कहाँ लिखी जाती है?",
+          "back": "वर्ण से पहले"
+        },
+        {
+          "front": "मीना किसके घर गई?",
+          "back": "मामा के"
+        },
+        {
+          "front": "मामा की पत्नी?",
+          "back": "मामी"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g2-hindi-rishte",
+      "title": {
+        "en": "Relatives in Hindi",
+        "hi": "रिश्तेदार",
+        "gu": "સગાંવહાલાં (હિન્દી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-hindi-parivar-shabd"],
+      "lesson": {
+        "hi": {
+          "objectives": ["रिश्तेदारों के नाम जानना", "पिता और माँ की ओर के रिश्ते अलग करना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "पिता के भाई **चाचा** हैं, पिता की बहन **बुआ** हैं।\nमाँ के भाई **मामा** हैं, माँ की बहन **मौसी** हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "माँ के भाई को क्या कहते हैं?",
+              "steps": ["माँ की ओर का रिश्ता।", "भाई: मामा।"],
+              "answer": "मामा",
+              "no_calc": "शब्द पहचान"
+            },
+            {
+              "type": "example",
+              "problem": "पिता की बहन कौन हैं?",
+              "steps": ["पिता की ओर।", "बहन: बुआ।"],
+              "answer": "बुआ",
+              "no_calc": "शब्द पहचान"
+            },
+            {
+              "type": "tip",
+              "text": "पिता की ओर: चाचा, बुआ। माँ की ओर: मामा, मौसी।"
+            },
+            {
+              "type": "activity",
+              "title": "परिवार का पेड़",
+              "text": "अपने रिश्तेदारों का एक पेड़ बनाओ। पिता की ओर एक डाल, माँ की ओर दूसरी।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "चाचा",
+              "meaning": "पिता के भाई"
+            },
+            {
+              "term": "बुआ",
+              "meaning": "पिता की बहन"
+            },
+            {
+              "term": "मामा",
+              "meaning": "माँ के भाई"
+            },
+            {
+              "term": "मौसी",
+              "meaning": "माँ की बहन"
+            }
+          ],
+          "common_mistakes": ["चाचा और मामा में उलझना। चाचा पिता के भाई, मामा माँ के भाई।"],
+          "local_example": "शादी-ब्याह में मामा, मौसी, चाचा, बुआ सब गाँव में इकट्ठा होते हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "पिता के भाई कौन हैं?",
+              "options": [
+                {
+                  "text": "चाचा",
+                  "correct": true
+                },
+                {
+                  "text": "मामा",
+                  "correct": false
+                }
+              ],
+              "hint": "पिता की ओर।",
+              "explanation": "चाचा।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "माँ की बहन कौन हैं?",
+              "options": [
+                {
+                  "text": "मौसी",
+                  "correct": true
+                },
+                {
+                  "text": "बुआ",
+                  "correct": false
+                }
+              ],
+              "hint": "माँ की ओर।",
+              "explanation": "मौसी।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "माँ के भाई मेरे ___ हैं।",
+              "answer": "मामा",
+              "hint": "माँ की ओर।",
+              "explanation": "मामा।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "पिता की बहन बुआ हैं।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "पिता की ओर।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "मामा किसके भाई हैं?",
+              "options": [
+                {
+                  "text": "माँ के",
+                  "correct": true
+                },
+                {
+                  "text": "पिता के",
+                  "correct": false
+                }
+              ],
+              "hint": "माँ की ओर।",
+              "explanation": "माँ के।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "चाचा माँ के भाई हैं।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "पिता की ओर।",
+              "explanation": "चाचा पिता के भाई हैं।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "पिता की बहन मेरी ___ हैं।",
+              "answer": "बुआ",
+              "hint": "ब से।",
+              "explanation": "बुआ।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "माँ की बहन को क्या कहते हैं?",
+              "answer": "मौसी",
+              "hint": "म से।",
+              "explanation": "मौसी।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "कौन-सा रिश्ता पिता की ओर का है?",
+              "options": [
+                {
+                  "text": "बुआ",
+                  "correct": true
+                },
+                {
+                  "text": "मौसी",
+                  "correct": false
+                }
+              ],
+              "hint": "पिता।",
+              "explanation": "बुआ।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "मेरे मामा के बेटे मेरे कौन हैं?",
+              "options": [
+                {
+                  "text": "ममेरे भाई",
+                  "correct": true
+                },
+                {
+                  "text": "सगे भाई",
+                  "correct": false
+                }
+              ],
+              "hint": "मामा का बेटा।",
+              "explanation": "ममेरे भाई।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "चाचा की पत्नी को क्या कहते हैं?",
+              "answer": "चाची",
+              "hint": "चाचा से मिलता शब्द।",
+              "explanation": "चाची।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "मामा की पत्नी कौन हैं?",
+              "options": [
+                {
+                  "text": "मामी",
+                  "correct": true
+                },
+                {
+                  "text": "मौसी",
+                  "correct": false
+                }
+              ],
+              "hint": "मामा + ई।",
+              "explanation": "मामी।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-hindi-i-ii-matra",
+      "title": {
+        "en": "Matras ि and ी",
+        "hi": "ि और ी की मात्रा",
+        "gu": "ि અને ी માત્રા"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-hindi-kavita-suraj"],
+      "lesson": {
+        "hi": {
+          "objectives": ["छोटी इ (ि) और बड़ी ई (ी) की मात्रा पहचानना", "इन मात्राओं वाले शब्द पढ़ना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**ि** छोटी इ की मात्रा है। यह वर्ण से पहले लिखी जाती है: क + ि = **कि**, दिन, मिठाई।\n**ी** बड़ी ई की मात्रा है। यह वर्ण के बाद लगती है: क + ी = **की**, दीदी, नानी।"
+            },
+            {
+              "type": "example",
+              "problem": "द + ी + द + ी = ?",
+              "steps": ["दी + दी।"],
+              "answer": "दीदी",
+              "no_calc": "ध्वनि मिलाना"
+            },
+            {
+              "type": "example",
+              "problem": "'दिन' में कौन-सी मात्रा है?",
+              "steps": ["दि = द + ि।"],
+              "answer": "ि (छोटी इ)",
+              "no_calc": "मात्रा पहचान"
+            },
+            {
+              "type": "tip",
+              "text": "ि छोटी आवाज़ है, ी लंबी। 'दिन' बोलो, फिर 'दीदी'—फ़र्क़ सुनो।"
+            },
+            {
+              "type": "activity",
+              "title": "नामों में मात्रा",
+              "text": "घर के लोगों के नाम में ि या ी ढूँढो, जैसे 'नानी', 'मिनी'।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "ि",
+              "meaning": "छोटी इ की मात्रा"
+            },
+            {
+              "term": "ी",
+              "meaning": "बड़ी ई की मात्रा"
+            }
+          ],
+          "common_mistakes": ["ि को वर्ण के बाद लिखना। यह पहले लगती है।", "'दीदी' को 'दिदी' लिखना।"],
+          "local_example": "नानी की बकरी को मिठाई नहीं, घास चाहिए! इस वाक्य में ि और ी दोनों हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "'नानी' में कौन-सी मात्रा है?",
+              "options": [
+                {
+                  "text": "ी",
+                  "correct": true
+                },
+                {
+                  "text": "ि",
+                  "correct": false
+                }
+              ],
+              "hint": "लंबी आवाज़।",
+              "explanation": "ी।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "कौन-सी मात्रा वर्ण से पहले लिखी जाती है?",
+              "options": [
+                {
+                  "text": "ि",
+                  "correct": true
+                },
+                {
+                  "text": "ी",
+                  "correct": false
+                }
+              ],
+              "hint": "छोटी इ।",
+              "explanation": "ि।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "म + ि + ठ + ा + ई = ___",
+              "answer": "मिठाई",
+              "hint": "मीठी चीज़।",
+              "explanation": "मिठाई।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'दिन' में ि है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "द + ि।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "द + ी + द + ी = ?",
+              "options": [
+                {
+                  "text": "दीदी",
+                  "correct": true
+                },
+                {
+                  "text": "दिदि",
+                  "correct": false
+                }
+              ],
+              "hint": "लंबी आवाज़।",
+              "explanation": "दीदी।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "'की' में छोटी इ है।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "लंबी।",
+              "explanation": "की में बड़ी ई (ी) है।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "क + ि + त + ा + ब = ___",
+              "answer": "किताब",
+              "hint": "पढ़ने की चीज़।",
+              "explanation": "किताब।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "ी की मात्रा वाला एक शब्द लिखो।",
+              "answer": "नानी",
+              "accept": ["दीदी", "पानी", "रोटी", "मछली", "बिल्ली", "नदी"],
+              "hint": "लंबी ई।",
+              "explanation": "नानी, दीदी, पानी…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "किस शब्द में ि है?",
+              "options": [
+                {
+                  "text": "चिड़िया",
+                  "correct": true
+                },
+                {
+                  "text": "पानी",
+                  "correct": false
+                }
+              ],
+              "hint": "छोटी इ।",
+              "explanation": "चिड़िया।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "'पानी' में कौन-सी मात्राएँ हैं?",
+              "options": [
+                {
+                  "text": "ा और ी",
+                  "correct": true
+                },
+                {
+                  "text": "ि और ी",
+                  "correct": false
+                }
+              ],
+              "hint": "पा + नी।",
+              "explanation": "ा और ी।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "'दिन' और 'दीन' में कौन-सी मात्रा अलग है?",
+              "answer": "ि और ी",
+              "accept": ["ि ी", "इ और ई", "छोटी इ और बड़ी ई"],
+              "hint": "छोटी और बड़ी।",
+              "explanation": "दिन में ि, दीन में ी।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "सही वर्तनी कौन-सी है?",
+              "options": [
+                {
+                  "text": "बिल्ली",
+                  "correct": true
+                },
+                {
+                  "text": "बील्ली",
+                  "correct": false
+                }
+              ],
+              "hint": "छोटी आवाज़।",
+              "explanation": "बिल्ली।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g2-hindi-anuchchhed-mama",
+      "title": {
+        "en": "Reading: A visit to Mama's house",
+        "hi": "पढ़ो: मामा के घर",
+        "gu": "વાંચન: મામાને ઘેર"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g2-hindi-rishte"],
+      "lesson": {
+        "hi": {
+          "objectives": ["छोटा अनुच्छेद पढ़ना", "कौन, कहाँ, क्या वाले प्रश्नों के उत्तर देना"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "यह अनुच्छेद EduReach के लिए लिखा गया है:\n\nरविवार को मीना अपने मामा के घर गई। मामा के आँगन में आम का पेड़ था। मामी ने सबको मीठे आम खिलाए। शाम को सब नदी किनारे घूमने गए। मीना बहुत ख़ुश थी।"
+            },
+            {
+              "type": "example",
+              "problem": "मीना किसके घर गई?",
+              "steps": ["पहली पंक्ति पढ़ो।"],
+              "answer": "मामा के घर",
+              "no_calc": "पढ़ना"
+            },
+            {
+              "type": "example",
+              "problem": "मामी ने क्या खिलाया?",
+              "steps": ["तीसरी पंक्ति।"],
+              "answer": "मीठे आम",
+              "no_calc": "पढ़ना"
+            },
+            {
+              "type": "tip",
+              "text": "पहले प्रश्न पढ़ो, फिर अनुच्छेद में उसका शब्द ढूँढो।"
+            },
+            {
+              "type": "activity",
+              "title": "मेरी यात्रा",
+              "text": "तुम किसी रिश्तेदार के घर गए हो तो उसके बारे में तीन वाक्य बोलो।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "अनुच्छेद",
+              "meaning": "कुछ वाक्यों का छोटा भाग"
+            },
+            {
+              "term": "आँगन",
+              "meaning": "घर के बीच का खुला हिस्सा"
+            }
+          ],
+          "common_mistakes": ["अनुच्छेद पढ़े बिना उत्तर देना।"],
+          "local_example": "गर्मी की छुट्टियों में बच्चे नानी-मामा के गाँव जाते हैं और आम खाते हैं।"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "मीना कब गई?",
+              "options": [
+                {
+                  "text": "रविवार को",
+                  "correct": true
+                },
+                {
+                  "text": "सोमवार को",
+                  "correct": false
+                }
+              ],
+              "hint": "पहली पंक्ति।",
+              "explanation": "रविवार को।"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "आँगन में कौन-सा पेड़ था?",
+              "options": [
+                {
+                  "text": "आम",
+                  "correct": true
+                },
+                {
+                  "text": "नीम",
+                  "correct": false
+                }
+              ],
+              "hint": "दूसरी पंक्ति।",
+              "explanation": "आम।"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "hi": {
+              "stem": "शाम को सब ___ किनारे गए।",
+              "answer": "नदी",
+              "hint": "चौथी पंक्ति।",
+              "explanation": "नदी।"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "मामी ने आम खिलाए।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": true
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": false
+                }
+              ],
+              "hint": "तीसरी पंक्ति।",
+              "explanation": "हाँ।"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "hi": {
+              "stem": "मीना कैसी थी?",
+              "options": [
+                {
+                  "text": "ख़ुश",
+                  "correct": true
+                },
+                {
+                  "text": "दुखी",
+                  "correct": false
+                }
+              ],
+              "hint": "अंतिम पंक्ति।",
+              "explanation": "ख़ुश।"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "मीना नानी के घर गई।",
+              "options": [
+                {
+                  "text": "सही",
+                  "correct": false
+                },
+                {
+                  "text": "ग़लत",
+                  "correct": true
+                }
+              ],
+              "hint": "पहली पंक्ति।",
+              "explanation": "मामा के घर।"
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "आम ___ थे। (कैसे)",
+              "answer": "मीठे",
+              "hint": "स्वाद।",
+              "explanation": "मीठे।"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "hi": {
+              "stem": "मीना किसके घर गई?",
+              "answer": "मामा",
+              "accept": ["मामा के घर", "मामा के"],
+              "hint": "माँ के भाई।",
+              "explanation": "मामा के घर।"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "hi": {
+              "stem": "सब शाम को क्या करने गए?",
+              "options": [
+                {
+                  "text": "घूमने",
+                  "correct": true
+                },
+                {
+                  "text": "सोने",
+                  "correct": false
+                }
+              ],
+              "hint": "नदी किनारे।",
+              "explanation": "घूमने।"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "पहले क्या हुआ?",
+              "options": [
+                {
+                  "text": "मीना मामा के घर गई",
+                  "correct": true
+                },
+                {
+                  "text": "सब नदी किनारे गए",
+                  "correct": false
+                }
+              ],
+              "hint": "क्रम।",
+              "explanation": "पहले मामा के घर गई।"
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "वाक्य गिनना",
+          "body": {
+            "hi": {
+              "stem": "अनुच्छेद में कितने वाक्य हैं?",
+              "answer": "5",
+              "accept": ["पाँच"],
+              "hint": "पूर्ण विराम गिनो।",
+              "explanation": "5 वाक्य।"
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "hi": {
+              "stem": "मीना ख़ुश क्यों थी?",
+              "options": [
+                {
+                  "text": "उसने मज़ेदार दिन बिताया",
+                  "correct": true
+                },
+                {
+                  "text": "उसे डाँट पड़ी",
+                  "correct": false
+                }
+              ],
+              "hint": "अनुच्छेद देखो।",
+              "explanation": "आम खाए और घूमी।"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Sarangi (Hindi, Class 2) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Sarangi (Hindi, Class 2). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}
