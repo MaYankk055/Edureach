@@ -5,8 +5,11 @@
 ### Content
 
 - **Small and mostly unreviewed.** 16 chapters, 32 topics across classes 1–8 (CBSE Maths, EVS,
-  Science). Lessons were written with AI help; only 2 topics (6 lessons, all three languages) are
-  approved and visible. 90 lessons wait for review.
+  Science). Lessons were written with AI help. 2 topics were approved by the owner; the other 30
+  were approved on 2026-11-19 by an **AI review delegated by the owner** (every English lesson and
+  question read for accuracy; Hindi and Gujarati checked against English for answers, numbers and
+  structure, with a wording spot-check). A human teacher's spot-check is still advised before the
+  pilot, and is listed below.
 - **Hindi and Gujarati are machine-written** (lessons and app text) and need a native speaker.
 - Classes 9–10 are planned only after the offline exit criteria (now met; owner decision Q7).
 - No video or images beyond simple diagrams; the 50 MB-per-subject budget (FR-OFF-2) is unused.
@@ -54,8 +57,8 @@
 
 ### Before the pilot (must)
 
-1. Review and approve the pilot topics in all three languages (native speakers for Hindi and
-   Gujarati); fix the app's Hindi and Gujarati text.
+1. A teacher spot-checks the pilot topics, and native speakers check Hindi and Gujarati (lessons
+   and app text); fix anything found with `pnpm content` (an edited lesson goes back to review).
 2. Deploy to Vercel, set up backups, and run the first restore drill ([deployment.md](deployment.md)).
 3. Data export and account deletion screens (Settings → Account).
 4. Test on two real low-end Android phones and on Safari (iPhone) if pilot families use them.

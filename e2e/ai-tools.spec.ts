@@ -113,7 +113,8 @@ test("the AI endpoint rejects bad and unauthenticated requests", async ({ reques
 });
 
 test("AI tools don't hang on a class with no published lessons", async ({ page }) => {
-  await onboardGuest(page, { grade: "Class 7" });
+  // Class 10 has no lessons yet (content covers classes 1–8).
+  await onboardGuest(page, { grade: "Class 10" });
   for (const path of ["/summary", "/quiz"]) {
     await page.goto(path);
     await expect(page.getByText("There are no lessons for your class yet.")).toBeVisible();

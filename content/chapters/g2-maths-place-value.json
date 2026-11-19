@@ -4,27 +4,15 @@
   "grade": 2,
   "subject": "maths",
   "number": 1,
-  "title": {
-    "en": "Tens and ones",
-    "hi": "दहाई और इकाई",
-    "gu": "દશક અને એકમ"
-  },
+  "title": { "en": "Tens and ones", "hi": "दहाई और इकाई", "gu": "દશક અને એકમ" },
   "ncert_ref": "Joyful Mathematics (Class 2): place value and addition of two-digit numbers",
   "source": "ncert-joyful-mathematics",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "concepts": [
     {
       "slug": "g2-maths-tens-and-ones",
-      "title": {
-        "en": "Tens and ones",
-        "hi": "दहाई और इकाई",
-        "gu": "દશક અને એકમ"
-      },
+      "title": { "en": "Tens and ones", "hi": "दहाई और इकाई", "gu": "દશક અને એકમ" },
       "est_minutes": 6,
       "prerequisites": [],
       "lesson": {
@@ -40,11 +28,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "count",
-                "groups": [10, 10, 10, 4],
-                "shape": "square"
-              },
+              "visual": { "kind": "count", "groups": [10, 10, 10, 4], "shape": "square" },
               "alt": "Three groups of ten squares and four single squares",
               "caption": "3 tens and 4 ones make 34."
             },
@@ -69,18 +53,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "ten",
-              "meaning": "a group of 10 ones"
-            },
-            {
-              "term": "ones",
-              "meaning": "single things not in a group of ten"
-            },
-            {
-              "term": "digit",
-              "meaning": "one of the signs 0 to 9 used to write numbers"
-            }
+            { "term": "ten", "meaning": "a group of 10 ones" },
+            { "term": "ones", "meaning": "single things not in a group of ten" },
+            { "term": "digit", "meaning": "one of the signs 0 to 9 used to write numbers" }
           ]
         },
         "hi": {
@@ -95,11 +70,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "count",
-                "groups": [10, 10, 10, 4],
-                "shape": "square"
-              },
+              "visual": { "kind": "count", "groups": [10, 10, 10, 4], "shape": "square" },
               "alt": "दस-दस वर्गों के तीन समूह और चार अलग वर्ग",
               "caption": "3 दहाई और 4 इकाई मिलकर 34 बनाते हैं।"
             },
@@ -124,18 +95,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "दहाई",
-              "meaning": "10 इकाइयों का एक समूह"
-            },
-            {
-              "term": "इकाई",
-              "meaning": "अकेली चीज़ें जो दस के समूह में नहीं हैं"
-            },
-            {
-              "term": "अंक",
-              "meaning": "0 से 9 तक के चिह्न जिनसे संख्याएँ लिखते हैं"
-            }
+            { "term": "दहाई", "meaning": "10 इकाइयों का एक समूह" },
+            { "term": "इकाई", "meaning": "अकेली चीज़ें जो दस के समूह में नहीं हैं" },
+            { "term": "अंक", "meaning": "0 से 9 तक के चिह्न जिनसे संख्याएँ लिखते हैं" }
           ]
         },
         "gu": {
@@ -147,11 +109,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "count",
-                "groups": [10, 10, 10, 4],
-                "shape": "square"
-              },
+              "visual": { "kind": "count", "groups": [10, 10, 10, 4], "shape": "square" },
               "alt": "દસ-દસ ચોરસના ત્રણ જૂથ અને ચાર છૂટા ચોરસ",
               "caption": "3 દશક અને 4 એકમ મળીને 34 બને છે."
             },
@@ -172,18 +130,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "દશક",
-              "meaning": "10 એકમનું એક જૂથ"
-            },
-            {
-              "term": "એકમ",
-              "meaning": "છૂટી વસ્તુઓ જે દસના જૂથમાં નથી"
-            },
-            {
-              "term": "અંક",
-              "meaning": "0 થી 9 સુધીનાં ચિહ્નો જેનાથી સંખ્યાઓ લખાય છે"
-            }
+            { "term": "દશક", "meaning": "10 એકમનું એક જૂથ" },
+            { "term": "એકમ", "meaning": "છૂટી વસ્તુઓ જે દસના જૂથમાં નથી" },
+            { "term": "અંક", "meaning": "0 થી 9 સુધીનાં ચિહ્નો જેનાથી સંખ્યાઓ લખાય છે" }
           ]
         }
       },
@@ -197,54 +146,27 @@
             "en": {
               "stem": "How many tens are there in 47?",
               "options": [
-                {
-                  "text": "4",
-                  "correct": true
-                },
-                {
-                  "text": "7",
-                  "correct": false
-                },
-                {
-                  "text": "47",
-                  "correct": false
-                }
+                { "text": "4", "correct": true },
+                { "text": "7", "correct": false },
+                { "text": "47", "correct": false }
               ],
               "explanation": "47 is 4 tens and 7 ones. So there are 4 tens."
             },
             "hi": {
               "stem": "47 में कितनी दहाई हैं?",
               "options": [
-                {
-                  "text": "4",
-                  "correct": true
-                },
-                {
-                  "text": "7",
-                  "correct": false
-                },
-                {
-                  "text": "47",
-                  "correct": false
-                }
+                { "text": "4", "correct": true },
+                { "text": "7", "correct": false },
+                { "text": "47", "correct": false }
               ],
               "explanation": "47 में 4 दहाई और 7 इकाई हैं। इसलिए 4 दहाई हैं।"
             },
             "gu": {
               "stem": "47 માં કેટલા દશક છે?",
               "options": [
-                {
-                  "text": "4",
-                  "correct": true
-                },
-                {
-                  "text": "7",
-                  "correct": false
-                },
-                {
-                  "text": "47",
-                  "correct": false
-                }
+                { "text": "4", "correct": true },
+                { "text": "7", "correct": false },
+                { "text": "47", "correct": false }
               ],
               "explanation": "47 માં 4 દશક અને 7 એકમ છે. તેથી 4 દશક છે."
             }
@@ -285,54 +207,27 @@
             "en": {
               "stem": "In the number 63, what does the digit 3 mean?",
               "options": [
-                {
-                  "text": "3 tens",
-                  "correct": false
-                },
-                {
-                  "text": "3 ones",
-                  "correct": true
-                },
-                {
-                  "text": "30 tens",
-                  "correct": false
-                }
+                { "text": "3 tens", "correct": false },
+                { "text": "3 ones", "correct": true },
+                { "text": "30 tens", "correct": false }
               ],
               "explanation": "The right digit shows ones. In 63, the 3 means 3 ones."
             },
             "hi": {
               "stem": "संख्या 63 में अंक 3 का क्या अर्थ है?",
               "options": [
-                {
-                  "text": "3 दहाई",
-                  "correct": false
-                },
-                {
-                  "text": "3 इकाई",
-                  "correct": true
-                },
-                {
-                  "text": "30 दहाई",
-                  "correct": false
-                }
+                { "text": "3 दहाई", "correct": false },
+                { "text": "3 इकाई", "correct": true },
+                { "text": "30 दहाई", "correct": false }
               ],
               "explanation": "दायाँ अंक इकाई बताता है। 63 में 3 का अर्थ 3 इकाई है।"
             },
             "gu": {
               "stem": "સંખ્યા 63 માં અંક 3 નો શો અર્થ છે?",
               "options": [
-                {
-                  "text": "3 દશક",
-                  "correct": false
-                },
-                {
-                  "text": "3 એકમ",
-                  "correct": true
-                },
-                {
-                  "text": "30 દશક",
-                  "correct": false
-                }
+                { "text": "3 દશક", "correct": false },
+                { "text": "3 એકમ", "correct": true },
+                { "text": "30 દશક", "correct": false }
               ],
               "explanation": "જમણો અંક એકમ બતાવે છે. 63 માં 3 નો અર્થ 3 એકમ છે."
             }
@@ -370,60 +265,56 @@
             "en": {
               "stem": "Which number has 1 ten and 9 ones?",
               "options": [
-                {
-                  "text": "91",
-                  "correct": false
-                },
-                {
-                  "text": "19",
-                  "correct": true
-                },
-                {
-                  "text": "10",
-                  "correct": false
-                }
+                { "text": "91", "correct": false },
+                { "text": "19", "correct": true },
+                { "text": "10", "correct": false }
               ],
               "explanation": "1 ten is 10. 10 and 9 make 19."
             },
             "hi": {
               "stem": "किस संख्या में 1 दहाई और 9 इकाई हैं?",
               "options": [
-                {
-                  "text": "91",
-                  "correct": false
-                },
-                {
-                  "text": "19",
-                  "correct": true
-                },
-                {
-                  "text": "10",
-                  "correct": false
-                }
+                { "text": "91", "correct": false },
+                { "text": "19", "correct": true },
+                { "text": "10", "correct": false }
               ],
               "explanation": "1 दहाई 10 है। 10 और 9 मिलकर 19 होते हैं।"
             },
             "gu": {
               "stem": "કઈ સંખ્યામાં 1 દશક અને 9 એકમ છે?",
               "options": [
-                {
-                  "text": "91",
-                  "correct": false
-                },
-                {
-                  "text": "19",
-                  "correct": true
-                },
-                {
-                  "text": "10",
-                  "correct": false
-                }
+                { "text": "91", "correct": false },
+                { "text": "19", "correct": true },
+                { "text": "10", "correct": false }
               ],
               "explanation": "1 દશક એટલે 10. 10 અને 9 મળીને 19 થાય છે."
             }
           }
         }
-      ]
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "8e4403bd42384eed",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "3b64036a15ea812f",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "e1bce473fd6c404a",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        }
+      }
     },
     {
       "slug": "g2-maths-adding-two-digit",
@@ -465,14 +356,8 @@
                 "to": 40,
                 "marks": [23, 33, 37],
                 "jumps": [
-                  {
-                    "from": 23,
-                    "to": 33
-                  },
-                  {
-                    "from": 33,
-                    "to": 37
-                  }
+                  { "from": 23, "to": 33 },
+                  { "from": 33, "to": 37 }
                 ]
               },
               "alt": "A number line from 20 to 40. A jump from 23 to 33 adds one ten. A jump from 33 to 37 adds four ones.",
@@ -489,14 +374,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "add",
-              "meaning": "put numbers together to find how many in all"
-            },
-            {
-              "term": "sum",
-              "meaning": "the answer when we add"
-            }
+            { "term": "add", "meaning": "put numbers together to find how many in all" },
+            { "term": "sum", "meaning": "the answer when we add" }
           ]
         },
         "hi": {
@@ -526,14 +405,8 @@
                 "to": 40,
                 "marks": [23, 33, 37],
                 "jumps": [
-                  {
-                    "from": 23,
-                    "to": 33
-                  },
-                  {
-                    "from": 33,
-                    "to": 37
-                  }
+                  { "from": 23, "to": 33 },
+                  { "from": 33, "to": 37 }
                 ]
               },
               "alt": "20 से 40 तक की संख्या रेखा। 23 से 33 तक की छलाँग एक दहाई जोड़ती है। 33 से 37 तक की छलाँग चार इकाई जोड़ती है।",
@@ -550,14 +423,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "जोड़ना",
-              "meaning": "कुल कितने हैं, यह जानने के लिए संख्याएँ मिलाना"
-            },
-            {
-              "term": "योग",
-              "meaning": "जोड़ने पर मिलने वाला उत्तर"
-            }
+            { "term": "जोड़ना", "meaning": "कुल कितने हैं, यह जानने के लिए संख्याएँ मिलाना" },
+            { "term": "योग", "meaning": "जोड़ने पर मिलने वाला उत्तर" }
           ]
         },
         "gu": {
@@ -587,14 +454,8 @@
                 "to": 40,
                 "marks": [23, 33, 37],
                 "jumps": [
-                  {
-                    "from": 23,
-                    "to": 33
-                  },
-                  {
-                    "from": 33,
-                    "to": 37
-                  }
+                  { "from": 23, "to": 33 },
+                  { "from": 33, "to": 37 }
                 ]
               },
               "alt": "20 થી 40 સુધીની સંખ્યારેખા. 23 થી 33 સુધીનો કૂદકો એક દશક ઉમેરે છે. 33 થી 37 સુધીનો કૂદકો ચાર એકમ ઉમેરે છે.",
@@ -611,14 +472,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "સરવાળો કરવો",
-              "meaning": "કુલ કેટલા છે તે જાણવા સંખ્યાઓ ભેગી કરવી"
-            },
-            {
-              "term": "સરવાળો",
-              "meaning": "ઉમેરવાથી મળતો જવાબ"
-            }
+            { "term": "સરવાળો કરવો", "meaning": "કુલ કેટલા છે તે જાણવા સંખ્યાઓ ભેગી કરવી" },
+            { "term": "સરવાળો", "meaning": "ઉમેરવાથી મળતો જવાબ" }
           ]
         }
       },
@@ -658,54 +513,27 @@
             "en": {
               "stem": "To find 34 + 52, what do we add first?",
               "options": [
-                {
-                  "text": "The ones: 4 + 2",
-                  "correct": true
-                },
-                {
-                  "text": "The tens: 3 + 5",
-                  "correct": false
-                },
-                {
-                  "text": "34 + 34",
-                  "correct": false
-                }
+                { "text": "The ones: 4 + 2", "correct": true },
+                { "text": "The tens: 3 + 5", "correct": false },
+                { "text": "34 + 34", "correct": false }
               ],
               "explanation": "We add the ones first: 4 + 2 = 6. Then the tens: 3 + 5 = 8. So 34 + 52 = 86."
             },
             "hi": {
               "stem": "34 + 52 निकालने के लिए हम पहले क्या जोड़ते हैं?",
               "options": [
-                {
-                  "text": "इकाई: 4 + 2",
-                  "correct": true
-                },
-                {
-                  "text": "दहाई: 3 + 5",
-                  "correct": false
-                },
-                {
-                  "text": "34 + 34",
-                  "correct": false
-                }
+                { "text": "इकाई: 4 + 2", "correct": true },
+                { "text": "दहाई: 3 + 5", "correct": false },
+                { "text": "34 + 34", "correct": false }
               ],
               "explanation": "हम पहले इकाई जोड़ते हैं: 4 + 2 = 6। फिर दहाई: 3 + 5 = 8। इसलिए 34 + 52 = 86।"
             },
             "gu": {
               "stem": "34 + 52 શોધવા આપણે પહેલાં શું ઉમેરીએ છીએ?",
               "options": [
-                {
-                  "text": "એકમ: 4 + 2",
-                  "correct": true
-                },
-                {
-                  "text": "દશક: 3 + 5",
-                  "correct": false
-                },
-                {
-                  "text": "34 + 34",
-                  "correct": false
-                }
+                { "text": "એકમ: 4 + 2", "correct": true },
+                { "text": "દશક: 3 + 5", "correct": false },
+                { "text": "34 + 34", "correct": false }
               ],
               "explanation": "આપણે પહેલાં એકમ ઉમેરીએ છીએ: 4 + 2 = 6. પછી દશક: 3 + 5 = 8. તેથી 34 + 52 = 86."
             }
@@ -743,54 +571,27 @@
             "en": {
               "stem": "62 + 25 = ?",
               "options": [
-                {
-                  "text": "87",
-                  "correct": true
-                },
-                {
-                  "text": "78",
-                  "correct": false
-                },
-                {
-                  "text": "97",
-                  "correct": false
-                }
+                { "text": "87", "correct": true },
+                { "text": "78", "correct": false },
+                { "text": "97", "correct": false }
               ],
               "explanation": "Ones: 2 + 5 = 7. Tens: 6 + 2 = 8. So the sum is 87."
             },
             "hi": {
               "stem": "62 + 25 = ?",
               "options": [
-                {
-                  "text": "87",
-                  "correct": true
-                },
-                {
-                  "text": "78",
-                  "correct": false
-                },
-                {
-                  "text": "97",
-                  "correct": false
-                }
+                { "text": "87", "correct": true },
+                { "text": "78", "correct": false },
+                { "text": "97", "correct": false }
               ],
               "explanation": "इकाई: 2 + 5 = 7। दहाई: 6 + 2 = 8। इसलिए योग 87 है।"
             },
             "gu": {
               "stem": "62 + 25 = ?",
               "options": [
-                {
-                  "text": "87",
-                  "correct": true
-                },
-                {
-                  "text": "78",
-                  "correct": false
-                },
-                {
-                  "text": "97",
-                  "correct": false
-                }
+                { "text": "87", "correct": true },
+                { "text": "78", "correct": false },
+                { "text": "97", "correct": false }
               ],
               "explanation": "એકમ: 2 + 5 = 7. દશક: 6 + 2 = 8. તેથી સરવાળો 87 છે."
             }
@@ -819,7 +620,30 @@
             }
           }
         }
-      ]
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "0392a887f1b8bbd4",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "91baaf6e4d0893ad",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "2e44aeb25421b3c0",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        }
+      }
     }
   ]
 }

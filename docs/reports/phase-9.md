@@ -25,16 +25,16 @@ Date: 2026-11-19
 
 ## MVP acceptance criteria (requirements §6)
 
-| #   | Criterion                                                                                                  | Status                                                                                                                                                                                           |
-| --- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 1   | Install, onboard in Hindi, take a placement test, start a Gr 4 Maths lesson on a throttled Android phone   | Built and tested (onboarding E2E in Hindi, placement and lessons E2E; Lighthouse on throttled mobile). **Gr 4 Maths lessons need review before they appear.**                                    |
-| 2   | Download Gr 4 Maths, airplane mode: lessons, quizzes, offline tutor; sync without duplicates               | Built and tested (airplane-mode E2E, sync tests). Same content caveat.                                                                                                                           |
-| 3   | Chat Tutor answers a Gr 7 Science doubt in Gujarati with a citation and refuses an off-topic adult request | Built; refusal tested (red-team set); a grounded answer with citations was verified live with Gemini in Hindi, not yet in Gujarati. **Gr 7 Science lessons need review** for citations to exist. |
-| 4   | Teacher creates a class, student joins with the code, teacher sees the heatmap                             | Built and tested (RLS tests, E2E with CSV).                                                                                                                                                      |
-| 5   | Coverage dashboard shows an honest Grade × Subject × % complete table                                      | Built (`/admin` → Content coverage, from `content_coverage()`).                                                                                                                                  |
+| #   | Criterion                                                                                                  | Status                                                                                                                                                                                      |
+| --- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Install, onboard in Hindi, take a placement test, start a Gr 4 Maths lesson on a throttled Android phone   | Built and tested (onboarding E2E in Hindi, placement and lessons E2E; Lighthouse on throttled mobile). Gr 4 Maths lessons are published.                                                    |
+| 2   | Download Gr 4 Maths, airplane mode: lessons, quizzes, offline tutor; sync without duplicates               | Built and tested (airplane-mode E2E, sync tests). Gr 4 Maths can be downloaded.                                                                                                             |
+| 3   | Chat Tutor answers a Gr 7 Science doubt in Gujarati with a citation and refuses an off-topic adult request | Built; refusal tested (red-team set); a grounded answer with citations was verified live with Gemini in Hindi, not yet in Gujarati. Gr 7 Science lessons are published, so citations exist. |
+| 4   | Teacher creates a class, student joins with the code, teacher sees the heatmap                             | Built and tested (RLS tests, E2E with CSV).                                                                                                                                                 |
+| 5   | Coverage dashboard shows an honest Grade × Subject × % complete table                                      | Built (`/admin` → Content coverage, from `content_coverage()`).                                                                                                                             |
 
-All five are built. Criteria 1–3 can be demonstrated end to end once the owner approves the
-Class 4 Maths and Class 7 Science lessons in `/review`.
+All five are built, and all 96 lessons are published (AI review delegated by the owner on
+2026-11-19), so every scenario can be demonstrated on the live site.
 
 ## Not done
 

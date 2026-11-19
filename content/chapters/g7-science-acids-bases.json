@@ -12,11 +12,7 @@
   "ncert_ref": "Curiosity (Class 7), Chapter 2: Exploring Substances: Acidic, Basic, and Neutral",
   "source": "ncert-curiosity",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "concepts": [
     {
       "slug": "g7-science-indicators",
@@ -64,22 +60,13 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "acid",
-              "meaning": "a substance that tastes sour and turns blue litmus red"
-            },
-            {
-              "term": "base",
-              "meaning": "a substance that feels soapy and turns red litmus blue"
-            },
+            { "term": "acid", "meaning": "a substance that tastes sour and turns blue litmus red" },
+            { "term": "base", "meaning": "a substance that feels soapy and turns red litmus blue" },
             {
               "term": "indicator",
               "meaning": "a substance that changes colour to show an acid or a base"
             },
-            {
-              "term": "neutral",
-              "meaning": "neither acidic nor basic"
-            }
+            { "term": "neutral", "meaning": "neither acidic nor basic" }
           ]
         },
         "hi": {
@@ -114,22 +101,10 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "अम्ल",
-              "meaning": "खट्टा पदार्थ जो नीले लिटमस को लाल करता है"
-            },
-            {
-              "term": "क्षारक",
-              "meaning": "साबुन जैसा पदार्थ जो लाल लिटमस को नीला करता है"
-            },
-            {
-              "term": "सूचक",
-              "meaning": "ऐसा पदार्थ जो रंग बदलकर अम्ल या क्षारक बताता है"
-            },
-            {
-              "term": "उदासीन",
-              "meaning": "न अम्लीय, न क्षारकीय"
-            }
+            { "term": "अम्ल", "meaning": "खट्टा पदार्थ जो नीले लिटमस को लाल करता है" },
+            { "term": "क्षारक", "meaning": "साबुन जैसा पदार्थ जो लाल लिटमस को नीला करता है" },
+            { "term": "सूचक", "meaning": "ऐसा पदार्थ जो रंग बदलकर अम्ल या क्षारक बताता है" },
+            { "term": "उदासीन", "meaning": "न अम्लीय, न क्षारकीय" }
           ]
         },
         "gu": {
@@ -164,22 +139,10 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "એસિડ",
-              "meaning": "ખાટો પદાર્થ જે ભૂરા લિટમસને લાલ કરે"
-            },
-            {
-              "term": "બેઇઝ",
-              "meaning": "સાબુ જેવો પદાર્થ જે લાલ લિટમસને ભૂરું કરે"
-            },
-            {
-              "term": "સૂચક",
-              "meaning": "એવો પદાર્થ જે રંગ બદલીને એસિડ કે બેઇઝ બતાવે"
-            },
-            {
-              "term": "તટસ્થ",
-              "meaning": "નથી એસિડિક કે નથી બેઝિક"
-            }
+            { "term": "એસિડ", "meaning": "ખાટો પદાર્થ જે ભૂરા લિટમસને લાલ કરે" },
+            { "term": "બેઇઝ", "meaning": "સાબુ જેવો પદાર્થ જે લાલ લિટમસને ભૂરું કરે" },
+            { "term": "સૂચક", "meaning": "એવો પદાર્થ જે રંગ બદલીને એસિડ કે બેઇઝ બતાવે" },
+            { "term": "તટસ્થ", "meaning": "નથી એસિડિક કે નથી બેઝિક" }
           ]
         }
       },
@@ -193,54 +156,27 @@
             "en": {
               "stem": "What colour does an acid turn blue litmus?",
               "options": [
-                {
-                  "text": "Red",
-                  "correct": true
-                },
-                {
-                  "text": "Blue",
-                  "correct": false
-                },
-                {
-                  "text": "Green",
-                  "correct": false
-                }
+                { "text": "Red", "correct": true },
+                { "text": "Blue", "correct": false },
+                { "text": "Green", "correct": false }
               ],
               "explanation": "Acids turn blue litmus red."
             },
             "hi": {
               "stem": "अम्ल नीले लिटमस को किस रंग का कर देता है?",
               "options": [
-                {
-                  "text": "लाल",
-                  "correct": true
-                },
-                {
-                  "text": "नीला",
-                  "correct": false
-                },
-                {
-                  "text": "हरा",
-                  "correct": false
-                }
+                { "text": "लाल", "correct": true },
+                { "text": "नीला", "correct": false },
+                { "text": "हरा", "correct": false }
               ],
               "explanation": "अम्ल नीले लिटमस को लाल कर देते हैं।"
             },
             "gu": {
               "stem": "એસિડ ભૂરા લિટમસને કયા રંગનું કરે છે?",
               "options": [
-                {
-                  "text": "લાલ",
-                  "correct": true
-                },
-                {
-                  "text": "ભૂરું",
-                  "correct": false
-                },
-                {
-                  "text": "લીલું",
-                  "correct": false
-                }
+                { "text": "લાલ", "correct": true },
+                { "text": "ભૂરું", "correct": false },
+                { "text": "લીલું", "correct": false }
               ],
               "explanation": "એસિડ ભૂરા લિટમસને લાલ કરે છે."
             }
@@ -255,54 +191,27 @@
             "en": {
               "stem": "Which of these is basic?",
               "options": [
-                {
-                  "text": "Soap solution",
-                  "correct": true
-                },
-                {
-                  "text": "Lemon juice",
-                  "correct": false
-                },
-                {
-                  "text": "Vinegar",
-                  "correct": false
-                }
+                { "text": "Soap solution", "correct": true },
+                { "text": "Lemon juice", "correct": false },
+                { "text": "Vinegar", "correct": false }
               ],
               "explanation": "Soap solution is basic. Lemon juice and vinegar are acidic."
             },
             "hi": {
               "stem": "इनमें से कौन क्षारकीय है?",
               "options": [
-                {
-                  "text": "साबुन का घोल",
-                  "correct": true
-                },
-                {
-                  "text": "नींबू का रस",
-                  "correct": false
-                },
-                {
-                  "text": "सिरका",
-                  "correct": false
-                }
+                { "text": "साबुन का घोल", "correct": true },
+                { "text": "नींबू का रस", "correct": false },
+                { "text": "सिरका", "correct": false }
               ],
               "explanation": "साबुन का घोल क्षारकीय है। नींबू का रस और सिरका अम्लीय हैं।"
             },
             "gu": {
               "stem": "આમાંથી કયું બેઝિક છે?",
               "options": [
-                {
-                  "text": "સાબુનું દ્રાવણ",
-                  "correct": true
-                },
-                {
-                  "text": "લીંબુનો રસ",
-                  "correct": false
-                },
-                {
-                  "text": "સરકો",
-                  "correct": false
-                }
+                { "text": "સાબુનું દ્રાવણ", "correct": true },
+                { "text": "લીંબુનો રસ", "correct": false },
+                { "text": "સરકો", "correct": false }
               ],
               "explanation": "સાબુનું દ્રાવણ બેઝિક છે. લીંબુનો રસ અને સરકો એસિડિક છે."
             }
@@ -317,54 +226,27 @@
             "en": {
               "stem": "Which of these turns red in a base?",
               "options": [
-                {
-                  "text": "Turmeric",
-                  "correct": true
-                },
-                {
-                  "text": "Blue litmus",
-                  "correct": false
-                },
-                {
-                  "text": "Sugar",
-                  "correct": false
-                }
+                { "text": "Turmeric", "correct": true },
+                { "text": "Blue litmus", "correct": false },
+                { "text": "Sugar", "correct": false }
               ],
               "explanation": "A base turns turmeric red. A base leaves blue litmus blue, and sugar is not an indicator."
             },
             "hi": {
               "stem": "इनमें से कौन क्षारक में लाल हो जाता है?",
               "options": [
-                {
-                  "text": "हल्दी",
-                  "correct": true
-                },
-                {
-                  "text": "नीला लिटमस",
-                  "correct": false
-                },
-                {
-                  "text": "चीनी",
-                  "correct": false
-                }
+                { "text": "हल्दी", "correct": true },
+                { "text": "नीला लिटमस", "correct": false },
+                { "text": "चीनी", "correct": false }
               ],
               "explanation": "क्षारक हल्दी को लाल कर देता है। क्षारक में नीला लिटमस नीला ही रहता है, और चीनी सूचक नहीं है।"
             },
             "gu": {
               "stem": "આમાંથી કયું બેઇઝમાં લાલ થાય છે?",
               "options": [
-                {
-                  "text": "હળદર",
-                  "correct": true
-                },
-                {
-                  "text": "ભૂરું લિટમસ",
-                  "correct": false
-                },
-                {
-                  "text": "ખાંડ",
-                  "correct": false
-                }
+                { "text": "હળદર", "correct": true },
+                { "text": "ભૂરું લિટમસ", "correct": false },
+                { "text": "ખાંડ", "correct": false }
               ],
               "explanation": "બેઇઝ હળદરને લાલ કરે છે. બેઇઝમાં ભૂરું લિટમસ ભૂરું જ રહે છે, અને ખાંડ સૂચક નથી."
             }
@@ -402,68 +284,60 @@
             "en": {
               "stem": "Why should we not taste substances to find out whether they are acidic?",
               "options": [
-                {
-                  "text": "They may be harmful",
-                  "correct": true
-                },
-                {
-                  "text": "They are always sweet",
-                  "correct": false
-                },
-                {
-                  "text": "Tasting changes their colour",
-                  "correct": false
-                }
+                { "text": "They may be harmful", "correct": true },
+                { "text": "They are always sweet", "correct": false },
+                { "text": "Tasting changes their colour", "correct": false }
               ],
               "explanation": "Some acids and bases are strong and can burn the mouth or skin. Indicators are safe."
             },
             "hi": {
               "stem": "यह जानने के लिए कि पदार्थ अम्लीय है या नहीं, हमें उसे क्यों नहीं चखना चाहिए?",
               "options": [
-                {
-                  "text": "वे हानिकारक हो सकते हैं",
-                  "correct": true
-                },
-                {
-                  "text": "वे हमेशा मीठे होते हैं",
-                  "correct": false
-                },
-                {
-                  "text": "चखने से उनका रंग बदल जाता है",
-                  "correct": false
-                }
+                { "text": "वे हानिकारक हो सकते हैं", "correct": true },
+                { "text": "वे हमेशा मीठे होते हैं", "correct": false },
+                { "text": "चखने से उनका रंग बदल जाता है", "correct": false }
               ],
               "explanation": "कुछ अम्ल और क्षारक तेज़ होते हैं और मुँह या त्वचा जला सकते हैं। सूचक सुरक्षित हैं।"
             },
             "gu": {
               "stem": "પદાર્થ એસિડિક છે કે નહીં તે જાણવા આપણે તેને કેમ ન ચાખવો જોઈએ?",
               "options": [
-                {
-                  "text": "તે નુકસાનકારક હોઈ શકે",
-                  "correct": true
-                },
-                {
-                  "text": "તે હંમેશાં ગળ્યા હોય છે",
-                  "correct": false
-                },
-                {
-                  "text": "ચાખવાથી તેનો રંગ બદલાય છે",
-                  "correct": false
-                }
+                { "text": "તે નુકસાનકારક હોઈ શકે", "correct": true },
+                { "text": "તે હંમેશાં ગળ્યા હોય છે", "correct": false },
+                { "text": "ચાખવાથી તેનો રંગ બદલાય છે", "correct": false }
               ],
               "explanation": "કેટલાક એસિડ અને બેઇઝ તીવ્ર હોય છે અને મોં કે ચામડી બાળી શકે. સૂચકો સલામત છે."
             }
           }
         }
-      ]
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "d8b9889ca22da9bf",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "d19edffcb23f6a15",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "ff11d18b08b41430",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        }
+      }
     },
     {
       "slug": "g7-science-neutralisation",
-      "title": {
-        "en": "Neutralisation",
-        "hi": "उदासीनीकरण",
-        "gu": "તટસ્થીકરણ"
-      },
+      "title": { "en": "Neutralisation", "hi": "उदासीनीकरण", "gu": "તટસ્થીકરણ" },
       "est_minutes": 8,
       "prerequisites": ["g7-science-indicators"],
       "lesson": {
@@ -503,18 +377,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "neutralisation",
-              "meaning": "the reaction of an acid with a base"
-            },
-            {
-              "term": "salt",
-              "meaning": "a substance formed when an acid reacts with a base"
-            },
-            {
-              "term": "antacid",
-              "meaning": "a mild base taken to treat acidity"
-            }
+            { "term": "neutralisation", "meaning": "the reaction of an acid with a base" },
+            { "term": "salt", "meaning": "a substance formed when an acid reacts with a base" },
+            { "term": "antacid", "meaning": "a mild base taken to treat acidity" }
           ]
         },
         "hi": {
@@ -553,18 +418,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "उदासीनीकरण",
-              "meaning": "अम्ल और क्षारक की अभिक्रिया"
-            },
-            {
-              "term": "लवण",
-              "meaning": "अम्ल और क्षारक की अभिक्रिया से बना पदार्थ"
-            },
-            {
-              "term": "एंटासिड",
-              "meaning": "एसिडिटी में ली जाने वाली हल्की क्षारक दवा"
-            }
+            { "term": "उदासीनीकरण", "meaning": "अम्ल और क्षारक की अभिक्रिया" },
+            { "term": "लवण", "meaning": "अम्ल और क्षारक की अभिक्रिया से बना पदार्थ" },
+            { "term": "एंटासिड", "meaning": "एसिडिटी में ली जाने वाली हल्की क्षारक दवा" }
           ]
         },
         "gu": {
@@ -603,18 +459,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "તટસ્થીકરણ",
-              "meaning": "એસિડ અને બેઇઝની પ્રક્રિયા"
-            },
-            {
-              "term": "ક્ષાર",
-              "meaning": "એસિડ અને બેઇઝની પ્રક્રિયાથી બનતો પદાર્થ"
-            },
-            {
-              "term": "એન્ટાસિડ",
-              "meaning": "એસિડિટીમાં લેવાતી હળવી બેઇઝ દવા"
-            }
+            { "term": "તટસ્થીકરણ", "meaning": "એસિડ અને બેઇઝની પ્રક્રિયા" },
+            { "term": "ક્ષાર", "meaning": "એસિડ અને બેઇઝની પ્રક્રિયાથી બનતો પદાર્થ" },
+            { "term": "એન્ટાસિડ", "meaning": "એસિડિટીમાં લેવાતી હળવી બેઇઝ દવા" }
           ]
         }
       },
@@ -628,54 +475,27 @@
             "en": {
               "stem": "What do an acid and a base make when they neutralise each other?",
               "options": [
-                {
-                  "text": "Salt and water",
-                  "correct": true
-                },
-                {
-                  "text": "Only water",
-                  "correct": false
-                },
-                {
-                  "text": "Two acids",
-                  "correct": false
-                }
+                { "text": "Salt and water", "correct": true },
+                { "text": "Only water", "correct": false },
+                { "text": "Two acids", "correct": false }
               ],
               "explanation": "Acid + base → salt + water."
             },
             "hi": {
               "stem": "अम्ल और क्षारक एक-दूसरे को उदासीन करने पर क्या बनाते हैं?",
               "options": [
-                {
-                  "text": "लवण और पानी",
-                  "correct": true
-                },
-                {
-                  "text": "सिर्फ़ पानी",
-                  "correct": false
-                },
-                {
-                  "text": "दो अम्ल",
-                  "correct": false
-                }
+                { "text": "लवण और पानी", "correct": true },
+                { "text": "सिर्फ़ पानी", "correct": false },
+                { "text": "दो अम्ल", "correct": false }
               ],
               "explanation": "अम्ल + क्षारक → लवण + पानी।"
             },
             "gu": {
               "stem": "એસિડ અને બેઇઝ એકબીજાને તટસ્થ કરે ત્યારે શું બને છે?",
               "options": [
-                {
-                  "text": "ક્ષાર અને પાણી",
-                  "correct": true
-                },
-                {
-                  "text": "ફક્ત પાણી",
-                  "correct": false
-                },
-                {
-                  "text": "બે એસિડ",
-                  "correct": false
-                }
+                { "text": "ક્ષાર અને પાણી", "correct": true },
+                { "text": "ફક્ત પાણી", "correct": false },
+                { "text": "બે એસિડ", "correct": false }
               ],
               "explanation": "એસિડ + બેઇઝ → ક્ષાર + પાણી."
             }
@@ -690,54 +510,27 @@
             "en": {
               "stem": "Which of these can be rubbed on an ant bite to ease the pain?",
               "options": [
-                {
-                  "text": "Moist baking soda",
-                  "correct": true
-                },
-                {
-                  "text": "Vinegar",
-                  "correct": false
-                },
-                {
-                  "text": "Lemon juice",
-                  "correct": false
-                }
+                { "text": "Moist baking soda", "correct": true },
+                { "text": "Vinegar", "correct": false },
+                { "text": "Lemon juice", "correct": false }
               ],
               "explanation": "An ant bite injects acid. Baking soda is a base that neutralises it. Vinegar and lemon juice are acids."
             },
             "hi": {
               "stem": "चींटी के काटने पर दर्द कम करने के लिए इनमें से क्या लगाया जा सकता है?",
               "options": [
-                {
-                  "text": "गीला खाने का सोडा",
-                  "correct": true
-                },
-                {
-                  "text": "सिरका",
-                  "correct": false
-                },
-                {
-                  "text": "नींबू का रस",
-                  "correct": false
-                }
+                { "text": "गीला खाने का सोडा", "correct": true },
+                { "text": "सिरका", "correct": false },
+                { "text": "नींबू का रस", "correct": false }
               ],
               "explanation": "चींटी के काटने से अम्ल जाता है। खाने का सोडा क्षारक है जो उसे उदासीन करता है। सिरका और नींबू का रस अम्ल हैं।"
             },
             "gu": {
               "stem": "કીડીના ડંખ પર દુખાવો ઓછો કરવા આમાંથી શું લગાવી શકાય?",
               "options": [
-                {
-                  "text": "ભીનો ખાવાનો સોડા",
-                  "correct": true
-                },
-                {
-                  "text": "સરકો",
-                  "correct": false
-                },
-                {
-                  "text": "લીંબુનો રસ",
-                  "correct": false
-                }
+                { "text": "ભીનો ખાવાનો સોડા", "correct": true },
+                { "text": "સરકો", "correct": false },
+                { "text": "લીંબુનો રસ", "correct": false }
               ],
               "explanation": "કીડીના ડંખથી એસિડ જાય છે. ખાવાનો સોડા બેઇઝ છે જે તેને તટસ્થ કરે છે. સરકો અને લીંબુનો રસ એસિડ છે."
             }
@@ -752,54 +545,27 @@
             "en": {
               "stem": "A farmer's soil is too acidic. What should be added to it?",
               "options": [
-                {
-                  "text": "Lime (a base)",
-                  "correct": true
-                },
-                {
-                  "text": "Vinegar",
-                  "correct": false
-                },
-                {
-                  "text": "More acid",
-                  "correct": false
-                }
+                { "text": "Lime (a base)", "correct": true },
+                { "text": "Vinegar", "correct": false },
+                { "text": "More acid", "correct": false }
               ],
               "explanation": "A base such as lime neutralises the extra acid in the soil."
             },
             "hi": {
               "stem": "एक किसान की मिट्टी बहुत अम्लीय है। उसमें क्या डालना चाहिए?",
               "options": [
-                {
-                  "text": "चूना (एक क्षारक)",
-                  "correct": true
-                },
-                {
-                  "text": "सिरका",
-                  "correct": false
-                },
-                {
-                  "text": "और अम्ल",
-                  "correct": false
-                }
+                { "text": "चूना (एक क्षारक)", "correct": true },
+                { "text": "सिरका", "correct": false },
+                { "text": "और अम्ल", "correct": false }
               ],
               "explanation": "चूने जैसा क्षारक मिट्टी के अतिरिक्त अम्ल को उदासीन करता है।"
             },
             "gu": {
               "stem": "એક ખેડૂતની જમીન વધુ પડતી એસિડિક છે. તેમાં શું ઉમેરવું જોઈએ?",
               "options": [
-                {
-                  "text": "ચૂનો (એક બેઇઝ)",
-                  "correct": true
-                },
-                {
-                  "text": "સરકો",
-                  "correct": false
-                },
-                {
-                  "text": "વધુ એસિડ",
-                  "correct": false
-                }
+                { "text": "ચૂનો (એક બેઇઝ)", "correct": true },
+                { "text": "સરકો", "correct": false },
+                { "text": "વધુ એસિડ", "correct": false }
               ],
               "explanation": "ચૂના જેવો બેઇઝ જમીનના વધારાના એસિડને તટસ્થ કરે છે."
             }
@@ -838,60 +604,56 @@
             "en": {
               "stem": "Milk of magnesia is taken for acidity because it is…",
               "options": [
-                {
-                  "text": "Basic",
-                  "correct": true
-                },
-                {
-                  "text": "Acidic",
-                  "correct": false
-                },
-                {
-                  "text": "Neutral",
-                  "correct": false
-                }
+                { "text": "Basic", "correct": true },
+                { "text": "Acidic", "correct": false },
+                { "text": "Neutral", "correct": false }
               ],
               "explanation": "Milk of magnesia is a mild base, so it neutralises extra stomach acid."
             },
             "hi": {
               "stem": "एसिडिटी में मिल्क ऑफ़ मैग्नीशिया इसलिए लिया जाता है क्योंकि वह…",
               "options": [
-                {
-                  "text": "क्षारकीय",
-                  "correct": true
-                },
-                {
-                  "text": "अम्लीय",
-                  "correct": false
-                },
-                {
-                  "text": "उदासीन",
-                  "correct": false
-                }
+                { "text": "क्षारकीय", "correct": true },
+                { "text": "अम्लीय", "correct": false },
+                { "text": "उदासीन", "correct": false }
               ],
               "explanation": "मिल्क ऑफ़ मैग्नीशिया हल्का क्षारक है, इसलिए वह पेट के अतिरिक्त अम्ल को उदासीन करता है।"
             },
             "gu": {
               "stem": "એસિડિટીમાં મિલ્ક ઓફ મેગ્નેશિયા એટલા માટે લેવાય છે કારણ કે તે…",
               "options": [
-                {
-                  "text": "બેઝિક",
-                  "correct": true
-                },
-                {
-                  "text": "એસિડિક",
-                  "correct": false
-                },
-                {
-                  "text": "તટસ્થ",
-                  "correct": false
-                }
+                { "text": "બેઝિક", "correct": true },
+                { "text": "એસિડિક", "correct": false },
+                { "text": "તટસ્થ", "correct": false }
               ],
               "explanation": "મિલ્ક ઓફ મેગ્નેશિયા હળવો બેઇઝ છે, તેથી તે પેટના વધારાના એસિડને તટસ્થ કરે છે."
             }
           }
         }
-      ]
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "e9081c78639d4cf0",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "b2493713a9543b06",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "8a5a9372d3225d9d",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        }
+      }
     }
   ]
 }

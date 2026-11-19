@@ -4,19 +4,11 @@
   "grade": 5,
   "subject": "evs",
   "number": 1,
-  "title": {
-    "en": "Water on the move",
-    "hi": "पानी का सफ़र",
-    "gu": "પાણીની સફર"
-  },
+  "title": { "en": "Water on the move", "hi": "पानी का सफ़र", "gu": "પાણીની સફર" },
   "ncert_ref": "Our Wondrous World (Class 5): learning outcomes on water and weather",
   "source": "ncert-our-wondrous-world",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "concepts": [
     {
       "slug": "g5-evs-evaporation-condensation",
@@ -61,18 +53,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "water vapour",
-              "meaning": "water in the form of a gas"
-            },
-            {
-              "term": "evaporation",
-              "meaning": "water changing into water vapour"
-            },
-            {
-              "term": "condensation",
-              "meaning": "water vapour changing back into water drops"
-            }
+            { "term": "water vapour", "meaning": "water in the form of a gas" },
+            { "term": "evaporation", "meaning": "water changing into water vapour" },
+            { "term": "condensation", "meaning": "water vapour changing back into water drops" }
           ]
         },
         "hi": {
@@ -108,18 +91,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "जलवाष्प",
-              "meaning": "गैस के रूप में पानी"
-            },
-            {
-              "term": "वाष्पीकरण",
-              "meaning": "पानी का जलवाष्प में बदलना"
-            },
-            {
-              "term": "संघनन",
-              "meaning": "जलवाष्प का फिर से पानी की बूँदों में बदलना"
-            }
+            { "term": "जलवाष्प", "meaning": "गैस के रूप में पानी" },
+            { "term": "वाष्पीकरण", "meaning": "पानी का जलवाष्प में बदलना" },
+            { "term": "संघनन", "meaning": "जलवाष्प का फिर से पानी की बूँदों में बदलना" }
           ]
         },
         "gu": {
@@ -155,18 +129,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "પાણીની વરાળ",
-              "meaning": "વાયુ સ્વરૂપમાં પાણી"
-            },
-            {
-              "term": "બાષ્પીભવન",
-              "meaning": "પાણીનું વરાળમાં ફેરવાવું"
-            },
-            {
-              "term": "ઘનીભવન",
-              "meaning": "વરાળનું ફરીથી પાણીનાં ટીપાંમાં ફેરવાવું"
-            }
+            { "term": "પાણીની વરાળ", "meaning": "વાયુ સ્વરૂપમાં પાણી" },
+            { "term": "બાષ્પીભવન", "meaning": "પાણીનું વરાળમાં ફેરવાવું" },
+            { "term": "ઘનીભવન", "meaning": "વરાળનું ફરીથી પાણીનાં ટીપાંમાં ફેરવાવું" }
           ]
         }
       },
@@ -180,54 +145,27 @@
             "en": {
               "stem": "What is evaporation?",
               "options": [
-                {
-                  "text": "Water changing into water vapour",
-                  "correct": true
-                },
-                {
-                  "text": "Water vapour changing into water",
-                  "correct": false
-                },
-                {
-                  "text": "Water changing into ice",
-                  "correct": false
-                }
+                { "text": "Water changing into water vapour", "correct": true },
+                { "text": "Water vapour changing into water", "correct": false },
+                { "text": "Water changing into ice", "correct": false }
               ],
               "explanation": "Evaporation is water turning into water vapour, a gas."
             },
             "hi": {
               "stem": "वाष्पीकरण क्या है?",
               "options": [
-                {
-                  "text": "पानी का जलवाष्प में बदलना",
-                  "correct": true
-                },
-                {
-                  "text": "जलवाष्प का पानी में बदलना",
-                  "correct": false
-                },
-                {
-                  "text": "पानी का बर्फ़ में बदलना",
-                  "correct": false
-                }
+                { "text": "पानी का जलवाष्प में बदलना", "correct": true },
+                { "text": "जलवाष्प का पानी में बदलना", "correct": false },
+                { "text": "पानी का बर्फ़ में बदलना", "correct": false }
               ],
               "explanation": "वाष्पीकरण पानी का जलवाष्प, यानी गैस में बदलना है।"
             },
             "gu": {
               "stem": "બાષ્પીભવન શું છે?",
               "options": [
-                {
-                  "text": "પાણીનું વરાળમાં ફેરવાવું",
-                  "correct": true
-                },
-                {
-                  "text": "વરાળનું પાણીમાં ફેરવાવું",
-                  "correct": false
-                },
-                {
-                  "text": "પાણીનું બરફમાં ફેરવાવું",
-                  "correct": false
-                }
+                { "text": "પાણીનું વરાળમાં ફેરવાવું", "correct": true },
+                { "text": "વરાળનું પાણીમાં ફેરવાવું", "correct": false },
+                { "text": "પાણીનું બરફમાં ફેરવાવું", "correct": false }
               ],
               "explanation": "બાષ્પીભવન એટલે પાણીનું વરાળ, એટલે કે વાયુમાં ફેરવાવું."
             }
@@ -242,54 +180,27 @@
             "en": {
               "stem": "Drops of water appear on the outside of a glass of cold water. What is this called?",
               "options": [
-                {
-                  "text": "Condensation",
-                  "correct": true
-                },
-                {
-                  "text": "Evaporation",
-                  "correct": false
-                },
-                {
-                  "text": "Melting",
-                  "correct": false
-                }
+                { "text": "Condensation", "correct": true },
+                { "text": "Evaporation", "correct": false },
+                { "text": "Melting", "correct": false }
               ],
               "explanation": "Water vapour in the air cools on the cold glass and turns into drops: condensation."
             },
             "hi": {
               "stem": "ठंडे पानी के गिलास के बाहर पानी की बूँदें आ जाती हैं। इसे क्या कहते हैं?",
               "options": [
-                {
-                  "text": "संघनन",
-                  "correct": true
-                },
-                {
-                  "text": "वाष्पीकरण",
-                  "correct": false
-                },
-                {
-                  "text": "पिघलना",
-                  "correct": false
-                }
+                { "text": "संघनन", "correct": true },
+                { "text": "वाष्पीकरण", "correct": false },
+                { "text": "पिघलना", "correct": false }
               ],
               "explanation": "हवा की जलवाष्प ठंडे गिलास पर ठंडी होकर बूँदें बन जाती है: संघनन।"
             },
             "gu": {
               "stem": "ઠંડા પાણીના ગ્લાસની બહાર પાણીનાં ટીપાં બાઝે છે. તેને શું કહે છે?",
               "options": [
-                {
-                  "text": "ઘનીભવન",
-                  "correct": true
-                },
-                {
-                  "text": "બાષ્પીભવન",
-                  "correct": false
-                },
-                {
-                  "text": "પીગળવું",
-                  "correct": false
-                }
+                { "text": "ઘનીભવન", "correct": true },
+                { "text": "બાષ્પીભવન", "correct": false },
+                { "text": "પીગળવું", "correct": false }
               ],
               "explanation": "હવાની વરાળ ઠંડા ગ્લાસ પર ઠંડી થઈને ટીપાં બને છે: ઘનીભવન."
             }
@@ -304,54 +215,27 @@
             "en": {
               "stem": "On which day will wet clothes dry the fastest?",
               "options": [
-                {
-                  "text": "A hot, sunny, windy day",
-                  "correct": true
-                },
-                {
-                  "text": "A cold, still day",
-                  "correct": false
-                },
-                {
-                  "text": "A rainy day",
-                  "correct": false
-                }
+                { "text": "A hot, sunny, windy day", "correct": true },
+                { "text": "A cold, still day", "correct": false },
+                { "text": "A rainy day", "correct": false }
               ],
               "explanation": "Heat and wind make evaporation faster."
             },
             "hi": {
               "stem": "किस दिन गीले कपड़े सबसे जल्दी सूखेंगे?",
               "options": [
-                {
-                  "text": "गर्म, धूप वाला, हवादार दिन",
-                  "correct": true
-                },
-                {
-                  "text": "ठंडा, बिना हवा का दिन",
-                  "correct": false
-                },
-                {
-                  "text": "बारिश का दिन",
-                  "correct": false
-                }
+                { "text": "गर्म, धूप वाला, हवादार दिन", "correct": true },
+                { "text": "ठंडा, बिना हवा का दिन", "correct": false },
+                { "text": "बारिश का दिन", "correct": false }
               ],
               "explanation": "गर्मी और हवा वाष्पीकरण को तेज़ करती हैं।"
             },
             "gu": {
               "stem": "કયા દિવસે ભીનાં કપડાં સૌથી જલદી સુકાશે?",
               "options": [
-                {
-                  "text": "ગરમ, તડકાવાળો, પવનવાળો દિવસ",
-                  "correct": true
-                },
-                {
-                  "text": "ઠંડો, પવન વગરનો દિવસ",
-                  "correct": false
-                },
-                {
-                  "text": "વરસાદી દિવસ",
-                  "correct": false
-                }
+                { "text": "ગરમ, તડકાવાળો, પવનવાળો દિવસ", "correct": true },
+                { "text": "ઠંડો, પવન વગરનો દિવસ", "correct": false },
+                { "text": "વરસાદી દિવસ", "correct": false }
               ],
               "explanation": "ગરમી અને પવન બાષ્પીભવનને ઝડપી બનાવે છે."
             }
@@ -392,68 +276,60 @@
             "en": {
               "stem": "One plate of water is in the sun and one is in the shade. Which dries first?",
               "options": [
-                {
-                  "text": "The plate in the sun",
-                  "correct": true
-                },
-                {
-                  "text": "The plate in the shade",
-                  "correct": false
-                },
-                {
-                  "text": "Both dry at the same time",
-                  "correct": false
-                }
+                { "text": "The plate in the sun", "correct": true },
+                { "text": "The plate in the shade", "correct": false },
+                { "text": "Both dry at the same time", "correct": false }
               ],
               "explanation": "The sun warms the water, so it evaporates faster."
             },
             "hi": {
               "stem": "पानी की एक थाली धूप में और एक छाँव में है। कौन-सी पहले सूखेगी?",
               "options": [
-                {
-                  "text": "धूप वाली थाली",
-                  "correct": true
-                },
-                {
-                  "text": "छाँव वाली थाली",
-                  "correct": false
-                },
-                {
-                  "text": "दोनों एक साथ सूखेंगी",
-                  "correct": false
-                }
+                { "text": "धूप वाली थाली", "correct": true },
+                { "text": "छाँव वाली थाली", "correct": false },
+                { "text": "दोनों एक साथ सूखेंगी", "correct": false }
               ],
               "explanation": "धूप पानी को गर्म करती है, इसलिए वह जल्दी वाष्पित होता है।"
             },
             "gu": {
               "stem": "પાણીની એક થાળી તડકામાં અને એક છાંયડામાં છે. કઈ પહેલાં સુકાશે?",
               "options": [
-                {
-                  "text": "તડકાવાળી થાળી",
-                  "correct": true
-                },
-                {
-                  "text": "છાંયડાવાળી થાળી",
-                  "correct": false
-                },
-                {
-                  "text": "બંને સાથે સુકાશે",
-                  "correct": false
-                }
+                { "text": "તડકાવાળી થાળી", "correct": true },
+                { "text": "છાંયડાવાળી થાળી", "correct": false },
+                { "text": "બંને સાથે સુકાશે", "correct": false }
               ],
               "explanation": "તડકો પાણીને ગરમ કરે છે, તેથી તેનું બાષ્પીભવન ઝડપથી થાય છે."
             }
           }
         }
-      ]
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "f390c5b0bd76b1f5",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "3bce76ab2172c5ab",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "34f07ba15eb41029",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        }
+      }
     },
     {
       "slug": "g5-evs-water-cycle",
-      "title": {
-        "en": "The water cycle",
-        "hi": "जल चक्र",
-        "gu": "જળચક્ર"
-      },
+      "title": { "en": "The water cycle", "hi": "जल चक्र", "gu": "જળચક્ર" },
       "est_minutes": 8,
       "prerequisites": ["g5-evs-evaporation-condensation"],
       "lesson": {
@@ -497,14 +373,8 @@
               "term": "water cycle",
               "meaning": "the endless movement of water between land, sea and sky"
             },
-            {
-              "term": "cloud",
-              "meaning": "a mass of tiny water drops floating in the sky"
-            },
-            {
-              "term": "monsoon",
-              "meaning": "the season of strong rain-bearing winds in India"
-            }
+            { "term": "cloud", "meaning": "a mass of tiny water drops floating in the sky" },
+            { "term": "monsoon", "meaning": "the season of strong rain-bearing winds in India" }
           ]
         },
         "hi": {
@@ -540,18 +410,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "जल चक्र",
-              "meaning": "ज़मीन, समुद्र और आसमान के बीच पानी का लगातार घूमना"
-            },
-            {
-              "term": "बादल",
-              "meaning": "आसमान में तैरती पानी की छोटी बूँदों का समूह"
-            },
-            {
-              "term": "मानसून",
-              "meaning": "भारत में बारिश लाने वाली तेज़ हवाओं का मौसम"
-            }
+            { "term": "जल चक्र", "meaning": "ज़मीन, समुद्र और आसमान के बीच पानी का लगातार घूमना" },
+            { "term": "बादल", "meaning": "आसमान में तैरती पानी की छोटी बूँदों का समूह" },
+            { "term": "मानसून", "meaning": "भारत में बारिश लाने वाली तेज़ हवाओं का मौसम" }
           ]
         },
         "gu": {
@@ -587,18 +448,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "જળચક્ર",
-              "meaning": "જમીન, દરિયો અને આકાશ વચ્ચે પાણીનું સતત ફરવું"
-            },
-            {
-              "term": "વાદળ",
-              "meaning": "આકાશમાં તરતાં પાણીનાં નાનાં ટીપાંનો સમૂહ"
-            },
-            {
-              "term": "ચોમાસું",
-              "meaning": "ભારતમાં વરસાદ લાવતા જોરદાર પવનોની ઋતુ"
-            }
+            { "term": "જળચક્ર", "meaning": "જમીન, દરિયો અને આકાશ વચ્ચે પાણીનું સતત ફરવું" },
+            { "term": "વાદળ", "meaning": "આકાશમાં તરતાં પાણીનાં નાનાં ટીપાંનો સમૂહ" },
+            { "term": "ચોમાસું", "meaning": "ભારતમાં વરસાદ લાવતા જોરદાર પવનોની ઋતુ" }
           ]
         }
       },
@@ -612,54 +464,27 @@
             "en": {
               "stem": "When the sun heats water in the sea, what happens?",
               "options": [
-                {
-                  "text": "It evaporates into water vapour",
-                  "correct": true
-                },
-                {
-                  "text": "It turns into ice",
-                  "correct": false
-                },
-                {
-                  "text": "It turns into salt",
-                  "correct": false
-                }
+                { "text": "It evaporates into water vapour", "correct": true },
+                { "text": "It turns into ice", "correct": false },
+                { "text": "It turns into salt", "correct": false }
               ],
               "explanation": "Heat makes the water evaporate into water vapour. This starts the water cycle."
             },
             "hi": {
               "stem": "जब सूरज समुद्र के पानी को गर्म करता है, तो क्या होता है?",
               "options": [
-                {
-                  "text": "वह वाष्पित होकर जलवाष्प बनता है",
-                  "correct": true
-                },
-                {
-                  "text": "वह बर्फ़ बन जाता है",
-                  "correct": false
-                },
-                {
-                  "text": "वह नमक बन जाता है",
-                  "correct": false
-                }
+                { "text": "वह वाष्पित होकर जलवाष्प बनता है", "correct": true },
+                { "text": "वह बर्फ़ बन जाता है", "correct": false },
+                { "text": "वह नमक बन जाता है", "correct": false }
               ],
               "explanation": "गर्मी से पानी वाष्पित होकर जलवाष्प बनता है। इससे जल चक्र शुरू होता है।"
             },
             "gu": {
               "stem": "જ્યારે સૂર્ય દરિયાના પાણીને ગરમ કરે છે, ત્યારે શું થાય છે?",
               "options": [
-                {
-                  "text": "તેનું બાષ્પીભવન થઈને વરાળ બને છે",
-                  "correct": true
-                },
-                {
-                  "text": "તે બરફ બની જાય છે",
-                  "correct": false
-                },
-                {
-                  "text": "તે મીઠું બની જાય છે",
-                  "correct": false
-                }
+                { "text": "તેનું બાષ્પીભવન થઈને વરાળ બને છે", "correct": true },
+                { "text": "તે બરફ બની જાય છે", "correct": false },
+                { "text": "તે મીઠું બની જાય છે", "correct": false }
               ],
               "explanation": "ગરમીથી પાણીનું બાષ્પીભવન થઈ વરાળ બને છે. તેનાથી જળચક્ર શરૂ થાય છે."
             }
@@ -674,54 +499,27 @@
             "en": {
               "stem": "What are clouds made of?",
               "options": [
-                {
-                  "text": "Tiny drops of water",
-                  "correct": true
-                },
-                {
-                  "text": "Smoke",
-                  "correct": false
-                },
-                {
-                  "text": "Cotton",
-                  "correct": false
-                }
+                { "text": "Tiny drops of water", "correct": true },
+                { "text": "Smoke", "correct": false },
+                { "text": "Cotton", "correct": false }
               ],
               "explanation": "Water vapour cools high in the sky and condenses into tiny water drops, which form clouds."
             },
             "hi": {
               "stem": "बादल किससे बने होते हैं?",
               "options": [
-                {
-                  "text": "पानी की छोटी बूँदें",
-                  "correct": true
-                },
-                {
-                  "text": "धुआँ",
-                  "correct": false
-                },
-                {
-                  "text": "रुई",
-                  "correct": false
-                }
+                { "text": "पानी की छोटी बूँदें", "correct": true },
+                { "text": "धुआँ", "correct": false },
+                { "text": "रुई", "correct": false }
               ],
               "explanation": "जलवाष्प आसमान में ऊपर ठंडी होकर पानी की छोटी बूँदों में संघनित होती है, जिनसे बादल बनते हैं।"
             },
             "gu": {
               "stem": "વાદળ શેનાં બનેલાં હોય છે?",
               "options": [
-                {
-                  "text": "પાણીનાં નાનાં ટીપાં",
-                  "correct": true
-                },
-                {
-                  "text": "ધુમાડો",
-                  "correct": false
-                },
-                {
-                  "text": "રૂ",
-                  "correct": false
-                }
+                { "text": "પાણીનાં નાનાં ટીપાં", "correct": true },
+                { "text": "ધુમાડો", "correct": false },
+                { "text": "રૂ", "correct": false }
               ],
               "explanation": "વરાળ આકાશમાં ઊંચે ઠંડી થઈને પાણીનાં નાનાં ટીપાંમાં ઘનીભવન પામે છે, જેનાથી વાદળ બને છે."
             }
@@ -736,54 +534,27 @@
             "en": {
               "stem": "Which order of steps is correct?",
               "options": [
-                {
-                  "text": "Evaporation, condensation, rain",
-                  "correct": true
-                },
-                {
-                  "text": "Evaporation, rain, condensation",
-                  "correct": false
-                },
-                {
-                  "text": "Rain, condensation, evaporation",
-                  "correct": false
-                }
+                { "text": "Evaporation, condensation, rain", "correct": true },
+                { "text": "Evaporation, rain, condensation", "correct": false },
+                { "text": "Rain, condensation, evaporation", "correct": false }
               ],
               "explanation": "Water evaporates, the vapour condenses into clouds, and then it rains."
             },
             "hi": {
               "stem": "चरणों का कौन-सा क्रम सही है?",
               "options": [
-                {
-                  "text": "वाष्पीकरण, संघनन, वर्षा",
-                  "correct": true
-                },
-                {
-                  "text": "वाष्पीकरण, वर्षा, संघनन",
-                  "correct": false
-                },
-                {
-                  "text": "वर्षा, संघनन, वाष्पीकरण",
-                  "correct": false
-                }
+                { "text": "वाष्पीकरण, संघनन, वर्षा", "correct": true },
+                { "text": "वाष्पीकरण, वर्षा, संघनन", "correct": false },
+                { "text": "वर्षा, संघनन, वाष्पीकरण", "correct": false }
               ],
               "explanation": "पानी वाष्पित होता है, जलवाष्प संघनित होकर बादल बनती है, और फिर बारिश होती है।"
             },
             "gu": {
               "stem": "પગથિયાંનો કયો ક્રમ સાચો છે?",
               "options": [
-                {
-                  "text": "બાષ્પીભવન, ઘનીભવન, વરસાદ",
-                  "correct": true
-                },
-                {
-                  "text": "બાષ્પીભવન, વરસાદ, ઘનીભવન",
-                  "correct": false
-                },
-                {
-                  "text": "વરસાદ, ઘનીભવન, બાષ્પીભવન",
-                  "correct": false
-                }
+                { "text": "બાષ્પીભવન, ઘનીભવન, વરસાદ", "correct": true },
+                { "text": "બાષ્પીભવન, વરસાદ, ઘનીભવન", "correct": false },
+                { "text": "વરસાદ, ઘનીભવન, બાષ્પીભવન", "correct": false }
               ],
               "explanation": "પાણીનું બાષ્પીભવન થાય છે, વરાળનું ઘનીભવન થઈ વાદળ બને છે, અને પછી વરસાદ પડે છે."
             }
@@ -822,60 +593,56 @@
             "en": {
               "stem": "Where does rain water go after it falls?",
               "options": [
-                {
-                  "text": "Into rivers, lakes, seas and the ground",
-                  "correct": true
-                },
-                {
-                  "text": "Back to the sun",
-                  "correct": false
-                },
-                {
-                  "text": "It disappears forever",
-                  "correct": false
-                }
+                { "text": "Into rivers, lakes, seas and the ground", "correct": true },
+                { "text": "Back to the sun", "correct": false },
+                { "text": "It disappears forever", "correct": false }
               ],
               "explanation": "Rain water is collected in rivers, lakes and seas, and soaks into the ground. Then it can evaporate again."
             },
             "hi": {
               "stem": "बारिश का पानी गिरने के बाद कहाँ जाता है?",
               "options": [
-                {
-                  "text": "नदियों, झीलों, समुद्र और ज़मीन में",
-                  "correct": true
-                },
-                {
-                  "text": "वापस सूरज पर",
-                  "correct": false
-                },
-                {
-                  "text": "हमेशा के लिए ग़ायब हो जाता है",
-                  "correct": false
-                }
+                { "text": "नदियों, झीलों, समुद्र और ज़मीन में", "correct": true },
+                { "text": "वापस सूरज पर", "correct": false },
+                { "text": "हमेशा के लिए ग़ायब हो जाता है", "correct": false }
               ],
               "explanation": "बारिश का पानी नदियों, झीलों और समुद्र में इकट्ठा होता है और ज़मीन में समाता है। फिर वह दोबारा वाष्पित हो सकता है।"
             },
             "gu": {
               "stem": "વરસાદનું પાણી પડ્યા પછી ક્યાં જાય છે?",
               "options": [
-                {
-                  "text": "નદીઓ, સરોવરો, દરિયો અને જમીનમાં",
-                  "correct": true
-                },
-                {
-                  "text": "પાછું સૂર્ય પર",
-                  "correct": false
-                },
-                {
-                  "text": "કાયમ માટે ગાયબ થઈ જાય છે",
-                  "correct": false
-                }
+                { "text": "નદીઓ, સરોવરો, દરિયો અને જમીનમાં", "correct": true },
+                { "text": "પાછું સૂર્ય પર", "correct": false },
+                { "text": "કાયમ માટે ગાયબ થઈ જાય છે", "correct": false }
               ],
               "explanation": "વરસાદનું પાણી નદીઓ, સરોવરો અને દરિયામાં ભેગું થાય છે અને જમીનમાં ઊતરે છે. પછી તેનું ફરી બાષ્પીભવન થઈ શકે છે."
             }
           }
         }
-      ]
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "fd6db5fca22aa168",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "9982b289007c34f5",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "72ad1cc942cdd2c8",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        }
+      }
     }
   ]
 }

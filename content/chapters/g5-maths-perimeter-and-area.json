@@ -4,27 +4,15 @@
   "grade": 5,
   "subject": "maths",
   "number": 1,
-  "title": {
-    "en": "Perimeter and area",
-    "hi": "परिमाप और क्षेत्रफल",
-    "gu": "પરિમિતિ અને ક્ષેત્રફળ"
-  },
+  "title": { "en": "Perimeter and area", "hi": "परिमाप और क्षेत्रफल", "gu": "પરિમિતિ અને ક્ષેત્રફળ" },
   "ncert_ref": "Maths Mela (Class 5): measuring boundaries and surfaces",
   "source": "ncert-maths-mela",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "concepts": [
     {
       "slug": "g5-maths-perimeter",
-      "title": {
-        "en": "Perimeter",
-        "hi": "परिमाप",
-        "gu": "પરિમિતિ"
-      },
+      "title": { "en": "Perimeter", "hi": "परिमाप", "gu": "પરિમિતિ" },
       "est_minutes": 7,
       "prerequisites": [],
       "lesson": {
@@ -40,12 +28,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "grid",
-                "rows": 3,
-                "cols": 5,
-                "shaded": 0
-              },
+              "visual": { "kind": "grid", "rows": 3, "cols": 5, "shaded": 0 },
               "alt": "A rectangle 5 units long and 3 units wide drawn on a grid",
               "caption": "Perimeter = 5 + 3 + 5 + 3 = 16 units."
             },
@@ -64,10 +47,7 @@
               "title": "Squares",
               "text": "A square has 4 equal sides. So the perimeter of a square = 4 × side."
             },
-            {
-              "type": "tip",
-              "text": "Perimeter is a length, so we write it in cm or m."
-            },
+            { "type": "tip", "text": "Perimeter is a length, so we write it in cm or m." },
             {
               "type": "activity",
               "title": "Measure with a thread",
@@ -75,14 +55,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "perimeter",
-              "meaning": "the total length around a shape"
-            },
-            {
-              "term": "boundary",
-              "meaning": "the outer edge of a shape"
-            },
+            { "term": "perimeter", "meaning": "the total length around a shape" },
+            { "term": "boundary", "meaning": "the outer edge of a shape" },
             {
               "term": "rectangle",
               "meaning": "a four-sided shape with square corners and opposite sides equal"
@@ -98,12 +72,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "grid",
-                "rows": 3,
-                "cols": 5,
-                "shaded": 0
-              },
+              "visual": { "kind": "grid", "rows": 3, "cols": 5, "shaded": 0 },
               "alt": "ग्रिड पर बना 5 इकाई लंबा और 3 इकाई चौड़ा एक आयत",
               "caption": "परिमाप = 5 + 3 + 5 + 3 = 16 इकाई।"
             },
@@ -122,10 +91,7 @@
               "title": "वर्ग",
               "text": "वर्ग की 4 भुजाएँ बराबर होती हैं। इसलिए वर्ग का परिमाप = 4 × भुजा।"
             },
-            {
-              "type": "tip",
-              "text": "परिमाप एक लंबाई है, इसलिए इसे सेमी या मीटर में लिखते हैं।"
-            },
+            { "type": "tip", "text": "परिमाप एक लंबाई है, इसलिए इसे सेमी या मीटर में लिखते हैं।" },
             {
               "type": "activity",
               "title": "धागे से नापो",
@@ -133,14 +99,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "परिमाप",
-              "meaning": "किसी आकृति के चारों ओर की कुल लंबाई"
-            },
-            {
-              "term": "सीमा",
-              "meaning": "किसी आकृति का बाहरी किनारा"
-            },
+            { "term": "परिमाप", "meaning": "किसी आकृति के चारों ओर की कुल लंबाई" },
+            { "term": "सीमा", "meaning": "किसी आकृति का बाहरी किनारा" },
             {
               "term": "आयत",
               "meaning": "चार भुजाओं वाली आकृति जिसके कोने समकोण हों और आमने-सामने की भुजाएँ बराबर हों"
@@ -156,12 +116,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "grid",
-                "rows": 3,
-                "cols": 5,
-                "shaded": 0
-              },
+              "visual": { "kind": "grid", "rows": 3, "cols": 5, "shaded": 0 },
               "alt": "ગ્રિડ પર દોરેલો 5 એકમ લાંબો અને 3 એકમ પહોળો લંબચોરસ",
               "caption": "પરિમિતિ = 5 + 3 + 5 + 3 = 16 એકમ."
             },
@@ -180,10 +135,7 @@
               "title": "ચોરસ",
               "text": "ચોરસની 4 બાજુઓ સરખી હોય છે. તેથી ચોરસની પરિમિતિ = 4 × બાજુ."
             },
-            {
-              "type": "tip",
-              "text": "પરિમિતિ એક લંબાઈ છે, તેથી તેને સેમી કે મીટરમાં લખાય છે."
-            },
+            { "type": "tip", "text": "પરિમિતિ એક લંબાઈ છે, તેથી તેને સેમી કે મીટરમાં લખાય છે." },
             {
               "type": "activity",
               "title": "દોરાથી માપો",
@@ -191,14 +143,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "પરિમિતિ",
-              "meaning": "આકૃતિની ચારે બાજુની કુલ લંબાઈ"
-            },
-            {
-              "term": "સરહદ",
-              "meaning": "આકૃતિની બહારની કિનારી"
-            },
+            { "term": "પરિમિતિ", "meaning": "આકૃતિની ચારે બાજુની કુલ લંબાઈ" },
+            { "term": "સરહદ", "meaning": "આકૃતિની બહારની કિનારી" },
             {
               "term": "લંબચોરસ",
               "meaning": "ચાર બાજુવાળી આકૃતિ જેના ખૂણા કાટખૂણા હોય અને સામસામેની બાજુઓ સરખી હોય"
@@ -242,54 +188,27 @@
             "en": {
               "stem": "A rectangle is 7 cm long and 3 cm wide. What is its perimeter?",
               "options": [
-                {
-                  "text": "10 cm",
-                  "correct": false
-                },
-                {
-                  "text": "20 cm",
-                  "correct": true
-                },
-                {
-                  "text": "21 cm",
-                  "correct": false
-                }
+                { "text": "10 cm", "correct": false },
+                { "text": "20 cm", "correct": true },
+                { "text": "21 cm", "correct": false }
               ],
               "explanation": "7 + 3 + 7 + 3 = 20 cm. (21 is the area in sq cm, not the perimeter.)"
             },
             "hi": {
               "stem": "एक आयत 7 सेमी लंबा और 3 सेमी चौड़ा है। उसका परिमाप क्या है?",
               "options": [
-                {
-                  "text": "10 सेमी",
-                  "correct": false
-                },
-                {
-                  "text": "20 सेमी",
-                  "correct": true
-                },
-                {
-                  "text": "21 सेमी",
-                  "correct": false
-                }
+                { "text": "10 सेमी", "correct": false },
+                { "text": "20 सेमी", "correct": true },
+                { "text": "21 सेमी", "correct": false }
               ],
               "explanation": "7 + 3 + 7 + 3 = 20 सेमी। (21 वर्ग सेमी क्षेत्रफल है, परिमाप नहीं।)"
             },
             "gu": {
               "stem": "એક લંબચોરસ 7 સેમી લાંબો અને 3 સેમી પહોળો છે. તેની પરિમિતિ કેટલી છે?",
               "options": [
-                {
-                  "text": "10 સેમી",
-                  "correct": false
-                },
-                {
-                  "text": "20 સેમી",
-                  "correct": true
-                },
-                {
-                  "text": "21 સેમી",
-                  "correct": false
-                }
+                { "text": "10 સેમી", "correct": false },
+                { "text": "20 સેમી", "correct": true },
+                { "text": "21 સેમી", "correct": false }
               ],
               "explanation": "7 + 3 + 7 + 3 = 20 સેમી. (21 ચોરસ સેમી ક્ષેત્રફળ છે, પરિમિતિ નહીં.)"
             }
@@ -304,54 +223,27 @@
             "en": {
               "stem": "What does perimeter mean?",
               "options": [
-                {
-                  "text": "The length around the edge of a shape",
-                  "correct": true
-                },
-                {
-                  "text": "The space inside a shape",
-                  "correct": false
-                },
-                {
-                  "text": "How heavy a shape is",
-                  "correct": false
-                }
+                { "text": "The length around the edge of a shape", "correct": true },
+                { "text": "The space inside a shape", "correct": false },
+                { "text": "How heavy a shape is", "correct": false }
               ],
               "explanation": "Perimeter is the total length around the boundary."
             },
             "hi": {
               "stem": "परिमाप का क्या अर्थ है?",
               "options": [
-                {
-                  "text": "किसी आकृति के किनारे के चारों ओर की लंबाई",
-                  "correct": true
-                },
-                {
-                  "text": "किसी आकृति के अंदर की जगह",
-                  "correct": false
-                },
-                {
-                  "text": "कोई आकृति कितनी भारी है",
-                  "correct": false
-                }
+                { "text": "किसी आकृति के किनारे के चारों ओर की लंबाई", "correct": true },
+                { "text": "किसी आकृति के अंदर की जगह", "correct": false },
+                { "text": "कोई आकृति कितनी भारी है", "correct": false }
               ],
               "explanation": "परिमाप सीमा के चारों ओर की कुल लंबाई है।"
             },
             "gu": {
               "stem": "પરિમિતિનો અર્થ શો છે?",
               "options": [
-                {
-                  "text": "આકૃતિની કિનારીની ચારે બાજુની લંબાઈ",
-                  "correct": true
-                },
-                {
-                  "text": "આકૃતિની અંદરની જગ્યા",
-                  "correct": false
-                },
-                {
-                  "text": "આકૃતિ કેટલી ભારે છે",
-                  "correct": false
-                }
+                { "text": "આકૃતિની કિનારીની ચારે બાજુની લંબાઈ", "correct": true },
+                { "text": "આકૃતિની અંદરની જગ્યા", "correct": false },
+                { "text": "આકૃતિ કેટલી ભારે છે", "correct": false }
               ],
               "explanation": "પરિમિતિ એટલે સરહદની ચારે બાજુની કુલ લંબાઈ."
             }
@@ -389,68 +281,60 @@
             "en": {
               "stem": "For which job do we need to know the perimeter?",
               "options": [
-                {
-                  "text": "Sewing lace around a handkerchief",
-                  "correct": true
-                },
-                {
-                  "text": "Painting a wall",
-                  "correct": false
-                },
-                {
-                  "text": "Filling a bottle with water",
-                  "correct": false
-                }
+                { "text": "Sewing lace around a handkerchief", "correct": true },
+                { "text": "Painting a wall", "correct": false },
+                { "text": "Filling a bottle with water", "correct": false }
               ],
               "explanation": "Lace goes around the edge, so we need the length of the boundary: the perimeter."
             },
             "hi": {
               "stem": "किस काम के लिए हमें परिमाप जानना ज़रूरी है?",
               "options": [
-                {
-                  "text": "रूमाल के चारों ओर लेस सिलना",
-                  "correct": true
-                },
-                {
-                  "text": "दीवार रंगना",
-                  "correct": false
-                },
-                {
-                  "text": "बोतल में पानी भरना",
-                  "correct": false
-                }
+                { "text": "रूमाल के चारों ओर लेस सिलना", "correct": true },
+                { "text": "दीवार रंगना", "correct": false },
+                { "text": "बोतल में पानी भरना", "correct": false }
               ],
               "explanation": "लेस किनारे के चारों ओर लगती है, इसलिए हमें सीमा की लंबाई, यानी परिमाप चाहिए।"
             },
             "gu": {
               "stem": "કયા કામ માટે આપણે પરિમિતિ જાણવી જરૂરી છે?",
               "options": [
-                {
-                  "text": "રૂમાલની ચારે બાજુ લેસ સીવવી",
-                  "correct": true
-                },
-                {
-                  "text": "દીવાલ રંગવી",
-                  "correct": false
-                },
-                {
-                  "text": "બોટલમાં પાણી ભરવું",
-                  "correct": false
-                }
+                { "text": "રૂમાલની ચારે બાજુ લેસ સીવવી", "correct": true },
+                { "text": "દીવાલ રંગવી", "correct": false },
+                { "text": "બોટલમાં પાણી ભરવું", "correct": false }
               ],
               "explanation": "લેસ કિનારીની ચારે બાજુ લાગે છે, તેથી આપણને સરહદની લંબાઈ, એટલે કે પરિમિતિ જોઈએ."
             }
           }
         }
-      ]
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "8faacb803405674f",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "c17869a2a3d5bc3f",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "98fce4691959cfe5",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        }
+      }
     },
     {
       "slug": "g5-maths-area-squares",
-      "title": {
-        "en": "Area",
-        "hi": "क्षेत्रफल",
-        "gu": "ક્ષેત્રફળ"
-      },
+      "title": { "en": "Area", "hi": "क्षेत्रफल", "gu": "ક્ષેત્રફળ" },
       "est_minutes": 8,
       "prerequisites": [],
       "lesson": {
@@ -463,12 +347,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "grid",
-                "rows": 3,
-                "cols": 4,
-                "shaded": 12
-              },
+              "visual": { "kind": "grid", "rows": 3, "cols": 4, "shaded": 12 },
               "alt": "A rectangle made of 3 rows of 4 squares, all shaded",
               "caption": "3 rows of 4 squares = 12 squares, so the area is 12 sq cm."
             },
@@ -498,14 +377,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "area",
-              "meaning": "the amount of surface a shape covers"
-            },
-            {
-              "term": "square unit",
-              "meaning": "a square used to measure area, such as 1 sq cm"
-            }
+            { "term": "area", "meaning": "the amount of surface a shape covers" },
+            { "term": "square unit", "meaning": "a square used to measure area, such as 1 sq cm" }
           ]
         },
         "hi": {
@@ -517,12 +390,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "grid",
-                "rows": 3,
-                "cols": 4,
-                "shaded": 12
-              },
+              "visual": { "kind": "grid", "rows": 3, "cols": 4, "shaded": 12 },
               "alt": "4-4 वर्गों की 3 पंक्तियों से बना आयत, सभी वर्ग रंगे हुए",
               "caption": "4 वर्गों की 3 पंक्तियाँ = 12 वर्ग, इसलिए क्षेत्रफल 12 वर्ग सेमी है।"
             },
@@ -552,14 +420,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "क्षेत्रफल",
-              "meaning": "कोई आकृति जितनी सतह घेरती है"
-            },
-            {
-              "term": "वर्ग इकाई",
-              "meaning": "क्षेत्रफल नापने वाला वर्ग, जैसे 1 वर्ग सेमी"
-            }
+            { "term": "क्षेत्रफल", "meaning": "कोई आकृति जितनी सतह घेरती है" },
+            { "term": "वर्ग इकाई", "meaning": "क्षेत्रफल नापने वाला वर्ग, जैसे 1 वर्ग सेमी" }
           ]
         },
         "gu": {
@@ -571,12 +433,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "grid",
-                "rows": 3,
-                "cols": 4,
-                "shaded": 12
-              },
+              "visual": { "kind": "grid", "rows": 3, "cols": 4, "shaded": 12 },
               "alt": "4-4 ચોરસની 3 હારથી બનેલો લંબચોરસ, બધા ચોરસ રંગેલા",
               "caption": "4 ચોરસની 3 હાર = 12 ચોરસ, તેથી ક્ષેત્રફળ 12 ચોરસ સેમી છે."
             },
@@ -606,14 +463,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "ક્ષેત્રફળ",
-              "meaning": "આકૃતિ જેટલી સપાટી રોકે છે તે"
-            },
-            {
-              "term": "ચોરસ એકમ",
-              "meaning": "ક્ષેત્રફળ માપવાનો ચોરસ, જેમ કે 1 ચોરસ સેમી"
-            }
+            { "term": "ક્ષેત્રફળ", "meaning": "આકૃતિ જેટલી સપાટી રોકે છે તે" },
+            { "term": "ચોરસ એકમ", "meaning": "ક્ષેત્રફળ માપવાનો ચોરસ, જેમ કે 1 ચોરસ સેમી" }
           ]
         }
       },
@@ -653,54 +504,27 @@
             "en": {
               "stem": "What does area tell us?",
               "options": [
-                {
-                  "text": "How much surface a shape covers",
-                  "correct": true
-                },
-                {
-                  "text": "The length around a shape",
-                  "correct": false
-                },
-                {
-                  "text": "How heavy a shape is",
-                  "correct": false
-                }
+                { "text": "How much surface a shape covers", "correct": true },
+                { "text": "The length around a shape", "correct": false },
+                { "text": "How heavy a shape is", "correct": false }
               ],
               "explanation": "Area is the amount of surface a shape covers. The length around it is the perimeter."
             },
             "hi": {
               "stem": "क्षेत्रफल हमें क्या बताता है?",
               "options": [
-                {
-                  "text": "कोई आकृति कितनी सतह घेरती है",
-                  "correct": true
-                },
-                {
-                  "text": "किसी आकृति के चारों ओर की लंबाई",
-                  "correct": false
-                },
-                {
-                  "text": "कोई आकृति कितनी भारी है",
-                  "correct": false
-                }
+                { "text": "कोई आकृति कितनी सतह घेरती है", "correct": true },
+                { "text": "किसी आकृति के चारों ओर की लंबाई", "correct": false },
+                { "text": "कोई आकृति कितनी भारी है", "correct": false }
               ],
               "explanation": "क्षेत्रफल वह सतह है जितनी आकृति घेरती है। चारों ओर की लंबाई परिमाप है।"
             },
             "gu": {
               "stem": "ક્ષેત્રફળ આપણને શું કહે છે?",
               "options": [
-                {
-                  "text": "આકૃતિ કેટલી સપાટી રોકે છે",
-                  "correct": true
-                },
-                {
-                  "text": "આકૃતિની ચારે બાજુની લંબાઈ",
-                  "correct": false
-                },
-                {
-                  "text": "આકૃતિ કેટલી ભારે છે",
-                  "correct": false
-                }
+                { "text": "આકૃતિ કેટલી સપાટી રોકે છે", "correct": true },
+                { "text": "આકૃતિની ચારે બાજુની લંબાઈ", "correct": false },
+                { "text": "આકૃતિ કેટલી ભારે છે", "correct": false }
               ],
               "explanation": "ક્ષેત્રફળ એટલે આકૃતિ જેટલી સપાટી રોકે છે તે. ચારે બાજુની લંબાઈ પરિમિતિ છે."
             }
@@ -715,54 +539,27 @@
             "en": {
               "stem": "A square has sides of 4 cm. What is its area?",
               "options": [
-                {
-                  "text": "16 sq cm",
-                  "correct": true
-                },
-                {
-                  "text": "16 cm",
-                  "correct": false
-                },
-                {
-                  "text": "8 sq cm",
-                  "correct": false
-                }
+                { "text": "16 sq cm", "correct": true },
+                { "text": "16 cm", "correct": false },
+                { "text": "8 sq cm", "correct": false }
               ],
               "explanation": "Area = 4 × 4 = 16 sq cm. Area is in square units, so 16 cm is wrong (that is the perimeter)."
             },
             "hi": {
               "stem": "एक वर्ग की भुजा 4 सेमी है। उसका क्षेत्रफल क्या है?",
               "options": [
-                {
-                  "text": "16 वर्ग सेमी",
-                  "correct": true
-                },
-                {
-                  "text": "16 सेमी",
-                  "correct": false
-                },
-                {
-                  "text": "8 वर्ग सेमी",
-                  "correct": false
-                }
+                { "text": "16 वर्ग सेमी", "correct": true },
+                { "text": "16 सेमी", "correct": false },
+                { "text": "8 वर्ग सेमी", "correct": false }
               ],
               "explanation": "क्षेत्रफल = 4 × 4 = 16 वर्ग सेमी। क्षेत्रफल वर्ग इकाइयों में होता है, इसलिए 16 सेमी ग़लत है (वह परिमाप है)।"
             },
             "gu": {
               "stem": "એક ચોરસની બાજુ 4 સેમી છે. તેનું ક્ષેત્રફળ કેટલું છે?",
               "options": [
-                {
-                  "text": "16 ચોરસ સેમી",
-                  "correct": true
-                },
-                {
-                  "text": "16 સેમી",
-                  "correct": false
-                },
-                {
-                  "text": "8 ચોરસ સેમી",
-                  "correct": false
-                }
+                { "text": "16 ચોરસ સેમી", "correct": true },
+                { "text": "16 સેમી", "correct": false },
+                { "text": "8 ચોરસ સેમી", "correct": false }
               ],
               "explanation": "ક્ષેત્રફળ = 4 × 4 = 16 ચોરસ સેમી. ક્ષેત્રફળ ચોરસ એકમમાં હોય છે, તેથી 16 સેમી ખોટું છે (તે પરિમિતિ છે)."
             }
@@ -777,54 +574,27 @@
             "en": {
               "stem": "For which job do we need to know the area?",
               "options": [
-                {
-                  "text": "Buying tiles to cover a floor",
-                  "correct": true
-                },
-                {
-                  "text": "Putting a border around a photo",
-                  "correct": false
-                },
-                {
-                  "text": "Measuring a pencil",
-                  "correct": false
-                }
+                { "text": "Buying tiles to cover a floor", "correct": true },
+                { "text": "Putting a border around a photo", "correct": false },
+                { "text": "Measuring a pencil", "correct": false }
               ],
               "explanation": "Tiles cover the surface of the floor, so we need the area."
             },
             "hi": {
               "stem": "किस काम के लिए हमें क्षेत्रफल जानना ज़रूरी है?",
               "options": [
-                {
-                  "text": "फ़र्श ढकने के लिए टाइलें ख़रीदना",
-                  "correct": true
-                },
-                {
-                  "text": "फ़ोटो के चारों ओर किनारी लगाना",
-                  "correct": false
-                },
-                {
-                  "text": "पेंसिल नापना",
-                  "correct": false
-                }
+                { "text": "फ़र्श ढकने के लिए टाइलें ख़रीदना", "correct": true },
+                { "text": "फ़ोटो के चारों ओर किनारी लगाना", "correct": false },
+                { "text": "पेंसिल नापना", "correct": false }
               ],
               "explanation": "टाइलें फ़र्श की सतह ढकती हैं, इसलिए हमें क्षेत्रफल चाहिए।"
             },
             "gu": {
               "stem": "કયા કામ માટે આપણે ક્ષેત્રફળ જાણવું જરૂરી છે?",
               "options": [
-                {
-                  "text": "ભોંયતળિયું ઢાંકવા ટાઇલ્સ ખરીદવી",
-                  "correct": true
-                },
-                {
-                  "text": "ફોટાની ચારે બાજુ કિનારી લગાવવી",
-                  "correct": false
-                },
-                {
-                  "text": "પેન્સિલ માપવી",
-                  "correct": false
-                }
+                { "text": "ભોંયતળિયું ઢાંકવા ટાઇલ્સ ખરીદવી", "correct": true },
+                { "text": "ફોટાની ચારે બાજુ કિનારી લગાવવી", "correct": false },
+                { "text": "પેન્સિલ માપવી", "correct": false }
               ],
               "explanation": "ટાઇલ્સ ભોંયતળિયાની સપાટી ઢાંકે છે, તેથી આપણને ક્ષેત્રફળ જોઈએ."
             }
@@ -853,7 +623,30 @@
             }
           }
         }
-      ]
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "5f390c496342c5ee",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "e33048bd81752506",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "3b230dc68778d427",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        }
+      }
     }
   ]
 }

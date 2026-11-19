@@ -4,19 +4,11 @@
   "grade": 3,
   "subject": "maths",
   "number": 1,
-  "title": {
-    "en": "Multiplication",
-    "hi": "गुणा",
-    "gu": "ગુણાકાર"
-  },
+  "title": { "en": "Multiplication", "hi": "गुणा", "gu": "ગુણાકાર" },
   "ncert_ref": "Maths Mela (Class 3): equal groups and multiplication",
   "source": "ncert-maths-mela",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "concepts": [
     {
       "slug": "g3-maths-equal-groups",
@@ -37,11 +29,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "count",
-                "groups": [4, 4, 4],
-                "shape": "dot"
-              },
+              "visual": { "kind": "count", "groups": [4, 4, 4], "shape": "dot" },
               "alt": "Three groups with four dots in each group",
               "caption": "3 groups of 4 = 4 + 4 + 4 = 12"
             },
@@ -66,18 +54,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "equal groups",
-              "meaning": "groups with the same number of things"
-            },
-            {
-              "term": "repeated addition",
-              "meaning": "adding the same number again and again"
-            },
-            {
-              "term": "multiply",
-              "meaning": "find the total of equal groups quickly"
-            }
+            { "term": "equal groups", "meaning": "groups with the same number of things" },
+            { "term": "repeated addition", "meaning": "adding the same number again and again" },
+            { "term": "multiply", "meaning": "find the total of equal groups quickly" }
           ]
         },
         "hi": {
@@ -89,11 +68,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "count",
-                "groups": [4, 4, 4],
-                "shape": "dot"
-              },
+              "visual": { "kind": "count", "groups": [4, 4, 4], "shape": "dot" },
               "alt": "तीन समूह, हर समूह में चार बिंदु",
               "caption": "4 के 3 समूह = 4 + 4 + 4 = 12"
             },
@@ -107,10 +82,7 @@
               ],
               "answer": "कुल 10 रोटियाँ हैं।"
             },
-            {
-              "type": "tip",
-              "text": "चिह्न × को \"गुणा\" पढ़ते हैं। 3 × 4 का अर्थ है 4 के 3 समूह।"
-            },
+            { "type": "tip", "text": "चिह्न × को \"गुणा\" पढ़ते हैं। 3 × 4 का अर्थ है 4 के 3 समूह।" },
             {
               "type": "activity",
               "title": "समूह बनाओ",
@@ -118,18 +90,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "बराबर समूह",
-              "meaning": "ऐसे समूह जिनमें चीज़ों की संख्या एक जैसी हो"
-            },
-            {
-              "term": "बार-बार जोड़",
-              "meaning": "एक ही संख्या को बार-बार जोड़ना"
-            },
-            {
-              "term": "गुणा करना",
-              "meaning": "बराबर समूहों का कुल जल्दी निकालना"
-            }
+            { "term": "बराबर समूह", "meaning": "ऐसे समूह जिनमें चीज़ों की संख्या एक जैसी हो" },
+            { "term": "बार-बार जोड़", "meaning": "एक ही संख्या को बार-बार जोड़ना" },
+            { "term": "गुणा करना", "meaning": "बराबर समूहों का कुल जल्दी निकालना" }
           ]
         },
         "gu": {
@@ -141,11 +104,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "count",
-                "groups": [4, 4, 4],
-                "shape": "dot"
-              },
+              "visual": { "kind": "count", "groups": [4, 4, 4], "shape": "dot" },
               "alt": "ત્રણ જૂથ, દરેક જૂથમાં ચાર ટપકાં",
               "caption": "4 નાં 3 જૂથ = 4 + 4 + 4 = 12"
             },
@@ -159,10 +118,7 @@
               ],
               "answer": "કુલ 10 રોટલી છે."
             },
-            {
-              "type": "tip",
-              "text": "ચિહ્ન × ને \"ગુણ્યા\" વંચાય છે. 3 × 4 નો અર્થ છે 4 નાં 3 જૂથ."
-            },
+            { "type": "tip", "text": "ચિહ્ન × ને \"ગુણ્યા\" વંચાય છે. 3 × 4 નો અર્થ છે 4 નાં 3 જૂથ." },
             {
               "type": "activity",
               "title": "જૂથ બનાવો",
@@ -170,18 +126,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "સરખાં જૂથ",
-              "meaning": "એવાં જૂથ જેમાં વસ્તુઓની સંખ્યા સરખી હોય"
-            },
-            {
-              "term": "વારંવાર સરવાળો",
-              "meaning": "એક જ સંખ્યા ફરી ફરી ઉમેરવી"
-            },
-            {
-              "term": "ગુણાકાર કરવો",
-              "meaning": "સરખાં જૂથોનો કુલ ઝડપથી શોધવો"
-            }
+            { "term": "સરખાં જૂથ", "meaning": "એવાં જૂથ જેમાં વસ્તુઓની સંખ્યા સરખી હોય" },
+            { "term": "વારંવાર સરવાળો", "meaning": "એક જ સંખ્યા ફરી ફરી ઉમેરવી" },
+            { "term": "ગુણાકાર કરવો", "meaning": "સરખાં જૂથોનો કુલ ઝડપથી શોધવો" }
           ]
         }
       },
@@ -195,54 +142,27 @@
             "en": {
               "stem": "Which addition shows 3 groups of 5?",
               "options": [
-                {
-                  "text": "5 + 5 + 5",
-                  "correct": true
-                },
-                {
-                  "text": "3 + 5",
-                  "correct": false
-                },
-                {
-                  "text": "5 + 3 + 5",
-                  "correct": false
-                }
+                { "text": "5 + 5 + 5", "correct": true },
+                { "text": "3 + 5", "correct": false },
+                { "text": "5 + 3 + 5", "correct": false }
               ],
               "explanation": "3 groups of 5 means adding 5 three times: 5 + 5 + 5 = 15."
             },
             "hi": {
               "stem": "कौन-सा जोड़ 5 के 3 समूह दिखाता है?",
               "options": [
-                {
-                  "text": "5 + 5 + 5",
-                  "correct": true
-                },
-                {
-                  "text": "3 + 5",
-                  "correct": false
-                },
-                {
-                  "text": "5 + 3 + 5",
-                  "correct": false
-                }
+                { "text": "5 + 5 + 5", "correct": true },
+                { "text": "3 + 5", "correct": false },
+                { "text": "5 + 3 + 5", "correct": false }
               ],
               "explanation": "5 के 3 समूह का अर्थ है 5 को तीन बार जोड़ना: 5 + 5 + 5 = 15।"
             },
             "gu": {
               "stem": "કયો સરવાળો 5 નાં 3 જૂથ બતાવે છે?",
               "options": [
-                {
-                  "text": "5 + 5 + 5",
-                  "correct": true
-                },
-                {
-                  "text": "3 + 5",
-                  "correct": false
-                },
-                {
-                  "text": "5 + 3 + 5",
-                  "correct": false
-                }
+                { "text": "5 + 5 + 5", "correct": true },
+                { "text": "3 + 5", "correct": false },
+                { "text": "5 + 3 + 5", "correct": false }
               ],
               "explanation": "5 નાં 3 જૂથ એટલે 5 ને ત્રણ વાર ઉમેરવા: 5 + 5 + 5 = 15."
             }
@@ -283,54 +203,27 @@
             "en": {
               "stem": "There are 6 bicycles. Each bicycle has 2 wheels. How many wheels are there?",
               "options": [
-                {
-                  "text": "8",
-                  "correct": false
-                },
-                {
-                  "text": "12",
-                  "correct": true
-                },
-                {
-                  "text": "10",
-                  "correct": false
-                }
+                { "text": "8", "correct": false },
+                { "text": "12", "correct": true },
+                { "text": "10", "correct": false }
               ],
               "explanation": "6 groups of 2: 6 × 2 = 12 wheels."
             },
             "hi": {
               "stem": "6 साइकिलें हैं। हर साइकिल के 2 पहिये हैं। कुल कितने पहिये हैं?",
               "options": [
-                {
-                  "text": "8",
-                  "correct": false
-                },
-                {
-                  "text": "12",
-                  "correct": true
-                },
-                {
-                  "text": "10",
-                  "correct": false
-                }
+                { "text": "8", "correct": false },
+                { "text": "12", "correct": true },
+                { "text": "10", "correct": false }
               ],
               "explanation": "2 के 6 समूह: 6 × 2 = 12 पहिये।"
             },
             "gu": {
               "stem": "6 સાઇકલ છે. દરેક સાઇકલને 2 પૈડાં છે. કુલ કેટલાં પૈડાં છે?",
               "options": [
-                {
-                  "text": "8",
-                  "correct": false
-                },
-                {
-                  "text": "12",
-                  "correct": true
-                },
-                {
-                  "text": "10",
-                  "correct": false
-                }
+                { "text": "8", "correct": false },
+                { "text": "12", "correct": true },
+                { "text": "10", "correct": false }
               ],
               "explanation": "2 નાં 6 જૂથ: 6 × 2 = 12 પૈડાં."
             }
@@ -368,48 +261,53 @@
             "en": {
               "stem": "Groups of 3, 4 and 5 sweets. Are these equal groups?",
               "options": [
-                {
-                  "text": "Yes",
-                  "correct": false
-                },
-                {
-                  "text": "No, the groups have different numbers",
-                  "correct": true
-                }
+                { "text": "Yes", "correct": false },
+                { "text": "No, the groups have different numbers", "correct": true }
               ],
               "explanation": "Equal groups must have the same number. 3, 4 and 5 are different, so they are not equal groups."
             },
             "hi": {
               "stem": "3, 4 और 5 मिठाइयों के समूह। क्या ये बराबर समूह हैं?",
               "options": [
-                {
-                  "text": "हाँ",
-                  "correct": false
-                },
-                {
-                  "text": "नहीं, समूहों में अलग-अलग संख्याएँ हैं",
-                  "correct": true
-                }
+                { "text": "हाँ", "correct": false },
+                { "text": "नहीं, समूहों में अलग-अलग संख्याएँ हैं", "correct": true }
               ],
               "explanation": "बराबर समूहों में संख्या एक जैसी होनी चाहिए। 3, 4 और 5 अलग हैं, इसलिए ये बराबर समूह नहीं हैं।"
             },
             "gu": {
               "stem": "3, 4 અને 5 મીઠાઈનાં જૂથ. શું આ સરખાં જૂથ છે?",
               "options": [
-                {
-                  "text": "હા",
-                  "correct": false
-                },
-                {
-                  "text": "ના, જૂથોમાં જુદી જુદી સંખ્યાઓ છે",
-                  "correct": true
-                }
+                { "text": "હા", "correct": false },
+                { "text": "ના, જૂથોમાં જુદી જુદી સંખ્યાઓ છે", "correct": true }
               ],
               "explanation": "સરખાં જૂથમાં સંખ્યા એકસરખી હોવી જોઈએ. 3, 4 અને 5 જુદાં છે, તેથી આ સરખાં જૂથ નથી."
             }
           }
         }
-      ]
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "528d5a51cfc9bce5",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "0709d012bec4ecc0",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "d95741ba48a330ac",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        }
+      }
     },
     {
       "slug": "g3-maths-tables-2-5-10",
@@ -441,22 +339,10 @@
                 "to": 30,
                 "marks": [0, 5, 10, 15, 20],
                 "jumps": [
-                  {
-                    "from": 0,
-                    "to": 5
-                  },
-                  {
-                    "from": 5,
-                    "to": 10
-                  },
-                  {
-                    "from": 10,
-                    "to": 15
-                  },
-                  {
-                    "from": 15,
-                    "to": 20
-                  }
+                  { "from": 0, "to": 5 },
+                  { "from": 5, "to": 10 },
+                  { "from": 10, "to": 15 },
+                  { "from": 15, "to": 20 }
                 ]
               },
               "alt": "A number line from 0 to 30 with four jumps of 5, landing on 5, 10, 15 and 20",
@@ -479,18 +365,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "table",
-              "meaning": "a list of a number multiplied by 1, 2, 3 and so on"
-            },
-            {
-              "term": "even number",
-              "meaning": "a number that ends in 0, 2, 4, 6 or 8"
-            },
-            {
-              "term": "pattern",
-              "meaning": "something that repeats in a regular way"
-            }
+            { "term": "table", "meaning": "a list of a number multiplied by 1, 2, 3 and so on" },
+            { "term": "even number", "meaning": "a number that ends in 0, 2, 4, 6 or 8" },
+            { "term": "pattern", "meaning": "something that repeats in a regular way" }
           ]
         },
         "hi": {
@@ -513,22 +390,10 @@
                 "to": 30,
                 "marks": [0, 5, 10, 15, 20],
                 "jumps": [
-                  {
-                    "from": 0,
-                    "to": 5
-                  },
-                  {
-                    "from": 5,
-                    "to": 10
-                  },
-                  {
-                    "from": 10,
-                    "to": 15
-                  },
-                  {
-                    "from": 15,
-                    "to": 20
-                  }
+                  { "from": 0, "to": 5 },
+                  { "from": 5, "to": 10 },
+                  { "from": 10, "to": 15 },
+                  { "from": 15, "to": 20 }
                 ]
               },
               "alt": "0 से 30 तक की संख्या रेखा पर 5-5 की चार छलाँगें, जो 5, 10, 15 और 20 पर पहुँचती हैं",
@@ -551,18 +416,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "पहाड़ा",
-              "meaning": "किसी संख्या को 1, 2, 3 आदि से गुणा करने की सूची"
-            },
-            {
-              "term": "सम संख्या",
-              "meaning": "ऐसी संख्या जिसके अंत में 0, 2, 4, 6 या 8 हो"
-            },
-            {
-              "term": "पैटर्न",
-              "meaning": "कोई चीज़ जो नियमित रूप से दोहराई जाती है"
-            }
+            { "term": "पहाड़ा", "meaning": "किसी संख्या को 1, 2, 3 आदि से गुणा करने की सूची" },
+            { "term": "सम संख्या", "meaning": "ऐसी संख्या जिसके अंत में 0, 2, 4, 6 या 8 हो" },
+            { "term": "पैटर्न", "meaning": "कोई चीज़ जो नियमित रूप से दोहराई जाती है" }
           ]
         },
         "gu": {
@@ -585,22 +441,10 @@
                 "to": 30,
                 "marks": [0, 5, 10, 15, 20],
                 "jumps": [
-                  {
-                    "from": 0,
-                    "to": 5
-                  },
-                  {
-                    "from": 5,
-                    "to": 10
-                  },
-                  {
-                    "from": 10,
-                    "to": 15
-                  },
-                  {
-                    "from": 15,
-                    "to": 20
-                  }
+                  { "from": 0, "to": 5 },
+                  { "from": 5, "to": 10 },
+                  { "from": 10, "to": 15 },
+                  { "from": 15, "to": 20 }
                 ]
               },
               "alt": "0 થી 30 સુધીની સંખ્યારેખા પર 5-5 ના ચાર કૂદકા, જે 5, 10, 15 અને 20 પર પહોંચે છે",
@@ -612,10 +456,7 @@
               "steps": ["દસ-દસ ગણો: 10, 20, 30, 40, 50, 60, 70.", "તેથી 7 × 10 = 70."],
               "answer": "70 બિસ્કિટ છે."
             },
-            {
-              "type": "tip",
-              "text": "કોઈ સંખ્યાને 10 વડે ગુણવા તેની પાછળ 0 લખો: 6 × 10 = 60."
-            },
+            { "type": "tip", "text": "કોઈ સંખ્યાને 10 વડે ગુણવા તેની પાછળ 0 લખો: 6 × 10 = 60." },
             {
               "type": "activity",
               "title": "પાંચ-પાંચ ગણો",
@@ -623,18 +464,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "ઘડિયો",
-              "meaning": "કોઈ સંખ્યાને 1, 2, 3 વગેરે વડે ગુણવાની યાદી"
-            },
-            {
-              "term": "બેકી સંખ્યા",
-              "meaning": "એવી સંખ્યા જેને છેડે 0, 2, 4, 6 કે 8 હોય"
-            },
-            {
-              "term": "ભાત",
-              "meaning": "કોઈ વસ્તુ જે નિયમિત રીતે ફરી ફરી આવે"
-            }
+            { "term": "ઘડિયો", "meaning": "કોઈ સંખ્યાને 1, 2, 3 વગેરે વડે ગુણવાની યાદી" },
+            { "term": "બેકી સંખ્યા", "meaning": "એવી સંખ્યા જેને છેડે 0, 2, 4, 6 કે 8 હોય" },
+            { "term": "ભાત", "meaning": "કોઈ વસ્તુ જે નિયમિત રીતે ફરી ફરી આવે" }
           ]
         }
       },
@@ -674,54 +506,27 @@
             "en": {
               "stem": "Which number is in the table of 5?",
               "options": [
-                {
-                  "text": "23",
-                  "correct": false
-                },
-                {
-                  "text": "35",
-                  "correct": true
-                },
-                {
-                  "text": "41",
-                  "correct": false
-                }
+                { "text": "23", "correct": false },
+                { "text": "35", "correct": true },
+                { "text": "41", "correct": false }
               ],
               "explanation": "Numbers in the table of 5 end in 5 or 0. Only 35 does: 7 × 5 = 35."
             },
             "hi": {
               "stem": "कौन-सी संख्या 5 के पहाड़े में है?",
               "options": [
-                {
-                  "text": "23",
-                  "correct": false
-                },
-                {
-                  "text": "35",
-                  "correct": true
-                },
-                {
-                  "text": "41",
-                  "correct": false
-                }
+                { "text": "23", "correct": false },
+                { "text": "35", "correct": true },
+                { "text": "41", "correct": false }
               ],
               "explanation": "5 के पहाड़े की संख्याओं के अंत में 5 या 0 होता है। सिर्फ़ 35 ऐसी है: 7 × 5 = 35।"
             },
             "gu": {
               "stem": "કઈ સંખ્યા 5 ના ઘડિયામાં છે?",
               "options": [
-                {
-                  "text": "23",
-                  "correct": false
-                },
-                {
-                  "text": "35",
-                  "correct": true
-                },
-                {
-                  "text": "41",
-                  "correct": false
-                }
+                { "text": "23", "correct": false },
+                { "text": "35", "correct": true },
+                { "text": "41", "correct": false }
               ],
               "explanation": "5 ના ઘડિયાની સંખ્યાઓને છેડે 5 કે 0 હોય છે. ફક્ત 35 એવી છે: 7 × 5 = 35."
             }
@@ -759,54 +564,27 @@
             "en": {
               "stem": "Which number is NOT in the table of 2?",
               "options": [
-                {
-                  "text": "14",
-                  "correct": false
-                },
-                {
-                  "text": "17",
-                  "correct": true
-                },
-                {
-                  "text": "20",
-                  "correct": false
-                }
+                { "text": "14", "correct": false },
+                { "text": "17", "correct": true },
+                { "text": "20", "correct": false }
               ],
               "explanation": "The table of 2 has only even numbers. 17 ends in 7, so it is not even."
             },
             "hi": {
               "stem": "कौन-सी संख्या 2 के पहाड़े में नहीं है?",
               "options": [
-                {
-                  "text": "14",
-                  "correct": false
-                },
-                {
-                  "text": "17",
-                  "correct": true
-                },
-                {
-                  "text": "20",
-                  "correct": false
-                }
+                { "text": "14", "correct": false },
+                { "text": "17", "correct": true },
+                { "text": "20", "correct": false }
               ],
               "explanation": "2 के पहाड़े में सिर्फ़ सम संख्याएँ होती हैं। 17 के अंत में 7 है, इसलिए यह सम नहीं है।"
             },
             "gu": {
               "stem": "કઈ સંખ્યા 2 ના ઘડિયામાં નથી?",
               "options": [
-                {
-                  "text": "14",
-                  "correct": false
-                },
-                {
-                  "text": "17",
-                  "correct": true
-                },
-                {
-                  "text": "20",
-                  "correct": false
-                }
+                { "text": "14", "correct": false },
+                { "text": "17", "correct": true },
+                { "text": "20", "correct": false }
               ],
               "explanation": "2 ના ઘડિયામાં ફક્ત બેકી સંખ્યાઓ હોય છે. 17 ને છેડે 7 છે, તેથી તે બેકી નથી."
             }
@@ -835,7 +613,30 @@
             }
           }
         }
-      ]
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "4f9db32f38c39b16",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "65aec751500f50ac",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "f3b07e267eacdce0",
+          "notes": "AI review on 2026-11-19 at the owner's request: every English lesson and question checked for accuracy; Hindi and Gujarati checked against English for answers, numbers and structure, with a wording spot-check. Human spot-check advised."
+        }
+      }
     }
   ]
 }
