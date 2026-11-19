@@ -1,0 +1,1092 @@
+{
+  "key": "g1-english-stories-and-poems",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "english",
+  "number": 4,
+  "title": {
+    "en": "Stories and Poems",
+    "hi": "कहानियाँ और कविताएँ",
+    "gu": "વાર્તાઓ અને કવિતાઓ"
+  },
+  "ncert_ref": "Mridang (English, Class 1): theme-based learning outcomes",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "Poems have short lines, often with rhyming words.",
+        "Read a poem slowly and pause at each line end.",
+        "Stories have who, where, what happened and an end.",
+        "First, next and last tell the order of events."
+      ],
+      "glossary": [
+        {
+          "term": "poem",
+          "meaning": "short lines that often rhyme"
+        },
+        {
+          "term": "fable",
+          "meaning": "an old story with a lesson"
+        },
+        {
+          "term": "order",
+          "meaning": "what comes first, next, last"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Rhymes with rain?",
+          "back": "lane"
+        },
+        {
+          "front": "Frogs say?",
+          "back": "croak"
+        },
+        {
+          "front": "Crow put what in the pot?",
+          "back": "stones"
+        },
+        {
+          "front": "Lesson of the crow story?",
+          "back": "Think to find a way"
+        },
+        {
+          "front": "Word for at the end?",
+          "back": "last"
+        },
+        {
+          "front": "Seed, plant, …?",
+          "back": "flower"
+        },
+        {
+          "front": "Thirsty means?",
+          "back": "needing water"
+        },
+        {
+          "front": "Lines in the rain poem?",
+          "back": "4"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g1-english-rain-poem",
+      "title": {
+        "en": "A poem: Pitter, Patter",
+        "hi": "कविता: पिटर, पैटर",
+        "gu": "કવિતા: પિટર, પૅટર"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-english-short-a-words"],
+      "lesson": {
+        "en": {
+          "objectives": ["Read a short poem aloud", "Find rhyming words in a poem"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Read this poem (written for EduReach):\n\nPitter, patter, falls the rain,\nOn the roof and on the lane.\nFrogs say croak and ducks say quack,\nRain, rain, please come back!"
+            },
+            {
+              "type": "text",
+              "title": "Rhyming words",
+              "text": "**rain** and **lane** rhyme. **quack** and **back** rhyme. Poems often use rhyming words."
+            },
+            {
+              "type": "example",
+              "problem": "Which word rhymes with 'rain' in the poem?",
+              "steps": ["Look at the end of line 2.", "lane ends like rain."],
+              "answer": "lane",
+              "no_calc": "reading"
+            },
+            {
+              "type": "example",
+              "problem": "What do the frogs say in the poem?",
+              "steps": ["Read line 3."],
+              "answer": "croak",
+              "no_calc": "reading"
+            },
+            {
+              "type": "activity",
+              "title": "Tap the rain",
+              "text": "Say the poem and tap the table for each 'pitter' and 'patter'."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "poem",
+              "meaning": "short lines that often rhyme"
+            },
+            {
+              "term": "rhyme",
+              "meaning": "words that end with the same sound"
+            }
+          ],
+          "common_mistakes": [
+            "Reading a poem too fast. Pause at the end of each line.",
+            "Thinking every line must rhyme with every other line."
+          ],
+          "local_example": "In the monsoon, rain falls pitter-patter on tin roofs in the village, and frogs croak in the fields."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What falls in the poem?",
+              "options": [
+                {
+                  "text": "rain",
+                  "correct": true
+                },
+                {
+                  "text": "snow",
+                  "correct": false
+                }
+              ],
+              "hint": "Pitter, patter.",
+              "explanation": "The rain falls."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which word rhymes with 'quack'?",
+              "options": [
+                {
+                  "text": "back",
+                  "correct": true
+                },
+                {
+                  "text": "rain",
+                  "correct": false
+                }
+              ],
+              "hint": "Last line.",
+              "explanation": "quack and back rhyme."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Frogs say ___.",
+              "answer": "croak",
+              "hint": "Line 3.",
+              "explanation": "Frogs say croak."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Ducks say quack in the poem.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Line 3.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "The rain falls on the roof and on the…",
+              "options": [
+                {
+                  "text": "lane",
+                  "correct": true
+                },
+                {
+                  "text": "tree",
+                  "correct": false
+                }
+              ],
+              "hint": "Line 2.",
+              "explanation": "On the lane."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'rain' and 'lane' rhyme.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Same ending.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Rain, rain, please come ___!",
+              "answer": "back",
+              "hint": "Last word.",
+              "explanation": "Please come back!"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write a word that rhymes with 'rain'.",
+              "answer": "train",
+              "accept": ["lane", "main", "pain", "chain", "plane", "brain"],
+              "hint": "-ain.",
+              "explanation": "train, pain, lane, main…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Does the child in the poem like the rain?",
+              "options": [
+                {
+                  "text": "Yes",
+                  "correct": true
+                },
+                {
+                  "text": "No",
+                  "correct": false
+                }
+              ],
+              "hint": "'Please come back!'",
+              "explanation": "The child wants the rain to come back."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which sound word shows rain falling?",
+              "options": [
+                {
+                  "text": "pitter, patter",
+                  "correct": true
+                },
+                {
+                  "text": "croak",
+                  "correct": false
+                },
+                {
+                  "text": "quack",
+                  "correct": false
+                }
+              ],
+              "hint": "Line 1.",
+              "explanation": "Pitter, patter is the rain."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "counting lines",
+          "body": {
+            "en": {
+              "stem": "How many lines does the poem have?",
+              "answer": "4",
+              "hint": "Count them.",
+              "explanation": "It has 4 lines."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which animals are in the poem?",
+              "options": [
+                {
+                  "text": "frogs and ducks",
+                  "correct": true
+                },
+                {
+                  "text": "cows and dogs",
+                  "correct": false
+                }
+              ],
+              "hint": "Line 3.",
+              "explanation": "Frogs and ducks."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-english-thirsty-crow",
+      "title": {
+        "en": "A story: The Clever Crow",
+        "hi": "कहानी: चतुर कौआ",
+        "gu": "વાર્તા: ચતુર કાગડો"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-english-rain-poem"],
+      "lesson": {
+        "en": {
+          "objectives": ["Listen to and read a short story", "Answer simple questions about it"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "This is an old fable, told here in new words:\n\nA crow was very thirsty. It flew and flew. At last it saw a pot. There was a little water at the bottom. The crow could not reach it. It had an idea. It dropped small stones into the pot, one by one. The water came up. The crow drank the water and flew away happy."
+            },
+            {
+              "type": "example",
+              "problem": "Why could the crow not drink at first?",
+              "steps": ["The water was at the bottom.", "Its beak could not reach."],
+              "answer": "The water was too low.",
+              "no_calc": "reading"
+            },
+            {
+              "type": "example",
+              "problem": "What did the crow put in the pot?",
+              "steps": ["Read the middle of the story."],
+              "answer": "small stones",
+              "no_calc": "reading"
+            },
+            {
+              "type": "tip",
+              "text": "After a story, ask: Who? Where? What happened? How did it end?"
+            },
+            {
+              "type": "activity",
+              "title": "Be the crow",
+              "text": "Fill a glass half with water. Drop in pebbles. Watch the water rise, like in the story."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "thirsty",
+              "meaning": "needing water to drink"
+            },
+            {
+              "term": "idea",
+              "meaning": "a clever thought"
+            },
+            {
+              "term": "fable",
+              "meaning": "an old story with a lesson"
+            }
+          ],
+          "common_mistakes": [
+            "Thinking the crow added water. It added stones, and the water rose.",
+            "Forgetting the order of what happened."
+          ],
+          "local_example": "In summer, village ponds dry up. Birds look for water. Many families keep a pot of water out for birds."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Who is the story about?",
+              "options": [
+                {
+                  "text": "a crow",
+                  "correct": true
+                },
+                {
+                  "text": "a cat",
+                  "correct": false
+                }
+              ],
+              "hint": "A bird.",
+              "explanation": "A crow."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Why was the crow sad at first?",
+              "options": [
+                {
+                  "text": "It could not reach the water",
+                  "correct": true
+                },
+                {
+                  "text": "It had no friends",
+                  "correct": false
+                }
+              ],
+              "hint": "Water at the bottom.",
+              "explanation": "It could not reach the water."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The crow dropped small ___ into the pot.",
+              "answer": "stones",
+              "accept": ["stone", "pebbles"],
+              "hint": "Little rocks.",
+              "explanation": "Stones."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "The crow was thirsty.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "First line.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "What did the crow find?",
+              "options": [
+                {
+                  "text": "a pot",
+                  "correct": true
+                },
+                {
+                  "text": "a well",
+                  "correct": false
+                }
+              ],
+              "hint": "It saw a…",
+              "explanation": "A pot."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "The crow flew away happy.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Last line.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Thirsty means you need ___.",
+              "answer": "water",
+              "hint": "To drink.",
+              "explanation": "Water."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "What came up in the pot?",
+              "answer": "water",
+              "hint": "After the stones.",
+              "explanation": "The water came up."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "The crow was…",
+              "options": [
+                {
+                  "text": "clever",
+                  "correct": true
+                },
+                {
+                  "text": "lazy",
+                  "correct": false
+                }
+              ],
+              "hint": "It had an idea.",
+              "explanation": "It was clever."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "What is the lesson of the story?",
+              "options": [
+                {
+                  "text": "Think and you will find a way",
+                  "correct": true
+                },
+                {
+                  "text": "Never drink water",
+                  "correct": false
+                }
+              ],
+              "hint": "The crow used an idea.",
+              "explanation": "Thinking helps solve problems."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "What happened first?",
+              "options": [
+                {
+                  "text": "The crow was thirsty",
+                  "correct": true
+                },
+                {
+                  "text": "The crow dropped stones",
+                  "correct": false
+                }
+              ],
+              "hint": "Start of the story.",
+              "explanation": "First it was thirsty."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which word means 'needing water'?",
+              "answer": "thirsty",
+              "hint": "First line.",
+              "explanation": "Thirsty."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        },
+        {
+          "title": "Wikipedia: The Crow and the Pitcher (Aesop, public domain fable)",
+          "url": "https://en.wikipedia.org/wiki/The_Crow_and_the_Pitcher",
+          "licence": "Public-domain story; Wikipedia page CC BY-SA 4.0",
+          "author": "Aesop (traditional)",
+          "attribution": "Retold in new words by EduReach; the fable itself is public domain.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-english-story-order",
+      "title": {
+        "en": "First, next, last",
+        "hi": "पहले, फिर, अंत में",
+        "gu": "પહેલાં, પછી, છેલ્લે"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-english-thirsty-crow"],
+      "lesson": {
+        "en": {
+          "objectives": ["Put story events in order", "Use first, next and last"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Stories happen in order. We use **first**, **next** and **last**.\n\nFirst, the crow was thirsty. Next, it dropped stones. Last, it drank the water."
+            },
+            {
+              "type": "example",
+              "problem": "Put in order: eat, wash hands, cook.",
+              "steps": ["You cook food first.", "You wash hands next.", "You eat last."],
+              "answer": "cook, wash hands, eat",
+              "no_calc": "sequencing"
+            },
+            {
+              "type": "example",
+              "problem": "Seed, plant, flower. What comes last?",
+              "steps": ["A seed grows into a plant.", "The plant gets a flower."],
+              "answer": "flower",
+              "no_calc": "sequencing"
+            },
+            {
+              "type": "tip",
+              "text": "Ask, 'What happened before this? What happened after?'"
+            },
+            {
+              "type": "activity",
+              "title": "Picture order",
+              "text": "Draw three pictures of getting ready for school. Ask a friend to put them in order."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "first",
+              "meaning": "at the start"
+            },
+            {
+              "term": "next",
+              "meaning": "after that"
+            },
+            {
+              "term": "last",
+              "meaning": "at the end"
+            }
+          ],
+          "common_mistakes": ["Telling the end of a story first.", "Mixing up 'first' and 'last'."],
+          "local_example": "First the farmer sows seeds. Next the rain falls. Last the crop grows. That is the order on a farm."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What do you do first in the morning?",
+              "options": [
+                {
+                  "text": "wake up",
+                  "correct": true
+                },
+                {
+                  "text": "go to bed",
+                  "correct": false
+                }
+              ],
+              "hint": "Start of the day.",
+              "explanation": "First we wake up."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Seed, ___, flower",
+              "options": [
+                {
+                  "text": "plant",
+                  "correct": true
+                },
+                {
+                  "text": "fruit pie",
+                  "correct": false
+                }
+              ],
+              "hint": "The seed grows.",
+              "explanation": "Seed, plant, flower."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "First we cook, ___ we eat. (next / first)",
+              "answer": "next",
+              "hint": "After.",
+              "explanation": "Next we eat."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'last' means at the end.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "The end.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which comes first?",
+              "options": [
+                {
+                  "text": "egg",
+                  "correct": true
+                },
+                {
+                  "text": "chick",
+                  "correct": false
+                }
+              ],
+              "hint": "A chick comes out of an…",
+              "explanation": "Egg first, then chick."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "We wear shoes before socks.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Socks go first.",
+              "explanation": "Socks first, then shoes."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "In the crow story, ___ the crow drank water. (first / last)",
+              "answer": "last",
+              "hint": "End of the story.",
+              "explanation": "Last, it drank."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "What comes after 'first' and 'next'?",
+              "answer": "last",
+              "hint": "End word.",
+              "explanation": "First, next, last."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Order: rain, clouds, puddles. What comes first?",
+              "options": [
+                {
+                  "text": "clouds",
+                  "correct": true
+                },
+                {
+                  "text": "puddles",
+                  "correct": false
+                }
+              ],
+              "hint": "Before rain.",
+              "explanation": "Clouds come first."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which is the right order?",
+              "options": [
+                {
+                  "text": "sow, water, grow",
+                  "correct": true
+                },
+                {
+                  "text": "grow, sow, water",
+                  "correct": false
+                }
+              ],
+              "hint": "Farm order.",
+              "explanation": "Sow, water, grow."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "In 'brush, wake up, eat', which comes first?",
+              "answer": "wake up",
+              "accept": ["wake"],
+              "hint": "Morning starts.",
+              "explanation": "Wake up first."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "The crow story: what came next after finding the pot?",
+              "options": [
+                {
+                  "text": "It could not reach the water",
+                  "correct": true
+                },
+                {
+                  "text": "It flew away happy",
+                  "correct": false
+                }
+              ],
+              "hint": "Middle of the story.",
+              "explanation": "It could not reach the water."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

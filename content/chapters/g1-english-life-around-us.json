@@ -1,0 +1,1105 @@
+{
+  "key": "g1-english-life-around-us",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "english",
+  "number": 2,
+  "title": {
+    "en": "Life Around Us",
+    "hi": "हमारे आसपास का जीवन",
+    "gu": "આપણી આસપાસનું જીવન"
+  },
+  "ncert_ref": "Mridang (English, Class 1): theme-based learning outcomes",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "Animals: cow, dog, cat, hen, goat; each has its own sound.",
+        "'This' is for near things, 'that' for far things.",
+        "Use 'an' before a, e, i, o, u; 'a' before other letters.",
+        "Blend sounds to read: c-a-t, cat. Words ending the same rhyme."
+      ],
+      "glossary": [
+        {
+          "term": "rhyme",
+          "meaning": "same ending sound"
+        },
+        {
+          "term": "blend",
+          "meaning": "say sounds together"
+        },
+        {
+          "term": "an",
+          "meaning": "before a, e, i, o, u"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Cow says?",
+          "back": "moo"
+        },
+        {
+          "front": "Which lays eggs?",
+          "back": "hen"
+        },
+        {
+          "front": "___ apple?",
+          "back": "an"
+        },
+        {
+          "front": "___ tree?",
+          "back": "a"
+        },
+        {
+          "front": "Near thing: this or that?",
+          "back": "this"
+        },
+        {
+          "front": "c-a-t?",
+          "back": "cat"
+        },
+        {
+          "front": "Rhymes with mat?",
+          "back": "bat"
+        },
+        {
+          "front": "Goat says?",
+          "back": "maa"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g1-english-animal-words",
+      "title": {
+        "en": "Animals and their sounds",
+        "hi": "जानवर और उनकी आवाज़ें (अंग्रेज़ी)",
+        "gu": "પ્રાણીઓ અને તેમના અવાજ (અંગ્રેજી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Name common animals in English", "Match an animal to its sound"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Animals live around us.\n\nA **cow** says moo. A **dog** says woof. A **cat** says mew. A **hen** says cluck. A **goat** says maa."
+            },
+            {
+              "type": "example",
+              "problem": "Which animal says moo?",
+              "steps": ["Think of the farm.", "It gives us milk."],
+              "answer": "cow",
+              "no_calc": "vocabulary"
+            },
+            {
+              "type": "example",
+              "problem": "A small animal with a long tail says mew. What is it?",
+              "steps": ["It drinks milk.", "It catches mice."],
+              "answer": "cat",
+              "no_calc": "vocabulary"
+            },
+            {
+              "type": "tip",
+              "text": "Act like the animal and make its sound. Your friends guess the word."
+            },
+            {
+              "type": "activity",
+              "title": "Draw and write",
+              "text": "Draw your favourite animal. Write its name under it."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "cow",
+              "meaning": "gives milk"
+            },
+            {
+              "term": "hen",
+              "meaning": "lays eggs"
+            },
+            {
+              "term": "goat",
+              "meaning": "says maa"
+            }
+          ],
+          "common_mistakes": [
+            "Writing 'caw' for 'cow'. A crow says caw; a cow says moo.",
+            "Thinking every bird is a hen."
+          ],
+          "local_example": "On a village farm you may see a cow, a goat, a hen and a dog all in one yard."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which animal gives us milk?",
+              "options": [
+                {
+                  "text": "cow",
+                  "correct": true
+                },
+                {
+                  "text": "dog",
+                  "correct": false
+                },
+                {
+                  "text": "cat",
+                  "correct": false
+                }
+              ],
+              "hint": "It says moo.",
+              "explanation": "A cow gives milk."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A dog says…",
+              "options": [
+                {
+                  "text": "woof",
+                  "correct": true
+                },
+                {
+                  "text": "moo",
+                  "correct": false
+                },
+                {
+                  "text": "cluck",
+                  "correct": false
+                }
+              ],
+              "hint": "Bark.",
+              "explanation": "A dog says woof."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A ___ lays eggs. (h_n)",
+              "answer": "hen",
+              "hint": "It says cluck.",
+              "explanation": "A hen lays eggs."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A cat says mew.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Small and soft.",
+              "explanation": "Cats say mew."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which animal says maa?",
+              "options": [
+                {
+                  "text": "goat",
+                  "correct": true
+                },
+                {
+                  "text": "dog",
+                  "correct": false
+                }
+              ],
+              "hint": "Like a baby goat.",
+              "explanation": "A goat says maa."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A cow says woof.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Moo.",
+              "explanation": "A cow says moo."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "c ___ w (fill the missing letter)",
+              "answer": "o",
+              "hint": "Moo animal.",
+              "explanation": "c-o-w: cow."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Name an animal that says cluck.",
+              "answer": "hen",
+              "hint": "It lays eggs.",
+              "explanation": "A hen says cluck."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which word is an animal?",
+              "options": [
+                {
+                  "text": "dog",
+                  "correct": true
+                },
+                {
+                  "text": "pen",
+                  "correct": false
+                },
+                {
+                  "text": "cup",
+                  "correct": false
+                }
+              ],
+              "hint": "Is it alive?",
+              "explanation": "A dog is an animal."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which animal is different?",
+              "options": [
+                {
+                  "text": "fish",
+                  "correct": true
+                },
+                {
+                  "text": "cow",
+                  "correct": false
+                },
+                {
+                  "text": "goat",
+                  "correct": false
+                }
+              ],
+              "hint": "Where does it live?",
+              "explanation": "A fish lives in water; cows and goats live on land."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "counting letters",
+          "body": {
+            "en": {
+              "stem": "How many letters are in 'goat'?",
+              "answer": "4",
+              "hint": "g-o-a-t.",
+              "explanation": "4 letters."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "A cat has a long ___. (t_il)",
+              "answer": "tail",
+              "hint": "At its back.",
+              "explanation": "A cat has a long tail."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-english-this-is",
+      "title": {
+        "en": "This is a …",
+        "hi": "यह एक … है (अंग्रेज़ी)",
+        "gu": "આ એક … છે (અંગ્રેજી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-english-animal-words"],
+      "lesson": {
+        "en": {
+          "objectives": ["Say 'This is a …' and 'That is a …'", "Use a and an"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We point and say:\n\n\"This is a tree.\" (near)\n\"That is a well.\" (far)"
+            },
+            {
+              "type": "text",
+              "title": "a or an",
+              "text": "Use **an** before a, e, i, o, u: an apple, an egg. Use **a** before other letters: a cat, a tree."
+            },
+            {
+              "type": "example",
+              "problem": "Point to a mango near you. Say a sentence.",
+              "steps": ["Near means 'This is'.", "mango starts with m: use 'a'."],
+              "answer": "This is a mango.",
+              "no_calc": "speaking"
+            },
+            {
+              "type": "example",
+              "problem": "Fill in: ___ egg.",
+              "steps": ["egg starts with e.", "Before e we use an."],
+              "answer": "an egg",
+              "no_calc": "grammar"
+            },
+            {
+              "type": "activity",
+              "title": "Point walk",
+              "text": "Walk around your home. Point and say 'This is a …' for five things."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "this",
+              "meaning": "for something near"
+            },
+            {
+              "term": "that",
+              "meaning": "for something far"
+            },
+            {
+              "term": "an",
+              "meaning": "used before a, e, i, o, u"
+            }
+          ],
+          "common_mistakes": [
+            "Saying 'a apple'. Say 'an apple'.",
+            "Saying 'this' for something far away."
+          ],
+          "local_example": "Standing in the field, a child says, 'That is a well. This is a plough.'"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "___ apple",
+              "options": [
+                {
+                  "text": "an",
+                  "correct": true
+                },
+                {
+                  "text": "a",
+                  "correct": false
+                }
+              ],
+              "hint": "Apple starts with a.",
+              "explanation": "an apple"
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "___ cat",
+              "options": [
+                {
+                  "text": "a",
+                  "correct": true
+                },
+                {
+                  "text": "an",
+                  "correct": false
+                }
+              ],
+              "hint": "Cat starts with c.",
+              "explanation": "a cat"
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The moon is far. We say…",
+              "options": [
+                {
+                  "text": "That is the moon.",
+                  "correct": true
+                },
+                {
+                  "text": "This is the moon.",
+                  "correct": false
+                }
+              ],
+              "hint": "Far means that.",
+              "explanation": "That is for far things."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "We say 'an egg'.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Egg starts with e.",
+              "explanation": "an egg"
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "___ tree",
+              "options": [
+                {
+                  "text": "a",
+                  "correct": true
+                },
+                {
+                  "text": "an",
+                  "correct": false
+                }
+              ],
+              "hint": "t is not a vowel.",
+              "explanation": "a tree"
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'This' is for things near us.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Near or far?",
+              "explanation": "This = near."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "___ owl (a / an)",
+              "answer": "an",
+              "hint": "Owl starts with o.",
+              "explanation": "an owl"
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Fill in: 'This ___ a book.'",
+              "answer": "is",
+              "hint": "This … a book.",
+              "explanation": "This is a book."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which is right?",
+              "options": [
+                {
+                  "text": "an ant",
+                  "correct": true
+                },
+                {
+                  "text": "a ant",
+                  "correct": false
+                }
+              ],
+              "hint": "Ant starts with a.",
+              "explanation": "an ant"
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which is wrong?",
+              "options": [
+                {
+                  "text": "a umbrella",
+                  "correct": true
+                },
+                {
+                  "text": "an umbrella",
+                  "correct": false
+                }
+              ],
+              "hint": "Umbrella starts with u.",
+              "explanation": "It should be 'an umbrella'."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "___ is a bus far away. (This / That)",
+              "answer": "That",
+              "accept": ["that"],
+              "hint": "Far.",
+              "explanation": "That is a bus."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write 'a' or 'an': ___ ice cream",
+              "answer": "an",
+              "hint": "Ice starts with i.",
+              "explanation": "an ice cream"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-english-short-a-words",
+      "title": {
+        "en": "Short a words: cat, bat, mat",
+        "hi": "छोटी a ध्वनि: cat, bat, mat",
+        "gu": "ટૂંકો a અવાજ: cat, bat, mat"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-english-sounds-m-f-s"],
+      "lesson": {
+        "en": {
+          "objectives": ["Read three-letter words with short a", "Make rhyming words"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Put three sounds together to read a word.\n\nc-a-t → **cat**. b-a-t → **bat**. m-a-t → **mat**.\n\nThese words end in **-at**. Words that end the same **rhyme**."
+            },
+            {
+              "type": "example",
+              "problem": "Read: r-a-t.",
+              "steps": ["Say each sound.", "Blend them fast."],
+              "answer": "rat",
+              "no_calc": "phonics"
+            },
+            {
+              "type": "example",
+              "problem": "Which word rhymes with 'hat'?",
+              "steps": ["Look for -at at the end.", "c-at."],
+              "answer": "cat",
+              "no_calc": "phonics"
+            },
+            {
+              "type": "tip",
+              "text": "Slide your finger under each letter as you say its sound. Then say them quickly."
+            },
+            {
+              "type": "activity",
+              "title": "Word slide",
+              "text": "Write 'at' on a card. Put different letters in front: c, b, m, s, r. Read each word."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "rhyme",
+              "meaning": "words that end with the same sound"
+            },
+            {
+              "term": "blend",
+              "meaning": "say the sounds together quickly"
+            }
+          ],
+          "common_mistakes": [
+            "Reading the letters one by one and not blending them.",
+            "Thinking 'cat' and 'cot' rhyme. They end differently."
+          ],
+          "local_example": "A child sits on a mat on the veranda. A cat sits next to her. Mat and cat rhyme!"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "c-a-t makes…",
+              "options": [
+                {
+                  "text": "cat",
+                  "correct": true
+                },
+                {
+                  "text": "cut",
+                  "correct": false
+                },
+                {
+                  "text": "cot",
+                  "correct": false
+                }
+              ],
+              "hint": "Blend the sounds.",
+              "explanation": "c-a-t is cat."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which rhymes with 'mat'?",
+              "options": [
+                {
+                  "text": "bat",
+                  "correct": true
+                },
+                {
+                  "text": "map",
+                  "correct": false
+                },
+                {
+                  "text": "man",
+                  "correct": false
+                }
+              ],
+              "hint": "Ends in -at.",
+              "explanation": "Bat ends in -at."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "h-a-t makes ___",
+              "answer": "hat",
+              "hint": "Blend.",
+              "explanation": "h-a-t is hat."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'cat' and 'bat' rhyme.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Both end -at.",
+              "explanation": "Yes, they rhyme."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "r-a-t makes…",
+              "options": [
+                {
+                  "text": "rat",
+                  "correct": true
+                },
+                {
+                  "text": "red",
+                  "correct": false
+                }
+              ],
+              "hint": "Blend.",
+              "explanation": "r-a-t is rat."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'mat' has 3 letters.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "m, a, t.",
+              "explanation": "Yes, 3 letters."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "s-a-t makes ___",
+              "answer": "sat",
+              "hint": "Blend.",
+              "explanation": "s-a-t is sat."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write a word that rhymes with 'cat'.",
+              "answer": "bat",
+              "accept": ["hat", "mat", "rat", "sat", "fat", "pat"],
+              "hint": "Change the first letter.",
+              "explanation": "bat, hat, mat, rat, sat, fat…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which does NOT rhyme with 'hat'?",
+              "options": [
+                {
+                  "text": "hut",
+                  "correct": true
+                },
+                {
+                  "text": "bat",
+                  "correct": false
+                },
+                {
+                  "text": "mat",
+                  "correct": false
+                }
+              ],
+              "hint": "Ends differently.",
+              "explanation": "Hut ends in -ut."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Change c in 'cat' to f. The new word is…",
+              "options": [
+                {
+                  "text": "fat",
+                  "correct": true
+                },
+                {
+                  "text": "fit",
+                  "correct": false
+                },
+                {
+                  "text": "cut",
+                  "correct": false
+                }
+              ],
+              "hint": "f-a-t.",
+              "explanation": "f-a-t is fat."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which letter is in the middle of 'bat'?",
+              "answer": "a",
+              "hint": "b _ t.",
+              "explanation": "The middle letter is a."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which group all rhyme?",
+              "options": [
+                {
+                  "text": "cat, bat, hat",
+                  "correct": true
+                },
+                {
+                  "text": "cat, cot, cut",
+                  "correct": false
+                }
+              ],
+              "hint": "Same ending.",
+              "explanation": "cat, bat, hat all end in -at."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

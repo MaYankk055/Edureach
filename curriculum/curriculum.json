@@ -16,7 +16,7 @@
       "id": "4aa6956f-d142-5f33-935e-62997fd57a7a",
       "slug": "g1-english-my-family-and-me",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-english-my-family-and-me.json"
     },
     {
       "class": 1,
@@ -32,7 +32,7 @@
       "id": "b7a827b6-4af8-501b-b5ff-c9f1f57f94e7",
       "slug": "g1-english-life-around-us",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-english-life-around-us.json"
     },
     {
       "class": 1,
@@ -48,7 +48,7 @@
       "id": "76623e66-4003-54ab-a428-7e2c246a8123",
       "slug": "g1-english-going-places",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-english-going-places.json"
     },
     {
       "class": 1,
@@ -64,7 +64,7 @@
       "id": "e10a473b-cd91-5836-8b6f-763c940220a3",
       "slug": "g1-english-stories-and-poems",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-english-stories-and-poems.json"
     },
     {
       "class": 1,
@@ -75,7 +75,9 @@
       "chapter_title": "Capital and small letters",
       "key": "g1-english-capital-small-letters",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "b2de582e-cc8d-58be-923d-8321df269b7f",
       "slug": "g1-english-capital-small-letters",
@@ -91,7 +93,9 @@
       "chapter_title": "My body",
       "key": "g1-evs-my-body",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "58f4e07b-eff6-54a8-a9eb-0030ccb38f48",
       "slug": "g1-evs-my-body",
@@ -171,7 +175,9 @@
       "chapter_title": "Hindi vowels (स्वर)",
       "key": "g1-hindi-swar",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "9303ec6c-a55d-5d23-97be-fa7dc24c612c",
       "slug": "g1-hindi-swar",
@@ -283,7 +289,9 @@
       "chapter_title": "Numbers up to 9",
       "key": "g1-maths-numbers-to-nine",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "d5745b18-21d1-5e63-8f04-0afa1179d7c3",
       "slug": "g1-maths-numbers-to-nine",
@@ -363,7 +371,9 @@
       "chapter_title": "Naming words",
       "key": "g2-english-naming-words",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "f367bc19-925d-57fb-a517-d7142bd1eb22",
       "slug": "g2-english-naming-words",
@@ -379,7 +389,9 @@
       "chapter_title": "Plants around us",
       "key": "g2-evs-plants-around-us",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "2d113ada-09c6-5879-a088-a04d189c0161",
       "slug": "g2-evs-plants-around-us",
@@ -459,7 +471,9 @@
       "chapter_title": "Vowel signs (मात्राएँ)",
       "key": "g2-hindi-matra",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "8aaba5cc-31a0-5290-9ae7-7467b036abf9",
       "slug": "g2-hindi-matra",
@@ -571,7 +585,9 @@
       "chapter_title": "Tens and ones",
       "key": "g2-maths-place-value",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "2f50676a-8f37-5ce8-ad45-e171625744a4",
       "slug": "g2-maths-place-value",
@@ -667,7 +683,9 @@
       "chapter_title": "One and many",
       "key": "g3-english-singular-plural",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "1fd9d035-dea8-560f-9bd0-cf75c3f8fd7a",
       "slug": "g3-english-singular-plural",
@@ -827,7 +845,9 @@
       "chapter_title": "Nouns in Hindi (संज्ञा)",
       "key": "g3-hindi-sangya",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "4e73045a-9a45-55f1-8227-6dd874a7e647",
       "slug": "g3-hindi-sangya",
@@ -1035,7 +1055,9 @@
       "chapter_title": "Doing words",
       "key": "g4-english-doing-words",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "ea159a8f-b94a-5e1e-8f3d-7f51b8b67ac7",
       "slug": "g4-english-doing-words",
@@ -1195,7 +1217,9 @@
       "chapter_title": "Singular and plural in Hindi (वचन)",
       "key": "g4-hindi-vachan",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "40bbe631-9da6-5c3d-8f14-4bac09bfc5d6",
       "slug": "g4-hindi-vachan",
@@ -1371,7 +1395,9 @@
       "chapter_title": "Describing words",
       "key": "g5-english-describing-words",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "a0f44646-602e-55a0-9b4d-2db4cdd6f56f",
       "slug": "g5-english-describing-words",
@@ -1531,7 +1557,9 @@
       "chapter_title": "Gender in Hindi (लिंग)",
       "key": "g5-hindi-ling",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "4a988f62-5165-54ec-8077-2bb6952e12d8",
       "slug": "g5-hindi-ling",
@@ -1627,7 +1655,9 @@
       "chapter_title": "Perimeter and area",
       "key": "g5-maths-perimeter-and-area",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "58d1c147-6a62-5f65-be63-2fb6e26d01b0",
       "slug": "g5-maths-perimeter-and-area",
@@ -1643,7 +1673,9 @@
       "chapter_title": "Reading a story: characters and setting",
       "key": "g6-english-reading-a-story-characters-and-setting",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "30dc27e0-4a1d-569d-9894-ba71da2a890c",
       "slug": "g6-english-reading-a-story-characters-and-setting",
@@ -1659,7 +1691,9 @@
       "chapter_title": "Rhyme and rhythm",
       "key": "g6-english-rhyme-and-rhythm",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "6fa69af4-ce6c-59a1-b3f7-ba176afe533d",
       "slug": "g6-english-rhyme-and-rhythm",
@@ -1675,7 +1709,9 @@
       "chapter_title": "Pronouns",
       "key": "g6-english-pronouns",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "27144263-49ac-59da-b584-a4191289e8d2",
       "slug": "g6-english-pronouns",
@@ -1691,7 +1727,9 @@
       "chapter_title": "Adjectives and adverbs",
       "key": "g6-english-adjectives-and-adverbs",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "55c75f9f-0b71-5214-9cc9-4a9eae301540",
       "slug": "g6-english-adjectives-and-adverbs",
@@ -1707,7 +1745,9 @@
       "chapter_title": "Simple present tense",
       "key": "g6-english-simple-present-tense",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "db034b93-9a6f-5b57-bd90-62ab081bbdf1",
       "slug": "g6-english-simple-present-tense",
@@ -1723,7 +1763,9 @@
       "chapter_title": "Finding the main idea",
       "key": "g6-english-finding-the-main-idea",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 6,
       "id": "4a24b25a-27cc-5995-8300-a61ccaf65929",
       "slug": "g6-english-finding-the-main-idea",
@@ -1739,7 +1781,9 @@
       "chapter_title": "Writing an informal letter",
       "key": "g6-english-writing-an-informal-letter",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 7,
       "id": "56f8f3f7-ce6c-5182-8917-ec264a6429e6",
       "slug": "g6-english-writing-an-informal-letter",
@@ -1755,7 +1799,9 @@
       "chapter_title": "कहानी के पात्र और घटनाएँ",
       "key": "g6-hindi-prose-1",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "8a8c6f8c-3573-50b5-9f75-ab7598506161",
       "slug": "g6-hindi-prose-1",
@@ -1771,7 +1817,9 @@
       "chapter_title": "कविता में लय और तुक",
       "key": "g6-hindi-poetry-2",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "f90757a0-c837-5017-8bc8-49e327f304ea",
       "slug": "g6-hindi-poetry-2",
@@ -1787,7 +1835,9 @@
       "chapter_title": "सर्वनाम",
       "key": "g6-hindi-sarvanam",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "9701910d-3225-5c21-823f-92d8a8c636f4",
       "slug": "g6-hindi-sarvanam",
@@ -1803,7 +1853,9 @@
       "chapter_title": "क्रिया और उसके भेद",
       "key": "g6-hindi-grammar-4",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "23ee3245-a1ba-56dd-ae54-139e3ff70ba3",
       "slug": "g6-hindi-grammar-4",
@@ -1819,7 +1871,9 @@
       "chapter_title": "अपठित गद्यांश: मुख्य विचार",
       "key": "g6-hindi-comprehension-5",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "f13af467-bc2e-525a-9fb8-ea45aa935569",
       "slug": "g6-hindi-comprehension-5",
@@ -1835,7 +1889,9 @@
       "chapter_title": "अनौपचारिक पत्र लेखन",
       "key": "g6-hindi-comprehension-6",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 6,
       "id": "a56a8be5-bce5-5a65-850c-3702623f219d",
       "slug": "g6-hindi-comprehension-6",
@@ -1995,7 +2051,9 @@
       "chapter_title": "सरल संस्कृत वाक्य पठनम्",
       "key": "g6-sanskrit-prose-1",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "05967f2c-7754-5880-b81b-fff3c35916d8",
       "slug": "g6-sanskrit-prose-1",
@@ -2011,7 +2069,9 @@
       "chapter_title": "सुभाषितानि (सार्वजनिक क्षेत्र)",
       "key": "g6-sanskrit-poetry-2",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "2c167343-a493-55a2-af26-543ee4b2fb01",
       "slug": "g6-sanskrit-poetry-2",
@@ -2027,7 +2087,9 @@
       "chapter_title": "वर्णमाला और उच्चारण",
       "key": "g6-sanskrit-grammar-3",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "0e734966-2fa0-5fd0-aa3c-b1f3aa8aa54b",
       "slug": "g6-sanskrit-grammar-3",
@@ -2043,7 +2105,9 @@
       "chapter_title": "शब्दरूप: बालक, लता, फल",
       "key": "g6-sanskrit-grammar-4",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "6cfebcce-78df-556a-a903-abd6ce84252b",
       "slug": "g6-sanskrit-grammar-4",
@@ -2059,7 +2123,9 @@
       "chapter_title": "चित्र-वर्णनम्",
       "key": "g6-sanskrit-comprehension-5",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "061f275a-cec2-5ea4-a6a6-5fb42cdf57c4",
       "slug": "g6-sanskrit-comprehension-5",
@@ -2443,7 +2509,9 @@
       "chapter_title": "Sequence of events in a story",
       "key": "g7-english-sequence-of-events-in-a-story",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "36d8f493-0845-57de-8784-0b071d47f2c8",
       "slug": "g7-english-sequence-of-events-in-a-story",
@@ -2459,7 +2527,9 @@
       "chapter_title": "Imagery in poems",
       "key": "g7-english-imagery-in-poems",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "e15fb4dd-20c6-590f-b86a-be3516e5b7a2",
       "slug": "g7-english-imagery-in-poems",
@@ -2475,7 +2545,9 @@
       "chapter_title": "The simple past tense",
       "key": "g7-english-simple-past",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "52a863a3-1295-5996-954e-6c1b90e967b1",
       "slug": "g7-english-simple-past",
@@ -2491,7 +2563,9 @@
       "chapter_title": "Prepositions",
       "key": "g7-english-prepositions",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "90887f2c-329d-5108-a583-7cde5a5c6e1c",
       "slug": "g7-english-prepositions",
@@ -2507,7 +2581,9 @@
       "chapter_title": "Conjunctions",
       "key": "g7-english-conjunctions",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "90838087-f1a2-5f5d-8d82-273478b48d1f",
       "slug": "g7-english-conjunctions",
@@ -2523,7 +2599,9 @@
       "chapter_title": "Making inferences",
       "key": "g7-english-making-inferences",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 6,
       "id": "a588ea7c-0692-5a4d-a890-e8ef592ce410",
       "slug": "g7-english-making-inferences",
@@ -2539,7 +2617,9 @@
       "chapter_title": "Writing a notice",
       "key": "g7-english-writing-a-notice",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 7,
       "id": "8b6b3c3f-da48-5213-86e0-c35e6e3c4736",
       "slug": "g7-english-writing-a-notice",
@@ -2555,7 +2635,9 @@
       "chapter_title": "निबंध और संस्मरण पढ़ना",
       "key": "g7-hindi-prose-1",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "a98beb77-1fa9-500a-879a-8438b4210a90",
       "slug": "g7-hindi-prose-1",
@@ -2571,7 +2653,9 @@
       "chapter_title": "कविता का भाव",
       "key": "g7-hindi-poetry-2",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "2d8917de-83f7-52cd-a384-4ec3a53973ef",
       "slug": "g7-hindi-poetry-2",
@@ -2587,7 +2671,9 @@
       "chapter_title": "विशेषण",
       "key": "g7-hindi-visheshan",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "6670ecd0-b5f7-532c-9f9d-38a55747ef62",
       "slug": "g7-hindi-visheshan",
@@ -2603,7 +2689,9 @@
       "chapter_title": "कारक",
       "key": "g7-hindi-grammar-4",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "9870fe95-6b05-5ecd-9c3c-219f1295656a",
       "slug": "g7-hindi-grammar-4",
@@ -2619,7 +2707,9 @@
       "chapter_title": "अपठित पद्यांश",
       "key": "g7-hindi-comprehension-5",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "14c317a1-101e-5c12-a5d1-c5ef1f2689a5",
       "slug": "g7-hindi-comprehension-5",
@@ -2635,7 +2725,9 @@
       "chapter_title": "सूचना और संदेश लेखन",
       "key": "g7-hindi-comprehension-6",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 6,
       "id": "4da858c9-7d82-5a99-96ec-3970e378a332",
       "slug": "g7-hindi-comprehension-6",
@@ -2827,7 +2919,9 @@
       "chapter_title": "लघु कथा पठनम्",
       "key": "g7-sanskrit-prose-1",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "6d482098-81a2-59e5-b081-ae98e874e43e",
       "slug": "g7-sanskrit-prose-1",
@@ -2843,7 +2937,9 @@
       "chapter_title": "श्लोक पठनम् और अर्थ",
       "key": "g7-sanskrit-poetry-2",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "38285cc6-0c8a-5bdc-a601-b3299844640f",
       "slug": "g7-sanskrit-poetry-2",
@@ -2859,7 +2955,9 @@
       "chapter_title": "धातुरूप: लट् लकार",
       "key": "g7-sanskrit-grammar-3",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "98812cda-865a-50c5-8cf3-84db9c9c73bb",
       "slug": "g7-sanskrit-grammar-3",
@@ -2875,7 +2973,9 @@
       "chapter_title": "संख्या: एक से पचास",
       "key": "g7-sanskrit-grammar-4",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "82637f95-6d9a-5ab4-b96f-3d26129c9cbb",
       "slug": "g7-sanskrit-grammar-4",
@@ -2891,7 +2991,9 @@
       "chapter_title": "अपठित अवबोधनम्",
       "key": "g7-sanskrit-comprehension-5",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "dd20a2fb-a62b-506a-a199-4a19c5f317c2",
       "slug": "g7-sanskrit-comprehension-5",
@@ -3323,7 +3425,9 @@
       "chapter_title": "Theme and message",
       "key": "g8-english-theme-and-message",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "7a81133c-7c5a-520f-a8ed-3d9d1a230908",
       "slug": "g8-english-theme-and-message",
@@ -3339,7 +3443,9 @@
       "chapter_title": "Simile and metaphor",
       "key": "g8-english-simile-and-metaphor",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "1434530d-418c-53d0-aee8-84a9d9f4a563",
       "slug": "g8-english-simile-and-metaphor",
@@ -3355,7 +3461,9 @@
       "chapter_title": "Articles: a, an and the",
       "key": "g8-english-articles",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "3ae6b6fc-ecdf-5bf6-9e28-0e4621a173f1",
       "slug": "g8-english-articles",
@@ -3371,7 +3479,9 @@
       "chapter_title": "Present continuous and present perfect",
       "key": "g8-english-present-continuous-and-present-perfect",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "1d0b5937-60b6-58af-afe0-549c6581c1cc",
       "slug": "g8-english-present-continuous-and-present-perfect",
@@ -3387,7 +3497,9 @@
       "chapter_title": "Modal verbs",
       "key": "g8-english-modal-verbs",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "36bea03f-0775-5f95-adcc-f2b11c5d514d",
       "slug": "g8-english-modal-verbs",
@@ -3403,7 +3515,9 @@
       "chapter_title": "Fact and opinion",
       "key": "g8-english-fact-and-opinion",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 6,
       "id": "345ec7b9-e922-573b-aeb8-3a1871375d12",
       "slug": "g8-english-fact-and-opinion",
@@ -3419,7 +3533,9 @@
       "chapter_title": "Writing a formal letter",
       "key": "g8-english-writing-a-formal-letter",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 7,
       "id": "7f7247e4-1eff-51cb-ac73-d19215093de6",
       "slug": "g8-english-writing-a-formal-letter",
@@ -3435,7 +3551,9 @@
       "chapter_title": "कहानी का संदेश",
       "key": "g8-hindi-prose-1",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "e005e738-fc22-572c-9f17-1226212e052f",
       "slug": "g8-hindi-prose-1",
@@ -3451,7 +3569,9 @@
       "chapter_title": "अलंकार: अनुप्रास और उपमा",
       "key": "g8-hindi-poetry-2",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "dc5310f7-dd63-56a9-b8d7-e8fe3c511bef",
       "slug": "g8-hindi-poetry-2",
@@ -3467,7 +3587,9 @@
       "chapter_title": "काल",
       "key": "g8-hindi-kaal",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "2f813222-5202-5efb-8565-99a7ea5d079c",
       "slug": "g8-hindi-kaal",
@@ -3483,7 +3605,9 @@
       "chapter_title": "पर्यायवाची और विलोम शब्द",
       "key": "g8-hindi-grammar-4",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "f66e54fd-ea30-5888-aad1-8393825b57d7",
       "slug": "g8-hindi-grammar-4",
@@ -3499,7 +3623,9 @@
       "chapter_title": "अपठित गद्यांश: निष्कर्ष निकालना",
       "key": "g8-hindi-comprehension-5",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "84151546-dab3-5db8-88e2-4557721c8ee1",
       "slug": "g8-hindi-comprehension-5",
@@ -3515,7 +3641,9 @@
       "chapter_title": "औपचारिक पत्र लेखन",
       "key": "g8-hindi-comprehension-6",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 6,
       "id": "29849ef9-eb88-5410-a9d8-a2f45f89c58c",
       "slug": "g8-hindi-comprehension-6",
@@ -3723,7 +3851,9 @@
       "chapter_title": "संवाद पठनम्",
       "key": "g8-sanskrit-prose-1",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "30061c80-7fc0-5358-b69e-ec5eb49c2d4b",
       "slug": "g8-sanskrit-prose-1",
@@ -3739,7 +3869,9 @@
       "chapter_title": "सुभाषित: नीति श्लोक",
       "key": "g8-sanskrit-poetry-2",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "4e5b5a66-dc65-5fd8-9ca8-e9176394e749",
       "slug": "g8-sanskrit-poetry-2",
@@ -3755,7 +3887,9 @@
       "chapter_title": "धातुरूप: लृट् और लङ् लकार",
       "key": "g8-sanskrit-grammar-3",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "e8640470-8b8d-54e8-89f6-d1d5fa34c898",
       "slug": "g8-sanskrit-grammar-3",
@@ -3771,7 +3905,9 @@
       "chapter_title": "सर्वनाम शब्दरूप",
       "key": "g8-sanskrit-grammar-4",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "5c915256-0429-527a-b947-2d35cccb4311",
       "slug": "g8-sanskrit-grammar-4",
@@ -3787,7 +3923,9 @@
       "chapter_title": "पत्र लेखनम्",
       "key": "g8-sanskrit-comprehension-5",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "3c1f46d4-c95f-59a1-b75f-2e468116d674",
       "slug": "g8-sanskrit-comprehension-5",
@@ -3995,7 +4133,9 @@
       "chapter_title": "Exploring forces",
       "key": "g8-science-exploring-forces",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "5d3c9f99-ea34-50f6-95c4-e2bc0f540533",
       "slug": "g8-science-exploring-forces",
@@ -4299,7 +4439,9 @@
       "chapter_title": "Character and motive",
       "key": "g9-english-character-and-motive",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "b2d8676d-60da-5aa5-b679-0cb11d263cf3",
       "slug": "g9-english-character-and-motive",
@@ -4315,7 +4457,9 @@
       "chapter_title": "Personification and alliteration",
       "key": "g9-english-personification-and-alliteration",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "e1111fc9-efa2-5287-80f7-79954d18c935",
       "slug": "g9-english-personification-and-alliteration",
@@ -4331,7 +4475,9 @@
       "chapter_title": "Subject-verb agreement",
       "key": "g9-english-subject-verb-agreement",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "94161aed-a115-5cf8-b420-a7c425a69446",
       "slug": "g9-english-subject-verb-agreement",
@@ -4347,7 +4493,9 @@
       "chapter_title": "Tenses: review and consistency",
       "key": "g9-english-tenses-review-and-consistency",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "e2474177-e856-525f-ad51-ff1dea6c7228",
       "slug": "g9-english-tenses-review-and-consistency",
@@ -4363,7 +4511,9 @@
       "chapter_title": "Determiners",
       "key": "g9-english-determiners",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "b56f2781-5d83-58cb-859f-07abe8a0280e",
       "slug": "g9-english-determiners",
@@ -4379,7 +4529,9 @@
       "chapter_title": "Unseen discursive passage",
       "key": "g9-english-unseen-discursive-passage",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 6,
       "id": "0eb50f73-1108-5441-9814-864a402557de",
       "slug": "g9-english-unseen-discursive-passage",
@@ -4395,7 +4547,9 @@
       "chapter_title": "Descriptive paragraph writing",
       "key": "g9-english-descriptive-paragraph-writing",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 7,
       "id": "f4fb8eec-e470-5363-9890-e7d8289f61a8",
       "slug": "g9-english-descriptive-paragraph-writing",
@@ -4411,7 +4565,9 @@
       "chapter_title": "पाठ का प्रतिपाद्य",
       "key": "g9-hindi-prose-1",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "3d6b93f1-d6c6-5560-86b3-e71f57ce5d60",
       "slug": "g9-hindi-prose-1",
@@ -4427,7 +4583,9 @@
       "chapter_title": "रस का परिचय",
       "key": "g9-hindi-poetry-2",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "4df2217f-d0c7-50cb-aef7-211bfb13ef98",
       "slug": "g9-hindi-poetry-2",
@@ -4443,7 +4601,9 @@
       "chapter_title": "स्वर संधि",
       "key": "g9-hindi-sandhi",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "30f0af9e-b954-530e-896c-ab1904acbdd1",
       "slug": "g9-hindi-sandhi",
@@ -4459,7 +4619,9 @@
       "chapter_title": "उपसर्ग और प्रत्यय",
       "key": "g9-hindi-grammar-4",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "ce15af24-53a7-5d79-aff8-35e9a67b1cf0",
       "slug": "g9-hindi-grammar-4",
@@ -4475,7 +4637,9 @@
       "chapter_title": "अपठित गद्यांश और पद्यांश",
       "key": "g9-hindi-comprehension-5",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "609a1a57-194a-5c8d-993f-67626b37afe9",
       "slug": "g9-hindi-comprehension-5",
@@ -4491,7 +4655,9 @@
       "chapter_title": "अनुच्छेद लेखन",
       "key": "g9-hindi-comprehension-6",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 6,
       "id": "67a2fdcb-2576-5560-853b-778f0378dd23",
       "slug": "g9-hindi-comprehension-6",
@@ -4699,7 +4865,9 @@
       "chapter_title": "गद्य अवबोधनम्",
       "key": "g9-sanskrit-prose-1",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "97e6f8e1-0673-5a01-8c0b-892f5044b55d",
       "slug": "g9-sanskrit-prose-1",
@@ -4715,7 +4883,9 @@
       "chapter_title": "श्लोक अन्वय",
       "key": "g9-sanskrit-poetry-2",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "60205d62-e253-51b5-a8c3-7b3cdd5f7d98",
       "slug": "g9-sanskrit-poetry-2",
@@ -4731,7 +4901,9 @@
       "chapter_title": "सन्धि: स्वर सन्धि",
       "key": "g9-sanskrit-grammar-3",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "ebc56815-c011-580b-843f-4245d818e4ab",
       "slug": "g9-sanskrit-grammar-3",
@@ -4747,7 +4919,9 @@
       "chapter_title": "प्रत्यय: क्त्वा, ल्यप्, तुमुन्",
       "key": "g9-sanskrit-grammar-4",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "cfb938a2-7e82-52d2-9a54-3097e69d0ae4",
       "slug": "g9-sanskrit-grammar-4",
@@ -4763,7 +4937,9 @@
       "chapter_title": "अपठित गद्यांश",
       "key": "g9-sanskrit-comprehension-5",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "1674d7ad-5545-5a93-8566-de56e17d5455",
       "slug": "g9-sanskrit-comprehension-5",
@@ -5291,7 +5467,9 @@
       "chapter_title": "Point of view and narration",
       "key": "g10-english-point-of-view-and-narration",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "407915a0-56b7-5491-b375-4b0f9ea5a8f0",
       "slug": "g10-english-point-of-view-and-narration",
@@ -5307,7 +5485,9 @@
       "chapter_title": "Poetic devices: review",
       "key": "g10-english-poetic-devices-review",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "79848400-4121-5e54-97a7-3d4e4c81d5a2",
       "slug": "g10-english-poetic-devices-review",
@@ -5323,7 +5503,9 @@
       "chapter_title": "Active and passive voice",
       "key": "g10-english-active-passive",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "a3a50234-8447-5167-a6b4-5c1f0610a83c",
       "slug": "g10-english-active-passive",
@@ -5339,7 +5521,9 @@
       "chapter_title": "Reported speech",
       "key": "g10-english-reported-speech",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "ca26fd51-e415-5c72-96f8-075b4e87437e",
       "slug": "g10-english-reported-speech",
@@ -5355,7 +5539,9 @@
       "chapter_title": "Editing and omission",
       "key": "g10-english-editing-and-omission",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "d61969cd-ab75-540a-85b3-41892b6936cb",
       "slug": "g10-english-editing-and-omission",
@@ -5371,7 +5557,9 @@
       "chapter_title": "Case-based passage",
       "key": "g10-english-case-based-passage",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 6,
       "id": "b0a934bd-ff8c-593b-99dc-e6cbf8ae89e4",
       "slug": "g10-english-case-based-passage",
@@ -5387,7 +5575,9 @@
       "chapter_title": "Analytical paragraph writing",
       "key": "g10-english-analytical-paragraph-writing",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 7,
       "id": "6cc15ff5-136f-51ea-90d6-5de0de29b50a",
       "slug": "g10-english-analytical-paragraph-writing",
@@ -5403,7 +5593,9 @@
       "chapter_title": "लेखक का दृष्टिकोण",
       "key": "g10-hindi-prose-1",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "beb9b9bf-f265-5fb6-9a66-f33e6481d149",
       "slug": "g10-hindi-prose-1",
@@ -5419,7 +5611,9 @@
       "chapter_title": "कविता का सौंदर्य",
       "key": "g10-hindi-poetry-2",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "9cffea92-2463-5d0d-bbaa-1afecffabc05",
       "slug": "g10-hindi-poetry-2",
@@ -5435,7 +5629,9 @@
       "chapter_title": "मुहावरे",
       "key": "g10-hindi-muhavare",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "05dc578a-d96c-5412-9e4d-ba3cd6ea54bb",
       "slug": "g10-hindi-muhavare",
@@ -5451,7 +5647,9 @@
       "chapter_title": "वाच्य",
       "key": "g10-hindi-grammar-4",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "17d75ce8-6446-5141-8448-61d06ca3ac63",
       "slug": "g10-hindi-grammar-4",
@@ -5467,7 +5665,9 @@
       "chapter_title": "पद परिचय",
       "key": "g10-hindi-grammar-5",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "4c4eb4a9-a6d4-591e-a482-d58b7f00a8c9",
       "slug": "g10-hindi-grammar-5",
@@ -5483,7 +5683,9 @@
       "chapter_title": "विज्ञापन और संदेश लेखन",
       "key": "g10-hindi-comprehension-6",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 6,
       "id": "53bcfaad-b096-5ea6-801a-c10e6eda5de5",
       "slug": "g10-hindi-comprehension-6",
@@ -5723,7 +5925,9 @@
       "chapter_title": "पाठ अवबोधनम्",
       "key": "g10-sanskrit-prose-1",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 1,
       "id": "ff94205f-b2e5-5af5-baec-afdfccf56262",
       "slug": "g10-sanskrit-prose-1",
@@ -5739,7 +5943,9 @@
       "chapter_title": "श्लोक भावार्थ",
       "key": "g10-sanskrit-poetry-2",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 2,
       "id": "f05c2638-f629-5f77-9407-deef186e4bf5",
       "slug": "g10-sanskrit-poetry-2",
@@ -5755,7 +5961,9 @@
       "chapter_title": "समास परिचय",
       "key": "g10-sanskrit-grammar-3",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 3,
       "id": "f15da708-5080-5da6-8e3a-76718d4b02a1",
       "slug": "g10-sanskrit-grammar-3",
@@ -5771,7 +5979,9 @@
       "chapter_title": "वाच्य परिवर्तन",
       "key": "g10-sanskrit-grammar-4",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 4,
       "id": "d354ea93-c73b-5f75-be07-5face920224c",
       "slug": "g10-sanskrit-grammar-4",
@@ -5787,7 +5997,9 @@
       "chapter_title": "रचनात्मक लेखनम्",
       "key": "g10-sanskrit-comprehension-5",
       "origin": "edureach_language_unit",
-      "flags": ["designed by EduReach, not NCERT chapter names"],
+      "flags": [
+        "designed by EduReach, not NCERT chapter names"
+      ],
       "chapter_order": 5,
       "id": "31339104-3a91-5ece-aa01-abab9811e045",
       "slug": "g10-sanskrit-comprehension-5",
@@ -7259,7 +7471,9 @@
       "chapter_title": "Present perfect or simple past?",
       "key": "g11-english-present-perfect",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "d5f08fb1-76bb-5a1e-aef8-c16176b0af48",
       "slug": "g11-english-present-perfect",
@@ -9099,7 +9313,9 @@
       "chapter_title": "Demand and the law of demand",
       "key": "g12-economics-demand",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "5bcfacf0-880f-57a2-a51c-6872ee81b194",
       "slug": "g12-economics-demand",
@@ -9115,7 +9331,9 @@
       "chapter_title": "Reported speech",
       "key": "g12-english-reported-speech",
       "origin": "edureach_supplementary",
-      "flags": ["not in the owner's list; existing EduReach chapter kept"],
+      "flags": [
+        "not in the owner's list; existing EduReach chapter kept"
+      ],
       "chapter_order": 31,
       "id": "a546234f-aad7-5e15-a9b6-e5c30f17a8f6",
       "slug": "g12-english-reported-speech",

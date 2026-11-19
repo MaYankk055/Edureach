@@ -1,0 +1,1113 @@
+{
+  "key": "g1-english-my-family-and-me",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "english",
+  "number": 1,
+  "title": {
+    "en": "My Family and Me",
+    "hi": "मेरा परिवार और मैं",
+    "gu": "મારો પરિવાર અને હું"
+  },
+  "ncert_ref": "Mridang (English, Class 1): theme-based learning outcomes",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "Family words: mother, father, sister, brother, grandmother, grandfather.",
+        "Say 'My name is …' and 'I am … years old.'",
+        "Polite words: please, thank you, hello, good morning.",
+        "m, f and s each have a sound at the start of words."
+      ],
+      "glossary": [
+        {
+          "term": "mother",
+          "meaning": "Maa"
+        },
+        {
+          "term": "father",
+          "meaning": "Papa"
+        },
+        {
+          "term": "thank you",
+          "meaning": "said when someone helps"
+        },
+        {
+          "term": "sound",
+          "meaning": "what a letter says"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Maa in English?",
+          "back": "mother"
+        },
+        {
+          "front": "Papa in English?",
+          "back": "father"
+        },
+        {
+          "front": "A girl in the family?",
+          "back": "sister"
+        },
+        {
+          "front": "Morning greeting?",
+          "back": "Good morning"
+        },
+        {
+          "front": "Polite word when asking?",
+          "back": "please"
+        },
+        {
+          "front": "First sound of mango?",
+          "back": "m"
+        },
+        {
+          "front": "First sound of fish?",
+          "back": "f"
+        },
+        {
+          "front": "First sound of sun?",
+          "back": "s"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g1-english-family-words",
+      "title": {
+        "en": "Family words",
+        "hi": "परिवार के शब्द (अंग्रेज़ी)",
+        "gu": "કુટુંબના શબ્દો (અંગ્રેજી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Say and read family words", "Match a word to a family member"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "These are my family.\n\n**mother**, **father**, **sister**, **brother**, **grandmother**, **grandfather**."
+            },
+            {
+              "type": "example",
+              "problem": "Who is your father's mother?",
+              "steps": ["Father's mother is old and wise.", "We call her grandmother."],
+              "answer": "grandmother",
+              "no_calc": "vocabulary"
+            },
+            {
+              "type": "example",
+              "problem": "A boy in your family is your…",
+              "steps": ["Not mother, not sister.", "A boy like you is a brother."],
+              "answer": "brother",
+              "no_calc": "vocabulary"
+            },
+            {
+              "type": "tip",
+              "text": "In Hindi we say 'Maa' and 'Papa'. In English we say 'mother' and 'father'."
+            },
+            {
+              "type": "activity",
+              "title": "Point and say",
+              "text": "Point to each person at home. Say their English family word aloud."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "mother",
+              "meaning": "Maa"
+            },
+            {
+              "term": "father",
+              "meaning": "Papa"
+            },
+            {
+              "term": "sister",
+              "meaning": "a girl in your family"
+            },
+            {
+              "term": "brother",
+              "meaning": "a boy in your family"
+            }
+          ],
+          "common_mistakes": [
+            "Saying 'sister' for a boy. A boy is a brother.",
+            "Mixing up grandmother and grandfather."
+          ],
+          "local_example": "In many village homes, grandmother, grandfather, uncles and cousins all live together. That is a big family."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which word means Maa?",
+              "options": [
+                {
+                  "text": "mother",
+                  "correct": true
+                },
+                {
+                  "text": "father",
+                  "correct": false
+                },
+                {
+                  "text": "brother",
+                  "correct": false
+                }
+              ],
+              "hint": "M for Maa.",
+              "explanation": "Mother means Maa."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A girl in your family is your…",
+              "options": [
+                {
+                  "text": "sister",
+                  "correct": true
+                },
+                {
+                  "text": "brother",
+                  "correct": false
+                }
+              ],
+              "hint": "Girl.",
+              "explanation": "A girl is a sister."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "My father's father is my grand___.",
+              "answer": "father",
+              "accept": ["grandfather"],
+              "hint": "Old man in the family.",
+              "explanation": "grandfather"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "'father' means Papa.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Think of Papa.",
+              "explanation": "Father means Papa."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A boy in your family is your…",
+              "options": [
+                {
+                  "text": "brother",
+                  "correct": true
+                },
+                {
+                  "text": "sister",
+                  "correct": false
+                }
+              ],
+              "hint": "Boy.",
+              "explanation": "A boy is a brother."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "'grandmother' is an old woman in the family.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Dadi or Nani.",
+              "explanation": "Grandmother is Dadi or Nani."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Maa is my ___.",
+              "answer": "mother",
+              "hint": "Starts with m.",
+              "explanation": "Maa is mother."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write the English word for Papa.",
+              "answer": "father",
+              "hint": "Starts with f.",
+              "explanation": "Papa is father."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which word is NOT a family word?",
+              "options": [
+                {
+                  "text": "tree",
+                  "correct": true
+                },
+                {
+                  "text": "sister",
+                  "correct": false
+                },
+                {
+                  "text": "mother",
+                  "correct": false
+                }
+              ],
+              "hint": "Is it a person?",
+              "explanation": "A tree is not a family member."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Riya's mother's mother is Riya's…",
+              "options": [
+                {
+                  "text": "grandmother",
+                  "correct": true
+                },
+                {
+                  "text": "sister",
+                  "correct": false
+                },
+                {
+                  "text": "aunt",
+                  "correct": false
+                }
+              ],
+              "hint": "Mother's mother.",
+              "explanation": "Your mother's mother is your grandmother."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Ravi and Mina have the same parents. Mina is Ravi's ___.",
+              "answer": "sister",
+              "hint": "Mina is a girl.",
+              "explanation": "Mina is Ravi's sister."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "counting letters",
+          "body": {
+            "en": {
+              "stem": "How many letters are in the word 'mother'?",
+              "answer": "6",
+              "hint": "Count m-o-t-h-e-r.",
+              "explanation": "m, o, t, h, e, r: 6 letters."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-english-about-me",
+      "title": {
+        "en": "Talking about me",
+        "hi": "अपने बारे में बोलना (अंग्रेज़ी)",
+        "gu": "મારા વિશે બોલવું (અંગ્રેજી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-english-family-words"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Say your name and age in English",
+            "Greet people: Hello, Good morning, Thank you"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We can talk about ourselves.\n\n\"My name is Asha.\"\n\"I am six years old.\"\n\"I live in Rampur.\""
+            },
+            {
+              "type": "text",
+              "title": "Polite words",
+              "text": "Polite words: **Hello**. **Good morning**. **Please**. **Thank you**."
+            },
+            {
+              "type": "example",
+              "problem": "How do you tell your name?",
+              "steps": ["Start with 'My name is'.", "Then say your name."],
+              "answer": "My name is ___.",
+              "no_calc": "speaking"
+            },
+            {
+              "type": "example",
+              "problem": "A friend gives you a pencil. What do you say?",
+              "steps": ["Someone helped you.", "Say a polite word."],
+              "answer": "Thank you.",
+              "no_calc": "speaking"
+            },
+            {
+              "type": "activity",
+              "title": "Circle hello",
+              "text": "Stand in a circle. Each child says: 'Hello! My name is ___. I am ___ years old.'"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "hello",
+              "meaning": "a word to greet someone"
+            },
+            {
+              "term": "please",
+              "meaning": "a polite word when you ask"
+            },
+            {
+              "term": "thank you",
+              "meaning": "what we say when someone helps us"
+            }
+          ],
+          "common_mistakes": [
+            "Saying 'My name Asha'. Say 'My name **is** Asha'.",
+            "Forgetting 'thank you' when someone helps."
+          ],
+          "local_example": "When the postman brings a letter to your home, say 'Thank you, uncle!'"
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "In the morning we say…",
+              "options": [
+                {
+                  "text": "Good morning",
+                  "correct": true
+                },
+                {
+                  "text": "Good night",
+                  "correct": false
+                }
+              ],
+              "hint": "Morning time.",
+              "explanation": "We say 'Good morning'."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "My ___ is Ravi.",
+              "answer": "name",
+              "hint": "My n___ is…",
+              "explanation": "My name is Ravi."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "When you ask for water, you say…",
+              "options": [
+                {
+                  "text": "Please give me water.",
+                  "correct": true
+                },
+                {
+                  "text": "Give water!",
+                  "correct": false
+                }
+              ],
+              "hint": "Use a polite word.",
+              "explanation": "Say 'please'."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "'Hello' is a greeting.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "We say it when we meet.",
+              "explanation": "Hello greets someone."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Someone helps you. You say…",
+              "options": [
+                {
+                  "text": "Thank you",
+                  "correct": true
+                },
+                {
+                  "text": "Good night",
+                  "correct": false
+                }
+              ],
+              "hint": "Polite word.",
+              "explanation": "Say thank you."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "We say 'Good night' at bedtime.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Night time.",
+              "explanation": "Good night is for bedtime."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "I ___ seven years old. (am / is)",
+              "answer": "am",
+              "hint": "I goes with am.",
+              "explanation": "I am seven years old."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Fill the polite word: '___, may I come in?'",
+              "answer": "Please",
+              "accept": ["please"],
+              "hint": "A magic word.",
+              "explanation": "Please, may I come in?"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which is a full sentence?",
+              "options": [
+                {
+                  "text": "My name is Asha.",
+                  "correct": true
+                },
+                {
+                  "text": "Name Asha.",
+                  "correct": false
+                }
+              ],
+              "hint": "It needs 'is'.",
+              "explanation": "My name is Asha."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Ravi says, 'My name Ravi.' Which word is missing?",
+              "options": [
+                {
+                  "text": "is",
+                  "correct": true
+                },
+                {
+                  "text": "am",
+                  "correct": false
+                },
+                {
+                  "text": "the",
+                  "correct": false
+                }
+              ],
+              "hint": "My name ___ Ravi.",
+              "explanation": "My name is Ravi."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "I live ___ a village. (in / on)",
+              "answer": "in",
+              "hint": "We live inside a place.",
+              "explanation": "I live in a village."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "What do you say to your teacher when you reach school in the morning? (two words)",
+              "answer": "Good morning",
+              "accept": ["good morning", "good morning teacher"],
+              "hint": "Morning greeting.",
+              "explanation": "Good morning!"
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-english-sounds-m-f-s",
+      "title": {
+        "en": "Letter sounds: m, f, s",
+        "hi": "अक्षर ध्वनियाँ: m, f, s",
+        "gu": "અક્ષર અવાજ: m, f, s"
+      },
+      "est_minutes": 8,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Hear the first sound in a word", "Match m, f and s to words"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Every letter has a sound.\n\n**m** sounds like the start of **m**other and **m**ango.\n**f** sounds like the start of **f**ather and **f**ish.\n**s** sounds like the start of **s**ister and **s**un."
+            },
+            {
+              "type": "example",
+              "problem": "What is the first sound in 'moon'?",
+              "steps": ["Say it slowly: m-oo-n.", "The first sound is m."],
+              "answer": "m",
+              "no_calc": "phonics"
+            },
+            {
+              "type": "example",
+              "problem": "Which word starts with s: sun or bus?",
+              "steps": ["Say both slowly.", "s-u-n starts with s. b-u-s starts with b."],
+              "answer": "sun",
+              "no_calc": "phonics"
+            },
+            {
+              "type": "tip",
+              "text": "Say the word slowly and feel your mouth. For m, your lips close. For f, your top teeth touch your lip."
+            },
+            {
+              "type": "activity",
+              "title": "Trace and say",
+              "text": "Trace the letters m, f and s in sand or on the floor with your finger. Say the sound as you trace."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "sound",
+              "meaning": "what we hear when we say a letter"
+            },
+            {
+              "term": "first sound",
+              "meaning": "the sound at the start of a word"
+            }
+          ],
+          "common_mistakes": [
+            "Saying the letter name 'em' instead of the sound 'mmm'.",
+            "Mixing f and v sounds."
+          ],
+          "local_example": "At the village market you can see mangoes (m), fish (f) and salt (s). Say each first sound."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which word starts with m?",
+              "options": [
+                {
+                  "text": "mango",
+                  "correct": true
+                },
+                {
+                  "text": "fish",
+                  "correct": false
+                },
+                {
+                  "text": "sun",
+                  "correct": false
+                }
+              ],
+              "hint": "Lips close.",
+              "explanation": "Mango starts with m."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which word starts with f?",
+              "options": [
+                {
+                  "text": "fan",
+                  "correct": true
+                },
+                {
+                  "text": "map",
+                  "correct": false
+                },
+                {
+                  "text": "sit",
+                  "correct": false
+                }
+              ],
+              "hint": "Teeth on lip.",
+              "explanation": "Fan starts with f."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "___un shines in the sky. (first letter)",
+              "answer": "s",
+              "hint": "A snake sound.",
+              "explanation": "Sun starts with s."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'fish' starts with f.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Say it slowly.",
+              "explanation": "f-i-sh."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'mother' starts with…",
+              "options": [
+                {
+                  "text": "m",
+                  "correct": true
+                },
+                {
+                  "text": "s",
+                  "correct": false
+                },
+                {
+                  "text": "f",
+                  "correct": false
+                }
+              ],
+              "hint": "Mmm.",
+              "explanation": "Mother starts with m."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'sun' starts with m.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Ssss.",
+              "explanation": "Sun starts with s."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "___ather (first letter)",
+              "answer": "f",
+              "hint": "Papa.",
+              "explanation": "Father starts with f."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write one word that starts with s.",
+              "answer": "sun",
+              "accept": ["sister", "six", "salt", "sit", "seven", "soap", "school", "star"],
+              "hint": "Think of the sky.",
+              "explanation": "Sun, sister, six, salt…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which two words start with the same sound?",
+              "options": [
+                {
+                  "text": "man and milk",
+                  "correct": true
+                },
+                {
+                  "text": "man and fan",
+                  "correct": false
+                }
+              ],
+              "hint": "First sounds.",
+              "explanation": "Man and milk both start with m."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which word does NOT start with f?",
+              "options": [
+                {
+                  "text": "van",
+                  "correct": true
+                },
+                {
+                  "text": "fox",
+                  "correct": false
+                },
+                {
+                  "text": "fan",
+                  "correct": false
+                }
+              ],
+              "hint": "v is not f.",
+              "explanation": "Van starts with v."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "What is the first letter of 'mat'?",
+              "answer": "m",
+              "hint": "Lips close.",
+              "explanation": "Mat starts with m."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "'sun', 'sit', 'six' all start with…",
+              "options": [
+                {
+                  "text": "s",
+                  "correct": true
+                },
+                {
+                  "text": "m",
+                  "correct": false
+                },
+                {
+                  "text": "f",
+                  "correct": false
+                }
+              ],
+              "hint": "Snake sound.",
+              "explanation": "They all start with s."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

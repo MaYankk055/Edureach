@@ -1,0 +1,1124 @@
+{
+  "key": "g1-english-going-places",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "english",
+  "number": 3,
+  "title": {
+    "en": "Going Places",
+    "hi": "कहीं जाना",
+    "gu": "ક્યાંક જવું"
+  },
+  "ncert_ref": "Mridang (English, Class 1): theme-based learning outcomes",
+  "source": "ncert-english-1-12",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "Road: bus, cycle, car, bullock cart. Rail: train. Water: boat. Air: aeroplane.",
+        "Action words tell what we do: walk, run, jump, stop, go.",
+        "Short i: sit, pin, big. Short o: hot, pot, dog.",
+        "Change one letter to make a new word: hot → hit."
+      ],
+      "glossary": [
+        {
+          "term": "vehicle",
+          "meaning": "something that carries people or things"
+        },
+        {
+          "term": "action word",
+          "meaning": "a word for something we do"
+        },
+        {
+          "term": "short o",
+          "meaning": "the sound in hot"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Flies in the air?",
+          "back": "aeroplane"
+        },
+        {
+          "front": "Goes on water?",
+          "back": "boat"
+        },
+        {
+          "front": "Runs on rails?",
+          "back": "train"
+        },
+        {
+          "front": "Red light?",
+          "back": "stop"
+        },
+        {
+          "front": "Opposite of stop?",
+          "back": "go"
+        },
+        {
+          "front": "d-o-g?",
+          "back": "dog"
+        },
+        {
+          "front": "p-i-g?",
+          "back": "pig"
+        },
+        {
+          "front": "Rhymes with pot?",
+          "back": "hot"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g1-english-travel-words",
+      "title": {
+        "en": "Ways to travel",
+        "hi": "यात्रा के साधन (अंग्रेज़ी)",
+        "gu": "મુસાફરીનાં સાધનો (અંગ્રેજી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Name ways to travel in English",
+            "Say where each one goes: road, rail, water, air"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We go to places in many ways.\n\nOn the road: **bus**, **cycle**, **car**, **bullock cart**.\nOn rails: **train**.\nOn water: **boat**.\nIn the air: **aeroplane**."
+            },
+            {
+              "type": "example",
+              "problem": "What goes on rails?",
+              "steps": [
+                "Rails are long iron lines.",
+                "A long vehicle with many coaches runs on them."
+              ],
+              "answer": "train",
+              "no_calc": "vocabulary"
+            },
+            {
+              "type": "example",
+              "problem": "How can you cross a river?",
+              "steps": ["It moves on water.", "It has oars or an engine."],
+              "answer": "by boat",
+              "no_calc": "vocabulary"
+            },
+            {
+              "type": "tip",
+              "text": "Ask: road, rail, water or air? Then you can name the vehicle."
+            },
+            {
+              "type": "activity",
+              "title": "Travel chart",
+              "text": "Make a chart with four boxes: road, rail, water, air. Draw one vehicle in each."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "bus",
+              "meaning": "a big vehicle for many people"
+            },
+            {
+              "term": "boat",
+              "meaning": "goes on water"
+            },
+            {
+              "term": "aeroplane",
+              "meaning": "flies in the air"
+            }
+          ],
+          "common_mistakes": ["Thinking a boat can go on a road.", "Writing 'cycle' as 'sycle'."],
+          "local_example": "Many children go to school by cycle or by the village bus. Farmers carry sacks to market in a bullock cart."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which flies in the air?",
+              "options": [
+                {
+                  "text": "aeroplane",
+                  "correct": true
+                },
+                {
+                  "text": "bus",
+                  "correct": false
+                },
+                {
+                  "text": "boat",
+                  "correct": false
+                }
+              ],
+              "hint": "Look up in the sky.",
+              "explanation": "An aeroplane flies."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which goes on water?",
+              "options": [
+                {
+                  "text": "boat",
+                  "correct": true
+                },
+                {
+                  "text": "car",
+                  "correct": false
+                }
+              ],
+              "hint": "Rivers and lakes.",
+              "explanation": "A boat goes on water."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A t___n runs on rails.",
+              "answer": "rai",
+              "accept": ["train"],
+              "hint": "Choo-choo.",
+              "explanation": "train"
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A bus goes on the road.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Roads.",
+              "explanation": "A bus is a road vehicle."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which has two wheels and pedals?",
+              "options": [
+                {
+                  "text": "cycle",
+                  "correct": true
+                },
+                {
+                  "text": "bus",
+                  "correct": false
+                }
+              ],
+              "hint": "You pedal it.",
+              "explanation": "A cycle has pedals."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "A train can fly.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Rails.",
+              "explanation": "A train runs on rails."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "A b___t goes on water. (missing letters)",
+              "answer": "oa",
+              "accept": ["boat"],
+              "hint": "Boat.",
+              "explanation": "b-oa-t: boat."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Name one thing that goes on the road.",
+              "answer": "bus",
+              "accept": [
+                "car",
+                "cycle",
+                "bicycle",
+                "truck",
+                "tractor",
+                "bullock cart",
+                "auto",
+                "scooter"
+              ],
+              "hint": "Think of your village road.",
+              "explanation": "bus, car, cycle, bullock cart…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which is pulled by animals?",
+              "options": [
+                {
+                  "text": "bullock cart",
+                  "correct": true
+                },
+                {
+                  "text": "aeroplane",
+                  "correct": false
+                }
+              ],
+              "hint": "Bullocks pull it.",
+              "explanation": "Bullocks pull a cart."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which does NOT go on the road?",
+              "options": [
+                {
+                  "text": "boat",
+                  "correct": true
+                },
+                {
+                  "text": "car",
+                  "correct": false
+                },
+                {
+                  "text": "cycle",
+                  "correct": false
+                }
+              ],
+              "hint": "Water vehicle.",
+              "explanation": "A boat goes on water."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "What would you use to cross a river?",
+              "answer": "boat",
+              "accept": ["a boat"],
+              "hint": "It floats.",
+              "explanation": "A boat."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "A place is very far, across the sea. The fastest way to go is by…",
+              "options": [
+                {
+                  "text": "aeroplane",
+                  "correct": true
+                },
+                {
+                  "text": "cycle",
+                  "correct": false
+                },
+                {
+                  "text": "bullock cart",
+                  "correct": false
+                }
+              ],
+              "hint": "Fastest.",
+              "explanation": "An aeroplane is fastest."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-english-action-words",
+      "title": {
+        "en": "Action words: go, run, walk",
+        "hi": "काम वाले शब्द (अंग्रेज़ी)",
+        "gu": "ક્રિયા દર્શાવતા શબ્દો (અંગ્રેજી)"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-english-travel-words"],
+      "lesson": {
+        "en": {
+          "objectives": ["Read and use action words", "Follow simple instructions"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Action words tell what we do.\n\n**walk**, **run**, **jump**, **sit**, **stand**, **ride**, **go**, **stop**."
+            },
+            {
+              "type": "example",
+              "problem": "You move fast on your legs. Which word?",
+              "steps": ["Faster than walking.", "Your feet leave the ground."],
+              "answer": "run",
+              "no_calc": "vocabulary"
+            },
+            {
+              "type": "example",
+              "problem": "The traffic light is red. What do you do?",
+              "steps": ["Red means wait.", "Do not move."],
+              "answer": "stop",
+              "no_calc": "vocabulary"
+            },
+            {
+              "type": "tip",
+              "text": "Act out each word as you read it. Your body helps you remember."
+            },
+            {
+              "type": "activity",
+              "title": "Teacher says",
+              "text": "Play 'Teacher says': walk, stop, jump, sit. Do the action only when the teacher says it."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "walk",
+              "meaning": "move slowly on foot"
+            },
+            {
+              "term": "run",
+              "meaning": "move fast on foot"
+            },
+            {
+              "term": "stop",
+              "meaning": "do not move"
+            }
+          ],
+          "common_mistakes": [
+            "Thinking 'stop' and 'go' mean the same.",
+            "Writing 'jamp' for 'jump'."
+          ],
+          "local_example": "At the railway crossing, a man waves a red flag: stop. A green flag: go."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which is an action word?",
+              "options": [
+                {
+                  "text": "run",
+                  "correct": true
+                },
+                {
+                  "text": "tree",
+                  "correct": false
+                },
+                {
+                  "text": "red",
+                  "correct": false
+                }
+              ],
+              "hint": "Something you do.",
+              "explanation": "Run is an action."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Red light means…",
+              "options": [
+                {
+                  "text": "stop",
+                  "correct": true
+                },
+                {
+                  "text": "go",
+                  "correct": false
+                }
+              ],
+              "hint": "Wait.",
+              "explanation": "Red means stop."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "We ___ a cycle. (ride / eat)",
+              "answer": "ride",
+              "hint": "On a cycle.",
+              "explanation": "We ride a cycle."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'jump' is an action word.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Can you do it?",
+              "explanation": "Yes, jump is an action."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Green light means…",
+              "options": [
+                {
+                  "text": "go",
+                  "correct": true
+                },
+                {
+                  "text": "stop",
+                  "correct": false
+                }
+              ],
+              "hint": "Move.",
+              "explanation": "Green means go."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'chair' is an action word.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Can you do 'chair'?",
+              "explanation": "Chair is a thing."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Please ___ down on the mat. (sit / sing)",
+              "answer": "sit",
+              "hint": "On the mat.",
+              "explanation": "Sit down."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write the opposite of 'stop'.",
+              "answer": "go",
+              "hint": "Green light.",
+              "explanation": "Go is the opposite of stop."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which is faster?",
+              "options": [
+                {
+                  "text": "run",
+                  "correct": true
+                },
+                {
+                  "text": "walk",
+                  "correct": false
+                }
+              ],
+              "hint": "Fast feet.",
+              "explanation": "Running is faster."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which is NOT an action word?",
+              "options": [
+                {
+                  "text": "bus",
+                  "correct": true
+                },
+                {
+                  "text": "ride",
+                  "correct": false
+                },
+                {
+                  "text": "jump",
+                  "correct": false
+                }
+              ],
+              "hint": "A thing.",
+              "explanation": "Bus is a thing."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Fill in: 'The frog can ___ high.'",
+              "answer": "jump",
+              "accept": ["hop"],
+              "hint": "Frogs leap.",
+              "explanation": "The frog can jump high."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which sentence has an action word?",
+              "options": [
+                {
+                  "text": "Ravi runs.",
+                  "correct": true
+                },
+                {
+                  "text": "Ravi is tall.",
+                  "correct": false
+                }
+              ],
+              "hint": "What does Ravi do?",
+              "explanation": "Runs is an action."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-english-short-i-o",
+      "title": {
+        "en": "Short i and o words",
+        "hi": "छोटी i और o ध्वनि",
+        "gu": "ટૂંકા i અને o અવાજ"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-english-short-a-words"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Read words with short i (sit, pin) and short o (hot, pot)",
+            "Tell short i and short o apart"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Short **i** sounds like the middle of s**i**t, p**i**n, b**i**g.\nShort **o** sounds like the middle of h**o**t, p**o**t, d**o**g."
+            },
+            {
+              "type": "example",
+              "problem": "Read: p-i-g.",
+              "steps": ["Blend the three sounds."],
+              "answer": "pig",
+              "no_calc": "phonics"
+            },
+            {
+              "type": "example",
+              "problem": "Read: p-o-t.",
+              "steps": ["Blend the three sounds."],
+              "answer": "pot",
+              "no_calc": "phonics"
+            },
+            {
+              "type": "tip",
+              "text": "Change one letter to make a new word: pin → pot? No! pin → pit, pot → hot."
+            },
+            {
+              "type": "activity",
+              "title": "Sort the sounds",
+              "text": "Make word cards: sit, pin, big, hot, pot, dog. Sort them into an 'i' pile and an 'o' pile."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "short i",
+              "meaning": "the sound in sit"
+            },
+            {
+              "term": "short o",
+              "meaning": "the sound in hot"
+            }
+          ],
+          "common_mistakes": ["Reading 'pin' as 'pen'.", "Mixing up 'pot' and 'pat'."],
+          "local_example": "The milk is hot in the pot. The pig sits in the mud. Read the short words in this village scene."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "d-o-g makes…",
+              "options": [
+                {
+                  "text": "dog",
+                  "correct": true
+                },
+                {
+                  "text": "dig",
+                  "correct": false
+                }
+              ],
+              "hint": "Blend.",
+              "explanation": "d-o-g is dog."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which has short i?",
+              "options": [
+                {
+                  "text": "sit",
+                  "correct": true
+                },
+                {
+                  "text": "sat",
+                  "correct": false
+                }
+              ],
+              "hint": "Middle sound.",
+              "explanation": "Sit has short i."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "h-o-t makes ___",
+              "answer": "hot",
+              "hint": "Blend.",
+              "explanation": "h-o-t is hot."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'pin' has short i.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "p-i-n.",
+              "explanation": "Yes."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "b-i-g makes…",
+              "options": [
+                {
+                  "text": "big",
+                  "correct": true
+                },
+                {
+                  "text": "bag",
+                  "correct": false
+                }
+              ],
+              "hint": "Blend.",
+              "explanation": "b-i-g is big."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'pot' has short i.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "p-o-t.",
+              "explanation": "Pot has short o."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Middle letter of 'dog': ___",
+              "answer": "o",
+              "hint": "d _ g.",
+              "explanation": "o."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Write a word that rhymes with 'pot'.",
+              "answer": "hot",
+              "accept": ["dot", "cot", "lot", "not", "got", "rot"],
+              "hint": "Change the first letter.",
+              "explanation": "hot, dot, cot, lot…"
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which rhymes with 'pig'?",
+              "options": [
+                {
+                  "text": "big",
+                  "correct": true
+                },
+                {
+                  "text": "bag",
+                  "correct": false
+                },
+                {
+                  "text": "bog",
+                  "correct": false
+                }
+              ],
+              "hint": "Ends -ig.",
+              "explanation": "Big ends in -ig."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Change o in 'hot' to i. The new word is…",
+              "options": [
+                {
+                  "text": "hit",
+                  "correct": true
+                },
+                {
+                  "text": "hat",
+                  "correct": false
+                },
+                {
+                  "text": "hut",
+                  "correct": false
+                }
+              ],
+              "hint": "h-i-t.",
+              "explanation": "h-i-t is hit."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which letter changes 'sit' into 'sat'?",
+              "answer": "a",
+              "hint": "Middle letter.",
+              "explanation": "Change i to a."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which group has only short o words?",
+              "options": [
+                {
+                  "text": "hot, pot, dog",
+                  "correct": true
+                },
+                {
+                  "text": "hot, pin, dog",
+                  "correct": false
+                }
+              ],
+              "hint": "Pin has i.",
+              "explanation": "hot, pot, dog all have short o."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Mridang (English, Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Mridang (English, Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

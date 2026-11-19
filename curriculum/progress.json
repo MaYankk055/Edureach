@@ -3,12 +3,16 @@
   "updated": "2026-11-19",
   "order": "Classes 1–2, then 3–5, 6–8, 9–10, 11–12; one class + one subject per batch",
   "planned_chapters": 634,
-  "done_count": 11,
+  "done_count": 15,
   "legacy_count": 57,
-  "pending_count": 566,
+  "pending_count": 562,
   "batches": [
     {
       "batch": "Class 1 Mathematics",
+      "date": "2026-11-19"
+    },
+    {
+      "batch": "Class 1 English",
       "date": "2026-11-19"
     }
   ],
@@ -17,7 +21,9 @@
       "key": "g2-maths-addition-and-subtraction",
       "file": "content/chapters/g2-maths-addition-and-subtraction.json",
       "status": "ai_draft_pending_review",
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36,
       "calc_checks": 30,
@@ -34,7 +40,9 @@
       "key": "g5-evs-plants-and-animals",
       "file": "content/chapters/g5-evs-plants-and-animals.json",
       "status": "ai_draft_pending_review",
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36,
       "calc_checks": 0,
@@ -51,7 +59,9 @@
       "key": "g8-science-force-and-pressure",
       "file": "content/chapters/g8-science-force-and-pressure.json",
       "status": "ai_draft_pending_review",
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36,
       "calc_checks": 14,
@@ -68,7 +78,9 @@
       "key": "g10-maths-quadratic-equations",
       "file": "content/chapters/g10-maths-quadratic-equations.json",
       "status": "ai_draft_pending_review",
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36,
       "calc_checks": 22,
@@ -85,7 +97,9 @@
       "key": "g12-physics-current-electricity",
       "file": "content/chapters/g12-physics-current-electricity.json",
       "status": "ai_draft_pending_review",
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36,
       "calc_checks": 27,
@@ -101,79 +115,137 @@
   ],
   "done": [
     {
+      "key": "g1-english-my-family-and-me",
+      "schema_version": 2,
+      "languages": [
+        "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g1-english-life-around-us",
+      "schema_version": 2,
+      "languages": [
+        "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g1-english-going-places",
+      "schema_version": 2,
+      "languages": [
+        "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
+      "key": "g1-english-stories-and-poems",
+      "schema_version": 2,
+      "languages": [
+        "en"
+      ],
+      "concepts": 3,
+      "questions": 36
+    },
+    {
       "key": "g1-maths-shapes-and-space",
       "schema_version": 2,
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36
     },
     {
       "key": "g1-maths-numbers-1-to-100",
       "schema_version": 2,
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36
     },
     {
       "key": "g1-maths-addition-and-subtraction",
       "schema_version": 2,
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36
     },
     {
       "key": "g1-maths-measurement",
       "schema_version": 2,
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36
     },
     {
       "key": "g1-maths-patterns",
       "schema_version": 2,
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36
     },
     {
       "key": "g1-maths-money-and-time",
       "schema_version": 2,
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36
     },
     {
       "key": "g2-maths-addition-and-subtraction",
       "schema_version": 2,
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36
     },
     {
       "key": "g5-evs-plants-and-animals",
       "schema_version": 2,
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36
     },
     {
       "key": "g8-science-force-and-pressure",
       "schema_version": 2,
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36
     },
     {
       "key": "g10-maths-quadratic-equations",
       "schema_version": 2,
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36
     },
     {
       "key": "g12-physics-current-electricity",
       "schema_version": 2,
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "concepts": 3,
       "questions": 36
     }
@@ -238,10 +310,6 @@
     "g12-physics-electric-charges-fields"
   ],
   "pending": [
-    "g1-english-my-family-and-me",
-    "g1-english-life-around-us",
-    "g1-english-going-places",
-    "g1-english-stories-and-poems",
     "g1-hindi-parivar",
     "g1-hindi-jeev-jantu",
     "g1-hindi-khel-kood",
