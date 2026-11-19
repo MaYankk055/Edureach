@@ -4,6 +4,7 @@ import type { Catalog, ChapterPack } from "@/lib/content/types";
 import { parseServerEnv, type ServerEnv } from "@/lib/env";
 import type { Locale } from "@/lib/i18n/config";
 import { uuidv7 } from "@/lib/ids";
+import { errorName, log } from "@/lib/log";
 import type { AiDeps, AuthCheck, ChatStore, Retriever } from "./handler";
 import { MemoryLimiter, PostgresLimiter, type UsageLimiter } from "./limits";
 import { providerFromEnv } from "./providers";
@@ -92,7 +93,18 @@ const chatStore: ChatStore = {
     }
     const messageId = uuidv7();
     const { error } = await db.from("messages").insert([
-      { id: uuidv7(), chat_id: chatId, role: "user", content_redacted: input.question },
+      // Rows in one insert must carry the same columns: PostgREST fills a column missing from
+      // one row with NULL (not its default), and citations is NOT NULL. That rejected every save.
+      {
+        id: uuidv7(),
+        chat_id: chatId,
+        role: "user",
+        content_redacted: input.question,
+        citations: [],
+        model: null,
+        tokens_in: null,
+        tokens_out: null,
+      },
       {
         id: messageId,
         chat_id: chatId,
@@ -174,6 +186,7 @@ export function aiDeps(origin: string): AiDeps {
     retriever: packRetriever(origin),
     store: chatStore,
     dailyLimit: e.AI_DAILY_LIMIT,
+    onSaveError: (err) => log("error", "ai.save", { error: errorName(err) }),
   };
 }
 

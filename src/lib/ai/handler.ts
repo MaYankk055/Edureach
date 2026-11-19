@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { uuidv7 } from "@/lib/ids";
 import { FillBodySchema, McqBodySchema, SummaryBodySchema } from "@/lib/content/schemas";
 import { LOCALES, type Locale } from "@/lib/i18n/config";
 import { redactPII, safeReply, screenInput, screenOutput, type BlockCategory } from "./guardrails";
@@ -85,6 +86,8 @@ export interface AiDeps {
   retriever: Retriever;
   store: ChatStore;
   dailyLimit: number;
+  /** Called when the exchange could not be stored (the answer is still returned). */
+  onSaveError?: (e: unknown) => void;
 }
 
 // ---------------------------------------------------------------------------
@@ -232,17 +235,24 @@ export async function handleAi(
 
   const answer = redactPII(result.text);
   const usedSources = sources.filter((s) => structured || answer.includes(`[${s.n}]`));
-  const saved = await deps.store.save({
-    profileId: learner.profileId,
-    chatId: req.chatId ?? null,
-    tool: req.tool,
-    question,
-    answer: structured ? JSON.stringify(data) : answer,
-    citations: usedSources,
-    model: result.model,
-    tokensIn: result.tokensIn,
-    tokensOut: result.tokensOut,
-  });
+  // Saving the history must never cost the learner a good answer: if it fails, answer anyway
+  // with fresh ids (a later request with an unknown chatId simply starts a new chat).
+  const saved = await deps.store
+    .save({
+      profileId: learner.profileId,
+      chatId: req.chatId ?? null,
+      tool: req.tool,
+      question,
+      answer: structured ? JSON.stringify(data) : answer,
+      citations: usedSources,
+      model: result.model,
+      tokensIn: result.tokensIn,
+      tokensOut: result.tokensOut,
+    })
+    .catch((e: unknown) => {
+      deps.onSaveError?.(e);
+      return { chatId: req.chatId ?? uuidv7(), messageId: uuidv7() };
+    });
   return {
     status: 200,
     body: {

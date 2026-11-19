@@ -4,6 +4,7 @@ import { CANARY, redactPII, safeReply, screenInput, screenOutput } from "./guard
 import { handleAi, type AiDeps, type ChatStore } from "./handler";
 import { BurstLimiter, MemoryLimiter, PostgresLimiter } from "./limits";
 import { systemPrompt, wrapLearner } from "./prompts";
+import { UUID_RE } from "@/lib/ids";
 import { GeminiProvider, MockProvider, modelList } from "./providers";
 import { BENIGN, RED_TEAM } from "./redteam";
 import { buildIndex, passagesFrom, retrieve } from "./retrieve";
@@ -250,6 +251,34 @@ describe("limiters", () => {
     ]);
     now = 1500;
     expect(b.allow("a")).toBe(true);
+  });
+});
+
+describe("saving the exchange", () => {
+  it("still returns the answer when storing it fails", async () => {
+    const errors: unknown[] = [];
+    const { deps: d } = deps({
+      store: {
+        save: async () => {
+          throw new Error("messages: null value in column citations");
+        },
+      },
+      onSaveError: (e) => errors.push(e),
+    });
+    const res = await handleAi(
+      {
+        tool: "tutor",
+        profileId: PROFILE,
+        lang: "en",
+        messages: [{ role: "user", content: "What is a factor?" }],
+      },
+      "good",
+      d,
+    );
+    expect(res.status).toBe(200);
+    expect(res.body.kind).toBe("answer");
+    if (res.body.kind === "answer") expect(res.body.messageId).toMatch(UUID_RE);
+    expect(errors).toHaveLength(1);
   });
 });
 
