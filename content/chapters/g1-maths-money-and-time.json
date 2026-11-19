@@ -4,19 +4,11 @@
   "grade": 1,
   "subject": "maths",
   "number": 6,
-  "title": {
-    "en": "Money and Time",
-    "hi": "पैसे और समय",
-    "gu": "પૈસા અને સમય"
-  },
+  "title": { "en": "Money and Time", "hi": "पैसे और समय", "gu": "પૈસા અને સમય" },
   "ncert_ref": "Joyful Mathematics (Class 1): learning outcomes",
   "source": "ncert-joyful-mathematics",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "version": 1,
   "official_url": "https://ncert.nic.in/textbook.php",
@@ -29,67 +21,27 @@
         "The short hand shows the hour; long hand on 12 means o'clock."
       ],
       "glossary": [
-        {
-          "term": "coin",
-          "meaning": "metal money"
-        },
-        {
-          "term": "note",
-          "meaning": "paper money"
-        },
-        {
-          "term": "week",
-          "meaning": "7 days"
-        },
-        {
-          "term": "o'clock",
-          "meaning": "long hand on 12"
-        }
+        { "term": "coin", "meaning": "metal money" },
+        { "term": "note", "meaning": "paper money" },
+        { "term": "week", "meaning": "7 days" },
+        { "term": "o'clock", "meaning": "long hand on 12" }
       ],
       "flashcards": [
-        {
-          "front": "₹5 + ₹2?",
-          "back": "₹7"
-        },
-        {
-          "front": "Change from ₹10 for ₹2?",
-          "back": "₹8"
-        },
-        {
-          "front": "Days in a week?",
-          "back": "7"
-        },
-        {
-          "front": "After Friday?",
-          "back": "Saturday"
-        },
-        {
-          "front": "Hour hand is…",
-          "back": "the short hand"
-        },
-        {
-          "front": "Long hand on 12 means…",
-          "back": "o'clock"
-        },
-        {
-          "front": "Two ₹5 coins?",
-          "back": "₹10"
-        },
-        {
-          "front": "1 hour after 4 o'clock?",
-          "back": "5 o'clock"
-        }
+        { "front": "₹5 + ₹2?", "back": "₹7" },
+        { "front": "Change from ₹10 for ₹2?", "back": "₹8" },
+        { "front": "Days in a week?", "back": "7" },
+        { "front": "After Friday?", "back": "Saturday" },
+        { "front": "Hour hand is…", "back": "the short hand" },
+        { "front": "Long hand on 12 means…", "back": "o'clock" },
+        { "front": "Two ₹5 coins?", "back": "₹10" },
+        { "front": "1 hour after 4 o'clock?", "back": "5 o'clock" }
       ]
     }
   },
   "concepts": [
     {
       "slug": "g1-maths-coins-notes",
-      "title": {
-        "en": "Coins and notes",
-        "hi": "सिक्के और नोट",
-        "gu": "સિક્કા અને નોટ"
-      },
+      "title": { "en": "Coins and notes", "hi": "सिक्के और नोट", "gu": "સિક્કા અને નોટ" },
       "est_minutes": 8,
       "prerequisites": ["g1-maths-putting-together"],
       "lesson": {
@@ -105,10 +57,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "money",
-                "items": [1, 2, 5, 10]
-              },
+              "visual": { "kind": "money", "items": [1, 2, 5, 10] },
               "alt": "Four coins: one rupee, two rupees, five rupees and ten rupees",
               "caption": "₹1, ₹2, ₹5 and ₹10 coins."
             },
@@ -117,24 +66,14 @@
               "problem": "You have a ₹2 coin and a ₹5 coin. How much money?",
               "steps": ["Add the coins.", "2 + 5."],
               "answer": "₹7",
-              "calc": [
-                {
-                  "expr": "2+5",
-                  "equals": "7"
-                }
-              ]
+              "calc": [{ "expr": "2+5", "equals": "7" }]
             },
             {
               "type": "example",
               "problem": "A pencil costs ₹5. You have ₹10. How much is left?",
               "steps": ["Take away the cost.", "10 − 5."],
               "answer": "₹5",
-              "calc": [
-                {
-                  "expr": "10-5",
-                  "equals": "5"
-                }
-              ]
+              "calc": [{ "expr": "10-5", "equals": "5" }]
             },
             {
               "type": "activity",
@@ -143,18 +82,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "coin",
-              "meaning": "round metal money"
-            },
-            {
-              "term": "note",
-              "meaning": "paper money"
-            },
-            {
-              "term": "₹",
-              "meaning": "the sign for rupees"
-            }
+            { "term": "coin", "meaning": "round metal money" },
+            { "term": "note", "meaning": "paper money" },
+            { "term": "₹", "meaning": "the sign for rupees" }
           ],
           "common_mistakes": [
             "Counting the number of coins instead of their value. Three ₹1 coins are ₹3, not 'three coins of ₹5'.",
@@ -171,12 +101,7 @@
           "level": 1,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "1+1",
-              "equals": "2"
-            }
-          ],
+          "calc": [{ "expr": "1+1", "equals": "2" }],
           "body": {
             "en": {
               "stem": "₹1 + ₹1 = ₹___",
@@ -193,12 +118,7 @@
           "level": 2,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "5+2",
-              "equals": "7"
-            }
-          ],
+          "calc": [{ "expr": "5+2", "equals": "7" }],
           "body": {
             "en": {
               "stem": "₹5 + ₹2 = ₹___",
@@ -215,12 +135,7 @@
           "level": 2,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "10-2",
-              "equals": "8"
-            }
-          ],
+          "calc": [{ "expr": "10-2", "equals": "8" }],
           "body": {
             "en": {
               "stem": "You have ₹10. A toffee costs ₹2. You have ₹___ left.",
@@ -241,14 +156,8 @@
             "en": {
               "stem": "₹ means rupees.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "The money sign.",
               "explanation": "₹ is the rupee sign."
@@ -265,14 +174,8 @@
             "en": {
               "stem": "Which is paper money?",
               "options": [
-                {
-                  "text": "A note",
-                  "correct": true
-                },
-                {
-                  "text": "A coin",
-                  "correct": false
-                }
+                { "text": "A note", "correct": true },
+                { "text": "A coin", "correct": false }
               ],
               "hint": "It can fold.",
               "explanation": "Notes are paper."
@@ -289,14 +192,8 @@
             "en": {
               "stem": "Which coin is worth more?",
               "options": [
-                {
-                  "text": "₹10",
-                  "correct": true
-                },
-                {
-                  "text": "₹1",
-                  "correct": false
-                }
+                { "text": "₹10", "correct": true },
+                { "text": "₹1", "correct": false }
               ],
               "hint": "Look at the number.",
               "explanation": "₹10 is more than ₹1."
@@ -309,12 +206,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "5+5",
-              "equals": "10"
-            }
-          ],
+          "calc": [{ "expr": "5+5", "equals": "10" }],
           "body": {
             "en": {
               "stem": "Two ₹5 coins make ₹___",
@@ -330,12 +222,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "3+5",
-              "equals": "8"
-            }
-          ],
+          "calc": [{ "expr": "3+5", "equals": "8" }],
           "body": {
             "en": {
               "stem": "A banana costs ₹3 and an apple ₹5. How much for both?",
@@ -356,14 +243,8 @@
             "en": {
               "stem": "Three ₹1 coins are worth ₹3.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Add their values.",
               "explanation": "1 + 1 + 1 = 3."
@@ -376,12 +257,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "10+5+2",
-              "equals": "17"
-            }
-          ],
+          "calc": [{ "expr": "10+5+2", "equals": "17" }],
           "body": {
             "en": {
               "stem": "₹10 + ₹5 + ₹2 = ₹___",
@@ -401,18 +277,9 @@
             "en": {
               "stem": "Which makes ₹10?",
               "options": [
-                {
-                  "text": "₹5 + ₹5",
-                  "correct": true
-                },
-                {
-                  "text": "₹2 + ₹5",
-                  "correct": false
-                },
-                {
-                  "text": "₹1 + ₹5",
-                  "correct": false
-                }
+                { "text": "₹5 + ₹5", "correct": true },
+                { "text": "₹2 + ₹5", "correct": false },
+                { "text": "₹1 + ₹5", "correct": false }
               ],
               "hint": "Add each pair.",
               "explanation": "5 + 5 = 10."
@@ -425,12 +292,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "20-15",
-              "equals": "5"
-            }
-          ],
+          "calc": [{ "expr": "20-15", "equals": "5" }],
           "body": {
             "en": {
               "stem": "A ball costs ₹15. You pay with a ₹20 note. How much change?",
@@ -451,7 +313,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "c67fe8a9b7a28a85"
+        }
+      }
     },
     {
       "slug": "g1-maths-day-week",
@@ -484,10 +353,7 @@
               "answer": "Wednesday",
               "no_calc": "ordering days"
             },
-            {
-              "type": "tip",
-              "text": "Sing the days as a song. The order stays in your head."
-            },
+            { "type": "tip", "text": "Sing the days as a song. The order stays in your head." },
             {
               "type": "activity",
               "title": "My day",
@@ -495,18 +361,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "morning",
-              "meaning": "the start of the day"
-            },
-            {
-              "term": "week",
-              "meaning": "7 days"
-            },
-            {
-              "term": "tomorrow",
-              "meaning": "the day after today"
-            }
+            { "term": "morning", "meaning": "the start of the day" },
+            { "term": "week", "meaning": "7 days" },
+            { "term": "tomorrow", "meaning": "the day after today" }
           ],
           "common_mistakes": [
             "Mixing up yesterday and tomorrow. Yesterday is before today; tomorrow is after.",
@@ -527,14 +384,8 @@
             "en": {
               "stem": "We sleep at…",
               "options": [
-                {
-                  "text": "night",
-                  "correct": true
-                },
-                {
-                  "text": "noon",
-                  "correct": false
-                }
+                { "text": "night", "correct": true },
+                { "text": "noon", "correct": false }
               ],
               "hint": "It is dark.",
               "explanation": "We sleep at night."
@@ -570,14 +421,8 @@
             "en": {
               "stem": "Today is Friday. Tomorrow is…",
               "options": [
-                {
-                  "text": "Saturday",
-                  "correct": true
-                },
-                {
-                  "text": "Thursday",
-                  "correct": false
-                }
+                { "text": "Saturday", "correct": true },
+                { "text": "Thursday", "correct": false }
               ],
               "hint": "The next day.",
               "explanation": "Saturday comes after Friday."
@@ -595,14 +440,8 @@
             "en": {
               "stem": "The sun rises in the morning.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Early in the day.",
               "explanation": "Mornings start with sunrise."
@@ -619,14 +458,8 @@
             "en": {
               "stem": "Which day comes after Monday?",
               "options": [
-                {
-                  "text": "Tuesday",
-                  "correct": true
-                },
-                {
-                  "text": "Sunday",
-                  "correct": false
-                }
+                { "text": "Tuesday", "correct": true },
+                { "text": "Sunday", "correct": false }
               ],
               "hint": "Sing the days.",
               "explanation": "Tuesday is after Monday."
@@ -644,14 +477,8 @@
             "en": {
               "stem": "We eat dinner in the morning.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Dinner is late.",
               "explanation": "We eat dinner at night."
@@ -668,14 +495,8 @@
             "en": {
               "stem": "Today is Wednesday. Yesterday was…",
               "options": [
-                {
-                  "text": "Tuesday",
-                  "correct": true
-                },
-                {
-                  "text": "Thursday",
-                  "correct": false
-                }
+                { "text": "Tuesday", "correct": true },
+                { "text": "Thursday", "correct": false }
               ],
               "hint": "The day before.",
               "explanation": "Tuesday was yesterday."
@@ -707,14 +528,8 @@
             "en": {
               "stem": "Which happens first in the day?",
               "options": [
-                {
-                  "text": "Waking up",
-                  "correct": true
-                },
-                {
-                  "text": "Going to bed",
-                  "correct": false
-                }
+                { "text": "Waking up", "correct": true },
+                { "text": "Going to bed", "correct": false }
               ],
               "hint": "Morning first.",
               "explanation": "We wake up first."
@@ -727,12 +542,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "7-6",
-              "equals": "1"
-            }
-          ],
+          "calc": [{ "expr": "7-6", "equals": "1" }],
           "body": {
             "en": {
               "stem": "School is 6 days a week. Holiday days in a week: ___",
@@ -752,18 +562,9 @@
             "en": {
               "stem": "The haat comes every Thursday. If today is Thursday, the next haat is in…",
               "options": [
-                {
-                  "text": "7 days",
-                  "correct": true
-                },
-                {
-                  "text": "1 day",
-                  "correct": false
-                },
-                {
-                  "text": "2 days",
-                  "correct": false
-                }
+                { "text": "7 days", "correct": true },
+                { "text": "1 day", "correct": false },
+                { "text": "2 days", "correct": false }
               ],
               "hint": "Once a week.",
               "explanation": "Next Thursday is 7 days away."
@@ -796,15 +597,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "7dc447b3b536ddfc"
+        }
+      }
     },
     {
       "slug": "g1-maths-clock-hours",
-      "title": {
-        "en": "Telling time in hours",
-        "hi": "घड़ी में घंटे देखना",
-        "gu": "ઘડિયાળમાં કલાક જોવા"
-      },
+      "title": { "en": "Telling time in hours", "hi": "घड़ी में घंटे देखना", "gu": "ઘડિયાળમાં કલાક જોવા" },
       "est_minutes": 8,
       "prerequisites": ["g1-maths-count-to-20"],
       "lesson": {
@@ -820,11 +624,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "clock",
-                "hour": 3,
-                "minute": 0
-              },
+              "visual": { "kind": "clock", "hour": 3, "minute": 0 },
               "alt": "A clock face with the short hand on 3 and the long hand on 12",
               "caption": "3 o'clock"
             },
@@ -849,18 +649,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "short hand",
-              "meaning": "shows the hour"
-            },
-            {
-              "term": "long hand",
-              "meaning": "shows the minutes"
-            },
-            {
-              "term": "o'clock",
-              "meaning": "when the long hand is on 12"
-            }
+            { "term": "short hand", "meaning": "shows the hour" },
+            { "term": "long hand", "meaning": "shows the minutes" },
+            { "term": "o'clock", "meaning": "when the long hand is on 12" }
           ],
           "common_mistakes": [
             "Reading the long hand as the hour.",
@@ -881,14 +672,8 @@
             "en": {
               "stem": "Which hand shows the hour?",
               "options": [
-                {
-                  "text": "The short hand",
-                  "correct": true
-                },
-                {
-                  "text": "The long hand",
-                  "correct": false
-                }
+                { "text": "The short hand", "correct": true },
+                { "text": "The long hand", "correct": false }
               ],
               "hint": "It is the small one.",
               "explanation": "The short hand shows the hour."
@@ -923,18 +708,9 @@
             "en": {
               "stem": "For 'o'clock', the long hand points to…",
               "options": [
-                {
-                  "text": "12",
-                  "correct": true
-                },
-                {
-                  "text": "6",
-                  "correct": false
-                },
-                {
-                  "text": "1",
-                  "correct": false
-                }
+                { "text": "12", "correct": true },
+                { "text": "6", "correct": false },
+                { "text": "1", "correct": false }
               ],
               "hint": "Top of the clock.",
               "explanation": "Long hand on 12 means o'clock."
@@ -952,14 +728,8 @@
             "en": {
               "stem": "A clock has two hands.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Short and long.",
               "explanation": "A clock has a short and a long hand."
@@ -976,18 +746,9 @@
             "en": {
               "stem": "How many numbers are on a clock face?",
               "options": [
-                {
-                  "text": "12",
-                  "correct": true
-                },
-                {
-                  "text": "10",
-                  "correct": false
-                },
-                {
-                  "text": "24",
-                  "correct": false
-                }
+                { "text": "12", "correct": true },
+                { "text": "10", "correct": false },
+                { "text": "24", "correct": false }
               ],
               "hint": "Count 1 to …",
               "explanation": "A clock shows 1 to 12."
@@ -1005,14 +766,8 @@
             "en": {
               "stem": "The long hand shows the hour.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Which is the hour hand?",
               "explanation": "The short hand shows the hour."
@@ -1061,14 +816,8 @@
             "en": {
               "stem": "One hour after 4 o'clock is…",
               "options": [
-                {
-                  "text": "5 o'clock",
-                  "correct": true
-                },
-                {
-                  "text": "3 o'clock",
-                  "correct": false
-                }
+                { "text": "5 o'clock", "correct": true },
+                { "text": "3 o'clock", "correct": false }
               ],
               "hint": "Count on one.",
               "explanation": "4 + 1 = 5."
@@ -1081,12 +830,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "6-4",
-              "equals": "2"
-            }
-          ],
+          "calc": [{ "expr": "6-4", "equals": "2" }],
           "body": {
             "en": {
               "stem": "Play starts at 4 o'clock and ends at 6 o'clock. Play lasts ___ hours.",
@@ -1106,18 +850,9 @@
             "en": {
               "stem": "The bus leaves at 8 o'clock. It is 7 o'clock. How long to wait?",
               "options": [
-                {
-                  "text": "1 hour",
-                  "correct": true
-                },
-                {
-                  "text": "8 hours",
-                  "correct": false
-                },
-                {
-                  "text": "15 hours",
-                  "correct": false
-                }
+                { "text": "1 hour", "correct": true },
+                { "text": "8 hours", "correct": false },
+                { "text": "15 hours", "correct": false }
               ],
               "hint": "8 − 7.",
               "explanation": "8 − 7 = 1 hour."
@@ -1130,12 +865,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "12-9",
-              "equals": "3"
-            }
-          ],
+          "calc": [{ "expr": "12-9", "equals": "3" }],
           "body": {
             "en": {
               "stem": "You go to sleep at 9 o'clock at night. How many hours is it until 12 o'clock midnight?",
@@ -1156,7 +886,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "a4e5fdb11b98b8e8"
+        }
+      }
     }
   ]
 }

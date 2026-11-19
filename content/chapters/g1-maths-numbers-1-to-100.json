@@ -4,19 +4,11 @@
   "grade": 1,
   "subject": "maths",
   "number": 2,
-  "title": {
-    "en": "Numbers 1 to 100",
-    "hi": "1 से 100 तक की संख्याएँ",
-    "gu": "1 થી 100 સુધીની સંખ્યાઓ"
-  },
+  "title": { "en": "Numbers 1 to 100", "hi": "1 से 100 तक की संख्याएँ", "gu": "1 થી 100 સુધીની સંખ્યાઓ" },
   "ncert_ref": "Joyful Mathematics (Class 1): learning outcomes",
   "source": "ncert-joyful-mathematics",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "version": 1,
   "official_url": "https://ncert.nic.in/textbook.php",
@@ -29,63 +21,26 @@
         "Compare tens first, then ones."
       ],
       "glossary": [
-        {
-          "term": "tens",
-          "meaning": "groups of ten"
-        },
-        {
-          "term": "ones",
-          "meaning": "single things"
-        },
-        {
-          "term": "hundred",
-          "meaning": "10 tens"
-        }
+        { "term": "tens", "meaning": "groups of ten" },
+        { "term": "ones", "meaning": "single things" },
+        { "term": "hundred", "meaning": "10 tens" }
       ],
       "flashcards": [
-        {
-          "front": "After 19?",
-          "back": "20"
-        },
-        {
-          "front": "4 tens and 2 ones?",
-          "back": "42"
-        },
-        {
-          "front": "Tens in 100?",
-          "back": "10"
-        },
-        {
-          "front": "Bigger: 46 or 64?",
-          "back": "64"
-        },
-        {
-          "front": "One less than 60?",
-          "back": "59"
-        },
-        {
-          "front": "Count in tens after 30?",
-          "back": "40"
-        },
-        {
-          "front": "Between 70 and 72?",
-          "back": "71"
-        },
-        {
-          "front": "Biggest with 2 and 8?",
-          "back": "82"
-        }
+        { "front": "After 19?", "back": "20" },
+        { "front": "4 tens and 2 ones?", "back": "42" },
+        { "front": "Tens in 100?", "back": "10" },
+        { "front": "Bigger: 46 or 64?", "back": "64" },
+        { "front": "One less than 60?", "back": "59" },
+        { "front": "Count in tens after 30?", "back": "40" },
+        { "front": "Between 70 and 72?", "back": "71" },
+        { "front": "Biggest with 2 and 8?", "back": "82" }
       ]
     }
   },
   "concepts": [
     {
       "slug": "g1-maths-count-to-20",
-      "title": {
-        "en": "Counting to 20",
-        "hi": "20 तक गिनती",
-        "gu": "20 સુધી ગણતરી"
-      },
+      "title": { "en": "Counting to 20", "hi": "20 तक गिनती", "gu": "20 સુધી ગણતરી" },
       "est_minutes": 8,
       "prerequisites": ["g1-maths-counting-to-nine"],
       "lesson": {
@@ -98,11 +53,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "count",
-                "groups": [10, 4],
-                "shape": "dot"
-              },
+              "visual": { "kind": "count", "groups": [10, 4], "shape": "dot" },
               "alt": "Ten dots and four more dots",
               "caption": "10 and 4 more make 14."
             },
@@ -116,24 +67,14 @@
               "problem": "Count the dots: one full ten and 4 more.",
               "steps": ["Ten is 10.", "Count on: 11, 12, 13, 14."],
               "answer": "14 dots",
-              "calc": [
-                {
-                  "expr": "10 + 4",
-                  "equals": "14"
-                }
-              ]
+              "calc": [{ "expr": "10 + 4", "equals": "14" }]
             },
             {
               "type": "example",
               "problem": "What comes just after 17?",
               "steps": ["Count: 16, 17, 18."],
               "answer": "18",
-              "calc": [
-                {
-                  "expr": "17 + 1",
-                  "equals": "18"
-                }
-              ]
+              "calc": [{ "expr": "17 + 1", "equals": "18" }]
             },
             {
               "type": "activity",
@@ -142,14 +83,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "count",
-              "meaning": "say numbers in order to find how many"
-            },
-            {
-              "term": "ten",
-              "meaning": "a group of 10"
-            }
+            { "term": "count", "meaning": "say numbers in order to find how many" },
+            { "term": "ten", "meaning": "a group of 10" }
           ],
           "common_mistakes": [
             "Touching one thing twice while counting.",
@@ -166,12 +101,7 @@
           "level": 1,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "7+1",
-              "equals": "8"
-            }
-          ],
+          "calc": [{ "expr": "7+1", "equals": "8" }],
           "body": {
             "en": {
               "stem": "5, 6, 7, ___",
@@ -192,18 +122,9 @@
             "en": {
               "stem": "Which number is 1 ten and 3 ones?",
               "options": [
-                {
-                  "text": "13",
-                  "correct": true
-                },
-                {
-                  "text": "31",
-                  "correct": false
-                },
-                {
-                  "text": "4",
-                  "correct": false
-                }
+                { "text": "13", "correct": true },
+                { "text": "31", "correct": false },
+                { "text": "4", "correct": false }
               ],
               "hint": "Ten and three more.",
               "explanation": "10 + 3 = 13."
@@ -217,12 +138,7 @@
           "level": 2,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "20-1",
-              "equals": "19"
-            }
-          ],
+          "calc": [{ "expr": "20-1", "equals": "19" }],
           "body": {
             "en": {
               "stem": "What comes just before 20? ___",
@@ -238,12 +154,7 @@
           "difficulty": 0.3,
           "level": 1,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "12+1",
-              "equals": "13"
-            }
-          ],
+          "calc": [{ "expr": "12+1", "equals": "13" }],
           "body": {
             "en": {
               "stem": "10, 11, 12, ___",
@@ -264,14 +175,8 @@
             "en": {
               "stem": "15 comes after 14.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Count 13, 14, …",
               "explanation": "14, then 15."
@@ -288,14 +193,8 @@
             "en": {
               "stem": "Which is bigger?",
               "options": [
-                {
-                  "text": "18",
-                  "correct": true
-                },
-                {
-                  "text": "8",
-                  "correct": false
-                }
+                { "text": "18", "correct": true },
+                { "text": "8", "correct": false }
               ],
               "hint": "18 has a ten.",
               "explanation": "18 is bigger than 8."
@@ -308,12 +207,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "10+6",
-              "equals": "16"
-            }
-          ],
+          "calc": [{ "expr": "10+6", "equals": "16" }],
           "body": {
             "en": {
               "stem": "Ten and 6 more make ___",
@@ -329,12 +223,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "5+5",
-              "equals": "10"
-            }
-          ],
+          "calc": [{ "expr": "5+5", "equals": "10" }],
           "body": {
             "en": {
               "stem": "How many fingers on two hands?",
@@ -354,14 +243,8 @@
             "en": {
               "stem": "In 17, the 1 means…",
               "options": [
-                {
-                  "text": "1 ten",
-                  "correct": true
-                },
-                {
-                  "text": "1 one",
-                  "correct": false
-                }
+                { "text": "1 ten", "correct": true },
+                { "text": "1 one", "correct": false }
               ],
               "hint": "The left digit.",
               "explanation": "17 is 1 ten and 7 ones."
@@ -374,12 +257,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "16+2",
-              "equals": "18"
-            }
-          ],
+          "calc": [{ "expr": "16+2", "equals": "18" }],
           "body": {
             "en": {
               "stem": "12, 14, 16, ___ (count in twos)",
@@ -399,18 +277,9 @@
             "en": {
               "stem": "Which number is between 11 and 13?",
               "options": [
-                {
-                  "text": "12",
-                  "correct": true
-                },
-                {
-                  "text": "14",
-                  "correct": false
-                },
-                {
-                  "text": "10",
-                  "correct": false
-                }
+                { "text": "12", "correct": true },
+                { "text": "14", "correct": false },
+                { "text": "10", "correct": false }
               ],
               "hint": "Count 11, …, 13.",
               "explanation": "11, 12, 13."
@@ -423,12 +292,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "20-10",
-              "equals": "10"
-            }
-          ],
+          "calc": [{ "expr": "20-10", "equals": "10" }],
           "body": {
             "en": {
               "stem": "There are 20 children. 10 sit in one row. How many sit in the other row?",
@@ -449,7 +313,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "eb5539afc38b4e4a"
+        }
+      }
     },
     {
       "slug": "g1-maths-tens-to-100",
@@ -470,11 +341,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "count",
-                "groups": [10, 10, 10, 5],
-                "shape": "square"
-              },
+              "visual": { "kind": "count", "groups": [10, 10, 10, 5], "shape": "square" },
               "alt": "Three groups of ten squares and five more",
               "caption": "3 tens and 5 ones make 35."
             },
@@ -488,24 +355,14 @@
               "problem": "How much is 4 tens and 2 ones?",
               "steps": ["4 tens is 40.", "40 and 2 more is 42."],
               "answer": "42",
-              "calc": [
-                {
-                  "expr": "4*10 + 2",
-                  "equals": "42"
-                }
-              ]
+              "calc": [{ "expr": "4*10 + 2", "equals": "42" }]
             },
             {
               "type": "example",
               "problem": "How many tens make 100?",
               "steps": ["Count in tens: 10, 20 … 100.", "That is 10 counts."],
               "answer": "10 tens",
-              "calc": [
-                {
-                  "expr": "100/10",
-                  "equals": "10"
-                }
-              ]
+              "calc": [{ "expr": "100/10", "equals": "10" }]
             },
             {
               "type": "activity",
@@ -514,18 +371,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "tens",
-              "meaning": "groups of ten"
-            },
-            {
-              "term": "ones",
-              "meaning": "single things"
-            },
-            {
-              "term": "hundred",
-              "meaning": "10 tens, written 100"
-            }
+            { "term": "tens", "meaning": "groups of ten" },
+            { "term": "ones", "meaning": "single things" },
+            { "term": "hundred", "meaning": "10 tens, written 100" }
           ],
           "common_mistakes": [
             "Writing 'forty-two' as 402. It is 4 tens and 2 ones: 42.",
@@ -542,12 +390,7 @@
           "level": 1,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "30+10",
-              "equals": "40"
-            }
-          ],
+          "calc": [{ "expr": "30+10", "equals": "40" }],
           "body": {
             "en": {
               "stem": "10, 20, 30, ___",
@@ -564,12 +407,7 @@
           "level": 2,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "6*10+3",
-              "equals": "63"
-            }
-          ],
+          "calc": [{ "expr": "6*10+3", "equals": "63" }],
           "body": {
             "en": {
               "stem": "6 tens and 3 ones = ___",
@@ -590,18 +428,9 @@
             "en": {
               "stem": "How many tens are in 100?",
               "options": [
-                {
-                  "text": "10",
-                  "correct": true
-                },
-                {
-                  "text": "100",
-                  "correct": false
-                },
-                {
-                  "text": "1",
-                  "correct": false
-                }
+                { "text": "10", "correct": true },
+                { "text": "100", "correct": false },
+                { "text": "1", "correct": false }
               ],
               "hint": "Count in tens.",
               "explanation": "100 is 10 tens."
@@ -614,12 +443,7 @@
           "difficulty": 0.3,
           "level": 1,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "60+10",
-              "equals": "70"
-            }
-          ],
+          "calc": [{ "expr": "60+10", "equals": "70" }],
           "body": {
             "en": {
               "stem": "50, 60, ___",
@@ -640,14 +464,8 @@
             "en": {
               "stem": "100 comes after 99.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Count 98, 99, …",
               "explanation": "After 99 comes 100."
@@ -664,18 +482,9 @@
             "en": {
               "stem": "Which is 2 tens?",
               "options": [
-                {
-                  "text": "20",
-                  "correct": true
-                },
-                {
-                  "text": "12",
-                  "correct": false
-                },
-                {
-                  "text": "2",
-                  "correct": false
-                }
+                { "text": "20", "correct": true },
+                { "text": "12", "correct": false },
+                { "text": "2", "correct": false }
               ],
               "hint": "Ten and ten.",
               "explanation": "2 tens = 20."
@@ -708,14 +517,8 @@
             "en": {
               "stem": "Which is bigger?",
               "options": [
-                {
-                  "text": "71",
-                  "correct": true
-                },
-                {
-                  "text": "17",
-                  "correct": false
-                }
+                { "text": "71", "correct": true },
+                { "text": "17", "correct": false }
               ],
               "hint": "Compare tens.",
               "explanation": "71 has 7 tens; 17 has 1 ten."
@@ -728,12 +531,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "9*10",
-              "equals": "90"
-            }
-          ],
+          "calc": [{ "expr": "9*10", "equals": "90" }],
           "body": {
             "en": {
               "stem": "Write the number: 9 tens and 0 ones.",
@@ -749,12 +547,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "79+1",
-              "equals": "80"
-            }
-          ],
+          "calc": [{ "expr": "79+1", "equals": "80" }],
           "body": {
             "en": {
               "stem": "What comes just after 79? ___",
@@ -774,18 +567,9 @@
             "en": {
               "stem": "Asha has 3 bundles of 10 sticks and 4 loose sticks. How many sticks?",
               "options": [
-                {
-                  "text": "34",
-                  "correct": true
-                },
-                {
-                  "text": "43",
-                  "correct": false
-                },
-                {
-                  "text": "7",
-                  "correct": false
-                }
+                { "text": "34", "correct": true },
+                { "text": "43", "correct": false },
+                { "text": "7", "correct": false }
               ],
               "hint": "Tens first.",
               "explanation": "30 + 4 = 34."
@@ -798,12 +582,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "100-10",
-              "equals": "90"
-            }
-          ],
+          "calc": [{ "expr": "100-10", "equals": "90" }],
           "body": {
             "en": {
               "stem": "100 − 10 = ___ (count back one ten)",
@@ -824,15 +603,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "f15dca940bb7de23"
+        }
+      }
     },
     {
       "slug": "g1-maths-compare-order",
-      "title": {
-        "en": "More, less and order",
-        "hi": "ज़्यादा, कम और क्रम",
-        "gu": "વધારે, ઓછું અને ક્રમ"
-      },
+      "title": { "en": "More, less and order", "hi": "ज़्यादा, कम और क्रम", "gu": "વધારે, ઓછું અને ક્રમ" },
       "est_minutes": 8,
       "prerequisites": ["g1-maths-tens-to-100"],
       "lesson": {
@@ -848,12 +630,7 @@
               "problem": "Which is more: 46 or 64?",
               "steps": ["46 has 4 tens. 64 has 6 tens.", "6 tens is more."],
               "answer": "64 is more.",
-              "calc": [
-                {
-                  "expr": "64 - 46",
-                  "equals": "18"
-                }
-              ]
+              "calc": [{ "expr": "64 - 46", "equals": "18" }]
             },
             {
               "type": "example",
@@ -862,10 +639,7 @@
               "answer": "12, 35, 50",
               "no_calc": "ordering"
             },
-            {
-              "type": "tip",
-              "text": "Same tens? Then look at the ones. 47 is more than 42."
-            },
+            { "type": "tip", "text": "Same tens? Then look at the ones. 47 is more than 42." },
             {
               "type": "activity",
               "title": "Number cards",
@@ -873,18 +647,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "more",
-              "meaning": "bigger in number"
-            },
-            {
-              "term": "less",
-              "meaning": "smaller in number"
-            },
-            {
-              "term": "order",
-              "meaning": "arrange from small to big or big to small"
-            }
+            { "term": "more", "meaning": "bigger in number" },
+            { "term": "less", "meaning": "smaller in number" },
+            { "term": "order", "meaning": "arrange from small to big or big to small" }
           ],
           "common_mistakes": [
             "Looking at the ones first. Always compare the tens first.",
@@ -905,14 +670,8 @@
             "en": {
               "stem": "Which is more?",
               "options": [
-                {
-                  "text": "53",
-                  "correct": true
-                },
-                {
-                  "text": "35",
-                  "correct": false
-                }
+                { "text": "53", "correct": true },
+                { "text": "35", "correct": false }
               ],
               "hint": "Compare tens.",
               "explanation": "53 has 5 tens."
@@ -930,14 +689,8 @@
             "en": {
               "stem": "Which is less?",
               "options": [
-                {
-                  "text": "42",
-                  "correct": true
-                },
-                {
-                  "text": "47",
-                  "correct": false
-                }
+                { "text": "42", "correct": true },
+                { "text": "47", "correct": false }
               ],
               "hint": "Same tens. Look at ones.",
               "explanation": "2 is less than 7, so 42 is less."
@@ -955,18 +708,9 @@
             "en": {
               "stem": "Smallest to biggest:",
               "options": [
-                {
-                  "text": "9, 19, 90",
-                  "correct": true
-                },
-                {
-                  "text": "19, 9, 90",
-                  "correct": false
-                },
-                {
-                  "text": "90, 19, 9",
-                  "correct": false
-                }
+                { "text": "9, 19, 90", "correct": true },
+                { "text": "19, 9, 90", "correct": false },
+                { "text": "90, 19, 9", "correct": false }
               ],
               "hint": "Count the tens.",
               "explanation": "9, then 19, then 90."
@@ -984,14 +728,8 @@
             "en": {
               "stem": "20 is more than 12.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Compare tens.",
               "explanation": "2 tens is more than 1 ten."
@@ -1008,18 +746,9 @@
             "en": {
               "stem": "Which is the biggest?",
               "options": [
-                {
-                  "text": "100",
-                  "correct": true
-                },
-                {
-                  "text": "99",
-                  "correct": false
-                },
-                {
-                  "text": "10",
-                  "correct": false
-                }
+                { "text": "100", "correct": true },
+                { "text": "99", "correct": false },
+                { "text": "10", "correct": false }
               ],
               "hint": "Count to 100.",
               "explanation": "100 is the biggest."
@@ -1037,14 +766,8 @@
             "en": {
               "stem": "9 is more than 19.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "19 has a ten.",
               "explanation": "19 is more than 9."
@@ -1057,12 +780,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "39+1",
-              "equals": "40"
-            }
-          ],
+          "calc": [{ "expr": "39+1", "equals": "40" }],
           "body": {
             "en": {
               "stem": "One more than 39 is ___",
@@ -1078,12 +796,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "60-1",
-              "equals": "59"
-            }
-          ],
+          "calc": [{ "expr": "60-1", "equals": "59" }],
           "body": {
             "en": {
               "stem": "One less than 60 is ___",
@@ -1103,18 +816,9 @@
             "en": {
               "stem": "Which number is between 70 and 72?",
               "options": [
-                {
-                  "text": "71",
-                  "correct": true
-                },
-                {
-                  "text": "73",
-                  "correct": false
-                },
-                {
-                  "text": "17",
-                  "correct": false
-                }
+                { "text": "71", "correct": true },
+                { "text": "73", "correct": false },
+                { "text": "17", "correct": false }
               ],
               "hint": "Count 70, …, 72.",
               "explanation": "70, 71, 72."
@@ -1147,14 +851,8 @@
             "en": {
               "stem": "Meena has 45 beads; Lata has 54. Who has more?",
               "options": [
-                {
-                  "text": "Lata",
-                  "correct": true
-                },
-                {
-                  "text": "Meena",
-                  "correct": false
-                }
+                { "text": "Lata", "correct": true },
+                { "text": "Meena", "correct": false }
               ],
               "hint": "Compare tens.",
               "explanation": "54 has 5 tens."
@@ -1188,7 +886,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "bd14bbdac34c24f6"
+        }
+      }
     }
   ]
 }

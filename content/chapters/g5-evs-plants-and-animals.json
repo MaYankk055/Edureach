@@ -4,19 +4,11 @@
   "grade": 5,
   "subject": "evs",
   "number": 2,
-  "title": {
-    "en": "Plants and Animals",
-    "hi": "पौधे और जानवर",
-    "gu": "છોડ અને પ્રાણીઓ"
-  },
+  "title": { "en": "Plants and Animals", "hi": "पौधे और जानवर", "gu": "છોડ અને પ્રાણીઓ" },
   "ncert_ref": "Our Wondrous World (Class 5): plants and animals (theme)",
   "source": "ncert-our-wondrous-world",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "version": 1,
   "official_url": "https://ncert.nic.in/textbook.php",
@@ -32,60 +24,21 @@
         "Bees pollinate flowers; birds, wind and water spread seeds."
       ],
       "glossary": [
-        {
-          "term": "habitat",
-          "meaning": "the natural home of a living thing"
-        },
-        {
-          "term": "photosynthesis",
-          "meaning": "how leaves make food using sunlight"
-        },
-        {
-          "term": "pollination",
-          "meaning": "carrying pollen from flower to flower"
-        },
-        {
-          "term": "food chain",
-          "meaning": "who eats whom, starting with a plant"
-        }
+        { "term": "habitat", "meaning": "the natural home of a living thing" },
+        { "term": "photosynthesis", "meaning": "how leaves make food using sunlight" },
+        { "term": "pollination", "meaning": "carrying pollen from flower to flower" },
+        { "term": "food chain", "meaning": "who eats whom, starting with a plant" }
       ],
       "flashcards": [
-        {
-          "front": "Which part makes food?",
-          "back": "The leaf"
-        },
-        {
-          "front": "Which part takes in water?",
-          "back": "The root"
-        },
-        {
-          "front": "What does a fish breathe with?",
-          "back": "Gills"
-        },
-        {
-          "front": "Why does a camel have broad feet?",
-          "back": "So it doesn't sink in sand"
-        },
-        {
-          "front": "A food chain starts with…",
-          "back": "a green plant"
-        },
-        {
-          "front": "Grass → goat → ?",
-          "back": "Tiger"
-        },
-        {
-          "front": "What do bees carry?",
-          "back": "Pollen"
-        },
-        {
-          "front": "Name two things that spread seeds.",
-          "back": "Birds and wind"
-        },
-        {
-          "front": "What three things does a habitat give?",
-          "back": "Food, water and shelter"
-        }
+        { "front": "Which part makes food?", "back": "The leaf" },
+        { "front": "Which part takes in water?", "back": "The root" },
+        { "front": "What does a fish breathe with?", "back": "Gills" },
+        { "front": "Why does a camel have broad feet?", "back": "So it doesn't sink in sand" },
+        { "front": "A food chain starts with…", "back": "a green plant" },
+        { "front": "Grass → goat → ?", "back": "Tiger" },
+        { "front": "What do bees carry?", "back": "Pollen" },
+        { "front": "Name two things that spread seeds.", "back": "Birds and wind" },
+        { "front": "What three things does a habitat give?", "back": "Food, water and shelter" }
       ]
     }
   },
@@ -180,18 +133,9 @@
             "en": {
               "stem": "Which part of a plant makes its food?",
               "options": [
-                {
-                  "text": "Root",
-                  "correct": false
-                },
-                {
-                  "text": "Leaf",
-                  "correct": true
-                },
-                {
-                  "text": "Seed",
-                  "correct": false
-                }
+                { "text": "Root", "correct": false },
+                { "text": "Leaf", "correct": true },
+                { "text": "Seed", "correct": false }
               ],
               "hint": "It is green and flat.",
               "explanation": "Green leaves make food using sunlight."
@@ -210,14 +154,8 @@
             "en": {
               "stem": "Roots take in water from the soil.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Think of where water is.",
               "explanation": "Roots take in water and minerals from the soil."
@@ -235,18 +173,9 @@
             "en": {
               "stem": "What does the stem do?",
               "options": [
-                {
-                  "text": "It makes seeds",
-                  "correct": false
-                },
-                {
-                  "text": "It carries water and holds the plant up",
-                  "correct": true
-                },
-                {
-                  "text": "It catches insects",
-                  "correct": false
-                }
+                { "text": "It makes seeds", "correct": false },
+                { "text": "It carries water and holds the plant up", "correct": true },
+                { "text": "It catches insects", "correct": false }
               ],
               "hint": "Think of a straw.",
               "explanation": "The stem holds the plant up and carries water and food."
@@ -279,18 +208,9 @@
             "en": {
               "stem": "Which part grows into a new plant?",
               "options": [
-                {
-                  "text": "Seed",
-                  "correct": true
-                },
-                {
-                  "text": "Leaf",
-                  "correct": false
-                },
-                {
-                  "text": "Stem",
-                  "correct": false
-                }
+                { "text": "Seed", "correct": true },
+                { "text": "Leaf", "correct": false },
+                { "text": "Stem", "correct": false }
               ],
               "hint": "It is often inside a fruit.",
               "explanation": "A seed can grow into a new plant."
@@ -308,14 +228,8 @@
             "en": {
               "stem": "A carrot is a root.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Where does a carrot grow?",
               "explanation": "A carrot grows under the soil. It is a root that stores food."
@@ -332,18 +246,9 @@
             "en": {
               "stem": "Which gas do leaves take from the air to make food?",
               "options": [
-                {
-                  "text": "Oxygen",
-                  "correct": false
-                },
-                {
-                  "text": "Carbon dioxide",
-                  "correct": true
-                },
-                {
-                  "text": "Nitrogen",
-                  "correct": false
-                }
+                { "text": "Oxygen", "correct": false },
+                { "text": "Carbon dioxide", "correct": true },
+                { "text": "Nitrogen", "correct": false }
               ],
               "hint": "We breathe this gas out.",
               "explanation": "Leaves use carbon dioxide from the air."
@@ -377,14 +282,8 @@
             "en": {
               "stem": "Plants take their food ready-made from the soil.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Where is food made?",
               "explanation": "Plants make food in their leaves. From soil they take water and minerals."
@@ -401,18 +300,9 @@
             "en": {
               "stem": "A plant kept in a dark room turns pale. Which job stopped working?",
               "options": [
-                {
-                  "text": "Taking in water",
-                  "correct": false
-                },
-                {
-                  "text": "Making food in leaves",
-                  "correct": true
-                },
-                {
-                  "text": "Holding the plant up",
-                  "correct": false
-                }
+                { "text": "Taking in water", "correct": false },
+                { "text": "Making food in leaves", "correct": true },
+                { "text": "Holding the plant up", "correct": false }
               ],
               "hint": "What needs light?",
               "explanation": "Without sunlight, leaves cannot make food."
@@ -445,18 +335,9 @@
             "en": {
               "stem": "Why are leaves usually green?",
               "options": [
-                {
-                  "text": "They have a green colour that catches sunlight",
-                  "correct": true
-                },
-                {
-                  "text": "They are painted by rain",
-                  "correct": false
-                },
-                {
-                  "text": "Green leaves are young",
-                  "correct": false
-                }
+                { "text": "They have a green colour that catches sunlight", "correct": true },
+                { "text": "They are painted by rain", "correct": false },
+                { "text": "Green leaves are young", "correct": false }
               ],
               "hint": "Think about food making.",
               "explanation": "The green colour in leaves catches sunlight to make food."
@@ -482,15 +363,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "18b72c3b670ef5d2"
+        }
+      }
     },
     {
       "slug": "g5-evs-animal-homes",
-      "title": {
-        "en": "Where animals live",
-        "hi": "जानवर कहाँ रहते हैं",
-        "gu": "પ્રાણીઓ ક્યાં રહે છે"
-      },
+      "title": { "en": "Where animals live", "hi": "जानवर कहाँ रहते हैं", "gu": "પ્રાણીઓ ક્યાં રહે છે" },
       "est_minutes": 10,
       "prerequisites": [],
       "lesson": {
@@ -532,18 +416,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "habitat",
-              "meaning": "the natural home of an animal or plant"
-            },
-            {
-              "term": "gills",
-              "meaning": "body parts a fish uses to breathe in water"
-            },
-            {
-              "term": "shelter",
-              "meaning": "a safe place to rest and hide"
-            }
+            { "term": "habitat", "meaning": "the natural home of an animal or plant" },
+            { "term": "gills", "meaning": "body parts a fish uses to breathe in water" },
+            { "term": "shelter", "meaning": "a safe place to rest and hide" }
           ],
           "common_mistakes": [
             "Thinking all birds live in trees. Ducks live near water and many birds nest on the ground.",
@@ -564,18 +439,9 @@
             "en": {
               "stem": "What is a habitat?",
               "options": [
-                {
-                  "text": "The home of an animal",
-                  "correct": true
-                },
-                {
-                  "text": "A kind of food",
-                  "correct": false
-                },
-                {
-                  "text": "A bird's song",
-                  "correct": false
-                }
+                { "text": "The home of an animal", "correct": true },
+                { "text": "A kind of food", "correct": false },
+                { "text": "A bird's song", "correct": false }
               ],
               "hint": "Think of a home.",
               "explanation": "A habitat is the place where an animal lives."
@@ -610,14 +476,8 @@
             "en": {
               "stem": "A camel's broad feet help it walk on sand.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Soft sand and big feet.",
               "explanation": "Broad feet spread the weight so they don't sink."
@@ -634,18 +494,9 @@
             "en": {
               "stem": "Which animal lives in the sea?",
               "options": [
-                {
-                  "text": "Camel",
-                  "correct": false
-                },
-                {
-                  "text": "Dolphin",
-                  "correct": true
-                },
-                {
-                  "text": "Cow",
-                  "correct": false
-                }
+                { "text": "Camel", "correct": false },
+                { "text": "Dolphin", "correct": true },
+                { "text": "Cow", "correct": false }
               ],
               "hint": "It swims.",
               "explanation": "Dolphins live in the sea."
@@ -663,14 +514,8 @@
             "en": {
               "stem": "A frog can live both in water and on land.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Think of a pond in the rains.",
               "explanation": "Frogs live in water and on land."
@@ -703,18 +548,9 @@
             "en": {
               "stem": "Why do fish have fins?",
               "options": [
-                {
-                  "text": "To swim",
-                  "correct": true
-                },
-                {
-                  "text": "To eat",
-                  "correct": false
-                },
-                {
-                  "text": "To see",
-                  "correct": false
-                }
+                { "text": "To swim", "correct": true },
+                { "text": "To eat", "correct": false },
+                { "text": "To see", "correct": false }
               ],
               "hint": "Think of moving in water.",
               "explanation": "Fins help fish swim and steer."
@@ -748,14 +584,8 @@
             "en": {
               "stem": "All birds live in trees.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Think of ducks.",
               "explanation": "Ducks live near water; some birds nest on the ground."
@@ -772,18 +602,9 @@
             "en": {
               "stem": "A new animal has thick fur and lives where it snows. Which body part helps it most?",
               "options": [
-                {
-                  "text": "Thick fur",
-                  "correct": true
-                },
-                {
-                  "text": "Gills",
-                  "correct": false
-                },
-                {
-                  "text": "Thin skin",
-                  "correct": false
-                }
+                { "text": "Thick fur", "correct": true },
+                { "text": "Gills", "correct": false },
+                { "text": "Thin skin", "correct": false }
               ],
               "hint": "Snow is very cold.",
               "explanation": "Thick fur keeps it warm in the cold."
@@ -816,18 +637,9 @@
             "en": {
               "stem": "In a village, where would you most likely find frogs in the monsoon?",
               "options": [
-                {
-                  "text": "In wet fields and ponds",
-                  "correct": true
-                },
-                {
-                  "text": "On the roof",
-                  "correct": false
-                },
-                {
-                  "text": "Inside a cupboard",
-                  "correct": false
-                }
+                { "text": "In wet fields and ponds", "correct": true },
+                { "text": "On the roof", "correct": false },
+                { "text": "Inside a cupboard", "correct": false }
               ],
               "hint": "Frogs like water.",
               "explanation": "Wet fields and ponds suit frogs."
@@ -853,7 +665,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "e905dc3b250e87eb"
+        }
+      }
     },
     {
       "slug": "g5-evs-living-together",
@@ -912,14 +731,8 @@
               "term": "food chain",
               "meaning": "a list showing who eats whom, starting with a plant"
             },
-            {
-              "term": "pollen",
-              "meaning": "fine dust in flowers needed to make seeds"
-            },
-            {
-              "term": "pollination",
-              "meaning": "carrying pollen from flower to flower"
-            }
+            { "term": "pollen", "meaning": "fine dust in flowers needed to make seeds" },
+            { "term": "pollination", "meaning": "carrying pollen from flower to flower" }
           ],
           "common_mistakes": [
             "Starting a food chain with an animal. Every food chain starts with a plant.",
@@ -940,18 +753,9 @@
             "en": {
               "stem": "Every food chain starts with…",
               "options": [
-                {
-                  "text": "a plant",
-                  "correct": true
-                },
-                {
-                  "text": "a lion",
-                  "correct": false
-                },
-                {
-                  "text": "a bird",
-                  "correct": false
-                }
+                { "text": "a plant", "correct": true },
+                { "text": "a lion", "correct": false },
+                { "text": "a bird", "correct": false }
               ],
               "hint": "Who makes food from sunlight?",
               "explanation": "Food chains start with green plants."
@@ -985,18 +789,9 @@
             "en": {
               "stem": "Which is a correct food chain?",
               "options": [
-                {
-                  "text": "Tiger → grass → deer",
-                  "correct": false
-                },
-                {
-                  "text": "Grass → deer → tiger",
-                  "correct": true
-                },
-                {
-                  "text": "Deer → tiger → grass",
-                  "correct": false
-                }
+                { "text": "Tiger → grass → deer", "correct": false },
+                { "text": "Grass → deer → tiger", "correct": true },
+                { "text": "Deer → tiger → grass", "correct": false }
               ],
               "hint": "Start with the plant.",
               "explanation": "Grass is eaten by deer; deer is eaten by tiger."
@@ -1014,14 +809,8 @@
             "en": {
               "stem": "Animals can make their own food from sunlight.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Who makes food?",
               "explanation": "Only green plants make food from sunlight."
@@ -1038,18 +827,9 @@
             "en": {
               "stem": "Which animal helps flowers make seeds?",
               "options": [
-                {
-                  "text": "Bee",
-                  "correct": true
-                },
-                {
-                  "text": "Snake",
-                  "correct": false
-                },
-                {
-                  "text": "Fish",
-                  "correct": false
-                }
+                { "text": "Bee", "correct": true },
+                { "text": "Snake", "correct": false },
+                { "text": "Fish", "correct": false }
               ],
               "hint": "It visits flowers.",
               "explanation": "Bees pollinate flowers."
@@ -1083,14 +863,8 @@
             "en": {
               "stem": "Birds help spread seeds by eating fruits.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Where do the seeds go?",
               "explanation": "Birds drop seeds far away, so new plants grow."
@@ -1123,18 +897,9 @@
             "en": {
               "stem": "Pollination helps a flower to…",
               "options": [
-                {
-                  "text": "make seeds",
-                  "correct": true
-                },
-                {
-                  "text": "change colour",
-                  "correct": false
-                },
-                {
-                  "text": "grow roots",
-                  "correct": false
-                }
+                { "text": "make seeds", "correct": true },
+                { "text": "change colour", "correct": false },
+                { "text": "grow roots", "correct": false }
               ],
               "hint": "What comes after the flower?",
               "explanation": "Pollination helps flowers make seeds and fruits."
@@ -1151,18 +916,9 @@
             "en": {
               "stem": "If all the frogs in a field disappear, insects in the field will most likely…",
               "options": [
-                {
-                  "text": "increase",
-                  "correct": true
-                },
-                {
-                  "text": "disappear too",
-                  "correct": false
-                },
-                {
-                  "text": "stay the same",
-                  "correct": false
-                }
+                { "text": "increase", "correct": true },
+                { "text": "disappear too", "correct": false },
+                { "text": "stay the same", "correct": false }
               ],
               "hint": "Frogs eat insects.",
               "explanation": "With no frogs to eat them, insects increase."
@@ -1196,14 +952,8 @@
             "en": {
               "stem": "Cutting all the trees in a forest affects only the trees.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Who lives in trees?",
               "explanation": "Birds, monkeys and insects lose food and homes too."
@@ -1245,7 +995,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "6a51f522f1c72799"
+        }
+      }
     }
   ]
 }

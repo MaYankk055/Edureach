@@ -4,19 +4,11 @@
   "grade": 1,
   "subject": "english",
   "number": 3,
-  "title": {
-    "en": "Going Places",
-    "hi": "कहीं जाना",
-    "gu": "ક્યાંક જવું"
-  },
+  "title": { "en": "Going Places", "hi": "कहीं जाना", "gu": "ક્યાંક જવું" },
   "ncert_ref": "Mridang (English, Class 1): theme-based learning outcomes",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "version": 1,
   "official_url": "https://ncert.nic.in/textbook.php",
@@ -29,52 +21,19 @@
         "Change one letter to make a new word: hot → hit."
       ],
       "glossary": [
-        {
-          "term": "vehicle",
-          "meaning": "something that carries people or things"
-        },
-        {
-          "term": "action word",
-          "meaning": "a word for something we do"
-        },
-        {
-          "term": "short o",
-          "meaning": "the sound in hot"
-        }
+        { "term": "vehicle", "meaning": "something that carries people or things" },
+        { "term": "action word", "meaning": "a word for something we do" },
+        { "term": "short o", "meaning": "the sound in hot" }
       ],
       "flashcards": [
-        {
-          "front": "Flies in the air?",
-          "back": "aeroplane"
-        },
-        {
-          "front": "Goes on water?",
-          "back": "boat"
-        },
-        {
-          "front": "Runs on rails?",
-          "back": "train"
-        },
-        {
-          "front": "Red light?",
-          "back": "stop"
-        },
-        {
-          "front": "Opposite of stop?",
-          "back": "go"
-        },
-        {
-          "front": "d-o-g?",
-          "back": "dog"
-        },
-        {
-          "front": "p-i-g?",
-          "back": "pig"
-        },
-        {
-          "front": "Rhymes with pot?",
-          "back": "hot"
-        }
+        { "front": "Flies in the air?", "back": "aeroplane" },
+        { "front": "Goes on water?", "back": "boat" },
+        { "front": "Runs on rails?", "back": "train" },
+        { "front": "Red light?", "back": "stop" },
+        { "front": "Opposite of stop?", "back": "go" },
+        { "front": "d-o-g?", "back": "dog" },
+        { "front": "p-i-g?", "back": "pig" },
+        { "front": "Rhymes with pot?", "back": "hot" }
       ]
     }
   },
@@ -127,18 +86,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "bus",
-              "meaning": "a big vehicle for many people"
-            },
-            {
-              "term": "boat",
-              "meaning": "goes on water"
-            },
-            {
-              "term": "aeroplane",
-              "meaning": "flies in the air"
-            }
+            { "term": "bus", "meaning": "a big vehicle for many people" },
+            { "term": "boat", "meaning": "goes on water" },
+            { "term": "aeroplane", "meaning": "flies in the air" }
           ],
           "common_mistakes": ["Thinking a boat can go on a road.", "Writing 'cycle' as 'sycle'."],
           "local_example": "Many children go to school by cycle or by the village bus. Farmers carry sacks to market in a bullock cart."
@@ -156,18 +106,9 @@
             "en": {
               "stem": "Which flies in the air?",
               "options": [
-                {
-                  "text": "aeroplane",
-                  "correct": true
-                },
-                {
-                  "text": "bus",
-                  "correct": false
-                },
-                {
-                  "text": "boat",
-                  "correct": false
-                }
+                { "text": "aeroplane", "correct": true },
+                { "text": "bus", "correct": false },
+                { "text": "boat", "correct": false }
               ],
               "hint": "Look up in the sky.",
               "explanation": "An aeroplane flies."
@@ -185,14 +126,8 @@
             "en": {
               "stem": "Which goes on water?",
               "options": [
-                {
-                  "text": "boat",
-                  "correct": true
-                },
-                {
-                  "text": "car",
-                  "correct": false
-                }
+                { "text": "boat", "correct": true },
+                { "text": "car", "correct": false }
               ],
               "hint": "Rivers and lakes.",
               "explanation": "A boat goes on water."
@@ -227,14 +162,8 @@
             "en": {
               "stem": "A bus goes on the road.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Roads.",
               "explanation": "A bus is a road vehicle."
@@ -251,14 +180,8 @@
             "en": {
               "stem": "Which has two wheels and pedals?",
               "options": [
-                {
-                  "text": "cycle",
-                  "correct": true
-                },
-                {
-                  "text": "bus",
-                  "correct": false
-                }
+                { "text": "cycle", "correct": true },
+                { "text": "bus", "correct": false }
               ],
               "hint": "You pedal it.",
               "explanation": "A cycle has pedals."
@@ -276,14 +199,8 @@
             "en": {
               "stem": "A train can fly.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Rails.",
               "explanation": "A train runs on rails."
@@ -341,14 +258,8 @@
             "en": {
               "stem": "Which is pulled by animals?",
               "options": [
-                {
-                  "text": "bullock cart",
-                  "correct": true
-                },
-                {
-                  "text": "aeroplane",
-                  "correct": false
-                }
+                { "text": "bullock cart", "correct": true },
+                { "text": "aeroplane", "correct": false }
               ],
               "hint": "Bullocks pull it.",
               "explanation": "Bullocks pull a cart."
@@ -365,18 +276,9 @@
             "en": {
               "stem": "Which does NOT go on the road?",
               "options": [
-                {
-                  "text": "boat",
-                  "correct": true
-                },
-                {
-                  "text": "car",
-                  "correct": false
-                },
-                {
-                  "text": "cycle",
-                  "correct": false
-                }
+                { "text": "boat", "correct": true },
+                { "text": "car", "correct": false },
+                { "text": "cycle", "correct": false }
               ],
               "hint": "Water vehicle.",
               "explanation": "A boat goes on water."
@@ -409,18 +311,9 @@
             "en": {
               "stem": "A place is very far, across the sea. The fastest way to go is by…",
               "options": [
-                {
-                  "text": "aeroplane",
-                  "correct": true
-                },
-                {
-                  "text": "cycle",
-                  "correct": false
-                },
-                {
-                  "text": "bullock cart",
-                  "correct": false
-                }
+                { "text": "aeroplane", "correct": true },
+                { "text": "cycle", "correct": false },
+                { "text": "bullock cart", "correct": false }
               ],
               "hint": "Fastest.",
               "explanation": "An aeroplane is fastest."
@@ -438,7 +331,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "1589648035130149"
+        }
+      }
     },
     {
       "slug": "g1-english-action-words",
@@ -482,18 +382,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "walk",
-              "meaning": "move slowly on foot"
-            },
-            {
-              "term": "run",
-              "meaning": "move fast on foot"
-            },
-            {
-              "term": "stop",
-              "meaning": "do not move"
-            }
+            { "term": "walk", "meaning": "move slowly on foot" },
+            { "term": "run", "meaning": "move fast on foot" },
+            { "term": "stop", "meaning": "do not move" }
           ],
           "common_mistakes": [
             "Thinking 'stop' and 'go' mean the same.",
@@ -514,18 +405,9 @@
             "en": {
               "stem": "Which is an action word?",
               "options": [
-                {
-                  "text": "run",
-                  "correct": true
-                },
-                {
-                  "text": "tree",
-                  "correct": false
-                },
-                {
-                  "text": "red",
-                  "correct": false
-                }
+                { "text": "run", "correct": true },
+                { "text": "tree", "correct": false },
+                { "text": "red", "correct": false }
               ],
               "hint": "Something you do.",
               "explanation": "Run is an action."
@@ -543,14 +425,8 @@
             "en": {
               "stem": "Red light means…",
               "options": [
-                {
-                  "text": "stop",
-                  "correct": true
-                },
-                {
-                  "text": "go",
-                  "correct": false
-                }
+                { "text": "stop", "correct": true },
+                { "text": "go", "correct": false }
               ],
               "hint": "Wait.",
               "explanation": "Red means stop."
@@ -584,14 +460,8 @@
             "en": {
               "stem": "'jump' is an action word.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Can you do it?",
               "explanation": "Yes, jump is an action."
@@ -608,14 +478,8 @@
             "en": {
               "stem": "Green light means…",
               "options": [
-                {
-                  "text": "go",
-                  "correct": true
-                },
-                {
-                  "text": "stop",
-                  "correct": false
-                }
+                { "text": "go", "correct": true },
+                { "text": "stop", "correct": false }
               ],
               "hint": "Move.",
               "explanation": "Green means go."
@@ -633,14 +497,8 @@
             "en": {
               "stem": "'chair' is an action word.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Can you do 'chair'?",
               "explanation": "Chair is a thing."
@@ -687,14 +545,8 @@
             "en": {
               "stem": "Which is faster?",
               "options": [
-                {
-                  "text": "run",
-                  "correct": true
-                },
-                {
-                  "text": "walk",
-                  "correct": false
-                }
+                { "text": "run", "correct": true },
+                { "text": "walk", "correct": false }
               ],
               "hint": "Fast feet.",
               "explanation": "Running is faster."
@@ -711,18 +563,9 @@
             "en": {
               "stem": "Which is NOT an action word?",
               "options": [
-                {
-                  "text": "bus",
-                  "correct": true
-                },
-                {
-                  "text": "ride",
-                  "correct": false
-                },
-                {
-                  "text": "jump",
-                  "correct": false
-                }
+                { "text": "bus", "correct": true },
+                { "text": "ride", "correct": false },
+                { "text": "jump", "correct": false }
               ],
               "hint": "A thing.",
               "explanation": "Bus is a thing."
@@ -755,14 +598,8 @@
             "en": {
               "stem": "Which sentence has an action word?",
               "options": [
-                {
-                  "text": "Ravi runs.",
-                  "correct": true
-                },
-                {
-                  "text": "Ravi is tall.",
-                  "correct": false
-                }
+                { "text": "Ravi runs.", "correct": true },
+                { "text": "Ravi is tall.", "correct": false }
               ],
               "hint": "What does Ravi do?",
               "explanation": "Runs is an action."
@@ -780,15 +617,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "ad9a1ac5c224802b"
+        }
+      }
     },
     {
       "slug": "g1-english-short-i-o",
-      "title": {
-        "en": "Short i and o words",
-        "hi": "छोटी i और o ध्वनि",
-        "gu": "ટૂંકા i અને o અવાજ"
-      },
+      "title": { "en": "Short i and o words", "hi": "छोटी i और o ध्वनि", "gu": "ટૂંકા i અને o અવાજ" },
       "est_minutes": 8,
       "prerequisites": ["g1-english-short-a-words"],
       "lesson": {
@@ -827,14 +667,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "short i",
-              "meaning": "the sound in sit"
-            },
-            {
-              "term": "short o",
-              "meaning": "the sound in hot"
-            }
+            { "term": "short i", "meaning": "the sound in sit" },
+            { "term": "short o", "meaning": "the sound in hot" }
           ],
           "common_mistakes": ["Reading 'pin' as 'pen'.", "Mixing up 'pot' and 'pat'."],
           "local_example": "The milk is hot in the pot. The pig sits in the mud. Read the short words in this village scene."
@@ -852,14 +686,8 @@
             "en": {
               "stem": "d-o-g makes…",
               "options": [
-                {
-                  "text": "dog",
-                  "correct": true
-                },
-                {
-                  "text": "dig",
-                  "correct": false
-                }
+                { "text": "dog", "correct": true },
+                { "text": "dig", "correct": false }
               ],
               "hint": "Blend.",
               "explanation": "d-o-g is dog."
@@ -877,14 +705,8 @@
             "en": {
               "stem": "Which has short i?",
               "options": [
-                {
-                  "text": "sit",
-                  "correct": true
-                },
-                {
-                  "text": "sat",
-                  "correct": false
-                }
+                { "text": "sit", "correct": true },
+                { "text": "sat", "correct": false }
               ],
               "hint": "Middle sound.",
               "explanation": "Sit has short i."
@@ -918,14 +740,8 @@
             "en": {
               "stem": "'pin' has short i.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "p-i-n.",
               "explanation": "Yes."
@@ -942,14 +758,8 @@
             "en": {
               "stem": "b-i-g makes…",
               "options": [
-                {
-                  "text": "big",
-                  "correct": true
-                },
-                {
-                  "text": "bag",
-                  "correct": false
-                }
+                { "text": "big", "correct": true },
+                { "text": "bag", "correct": false }
               ],
               "hint": "Blend.",
               "explanation": "b-i-g is big."
@@ -967,14 +777,8 @@
             "en": {
               "stem": "'pot' has short i.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "p-o-t.",
               "explanation": "Pot has short o."
@@ -1022,18 +826,9 @@
             "en": {
               "stem": "Which rhymes with 'pig'?",
               "options": [
-                {
-                  "text": "big",
-                  "correct": true
-                },
-                {
-                  "text": "bag",
-                  "correct": false
-                },
-                {
-                  "text": "bog",
-                  "correct": false
-                }
+                { "text": "big", "correct": true },
+                { "text": "bag", "correct": false },
+                { "text": "bog", "correct": false }
               ],
               "hint": "Ends -ig.",
               "explanation": "Big ends in -ig."
@@ -1050,18 +845,9 @@
             "en": {
               "stem": "Change o in 'hot' to i. The new word is…",
               "options": [
-                {
-                  "text": "hit",
-                  "correct": true
-                },
-                {
-                  "text": "hat",
-                  "correct": false
-                },
-                {
-                  "text": "hut",
-                  "correct": false
-                }
+                { "text": "hit", "correct": true },
+                { "text": "hat", "correct": false },
+                { "text": "hut", "correct": false }
               ],
               "hint": "h-i-t.",
               "explanation": "h-i-t is hit."
@@ -1093,14 +879,8 @@
             "en": {
               "stem": "Which group has only short o words?",
               "options": [
-                {
-                  "text": "hot, pot, dog",
-                  "correct": true
-                },
-                {
-                  "text": "hot, pin, dog",
-                  "correct": false
-                }
+                { "text": "hot, pot, dog", "correct": true },
+                { "text": "hot, pin, dog", "correct": false }
               ],
               "hint": "Pin has i.",
               "explanation": "hot, pot, dog all have short o."
@@ -1118,7 +898,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "cebfd3ebcf474ce6"
+        }
+      }
     }
   ]
 }

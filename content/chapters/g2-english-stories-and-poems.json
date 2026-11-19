@@ -4,19 +4,11 @@
   "grade": 2,
   "subject": "english",
   "number": 4,
-  "title": {
-    "en": "Stories and Poems",
-    "hi": "कहानियाँ और कविताएँ",
-    "gu": "વાર્તાઓ અને કવિતાઓ"
-  },
+  "title": { "en": "Stories and Poems", "hi": "कहानियाँ और कविताएँ", "gu": "વાર્તાઓ અને કવિતાઓ" },
   "ncert_ref": "Mridang (English, Class 2): theme-based learning outcomes",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "primary_lang": "en",
   "version": 1,
@@ -30,52 +22,19 @@
         "Characters' feelings can change in a story."
       ],
       "glossary": [
-        {
-          "term": "fable",
-          "meaning": "old story with a lesson"
-        },
-        {
-          "term": "rhyming pair",
-          "meaning": "words with the same ending sound"
-        },
-        {
-          "term": "feeling",
-          "meaning": "how we feel inside"
-        }
+        { "term": "fable", "meaning": "old story with a lesson" },
+        { "term": "rhyming pair", "meaning": "words with the same ending sound" },
+        { "term": "feeling", "meaning": "how we feel inside" }
       ],
       "flashcards": [
-        {
-          "front": "Kite colour?",
-          "back": "yellow"
-        },
-        {
-          "front": "Rhymes with tree?",
-          "back": "me"
-        },
-        {
-          "front": "Who cut the net?",
-          "back": "the mouse"
-        },
-        {
-          "front": "Lesson of the lion story?",
-          "back": "Small friends can help"
-        },
-        {
-          "front": "Word for afraid?",
-          "back": "scared"
-        },
-        {
-          "front": "A smile shows?",
-          "back": "happy"
-        },
-        {
-          "front": "Who caught the lion?",
-          "back": "hunters"
-        },
-        {
-          "front": "Unexpected gift makes you?",
-          "back": "surprised"
-        }
+        { "front": "Kite colour?", "back": "yellow" },
+        { "front": "Rhymes with tree?", "back": "me" },
+        { "front": "Who cut the net?", "back": "the mouse" },
+        { "front": "Lesson of the lion story?", "back": "Small friends can help" },
+        { "front": "Word for afraid?", "back": "scared" },
+        { "front": "A smile shows?", "back": "happy" },
+        { "front": "Who caught the lion?", "back": "hunters" },
+        { "front": "Unexpected gift makes you?", "back": "surprised" }
       ]
     }
   },
@@ -111,10 +70,7 @@
               "answer": "yellow",
               "no_calc": "reading"
             },
-            {
-              "type": "tip",
-              "text": "Read slowly. Make your voice go up for 'Up, up'."
-            },
+            { "type": "tip", "text": "Read slowly. Make your voice go up for 'Up, up'." },
             {
               "type": "activity",
               "title": "Kite day",
@@ -122,10 +78,7 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "rhyming pair",
-              "meaning": "two words that end with the same sound"
-            }
+            { "term": "rhyming pair", "meaning": "two words that end with the same sound" }
           ],
           "common_mistakes": ["Rushing through the lines.", "Thinking 'tree' and 'kite' rhyme."],
           "local_example": "On Makar Sankranti, the sky is full of kites in many villages and towns."
@@ -143,14 +96,8 @@
             "en": {
               "stem": "What colour is the kite?",
               "options": [
-                {
-                  "text": "yellow",
-                  "correct": true
-                },
-                {
-                  "text": "red",
-                  "correct": false
-                }
+                { "text": "yellow", "correct": true },
+                { "text": "red", "correct": false }
               ],
               "hint": "Line 1.",
               "explanation": "yellow."
@@ -168,14 +115,8 @@
             "en": {
               "stem": "'tree' rhymes with…",
               "options": [
-                {
-                  "text": "me",
-                  "correct": true
-                },
-                {
-                  "text": "kite",
-                  "correct": false
-                }
+                { "text": "me", "correct": true },
+                { "text": "kite", "correct": false }
               ],
               "hint": "Line 3 and 4.",
               "explanation": "me."
@@ -209,14 +150,8 @@
             "en": {
               "stem": "The kite flies over the field.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Line 3.",
               "explanation": "Yes."
@@ -233,14 +168,8 @@
             "en": {
               "stem": "Where does the kite fly?",
               "options": [
-                {
-                  "text": "over the tree",
-                  "correct": true
-                },
-                {
-                  "text": "under the bed",
-                  "correct": false
-                }
+                { "text": "over the tree", "correct": true },
+                { "text": "under the bed", "correct": false }
               ],
               "hint": "Line 3.",
               "explanation": "over the tree."
@@ -258,14 +187,8 @@
             "en": {
               "stem": "'kite' and 'light' rhyme.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "-ite / -ight sound.",
               "explanation": "Yes."
@@ -313,14 +236,8 @@
             "en": {
               "stem": "How does the child feel?",
               "options": [
-                {
-                  "text": "happy",
-                  "correct": true
-                },
-                {
-                  "text": "angry",
-                  "correct": false
-                }
+                { "text": "happy", "correct": true },
+                { "text": "angry", "correct": false }
               ],
               "hint": "Flying a kite.",
               "explanation": "happy."
@@ -337,14 +254,8 @@
             "en": {
               "stem": "Which two lines rhyme with each other?",
               "options": [
-                {
-                  "text": "lines 3 and 4",
-                  "correct": true
-                },
-                {
-                  "text": "lines 1 and 3",
-                  "correct": false
-                }
+                { "text": "lines 3 and 4", "correct": true },
+                { "text": "lines 1 and 3", "correct": false }
               ],
               "hint": "tree, me.",
               "explanation": "lines 3 and 4."
@@ -377,14 +288,8 @@
             "en": {
               "stem": "What does the child want at the end?",
               "options": [
-                {
-                  "text": "the kite to come back",
-                  "correct": true
-                },
-                {
-                  "text": "the kite to fly away",
-                  "correct": false
-                }
+                { "text": "the kite to come back", "correct": true },
+                { "text": "the kite to fly away", "correct": false }
               ],
               "hint": "Last line.",
               "explanation": "To come back."
@@ -402,7 +307,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "60fb38ad56b68069"
+        }
+      }
     },
     {
       "slug": "g2-english-lion-mouse",
@@ -446,18 +358,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "hunter",
-              "meaning": "a person who catches animals"
-            },
-            {
-              "term": "net",
-              "meaning": "a mesh of ropes"
-            },
-            {
-              "term": "free",
-              "meaning": "not caught"
-            }
+            { "term": "hunter", "meaning": "a person who catches animals" },
+            { "term": "net", "meaning": "a mesh of ropes" },
+            { "term": "free", "meaning": "not caught" }
           ],
           "common_mistakes": [
             "Thinking the lion helped the mouse at the end. The mouse helped the lion.",
@@ -478,14 +381,8 @@
             "en": {
               "stem": "Where was the lion sleeping?",
               "options": [
-                {
-                  "text": "under a tree",
-                  "correct": true
-                },
-                {
-                  "text": "in a cave",
-                  "correct": false
-                }
+                { "text": "under a tree", "correct": true },
+                { "text": "in a cave", "correct": false }
               ],
               "hint": "First line.",
               "explanation": "under a tree."
@@ -503,14 +400,8 @@
             "en": {
               "stem": "Who caught the lion?",
               "options": [
-                {
-                  "text": "hunters",
-                  "correct": true
-                },
-                {
-                  "text": "the mouse",
-                  "correct": false
-                }
+                { "text": "hunters", "correct": true },
+                { "text": "the mouse", "correct": false }
               ],
               "hint": "In a net.",
               "explanation": "hunters."
@@ -544,14 +435,8 @@
             "en": {
               "stem": "The lion let the mouse go.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "He laughed.",
               "explanation": "Yes."
@@ -568,14 +453,8 @@
             "en": {
               "stem": "What ran over the lion's face?",
               "options": [
-                {
-                  "text": "a mouse",
-                  "correct": true
-                },
-                {
-                  "text": "a cat",
-                  "correct": false
-                }
+                { "text": "a mouse", "correct": true },
+                { "text": "a cat", "correct": false }
               ],
               "hint": "Little.",
               "explanation": "a mouse."
@@ -593,14 +472,8 @@
             "en": {
               "stem": "The lion helped the mouse cut the net.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Who cut it?",
               "explanation": "The mouse cut the net."
@@ -648,14 +521,8 @@
             "en": {
               "stem": "How did the mouse know the lion was in trouble?",
               "options": [
-                {
-                  "text": "It heard him roar",
-                  "correct": true
-                },
-                {
-                  "text": "It saw the hunters",
-                  "correct": false
-                }
+                { "text": "It heard him roar", "correct": true },
+                { "text": "It saw the hunters", "correct": false }
               ],
               "hint": "Sound.",
               "explanation": "It heard him roar."
@@ -672,14 +539,8 @@
             "en": {
               "stem": "The lesson of the story is…",
               "options": [
-                {
-                  "text": "even small friends can help",
-                  "correct": true
-                },
-                {
-                  "text": "lions are always kind",
-                  "correct": false
-                }
+                { "text": "even small friends can help", "correct": true },
+                { "text": "lions are always kind", "correct": false }
               ],
               "hint": "Mouse helped lion.",
               "explanation": "Small friends can help."
@@ -696,14 +557,8 @@
             "en": {
               "stem": "What happened first?",
               "options": [
-                {
-                  "text": "The lion caught the mouse",
-                  "correct": true
-                },
-                {
-                  "text": "Hunters caught the lion",
-                  "correct": false
-                }
+                { "text": "The lion caught the mouse", "correct": true },
+                { "text": "Hunters caught the lion", "correct": false }
               ],
               "hint": "Order.",
               "explanation": "The lion caught the mouse first."
@@ -745,7 +600,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "0d55365c524dbba0"
+        }
+      }
     },
     {
       "slug": "g2-english-feelings",
@@ -792,18 +654,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "happy",
-              "meaning": "feeling good"
-            },
-            {
-              "term": "scared",
-              "meaning": "afraid"
-            },
-            {
-              "term": "surprised",
-              "meaning": "feeling something unexpected happened"
-            }
+            { "term": "happy", "meaning": "feeling good" },
+            { "term": "scared", "meaning": "afraid" },
+            { "term": "surprised", "meaning": "feeling something unexpected happened" }
           ],
           "common_mistakes": [
             "Thinking only one feeling is allowed in a story. Characters' feelings change."
@@ -823,14 +676,8 @@
             "en": {
               "stem": "A smile shows you are…",
               "options": [
-                {
-                  "text": "happy",
-                  "correct": true
-                },
-                {
-                  "text": "sad",
-                  "correct": false
-                }
+                { "text": "happy", "correct": true },
+                { "text": "sad", "correct": false }
               ],
               "hint": "Good feeling.",
               "explanation": "happy."
@@ -848,14 +695,8 @@
             "en": {
               "stem": "The mouse was caught by the lion. It felt…",
               "options": [
-                {
-                  "text": "scared",
-                  "correct": true
-                },
-                {
-                  "text": "happy",
-                  "correct": false
-                }
+                { "text": "scared", "correct": true },
+                { "text": "happy", "correct": false }
               ],
               "hint": "Afraid.",
               "explanation": "scared."
@@ -890,14 +731,8 @@
             "en": {
               "stem": "'sad' is a feeling.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Feeling.",
               "explanation": "Yes."
@@ -914,14 +749,8 @@
             "en": {
               "stem": "Tears often show…",
               "options": [
-                {
-                  "text": "sadness",
-                  "correct": true
-                },
-                {
-                  "text": "happiness",
-                  "correct": false
-                }
+                { "text": "sadness", "correct": true },
+                { "text": "happiness", "correct": false }
               ],
               "hint": "Crying.",
               "explanation": "sadness."
@@ -939,14 +768,8 @@
             "en": {
               "stem": "'table' is a feeling word.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "It is a thing.",
               "explanation": "No."
@@ -995,14 +818,8 @@
             "en": {
               "stem": "A surprise party makes you…",
               "options": [
-                {
-                  "text": "surprised",
-                  "correct": true
-                },
-                {
-                  "text": "sleepy",
-                  "correct": false
-                }
+                { "text": "surprised", "correct": true },
+                { "text": "sleepy", "correct": false }
               ],
               "hint": "Unexpected.",
               "explanation": "surprised."
@@ -1019,14 +836,8 @@
             "en": {
               "stem": "The lion laughed at the mouse. Later he said thank you. His feeling changed from…",
               "options": [
-                {
-                  "text": "proud to thankful",
-                  "correct": true
-                },
-                {
-                  "text": "sad to angry",
-                  "correct": false
-                }
+                { "text": "proud to thankful", "correct": true },
+                { "text": "sad to angry", "correct": false }
               ],
               "hint": "Before and after.",
               "explanation": "proud to thankful."
@@ -1059,14 +870,8 @@
             "en": {
               "stem": "Which sentence shows 'scared'?",
               "options": [
-                {
-                  "text": "Ravi hid behind his mother when the dog barked.",
-                  "correct": true
-                },
-                {
-                  "text": "Ravi laughed at the joke.",
-                  "correct": false
-                }
+                { "text": "Ravi hid behind his mother when the dog barked.", "correct": true },
+                { "text": "Ravi laughed at the joke.", "correct": false }
               ],
               "hint": "Hiding.",
               "explanation": "The first one."
@@ -1084,7 +889,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "e61452c7724b2cd8"
+        }
+      }
     }
   ]
 }

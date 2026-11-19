@@ -4,19 +4,11 @@
   "grade": 2,
   "subject": "hindi",
   "number": 1,
-  "title": {
-    "en": "Family (Parivar)",
-    "hi": "परिवार",
-    "gu": "કુટુંબ (પરિવાર)"
-  },
+  "title": { "en": "Family (Parivar)", "hi": "परिवार", "gu": "કુટુંબ (પરિવાર)" },
   "ncert_ref": "सारंगी (हिंदी, कक्षा 2): विषय-आधारित सीखने के प्रतिफल",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": {
-    "en": "machine",
-    "hi": "original",
-    "gu": "machine"
-  },
+  "translation": { "en": "machine", "hi": "original", "gu": "machine" },
   "schema_version": 2,
   "primary_lang": "hi",
   "version": 1,
@@ -30,63 +22,26 @@
         "पहले प्रश्न पढ़ो, फिर अनुच्छेद में उत्तर ढूँढो।"
       ],
       "glossary": [
-        {
-          "term": "चाचा",
-          "meaning": "पिता के भाई"
-        },
-        {
-          "term": "मौसी",
-          "meaning": "माँ की बहन"
-        },
-        {
-          "term": "अनुच्छेद",
-          "meaning": "छोटा भाग"
-        }
+        { "term": "चाचा", "meaning": "पिता के भाई" },
+        { "term": "मौसी", "meaning": "माँ की बहन" },
+        { "term": "अनुच्छेद", "meaning": "छोटा भाग" }
       ],
       "flashcards": [
-        {
-          "front": "पिता के भाई?",
-          "back": "चाचा"
-        },
-        {
-          "front": "माँ की बहन?",
-          "back": "मौसी"
-        },
-        {
-          "front": "पिता की बहन?",
-          "back": "बुआ"
-        },
-        {
-          "front": "माँ के भाई?",
-          "back": "मामा"
-        },
-        {
-          "front": "नानी में मात्रा?",
-          "back": "ी"
-        },
-        {
-          "front": "ि कहाँ लिखी जाती है?",
-          "back": "वर्ण से पहले"
-        },
-        {
-          "front": "मीना किसके घर गई?",
-          "back": "मामा के"
-        },
-        {
-          "front": "मामा की पत्नी?",
-          "back": "मामी"
-        }
+        { "front": "पिता के भाई?", "back": "चाचा" },
+        { "front": "माँ की बहन?", "back": "मौसी" },
+        { "front": "पिता की बहन?", "back": "बुआ" },
+        { "front": "माँ के भाई?", "back": "मामा" },
+        { "front": "नानी में मात्रा?", "back": "ी" },
+        { "front": "ि कहाँ लिखी जाती है?", "back": "वर्ण से पहले" },
+        { "front": "मीना किसके घर गई?", "back": "मामा के" },
+        { "front": "मामा की पत्नी?", "back": "मामी" }
       ]
     }
   },
   "concepts": [
     {
       "slug": "g2-hindi-rishte",
-      "title": {
-        "en": "Relatives in Hindi",
-        "hi": "रिश्तेदार",
-        "gu": "સગાંવહાલાં (હિન્દી)"
-      },
+      "title": { "en": "Relatives in Hindi", "hi": "रिश्तेदार", "gu": "સગાંવહાલાં (હિન્દી)" },
       "est_minutes": 7,
       "prerequisites": ["g1-hindi-parivar-shabd"],
       "lesson": {
@@ -111,10 +66,7 @@
               "answer": "बुआ",
               "no_calc": "शब्द पहचान"
             },
-            {
-              "type": "tip",
-              "text": "पिता की ओर: चाचा, बुआ। माँ की ओर: मामा, मौसी।"
-            },
+            { "type": "tip", "text": "पिता की ओर: चाचा, बुआ। माँ की ओर: मामा, मौसी।" },
             {
               "type": "activity",
               "title": "परिवार का पेड़",
@@ -122,22 +74,10 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "चाचा",
-              "meaning": "पिता के भाई"
-            },
-            {
-              "term": "बुआ",
-              "meaning": "पिता की बहन"
-            },
-            {
-              "term": "मामा",
-              "meaning": "माँ के भाई"
-            },
-            {
-              "term": "मौसी",
-              "meaning": "माँ की बहन"
-            }
+            { "term": "चाचा", "meaning": "पिता के भाई" },
+            { "term": "बुआ", "meaning": "पिता की बहन" },
+            { "term": "मामा", "meaning": "माँ के भाई" },
+            { "term": "मौसी", "meaning": "माँ की बहन" }
           ],
           "common_mistakes": ["चाचा और मामा में उलझना। चाचा पिता के भाई, मामा माँ के भाई।"],
           "local_example": "शादी-ब्याह में मामा, मौसी, चाचा, बुआ सब गाँव में इकट्ठा होते हैं।"
@@ -155,14 +95,8 @@
             "hi": {
               "stem": "पिता के भाई कौन हैं?",
               "options": [
-                {
-                  "text": "चाचा",
-                  "correct": true
-                },
-                {
-                  "text": "मामा",
-                  "correct": false
-                }
+                { "text": "चाचा", "correct": true },
+                { "text": "मामा", "correct": false }
               ],
               "hint": "पिता की ओर।",
               "explanation": "चाचा।"
@@ -180,14 +114,8 @@
             "hi": {
               "stem": "माँ की बहन कौन हैं?",
               "options": [
-                {
-                  "text": "मौसी",
-                  "correct": true
-                },
-                {
-                  "text": "बुआ",
-                  "correct": false
-                }
+                { "text": "मौसी", "correct": true },
+                { "text": "बुआ", "correct": false }
               ],
               "hint": "माँ की ओर।",
               "explanation": "मौसी।"
@@ -221,14 +149,8 @@
             "hi": {
               "stem": "पिता की बहन बुआ हैं।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "पिता की ओर।",
               "explanation": "हाँ।"
@@ -245,14 +167,8 @@
             "hi": {
               "stem": "मामा किसके भाई हैं?",
               "options": [
-                {
-                  "text": "माँ के",
-                  "correct": true
-                },
-                {
-                  "text": "पिता के",
-                  "correct": false
-                }
+                { "text": "माँ के", "correct": true },
+                { "text": "पिता के", "correct": false }
               ],
               "hint": "माँ की ओर।",
               "explanation": "माँ के।"
@@ -270,14 +186,8 @@
             "hi": {
               "stem": "चाचा माँ के भाई हैं।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "पिता की ओर।",
               "explanation": "चाचा पिता के भाई हैं।"
@@ -324,14 +234,8 @@
             "hi": {
               "stem": "कौन-सा रिश्ता पिता की ओर का है?",
               "options": [
-                {
-                  "text": "बुआ",
-                  "correct": true
-                },
-                {
-                  "text": "मौसी",
-                  "correct": false
-                }
+                { "text": "बुआ", "correct": true },
+                { "text": "मौसी", "correct": false }
               ],
               "hint": "पिता।",
               "explanation": "बुआ।"
@@ -348,14 +252,8 @@
             "hi": {
               "stem": "मेरे मामा के बेटे मेरे कौन हैं?",
               "options": [
-                {
-                  "text": "ममेरे भाई",
-                  "correct": true
-                },
-                {
-                  "text": "सगे भाई",
-                  "correct": false
-                }
+                { "text": "ममेरे भाई", "correct": true },
+                { "text": "सगे भाई", "correct": false }
               ],
               "hint": "मामा का बेटा।",
               "explanation": "ममेरे भाई।"
@@ -387,14 +285,8 @@
             "hi": {
               "stem": "मामा की पत्नी कौन हैं?",
               "options": [
-                {
-                  "text": "मामी",
-                  "correct": true
-                },
-                {
-                  "text": "मौसी",
-                  "correct": false
-                }
+                { "text": "मामी", "correct": true },
+                { "text": "मौसी", "correct": false }
               ],
               "hint": "मामा + ई।",
               "explanation": "मामी।"
@@ -412,15 +304,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "645c6d7ac44e3355"
+        }
+      }
     },
     {
       "slug": "g2-hindi-i-ii-matra",
-      "title": {
-        "en": "Matras ि and ी",
-        "hi": "ि और ी की मात्रा",
-        "gu": "ि અને ी માત્રા"
-      },
+      "title": { "en": "Matras ि and ी", "hi": "ि और ी की मात्रा", "gu": "ि અને ी માત્રા" },
       "est_minutes": 8,
       "prerequisites": ["g1-hindi-kavita-suraj"],
       "lesson": {
@@ -445,10 +340,7 @@
               "answer": "ि (छोटी इ)",
               "no_calc": "मात्रा पहचान"
             },
-            {
-              "type": "tip",
-              "text": "ि छोटी आवाज़ है, ी लंबी। 'दिन' बोलो, फिर 'दीदी'—फ़र्क़ सुनो।"
-            },
+            { "type": "tip", "text": "ि छोटी आवाज़ है, ी लंबी। 'दिन' बोलो, फिर 'दीदी'—फ़र्क़ सुनो।" },
             {
               "type": "activity",
               "title": "नामों में मात्रा",
@@ -456,14 +348,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "ि",
-              "meaning": "छोटी इ की मात्रा"
-            },
-            {
-              "term": "ी",
-              "meaning": "बड़ी ई की मात्रा"
-            }
+            { "term": "ि", "meaning": "छोटी इ की मात्रा" },
+            { "term": "ी", "meaning": "बड़ी ई की मात्रा" }
           ],
           "common_mistakes": ["ि को वर्ण के बाद लिखना। यह पहले लगती है।", "'दीदी' को 'दिदी' लिखना।"],
           "local_example": "नानी की बकरी को मिठाई नहीं, घास चाहिए! इस वाक्य में ि और ी दोनों हैं।"
@@ -481,14 +367,8 @@
             "hi": {
               "stem": "'नानी' में कौन-सी मात्रा है?",
               "options": [
-                {
-                  "text": "ी",
-                  "correct": true
-                },
-                {
-                  "text": "ि",
-                  "correct": false
-                }
+                { "text": "ी", "correct": true },
+                { "text": "ि", "correct": false }
               ],
               "hint": "लंबी आवाज़।",
               "explanation": "ी।"
@@ -506,14 +386,8 @@
             "hi": {
               "stem": "कौन-सी मात्रा वर्ण से पहले लिखी जाती है?",
               "options": [
-                {
-                  "text": "ि",
-                  "correct": true
-                },
-                {
-                  "text": "ी",
-                  "correct": false
-                }
+                { "text": "ि", "correct": true },
+                { "text": "ी", "correct": false }
               ],
               "hint": "छोटी इ।",
               "explanation": "ि।"
@@ -547,14 +421,8 @@
             "hi": {
               "stem": "'दिन' में ि है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "द + ि।",
               "explanation": "हाँ।"
@@ -571,14 +439,8 @@
             "hi": {
               "stem": "द + ी + द + ी = ?",
               "options": [
-                {
-                  "text": "दीदी",
-                  "correct": true
-                },
-                {
-                  "text": "दिदि",
-                  "correct": false
-                }
+                { "text": "दीदी", "correct": true },
+                { "text": "दिदि", "correct": false }
               ],
               "hint": "लंबी आवाज़।",
               "explanation": "दीदी।"
@@ -596,14 +458,8 @@
             "hi": {
               "stem": "'की' में छोटी इ है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "लंबी।",
               "explanation": "की में बड़ी ई (ी) है।"
@@ -651,14 +507,8 @@
             "hi": {
               "stem": "किस शब्द में ि है?",
               "options": [
-                {
-                  "text": "चिड़िया",
-                  "correct": true
-                },
-                {
-                  "text": "पानी",
-                  "correct": false
-                }
+                { "text": "चिड़िया", "correct": true },
+                { "text": "पानी", "correct": false }
               ],
               "hint": "छोटी इ।",
               "explanation": "चिड़िया।"
@@ -675,14 +525,8 @@
             "hi": {
               "stem": "'पानी' में कौन-सी मात्राएँ हैं?",
               "options": [
-                {
-                  "text": "ा और ी",
-                  "correct": true
-                },
-                {
-                  "text": "ि और ी",
-                  "correct": false
-                }
+                { "text": "ा और ी", "correct": true },
+                { "text": "ि और ी", "correct": false }
               ],
               "hint": "पा + नी।",
               "explanation": "ा और ी।"
@@ -715,14 +559,8 @@
             "hi": {
               "stem": "सही वर्तनी कौन-सी है?",
               "options": [
-                {
-                  "text": "बिल्ली",
-                  "correct": true
-                },
-                {
-                  "text": "बील्ली",
-                  "correct": false
-                }
+                { "text": "बिल्ली", "correct": true },
+                { "text": "बील्ली", "correct": false }
               ],
               "hint": "छोटी आवाज़।",
               "explanation": "बिल्ली।"
@@ -740,7 +578,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "ac29a650e1c980bb"
+        }
+      }
     },
     {
       "slug": "g2-hindi-anuchchhed-mama",
@@ -773,10 +618,7 @@
               "answer": "मीठे आम",
               "no_calc": "पढ़ना"
             },
-            {
-              "type": "tip",
-              "text": "पहले प्रश्न पढ़ो, फिर अनुच्छेद में उसका शब्द ढूँढो।"
-            },
+            { "type": "tip", "text": "पहले प्रश्न पढ़ो, फिर अनुच्छेद में उसका शब्द ढूँढो।" },
             {
               "type": "activity",
               "title": "मेरी यात्रा",
@@ -784,14 +626,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "अनुच्छेद",
-              "meaning": "कुछ वाक्यों का छोटा भाग"
-            },
-            {
-              "term": "आँगन",
-              "meaning": "घर के बीच का खुला हिस्सा"
-            }
+            { "term": "अनुच्छेद", "meaning": "कुछ वाक्यों का छोटा भाग" },
+            { "term": "आँगन", "meaning": "घर के बीच का खुला हिस्सा" }
           ],
           "common_mistakes": ["अनुच्छेद पढ़े बिना उत्तर देना।"],
           "local_example": "गर्मी की छुट्टियों में बच्चे नानी-मामा के गाँव जाते हैं और आम खाते हैं।"
@@ -809,14 +645,8 @@
             "hi": {
               "stem": "मीना कब गई?",
               "options": [
-                {
-                  "text": "रविवार को",
-                  "correct": true
-                },
-                {
-                  "text": "सोमवार को",
-                  "correct": false
-                }
+                { "text": "रविवार को", "correct": true },
+                { "text": "सोमवार को", "correct": false }
               ],
               "hint": "पहली पंक्ति।",
               "explanation": "रविवार को।"
@@ -834,14 +664,8 @@
             "hi": {
               "stem": "आँगन में कौन-सा पेड़ था?",
               "options": [
-                {
-                  "text": "आम",
-                  "correct": true
-                },
-                {
-                  "text": "नीम",
-                  "correct": false
-                }
+                { "text": "आम", "correct": true },
+                { "text": "नीम", "correct": false }
               ],
               "hint": "दूसरी पंक्ति।",
               "explanation": "आम।"
@@ -875,14 +699,8 @@
             "hi": {
               "stem": "मामी ने आम खिलाए।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "तीसरी पंक्ति।",
               "explanation": "हाँ।"
@@ -899,14 +717,8 @@
             "hi": {
               "stem": "मीना कैसी थी?",
               "options": [
-                {
-                  "text": "ख़ुश",
-                  "correct": true
-                },
-                {
-                  "text": "दुखी",
-                  "correct": false
-                }
+                { "text": "ख़ुश", "correct": true },
+                { "text": "दुखी", "correct": false }
               ],
               "hint": "अंतिम पंक्ति।",
               "explanation": "ख़ुश।"
@@ -924,14 +736,8 @@
             "hi": {
               "stem": "मीना नानी के घर गई।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "पहली पंक्ति।",
               "explanation": "मामा के घर।"
@@ -979,14 +785,8 @@
             "hi": {
               "stem": "सब शाम को क्या करने गए?",
               "options": [
-                {
-                  "text": "घूमने",
-                  "correct": true
-                },
-                {
-                  "text": "सोने",
-                  "correct": false
-                }
+                { "text": "घूमने", "correct": true },
+                { "text": "सोने", "correct": false }
               ],
               "hint": "नदी किनारे।",
               "explanation": "घूमने।"
@@ -1003,14 +803,8 @@
             "hi": {
               "stem": "पहले क्या हुआ?",
               "options": [
-                {
-                  "text": "मीना मामा के घर गई",
-                  "correct": true
-                },
-                {
-                  "text": "सब नदी किनारे गए",
-                  "correct": false
-                }
+                { "text": "मीना मामा के घर गई", "correct": true },
+                { "text": "सब नदी किनारे गए", "correct": false }
               ],
               "hint": "क्रम।",
               "explanation": "पहले मामा के घर गई।"
@@ -1044,14 +838,8 @@
             "hi": {
               "stem": "मीना ख़ुश क्यों थी?",
               "options": [
-                {
-                  "text": "उसने मज़ेदार दिन बिताया",
-                  "correct": true
-                },
-                {
-                  "text": "उसे डाँट पड़ी",
-                  "correct": false
-                }
+                { "text": "उसने मज़ेदार दिन बिताया", "correct": true },
+                { "text": "उसे डाँट पड़ी", "correct": false }
               ],
               "hint": "अनुच्छेद देखो।",
               "explanation": "आम खाए और घूमी।"
@@ -1069,7 +857,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "928e9bdd7a686b22"
+        }
+      }
     }
   ]
 }

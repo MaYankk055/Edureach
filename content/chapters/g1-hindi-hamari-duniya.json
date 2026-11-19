@@ -4,19 +4,11 @@
   "grade": 1,
   "subject": "hindi",
   "number": 4,
-  "title": {
-    "en": "Our World (Hamari Duniya)",
-    "hi": "हमारी दुनिया",
-    "gu": "આપણી દુનિયા"
-  },
+  "title": { "en": "Our World (Hamari Duniya)", "hi": "हमारी दुनिया", "gu": "આપણી દુનિયા" },
   "ncert_ref": "सारंगी (हिंदी, कक्षा 1): विषय-आधारित सीखने के प्रतिफल",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": {
-    "en": "machine",
-    "hi": "original",
-    "gu": "machine"
-  },
+  "translation": { "en": "machine", "hi": "original", "gu": "machine" },
   "schema_version": 2,
   "primary_lang": "hi",
   "version": 1,
@@ -30,63 +22,26 @@
         "ा आ की मात्रा है: नाना, काका, राजा।"
       ],
       "glossary": [
-        {
-          "term": "बादल",
-          "meaning": "जिनसे बारिश होती है"
-        },
-        {
-          "term": "रंग",
-          "meaning": "जैसे लाल, हरा"
-        },
-        {
-          "term": "तुक",
-          "meaning": "मिलती ध्वनि"
-        }
+        { "term": "बादल", "meaning": "जिनसे बारिश होती है" },
+        { "term": "रंग", "meaning": "जैसे लाल, हरा" },
+        { "term": "तुक", "meaning": "मिलती ध्वनि" }
       ],
       "flashcards": [
-        {
-          "front": "दिन में क्या चमकता है?",
-          "back": "सूरज"
-        },
-        {
-          "front": "बारिश किससे?",
-          "back": "बादल"
-        },
-        {
-          "front": "टमाटर का रंग?",
-          "back": "लाल"
-        },
-        {
-          "front": "पत्ते का रंग?",
-          "back": "हरा"
-        },
-        {
-          "front": "आया से तुक?",
-          "back": "लाया"
-        },
-        {
-          "front": "र + ा + ज + ा?",
-          "back": "राजा"
-        },
-        {
-          "front": "कविता में कौन गाती है?",
-          "back": "चिड़िया"
-        },
-        {
-          "front": "रात में क्या दिखता है?",
-          "back": "चाँद और तारे"
-        }
+        { "front": "दिन में क्या चमकता है?", "back": "सूरज" },
+        { "front": "बारिश किससे?", "back": "बादल" },
+        { "front": "टमाटर का रंग?", "back": "लाल" },
+        { "front": "पत्ते का रंग?", "back": "हरा" },
+        { "front": "आया से तुक?", "back": "लाया" },
+        { "front": "र + ा + ज + ा?", "back": "राजा" },
+        { "front": "कविता में कौन गाती है?", "back": "चिड़िया" },
+        { "front": "रात में क्या दिखता है?", "back": "चाँद और तारे" }
       ]
     }
   },
   "concepts": [
     {
       "slug": "g1-hindi-aaspaas",
-      "title": {
-        "en": "Things around us",
-        "hi": "हमारे आस-पास",
-        "gu": "આપણી આસપાસ (હિન્દી)"
-      },
+      "title": { "en": "Things around us", "hi": "हमारे आस-पास", "gu": "આપણી આસપાસ (હિન્દી)" },
       "est_minutes": 7,
       "prerequisites": [],
       "lesson": {
@@ -111,10 +66,7 @@
               "answer": "बादलों से",
               "no_calc": "समझ"
             },
-            {
-              "type": "tip",
-              "text": "आसमान की चीज़ें और ज़मीन की चीज़ें अलग-अलग सूची में लिखो।"
-            },
+            { "type": "tip", "text": "आसमान की चीज़ें और ज़मीन की चीज़ें अलग-अलग सूची में लिखो।" },
             {
               "type": "activity",
               "title": "तारे गिनो",
@@ -122,18 +74,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "सूरज",
-              "meaning": "दिन में रोशनी देता है"
-            },
-            {
-              "term": "बादल",
-              "meaning": "जिनसे बारिश होती है"
-            },
-            {
-              "term": "नदी",
-              "meaning": "बहता हुआ पानी"
-            }
+            { "term": "सूरज", "meaning": "दिन में रोशनी देता है" },
+            { "term": "बादल", "meaning": "जिनसे बारिश होती है" },
+            { "term": "नदी", "meaning": "बहता हुआ पानी" }
           ],
           "common_mistakes": ["सोचना कि सूरज रात में भी दिखता है।"],
           "local_example": "बरसात में काले बादल आते हैं, खेतों में पानी भरता है और किसान ख़ुश होते हैं।"
@@ -151,14 +94,8 @@
             "hi": {
               "stem": "दिन में क्या चमकता है?",
               "options": [
-                {
-                  "text": "सूरज",
-                  "correct": true
-                },
-                {
-                  "text": "चाँद",
-                  "correct": false
-                }
+                { "text": "सूरज", "correct": true },
+                { "text": "चाँद", "correct": false }
               ],
               "hint": "बहुत गर्म।",
               "explanation": "सूरज।"
@@ -176,14 +113,8 @@
             "hi": {
               "stem": "बारिश किससे होती है?",
               "options": [
-                {
-                  "text": "बादल",
-                  "correct": true
-                },
-                {
-                  "text": "पेड़",
-                  "correct": false
-                }
+                { "text": "बादल", "correct": true },
+                { "text": "पेड़", "correct": false }
               ],
               "hint": "आसमान में।",
               "explanation": "बादल।"
@@ -218,14 +149,8 @@
             "hi": {
               "stem": "नदी में पानी बहता है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "बहता पानी।",
               "explanation": "हाँ।"
@@ -242,14 +167,8 @@
             "hi": {
               "stem": "कौन ज़मीन पर उगता है?",
               "options": [
-                {
-                  "text": "पेड़",
-                  "correct": true
-                },
-                {
-                  "text": "तारा",
-                  "correct": false
-                }
+                { "text": "पेड़", "correct": true },
+                { "text": "तारा", "correct": false }
               ],
               "hint": "जड़ें।",
               "explanation": "पेड़।"
@@ -267,14 +186,8 @@
             "hi": {
               "stem": "सूरज रात में चमकता है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "रात में अँधेरा।",
               "explanation": "सूरज दिन में चमकता है।"
@@ -322,14 +235,8 @@
             "hi": {
               "stem": "बरसात में किसान क्यों ख़ुश होते हैं?",
               "options": [
-                {
-                  "text": "खेतों को पानी मिलता है",
-                  "correct": true
-                },
-                {
-                  "text": "स्कूल बंद होता है",
-                  "correct": false
-                }
+                { "text": "खेतों को पानी मिलता है", "correct": true },
+                { "text": "स्कूल बंद होता है", "correct": false }
               ],
               "hint": "फ़सल को क्या चाहिए?",
               "explanation": "खेतों को पानी।"
@@ -346,18 +253,9 @@
             "hi": {
               "stem": "कौन-सी चीज़ अलग है?",
               "options": [
-                {
-                  "text": "पत्थर",
-                  "correct": true
-                },
-                {
-                  "text": "सूरज",
-                  "correct": false
-                },
-                {
-                  "text": "चाँद",
-                  "correct": false
-                }
+                { "text": "पत्थर", "correct": true },
+                { "text": "सूरज", "correct": false },
+                { "text": "चाँद", "correct": false }
               ],
               "hint": "आसमान या ज़मीन?",
               "explanation": "पत्थर ज़मीन पर है।"
@@ -391,14 +289,8 @@
             "hi": {
               "stem": "सूरज न हो तो क्या होगा?",
               "options": [
-                {
-                  "text": "रोशनी और गर्मी नहीं मिलेगी",
-                  "correct": true
-                },
-                {
-                  "text": "कुछ नहीं बदलेगा",
-                  "correct": false
-                }
+                { "text": "रोशनी और गर्मी नहीं मिलेगी", "correct": true },
+                { "text": "कुछ नहीं बदलेगा", "correct": false }
               ],
               "hint": "सूरज क्या देता है?",
               "explanation": "सूरज रोशनी और गर्मी देता है।"
@@ -416,15 +308,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "4a4a18a4e438e5e9"
+        }
+      }
     },
     {
       "slug": "g1-hindi-rang",
-      "title": {
-        "en": "Colours in Hindi",
-        "hi": "रंग",
-        "gu": "રંગો (હિન્દી)"
-      },
+      "title": { "en": "Colours in Hindi", "hi": "रंग", "gu": "રંગો (હિન્દી)" },
       "est_minutes": 7,
       "prerequisites": ["g1-hindi-aaspaas"],
       "lesson": {
@@ -449,22 +344,14 @@
               "answer": "सफ़ेद",
               "no_calc": "समझ"
             },
-            {
-              "type": "tip",
-              "text": "हर रंग के लिए घर की एक चीज़ याद रखो।"
-            },
+            { "type": "tip", "text": "हर रंग के लिए घर की एक चीज़ याद रखो।" },
             {
               "type": "activity",
               "title": "रंग ढूँढो",
               "text": "घर में लाल, पीली और हरी एक-एक चीज़ ढूँढो।"
             }
           ],
-          "key_terms": [
-            {
-              "term": "रंग",
-              "meaning": "चीज़ें कैसी दिखती हैं, जैसे लाल या हरा"
-            }
-          ],
+          "key_terms": [{ "term": "रंग", "meaning": "चीज़ें कैसी दिखती हैं, जैसे लाल या हरा" }],
           "common_mistakes": ["पका और कच्चा आम एक रंग का समझना। कच्चा आम हरा, पका पीला होता है।"],
           "local_example": "सरसों के खेत पीले फूलों से भर जाते हैं, और धान के खेत हरे दिखते हैं।"
         }
@@ -481,14 +368,8 @@
             "hi": {
               "stem": "टमाटर का रंग?",
               "options": [
-                {
-                  "text": "लाल",
-                  "correct": true
-                },
-                {
-                  "text": "नीला",
-                  "correct": false
-                }
+                { "text": "लाल", "correct": true },
+                { "text": "नीला", "correct": false }
               ],
               "hint": "पका टमाटर।",
               "explanation": "लाल।"
@@ -506,14 +387,8 @@
             "hi": {
               "stem": "आसमान का रंग?",
               "options": [
-                {
-                  "text": "नीला",
-                  "correct": true
-                },
-                {
-                  "text": "काला",
-                  "correct": false
-                }
+                { "text": "नीला", "correct": true },
+                { "text": "काला", "correct": false }
               ],
               "hint": "दिन में।",
               "explanation": "नीला।"
@@ -547,14 +422,8 @@
             "hi": {
               "stem": "पत्ते हरे होते हैं।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "पेड़।",
               "explanation": "हाँ।"
@@ -571,14 +440,8 @@
             "hi": {
               "stem": "दूध का रंग?",
               "options": [
-                {
-                  "text": "सफ़ेद",
-                  "correct": true
-                },
-                {
-                  "text": "लाल",
-                  "correct": false
-                }
+                { "text": "सफ़ेद", "correct": true },
+                { "text": "लाल", "correct": false }
               ],
               "hint": "गिलास।",
               "explanation": "सफ़ेद।"
@@ -596,14 +459,8 @@
             "hi": {
               "stem": "कोयला सफ़ेद होता है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "रसोई का कोयला।",
               "explanation": "कोयला काला होता है।"
@@ -652,14 +509,8 @@
             "hi": {
               "stem": "कच्चा आम किस रंग का होता है?",
               "options": [
-                {
-                  "text": "हरा",
-                  "correct": true
-                },
-                {
-                  "text": "नीला",
-                  "correct": false
-                }
+                { "text": "हरा", "correct": true },
+                { "text": "नीला", "correct": false }
               ],
               "hint": "पेड़ पर कच्चा।",
               "explanation": "हरा।"
@@ -676,14 +527,8 @@
             "hi": {
               "stem": "कौन-सा जोड़ा ग़लत है?",
               "options": [
-                {
-                  "text": "दूध — काला",
-                  "correct": true
-                },
-                {
-                  "text": "केला — पीला",
-                  "correct": false
-                }
+                { "text": "दूध — काला", "correct": true },
+                { "text": "केला — पीला", "correct": false }
               ],
               "hint": "मिलाकर देखो।",
               "explanation": "दूध सफ़ेद होता है।"
@@ -716,14 +561,8 @@
             "hi": {
               "stem": "पका आम किस रंग का होता है?",
               "options": [
-                {
-                  "text": "पीला",
-                  "correct": true
-                },
-                {
-                  "text": "नीला",
-                  "correct": false
-                }
+                { "text": "पीला", "correct": true },
+                { "text": "नीला", "correct": false }
               ],
               "hint": "मीठा आम।",
               "explanation": "पीला।"
@@ -741,7 +580,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "cdeb62dc8c9ba7da"
+        }
+      }
     },
     {
       "slug": "g1-hindi-kavita-suraj",
@@ -779,25 +625,12 @@
               "answer": "काका",
               "no_calc": "ध्वनि मिलाना"
             },
-            {
-              "type": "activity",
-              "title": "ताली के साथ गाओ",
-              "text": "कविता को ताली बजाकर गाओ।"
-            }
+            { "type": "activity", "title": "ताली के साथ गाओ", "text": "कविता को ताली बजाकर गाओ।" }
           ],
           "key_terms": [
-            {
-              "term": "कविता",
-              "meaning": "छोटी पंक्तियाँ जिनमें अक्सर तुक होती है"
-            },
-            {
-              "term": "तुक",
-              "meaning": "पंक्ति के अंत की मिलती ध्वनि"
-            },
-            {
-              "term": "ा",
-              "meaning": "आ की मात्रा"
-            }
+            { "term": "कविता", "meaning": "छोटी पंक्तियाँ जिनमें अक्सर तुक होती है" },
+            { "term": "तुक", "meaning": "पंक्ति के अंत की मिलती ध्वनि" },
+            { "term": "ा", "meaning": "आ की मात्रा" }
           ],
           "common_mistakes": ["ा की मात्रा को अलग अक्षर समझना। यह वर्ण के साथ जुड़ती है।"],
           "local_example": "गाँव में सुबह सूरज निकलते ही चिड़ियाँ गाती हैं और गायें खेतों की ओर जाती हैं।"
@@ -815,14 +648,8 @@
             "hi": {
               "stem": "कविता में कौन आया?",
               "options": [
-                {
-                  "text": "सूरज",
-                  "correct": true
-                },
-                {
-                  "text": "चाँद",
-                  "correct": false
-                }
+                { "text": "सूरज", "correct": true },
+                { "text": "चाँद", "correct": false }
               ],
               "hint": "पहली पंक्ति।",
               "explanation": "सूरज।"
@@ -840,14 +667,8 @@
             "hi": {
               "stem": "'आया' और ___ में तुक है।",
               "options": [
-                {
-                  "text": "लाया",
-                  "correct": true
-                },
-                {
-                  "text": "पेड़",
-                  "correct": false
-                }
+                { "text": "लाया", "correct": true },
+                { "text": "पेड़", "correct": false }
               ],
               "hint": "पहली पंक्ति।",
               "explanation": "आया–लाया।"
@@ -881,14 +702,8 @@
             "hi": {
               "stem": "कविता में चिड़िया गाती है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "तीसरी पंक्ति।",
               "explanation": "हाँ।"
@@ -905,14 +720,8 @@
             "hi": {
               "stem": "पेड़ों ने क्या किया?",
               "options": [
-                {
-                  "text": "सिर हिलाया",
-                  "correct": true
-                },
-                {
-                  "text": "पानी पिया",
-                  "correct": false
-                }
+                { "text": "सिर हिलाया", "correct": true },
+                { "text": "पानी पिया", "correct": false }
               ],
               "hint": "दूसरी पंक्ति।",
               "explanation": "सिर हिलाया।"
@@ -930,14 +739,8 @@
             "hi": {
               "stem": "'नाना' में ा की मात्रा है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "ना + ना।",
               "explanation": "हाँ।"
@@ -986,14 +789,8 @@
             "hi": {
               "stem": "कविता किस समय की है?",
               "options": [
-                {
-                  "text": "सुबह",
-                  "correct": true
-                },
-                {
-                  "text": "रात",
-                  "correct": false
-                }
+                { "text": "सुबह", "correct": true },
+                { "text": "रात", "correct": false }
               ],
               "hint": "सूरज आया।",
               "explanation": "सुबह।"
@@ -1010,14 +807,8 @@
             "hi": {
               "stem": "कविता में कौन-सा जानवर है?",
               "options": [
-                {
-                  "text": "गाय",
-                  "correct": true
-                },
-                {
-                  "text": "शेर",
-                  "correct": false
-                }
+                { "text": "गाय", "correct": true },
+                { "text": "शेर", "correct": false }
               ],
               "hint": "तीसरी पंक्ति।",
               "explanation": "गाय।"
@@ -1051,18 +842,9 @@
             "hi": {
               "stem": "किस शब्द में ा की मात्रा नहीं है?",
               "options": [
-                {
-                  "text": "घर",
-                  "correct": true
-                },
-                {
-                  "text": "आया",
-                  "correct": false
-                },
-                {
-                  "text": "लाया",
-                  "correct": false
-                }
+                { "text": "घर", "correct": true },
+                { "text": "आया", "correct": false },
+                { "text": "लाया", "correct": false }
               ],
               "hint": "ा खोजो।",
               "explanation": "घर में ा नहीं है।"
@@ -1080,7 +862,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "f542f1ba7f3df8bc"
+        }
+      }
     }
   ]
 }

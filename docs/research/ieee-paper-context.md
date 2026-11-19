@@ -195,7 +195,7 @@ good table.]_
 ### 7.4 Offline delivery and sync (ADR-0018)
 
 - Content as small static packs per chapter and language; the catalog lists pack sizes for the
-  Downloads screen. Total approved content: **172 pack files, ~1.2 MB** (gzip on the wire).
+  Downloads screen. Total approved content: **204 pack files, ~1.8 MB** (gzip on the wire).
 - Downloaded subjects work fully in airplane mode (verified by an end-to-end test).
 - Sync: attempt log uploaded idempotently; server recomputes mastery with the same engine; burst
   limit and 1 KB body cap on the sync endpoint.
@@ -209,17 +209,17 @@ good table.]_
 
 ## 8. Implementation facts
 
-| Item                          | Value                                                                                                                  |
-| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Languages (UI and content)    | English, Hindi, Gujarati (architecture planned for more)                                                               |
-| Code size                     | ~16,400 lines of TypeScript/TSX (excluding tests)                                                                      |
-| Database                      | Supabase Postgres 17, 7 migrations, RLS on all tables                                                                  |
-| Hosting                       | Vercel (hnd1); Supabase (ap-northeast-1); GitHub Actions CI, smoke tests on deploy, weekly encrypted `pg_dump` backups |
-| LLM                           | Google Gemini (free tier) via REST with hedging; Anthropic Claude adapter (optional); mock provider for tests          |
-| Curriculum tree               | 634 planned chapters, Classes 1–12, 72 class–subject pairs                                                             |
-| Content published to learners | 81 topics × 3 languages = 243 lessons, 1,215 questions (AI-reviewed, human spot-check pending)                         |
-| AI drafts awaiting review     | 96 lessons (Classes 1–2 complete; 5 pilot chapters in Classes 2–12)                                                    |
-| Total in database             | 339 lessons, 2,367 questions                                                                                           |
+| Item                          | Value                                                                                                                                    |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Languages (UI and content)    | English, Hindi, Gujarati (architecture planned for more)                                                                                 |
+| Code size                     | ~16,400 lines of TypeScript/TSX (excluding tests)                                                                                        |
+| Database                      | Supabase Postgres 17, 7 migrations, RLS on all tables                                                                                    |
+| Hosting                       | Vercel (hnd1); Supabase (ap-northeast-1); GitHub Actions CI, smoke tests on deploy, weekly encrypted `pg_dump` backups                   |
+| LLM                           | Google Gemini (free tier) via REST with hedging; Anthropic Claude adapter (optional); mock provider for tests                            |
+| Curriculum tree               | 634 planned chapters, Classes 1–12, 72 class–subject pairs                                                                               |
+| Content published to learners | 339 lessons (81 trilingual topics × 3 languages + 96 single-language topics), 2,367 questions; all AI-reviewed, human spot-check pending |
+| Single-language topics        | 96 (Classes 1–2 Maths, English and Hindi, plus 5 pilot chapters in Classes 2–12); Hindi/Gujarati translation is pending                  |
+| Total in database             | 339 lessons, 2,367 questions                                                                                                             |
 
 ## 9. Evaluation results available now
 

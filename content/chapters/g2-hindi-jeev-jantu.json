@@ -4,19 +4,11 @@
   "grade": 2,
   "subject": "hindi",
   "number": 2,
-  "title": {
-    "en": "Animals (Jeev-Jantu)",
-    "hi": "जीव-जंतु",
-    "gu": "જીવ-જંતુ"
-  },
+  "title": { "en": "Animals (Jeev-Jantu)", "hi": "जीव-जंतु", "gu": "જીવ-જંતુ" },
   "ncert_ref": "सारंगी (हिंदी, कक्षा 2): विषय-आधारित सीखने के प्रतिफल",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": {
-    "en": "machine",
-    "hi": "original",
-    "gu": "machine"
-  },
+  "translation": { "en": "machine", "hi": "original", "gu": "machine" },
   "schema_version": 2,
   "primary_lang": "hi",
   "version": 1,
@@ -30,52 +22,19 @@
         "डर लगे तो बड़ों के पास जाओ, जैसे मेमना माँ के पास गया।"
       ],
       "glossary": [
-        {
-          "term": "बछड़ा",
-          "meaning": "गाय का बच्चा"
-        },
-        {
-          "term": "मेमना",
-          "meaning": "बकरी का बच्चा"
-        },
-        {
-          "term": "पात्र",
-          "meaning": "कहानी में आने वाले"
-        }
+        { "term": "बछड़ा", "meaning": "गाय का बच्चा" },
+        { "term": "मेमना", "meaning": "बकरी का बच्चा" },
+        { "term": "पात्र", "meaning": "कहानी में आने वाले" }
       ],
       "flashcards": [
-        {
-          "front": "बकरी का बच्चा?",
-          "back": "मेमना"
-        },
-        {
-          "front": "गाय का बच्चा?",
-          "back": "बछड़ा"
-        },
-        {
-          "front": "कुत्ते का बच्चा?",
-          "back": "पिल्ला"
-        },
-        {
-          "front": "भालू में मात्रा?",
-          "back": "ू"
-        },
-        {
-          "front": "कुत्ता में मात्रा?",
-          "back": "ु"
-        },
-        {
-          "front": "मेमना क्यों डरा?",
-          "back": "बादल गरजे"
-        },
-        {
-          "front": "च + ू + ह + ा?",
-          "back": "चूहा"
-        },
-        {
-          "front": "मुर्गी का बच्चा?",
-          "back": "चूज़ा"
-        }
+        { "front": "बकरी का बच्चा?", "back": "मेमना" },
+        { "front": "गाय का बच्चा?", "back": "बछड़ा" },
+        { "front": "कुत्ते का बच्चा?", "back": "पिल्ला" },
+        { "front": "भालू में मात्रा?", "back": "ू" },
+        { "front": "कुत्ता में मात्रा?", "back": "ु" },
+        { "front": "मेमना क्यों डरा?", "back": "बादल गरजे" },
+        { "front": "च + ू + ह + ा?", "back": "चूहा" },
+        { "front": "मुर्गी का बच्चा?", "back": "चूज़ा" }
       ]
     }
   },
@@ -111,10 +70,7 @@
               "answer": "चूज़ा",
               "no_calc": "शब्द पहचान"
             },
-            {
-              "type": "tip",
-              "text": "जोड़ी बनाकर याद करो: गाय–बछड़ा, बकरी–मेमना।"
-            },
+            { "type": "tip", "text": "जोड़ी बनाकर याद करो: गाय–बछड़ा, बकरी–मेमना।" },
             {
               "type": "activity",
               "title": "बच्चे देखो",
@@ -122,18 +78,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "बछड़ा",
-              "meaning": "गाय का बच्चा"
-            },
-            {
-              "term": "मेमना",
-              "meaning": "बकरी का बच्चा"
-            },
-            {
-              "term": "पिल्ला",
-              "meaning": "कुत्ते का बच्चा"
-            }
+            { "term": "बछड़ा", "meaning": "गाय का बच्चा" },
+            { "term": "मेमना", "meaning": "बकरी का बच्चा" },
+            { "term": "पिल्ला", "meaning": "कुत्ते का बच्चा" }
           ],
           "common_mistakes": ["बछड़ा और मेमना में उलझना।"],
           "local_example": "सुबह गाय के साथ उसका बछड़ा खेतों में जाता है।"
@@ -151,14 +98,8 @@
             "hi": {
               "stem": "बकरी का बच्चा?",
               "options": [
-                {
-                  "text": "मेमना",
-                  "correct": true
-                },
-                {
-                  "text": "पिल्ला",
-                  "correct": false
-                }
+                { "text": "मेमना", "correct": true },
+                { "text": "पिल्ला", "correct": false }
               ],
               "hint": "मैं-मैं।",
               "explanation": "मेमना।"
@@ -176,14 +117,8 @@
             "hi": {
               "stem": "कुत्ते का बच्चा?",
               "options": [
-                {
-                  "text": "पिल्ला",
-                  "correct": true
-                },
-                {
-                  "text": "बछड़ा",
-                  "correct": false
-                }
+                { "text": "पिल्ला", "correct": true },
+                { "text": "बछड़ा", "correct": false }
               ],
               "hint": "भौं-भौं।",
               "explanation": "पिल्ला।"
@@ -218,14 +153,8 @@
             "hi": {
               "stem": "गाय का बच्चा बछड़ा है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "जोड़ी।",
               "explanation": "हाँ।"
@@ -242,14 +171,8 @@
             "hi": {
               "stem": "बछड़ा किसका बच्चा है?",
               "options": [
-                {
-                  "text": "गाय का",
-                  "correct": true
-                },
-                {
-                  "text": "बकरी का",
-                  "correct": false
-                }
+                { "text": "गाय का", "correct": true },
+                { "text": "बकरी का", "correct": false }
               ],
               "hint": "जोड़ी।",
               "explanation": "गाय का।"
@@ -267,14 +190,8 @@
             "hi": {
               "stem": "पिल्ला बकरी का बच्चा है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "कुत्ते का।",
               "explanation": "पिल्ला कुत्ते का बच्चा है।"
@@ -322,14 +239,8 @@
             "hi": {
               "stem": "कौन-सा जोड़ा सही है?",
               "options": [
-                {
-                  "text": "कुत्ता — पिल्ला",
-                  "correct": true
-                },
-                {
-                  "text": "गाय — मेमना",
-                  "correct": false
-                }
+                { "text": "कुत्ता — पिल्ला", "correct": true },
+                { "text": "गाय — मेमना", "correct": false }
               ],
               "hint": "मिलाओ।",
               "explanation": "कुत्ता–पिल्ला।"
@@ -346,14 +257,8 @@
             "hi": {
               "stem": "कौन-सा जोड़ा ग़लत है?",
               "options": [
-                {
-                  "text": "बकरी — बछड़ा",
-                  "correct": true
-                },
-                {
-                  "text": "मुर्गी — चूज़ा",
-                  "correct": false
-                }
+                { "text": "बकरी — बछड़ा", "correct": true },
+                { "text": "मुर्गी — चूज़ा", "correct": false }
               ],
               "hint": "मिलाओ।",
               "explanation": "बकरी का बच्चा मेमना है।"
@@ -386,14 +291,8 @@
             "hi": {
               "stem": "जो अंडे से निकलता है, वह कौन है?",
               "options": [
-                {
-                  "text": "चूज़ा",
-                  "correct": true
-                },
-                {
-                  "text": "बछड़ा",
-                  "correct": false
-                }
+                { "text": "चूज़ा", "correct": true },
+                { "text": "बछड़ा", "correct": false }
               ],
               "hint": "पक्षी।",
               "explanation": "चूज़ा।"
@@ -411,15 +310,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "cc7c5e156e5f0dab"
+        }
+      }
     },
     {
       "slug": "g2-hindi-u-uu-matra",
-      "title": {
-        "en": "Matras ु and ू",
-        "hi": "ु और ू की मात्रा",
-        "gu": "ु અને ू માત્રા"
-      },
+      "title": { "en": "Matras ु and ू", "hi": "ु और ू की मात्रा", "gu": "ु અને ू માત્રા" },
       "est_minutes": 8,
       "prerequisites": ["g2-hindi-i-ii-matra"],
       "lesson": {
@@ -444,10 +346,7 @@
               "answer": "ु (छोटा उ)",
               "no_calc": "मात्रा पहचान"
             },
-            {
-              "type": "tip",
-              "text": "ु का मुँह छोटा, ू का लंबा। 'कुत्ता' और 'भालू' बोलकर सुनो।"
-            },
+            { "type": "tip", "text": "ु का मुँह छोटा, ू का लंबा। 'कुत्ता' और 'भालू' बोलकर सुनो।" },
             {
               "type": "activity",
               "title": "जानवरों में मात्रा",
@@ -455,14 +354,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "ु",
-              "meaning": "छोटे उ की मात्रा"
-            },
-            {
-              "term": "ू",
-              "meaning": "बड़े ऊ की मात्रा"
-            }
+            { "term": "ु", "meaning": "छोटे उ की मात्रा" },
+            { "term": "ू", "meaning": "बड़े ऊ की मात्रा" }
           ],
           "common_mistakes": ["ु और ू को उल्टा लिखना।", "'चूहा' को 'चुहा' लिखना।"],
           "local_example": "खेत में चूहा भागा, कुत्ता पीछे दौड़ा। दोनों शब्दों में उ की मात्राएँ हैं।"
@@ -480,14 +373,8 @@
             "hi": {
               "stem": "'भालू' में कौन-सी मात्रा है?",
               "options": [
-                {
-                  "text": "ू",
-                  "correct": true
-                },
-                {
-                  "text": "ु",
-                  "correct": false
-                }
+                { "text": "ू", "correct": true },
+                { "text": "ु", "correct": false }
               ],
               "hint": "लंबी आवाज़।",
               "explanation": "ू।"
@@ -505,14 +392,8 @@
             "hi": {
               "stem": "'गुड़िया' में कौन-सी मात्रा पहले आती है?",
               "options": [
-                {
-                  "text": "ु",
-                  "correct": true
-                },
-                {
-                  "text": "ू",
-                  "correct": false
-                }
+                { "text": "ु", "correct": true },
+                { "text": "ू", "correct": false }
               ],
               "hint": "गु।",
               "explanation": "ु।"
@@ -546,14 +427,8 @@
             "hi": {
               "stem": "'कुत्ता' में छोटा उ है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "कु।",
               "explanation": "हाँ।"
@@ -570,14 +445,8 @@
             "hi": {
               "stem": "फ + ू + ल = ?",
               "options": [
-                {
-                  "text": "फूल",
-                  "correct": true
-                },
-                {
-                  "text": "फुल",
-                  "correct": false
-                }
+                { "text": "फूल", "correct": true },
+                { "text": "फुल", "correct": false }
               ],
               "hint": "लंबी आवाज़।",
               "explanation": "फूल।"
@@ -595,14 +464,8 @@
             "hi": {
               "stem": "ु वर्ण के ऊपर लगती है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "नीचे।",
               "explanation": "ु नीचे लगती है।"
@@ -650,14 +513,8 @@
             "hi": {
               "stem": "किस शब्द में ु है?",
               "options": [
-                {
-                  "text": "गुड़",
-                  "correct": true
-                },
-                {
-                  "text": "दूध",
-                  "correct": false
-                }
+                { "text": "गुड़", "correct": true },
+                { "text": "दूध", "correct": false }
               ],
               "hint": "छोटा उ।",
               "explanation": "गुड़।"
@@ -674,14 +531,8 @@
             "hi": {
               "stem": "सही वर्तनी?",
               "options": [
-                {
-                  "text": "दूध",
-                  "correct": true
-                },
-                {
-                  "text": "दुध",
-                  "correct": false
-                }
+                { "text": "दूध", "correct": true },
+                { "text": "दुध", "correct": false }
               ],
               "hint": "लंबी आवाज़।",
               "explanation": "दूध।"
@@ -714,18 +565,9 @@
             "hi": {
               "stem": "कौन-सा शब्द अलग है?",
               "options": [
-                {
-                  "text": "नानी",
-                  "correct": true
-                },
-                {
-                  "text": "भालू",
-                  "correct": false
-                },
-                {
-                  "text": "चूहा",
-                  "correct": false
-                }
+                { "text": "नानी", "correct": true },
+                { "text": "भालू", "correct": false },
+                { "text": "चूहा", "correct": false }
               ],
               "hint": "मात्रा देखो।",
               "explanation": "नानी में ू नहीं है।"
@@ -743,15 +585,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "cdb5bff51cf2c163"
+        }
+      }
     },
     {
       "slug": "g2-hindi-kahani-memna",
-      "title": {
-        "en": "Story: The little lamb",
-        "hi": "कहानी: छोटा मेमना",
-        "gu": "વાર્તા: નાનું ઘેટું"
-      },
+      "title": { "en": "Story: The little lamb", "hi": "कहानी: छोटा मेमना", "gu": "વાર્તા: નાનું ઘેટું" },
       "est_minutes": 8,
       "prerequisites": ["g2-hindi-janvar-bachche"],
       "lesson": {
@@ -776,25 +621,12 @@
               "answer": "अपनी माँ के पास",
               "no_calc": "पढ़ना"
             },
-            {
-              "type": "tip",
-              "text": "कहानी में पूछो: कौन? कहाँ? क्या हुआ? अंत में क्या हुआ?"
-            },
-            {
-              "type": "activity",
-              "title": "कहानी सुनाओ",
-              "text": "कहानी को अपने शब्दों में घर पर सुनाओ।"
-            }
+            { "type": "tip", "text": "कहानी में पूछो: कौन? कहाँ? क्या हुआ? अंत में क्या हुआ?" },
+            { "type": "activity", "title": "कहानी सुनाओ", "text": "कहानी को अपने शब्दों में घर पर सुनाओ।" }
           ],
           "key_terms": [
-            {
-              "term": "गरजना",
-              "meaning": "बादलों की ज़ोरदार आवाज़"
-            },
-            {
-              "term": "पात्र",
-              "meaning": "कहानी में आने वाले"
-            }
+            { "term": "गरजना", "meaning": "बादलों की ज़ोरदार आवाज़" },
+            { "term": "पात्र", "meaning": "कहानी में आने वाले" }
           ],
           "common_mistakes": ["सोचना कि मेमना शेर से डरा। वह बादलों से डरा।"],
           "local_example": "बरसात में बादल गरजते हैं तो गाँव के जानवर छाँव या घर की ओर भागते हैं।"
@@ -812,14 +644,8 @@
             "hi": {
               "stem": "मेमना क्या खा रहा था?",
               "options": [
-                {
-                  "text": "घास",
-                  "correct": true
-                },
-                {
-                  "text": "आम",
-                  "correct": false
-                }
+                { "text": "घास", "correct": true },
+                { "text": "आम", "correct": false }
               ],
               "hint": "पहली पंक्ति।",
               "explanation": "घास।"
@@ -837,14 +663,8 @@
             "hi": {
               "stem": "मेमना कैसा महसूस कर रहा था?",
               "options": [
-                {
-                  "text": "डरा हुआ",
-                  "correct": true
-                },
-                {
-                  "text": "ख़ुश",
-                  "correct": false
-                }
+                { "text": "डरा हुआ", "correct": true },
+                { "text": "ख़ुश", "correct": false }
               ],
               "hint": "बादल गरजे।",
               "explanation": "डरा हुआ।"
@@ -878,14 +698,8 @@
             "hi": {
               "stem": "मेमना नदी किनारे था।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "पहली पंक्ति।",
               "explanation": "हाँ।"
@@ -902,14 +716,8 @@
             "hi": {
               "stem": "क्या गरजे?",
               "options": [
-                {
-                  "text": "बादल",
-                  "correct": true
-                },
-                {
-                  "text": "शेर",
-                  "correct": false
-                }
+                { "text": "बादल", "correct": true },
+                { "text": "शेर", "correct": false }
               ],
               "hint": "आसमान।",
               "explanation": "बादल।"
@@ -927,14 +735,8 @@
             "hi": {
               "stem": "माँ बकरी ने मेमने को डाँटा।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "प्यार किया।",
               "explanation": "प्यार किया।"
@@ -981,14 +783,8 @@
             "hi": {
               "stem": "कहानी किस मौसम की है?",
               "options": [
-                {
-                  "text": "बरसात",
-                  "correct": true
-                },
-                {
-                  "text": "सर्दी",
-                  "correct": false
-                }
+                { "text": "बरसात", "correct": true },
+                { "text": "सर्दी", "correct": false }
               ],
               "hint": "बादल, बारिश।",
               "explanation": "बरसात।"
@@ -1005,14 +801,8 @@
             "hi": {
               "stem": "कहानी के अंत में मेमना कैसा था?",
               "options": [
-                {
-                  "text": "शांत और ख़ुश",
-                  "correct": true
-                },
-                {
-                  "text": "डरा हुआ",
-                  "correct": false
-                }
+                { "text": "शांत और ख़ुश", "correct": true },
+                { "text": "डरा हुआ", "correct": false }
               ],
               "hint": "बारिश रुकी।",
               "explanation": "शांत और ख़ुश।"
@@ -1046,14 +836,8 @@
             "hi": {
               "stem": "डर लगे तो हमें क्या करना चाहिए?",
               "options": [
-                {
-                  "text": "बड़ों के पास जाना",
-                  "correct": true
-                },
-                {
-                  "text": "अकेले छिप जाना",
-                  "correct": false
-                }
+                { "text": "बड़ों के पास जाना", "correct": true },
+                { "text": "अकेले छिप जाना", "correct": false }
               ],
               "hint": "मेमने ने क्या किया?",
               "explanation": "बड़ों के पास जाना।"
@@ -1071,7 +855,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "4cec661a628ee476"
+        }
+      }
     }
   ]
 }

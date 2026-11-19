@@ -4,19 +4,11 @@
   "grade": 10,
   "subject": "maths",
   "number": 4,
-  "title": {
-    "en": "Quadratic Equations",
-    "hi": "द्विघात समीकरण",
-    "gu": "દ્વિઘાત સમીકરણ"
-  },
+  "title": { "en": "Quadratic Equations", "hi": "द्विघात समीकरण", "gu": "દ્વિઘાત સમીકરણ" },
   "ncert_ref": "Mathematics (Class 10), Chapter 4: Quadratic Equations",
   "source": "ncert-mathematics-9-10",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "version": 1,
   "official_url": "https://ncert.nic.in/textbook.php",
@@ -32,64 +24,22 @@
         "Reject roots that make no sense in a word problem (negative lengths or times)."
       ],
       "glossary": [
-        {
-          "term": "quadratic equation",
-          "meaning": "an equation of degree 2"
-        },
-        {
-          "term": "root",
-          "meaning": "a value that satisfies the equation"
-        },
-        {
-          "term": "discriminant",
-          "meaning": "$b^2 - 4ac$"
-        },
-        {
-          "term": "standard form",
-          "meaning": "$ax^2 + bx + c = 0$"
-        }
+        { "term": "quadratic equation", "meaning": "an equation of degree 2" },
+        { "term": "root", "meaning": "a value that satisfies the equation" },
+        { "term": "discriminant", "meaning": "$b^2 - 4ac$" },
+        { "term": "standard form", "meaning": "$ax^2 + bx + c = 0$" }
       ],
       "flashcards": [
-        {
-          "front": "Standard form?",
-          "back": "$ax^2 + bx + c = 0$, $a \\neq 0$"
-        },
-        {
-          "front": "Maximum number of roots?",
-          "back": "Two"
-        },
-        {
-          "front": "Splitting the middle term needs…",
-          "back": "product $ac$, sum $b$"
-        },
-        {
-          "front": "Quadratic formula?",
-          "back": "$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$"
-        },
-        {
-          "front": "$D > 0$ means…",
-          "back": "two distinct real roots"
-        },
-        {
-          "front": "$D = 0$ means…",
-          "back": "two equal roots"
-        },
-        {
-          "front": "$D < 0$ means…",
-          "back": "no real roots"
-        },
-        {
-          "front": "Roots of $(x - 2)(x + 3) = 0$?",
-          "back": "2 and −3"
-        },
-        {
-          "front": "Why not divide $x^2 = 3x$ by $x$?",
-          "back": "You lose the root 0"
-        },
-        {
-          "front": "Discriminant of $x^2 - 6x + 9$?",
-          "back": "0"
-        }
+        { "front": "Standard form?", "back": "$ax^2 + bx + c = 0$, $a \\neq 0$" },
+        { "front": "Maximum number of roots?", "back": "Two" },
+        { "front": "Splitting the middle term needs…", "back": "product $ac$, sum $b$" },
+        { "front": "Quadratic formula?", "back": "$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$" },
+        { "front": "$D > 0$ means…", "back": "two distinct real roots" },
+        { "front": "$D = 0$ means…", "back": "two equal roots" },
+        { "front": "$D < 0$ means…", "back": "no real roots" },
+        { "front": "Roots of $(x - 2)(x + 3) = 0$?", "back": "2 and −3" },
+        { "front": "Why not divide $x^2 = 3x$ by $x$?", "back": "You lose the root 0" },
+        { "front": "Discriminant of $x^2 - 6x + 9$?", "back": "0" }
       ]
     }
   },
@@ -111,10 +61,7 @@
             "Form a quadratic equation from a word problem"
           ],
           "blocks": [
-            {
-              "type": "text",
-              "text": "A **quadratic equation** in $x$ can be written as"
-            },
+            { "type": "text", "text": "A **quadratic equation** in $x$ can be written as" },
             {
               "type": "math",
               "tex": "ax^2 + bx + c = 0,\\quad a \\neq 0",
@@ -133,12 +80,7 @@
                 "The highest power is 2 and $a = 1 \\neq 0$."
               ],
               "answer": "Yes: $x^2 - 6x + 8 = 0$",
-              "calc": [
-                {
-                  "expr": "(5-2)^2 + 1 - (2*5 - 3)",
-                  "equals": "5^2 - 6*5 + 8"
-                }
-              ]
+              "calc": [{ "expr": "(5-2)^2 + 1 - (2*5 - 3)", "equals": "5^2 - 6*5 + 8" }]
             },
             {
               "type": "example",
@@ -150,14 +92,8 @@
               ],
               "answer": "$x^2 + 3x - 108 = 0$ (the width is 9 m, which fits: 9 × 12 = 108)",
               "calc": [
-                {
-                  "expr": "9*(9+3)",
-                  "equals": "108"
-                },
-                {
-                  "expr": "9^2 + 3*9 - 108",
-                  "equals": "0"
-                }
+                { "expr": "9*(9+3)", "equals": "108" },
+                { "expr": "9^2 + 3*9 - 108", "equals": "0" }
               ]
             },
             {
@@ -170,14 +106,8 @@
               "term": "quadratic equation",
               "meaning": "an equation of degree 2: $ax^2 + bx + c = 0$ with $a \\neq 0$"
             },
-            {
-              "term": "standard form",
-              "meaning": "all terms on one side, 0 on the other"
-            },
-            {
-              "term": "degree",
-              "meaning": "the highest power of the variable"
-            }
+            { "term": "standard form", "meaning": "all terms on one side, 0 on the other" },
+            { "term": "degree", "meaning": "the highest power of the variable" }
           ],
           "common_mistakes": [
             "Calling an equation quadratic before simplifying. $x^2 + 2x = x^2 + 5$ simplifies to $2x = 5$, which is linear.",
@@ -198,18 +128,9 @@
             "en": {
               "stem": "Which is a quadratic equation?",
               "options": [
-                {
-                  "text": "$3x + 5 = 0$",
-                  "correct": false
-                },
-                {
-                  "text": "$x^2 - 4x + 1 = 0$",
-                  "correct": true
-                },
-                {
-                  "text": "$x^3 = 8$",
-                  "correct": false
-                }
+                { "text": "$3x + 5 = 0$", "correct": false },
+                { "text": "$x^2 - 4x + 1 = 0$", "correct": true },
+                { "text": "$x^3 = 8$", "correct": false }
               ],
               "hint": "Highest power 2.",
               "explanation": "$x^2 - 4x + 1 = 0$ has degree 2."
@@ -245,14 +166,8 @@
             "en": {
               "stem": "$x^2 + 3x = x^2 - 5$ is a quadratic equation.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Simplify first.",
               "explanation": "The $x^2$ terms cancel: $3x = -5$ is linear."
@@ -270,14 +185,8 @@
             "en": {
               "stem": "In $ax^2 + bx + c = 0$, $a$ can be 0.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "What happens to $x^2$?",
               "explanation": "If $a = 0$ there is no $x^2$ term, so it is not quadratic."
@@ -310,18 +219,9 @@
             "en": {
               "stem": "Write $x^2 = 5x - 6$ in standard form.",
               "options": [
-                {
-                  "text": "$x^2 - 5x + 6 = 0$",
-                  "correct": true
-                },
-                {
-                  "text": "$x^2 + 5x + 6 = 0$",
-                  "correct": false
-                },
-                {
-                  "text": "$x^2 - 5x - 6 = 0$",
-                  "correct": false
-                }
+                { "text": "$x^2 - 5x + 6 = 0$", "correct": true },
+                { "text": "$x^2 + 5x + 6 = 0$", "correct": false },
+                { "text": "$x^2 - 5x - 6 = 0$", "correct": false }
               ],
               "hint": "Bring everything to the left.",
               "explanation": "$x^2 - 5x + 6 = 0$."
@@ -334,12 +234,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "1 - 5",
-              "equals": "-4"
-            }
-          ],
+          "calc": [{ "expr": "1 - 5", "equals": "-4" }],
           "body": {
             "en": {
               "stem": "Simplify $(x + 1)^2 = 2x + 5$ to standard form. The constant term $c$ is ___",
@@ -359,18 +254,9 @@
             "en": {
               "stem": "The product of two consecutive whole numbers is 132. If the smaller is $x$, which equation fits?",
               "options": [
-                {
-                  "text": "$x^2 + x - 132 = 0$",
-                  "correct": true
-                },
-                {
-                  "text": "$x^2 - 132 = 0$",
-                  "correct": false
-                },
-                {
-                  "text": "$2x + 1 = 132$",
-                  "correct": false
-                }
+                { "text": "$x^2 + x - 132 = 0$", "correct": true },
+                { "text": "$x^2 - 132 = 0$", "correct": false },
+                { "text": "$2x + 1 = 132$", "correct": false }
               ],
               "hint": "The numbers are $x$ and $x + 1$.",
               "explanation": "$x(x + 1) = 132$, i.e. $x^2 + x - 132 = 0$."
@@ -388,14 +274,8 @@
             "en": {
               "stem": "$x(x - 4) = 0$ is a quadratic equation.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Expand it.",
               "explanation": "$x^2 - 4x = 0$ has degree 2."
@@ -409,14 +289,8 @@
           "level": 3,
           "cognitive": "apply",
           "calc": [
-            {
-              "expr": "sqrt(50/2)",
-              "equals": "5"
-            },
-            {
-              "expr": "2*5*5",
-              "equals": "50"
-            }
+            { "expr": "sqrt(50/2)", "equals": "5" },
+            { "expr": "2*5*5", "equals": "50" }
           ],
           "body": {
             "en": {
@@ -438,18 +312,9 @@
             "en": {
               "stem": "A train covers 360 km at a uniform speed $x$ km/h. If the speed were 5 km/h more, it would take 1 hour less. Which equation describes this?",
               "options": [
-                {
-                  "text": "$\\frac{360}{x} - \\frac{360}{x+5} = 1$",
-                  "correct": true
-                },
-                {
-                  "text": "$\\frac{360}{x} + \\frac{360}{x+5} = 1$",
-                  "correct": false
-                },
-                {
-                  "text": "$360x - 5 = 1$",
-                  "correct": false
-                }
+                { "text": "$\\frac{360}{x} - \\frac{360}{x+5} = 1$", "correct": true },
+                { "text": "$\\frac{360}{x} + \\frac{360}{x+5} = 1$", "correct": false },
+                { "text": "$360x - 5 = 1$", "correct": false }
               ],
               "hint": "Time = distance ÷ speed.",
               "explanation": "Old time minus new time is 1 hour: $\\frac{360}{x} - \\frac{360}{x+5} = 1$, which simplifies to $x^2 + 5x - 1800 = 0$."
@@ -464,14 +329,8 @@
           "cognitive": "apply",
           "hots": true,
           "calc": [
-            {
-              "expr": "40^2 + 5*40 - 1800",
-              "equals": "0"
-            },
-            {
-              "expr": "40",
-              "equals": "40"
-            }
+            { "expr": "40^2 + 5*40 - 1800", "equals": "0" },
+            { "expr": "40", "equals": "40" }
           ],
           "body": {
             "en": {
@@ -501,15 +360,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "f34f2ebac8b0da3c"
+        }
+      }
     },
     {
       "slug": "g10-maths-quadratic-factorisation",
-      "title": {
-        "en": "Solving by factorisation",
-        "hi": "गुणनखंड द्वारा हल",
-        "gu": "અવયવીકરણથી ઉકેલ"
-      },
+      "title": { "en": "Solving by factorisation", "hi": "गुणनखंड द्वारा हल", "gu": "અવયવીકરણથી ઉકેલ" },
       "est_minutes": 12,
       "prerequisites": ["g10-maths-quadratic-standard-form"],
       "lesson": {
@@ -539,14 +401,8 @@
               ],
               "answer": "$x = 1$ or $x = \\frac{3}{2}$",
               "calc": [
-                {
-                  "expr": "2*1^2 - 5*1 + 3",
-                  "equals": "0"
-                },
-                {
-                  "expr": "2*(3/2)^2 - 5*(3/2) + 3",
-                  "equals": "0"
-                }
+                { "expr": "2*1^2 - 5*1 + 3", "equals": "0" },
+                { "expr": "2*(3/2)^2 - 5*(3/2) + 3", "equals": "0" }
               ]
             },
             {
@@ -559,14 +415,8 @@
               ],
               "answer": "$x = 5$ or $x = -2$",
               "calc": [
-                {
-                  "expr": "5^2 - 3*5 - 10",
-                  "equals": "0"
-                },
-                {
-                  "expr": "(-2)^2 - 3*(-2) - 10",
-                  "equals": "0"
-                }
+                { "expr": "5^2 - 3*5 - 10", "equals": "0" },
+                { "expr": "(-2)^2 - 3*(-2) - 10", "equals": "0" }
               ]
             },
             {
@@ -575,14 +425,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "root",
-              "meaning": "a value of $x$ that satisfies the equation"
-            },
-            {
-              "term": "factorise",
-              "meaning": "write as a product of simpler expressions"
-            },
+            { "term": "root", "meaning": "a value of $x$ that satisfies the equation" },
+            { "term": "factorise", "meaning": "write as a product of simpler expressions" },
             {
               "term": "splitting the middle term",
               "meaning": "writing $bx$ as the sum of two terms whose coefficients multiply to $ac$"
@@ -607,18 +451,9 @@
             "en": {
               "stem": "If $(x - 4)(x + 1) = 0$, the roots are…",
               "options": [
-                {
-                  "text": "4 and −1",
-                  "correct": true
-                },
-                {
-                  "text": "−4 and 1",
-                  "correct": false
-                },
-                {
-                  "text": "4 and 1",
-                  "correct": false
-                }
+                { "text": "4 and −1", "correct": true },
+                { "text": "−4 and 1", "correct": false },
+                { "text": "4 and 1", "correct": false }
               ],
               "hint": "Set each factor to 0.",
               "explanation": "$x - 4 = 0$ gives 4; $x + 1 = 0$ gives −1."
@@ -633,14 +468,8 @@
           "cognitive": "apply",
           "check": true,
           "calc": [
-            {
-              "expr": "(7 + sqrt(49 - 40))/2",
-              "equals": "5"
-            },
-            {
-              "expr": "5^2 - 7*5 + 10",
-              "equals": "0"
-            }
+            { "expr": "(7 + sqrt(49 - 40))/2", "equals": "5" },
+            { "expr": "5^2 - 7*5 + 10", "equals": "0" }
           ],
           "body": {
             "en": {
@@ -659,14 +488,8 @@
           "cognitive": "apply",
           "check": true,
           "calc": [
-            {
-              "expr": "(-1 + sqrt(1 + 48))/2",
-              "equals": "3"
-            },
-            {
-              "expr": "3^2 + 3 - 12",
-              "equals": "0"
-            }
+            { "expr": "(-1 + sqrt(1 + 48))/2", "equals": "3" },
+            { "expr": "3^2 + 3 - 12", "equals": "0" }
           ],
           "body": {
             "en": {
@@ -688,14 +511,8 @@
             "en": {
               "stem": "A quadratic equation can have at most two roots.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Degree 2.",
               "explanation": "A quadratic has at most two roots."
@@ -709,14 +526,8 @@
           "level": 1,
           "cognitive": "apply",
           "calc": [
-            {
-              "expr": "-(-6)",
-              "equals": "6"
-            },
-            {
-              "expr": "6*(6-6)",
-              "equals": "0"
-            }
+            { "expr": "-(-6)", "equals": "6" },
+            { "expr": "6*(6-6)", "equals": "0" }
           ],
           "body": {
             "en": {
@@ -737,18 +548,9 @@
             "en": {
               "stem": "To factorise $x^2 + 5x + 6$, we need two numbers with product ___ and sum 5.",
               "options": [
-                {
-                  "text": "6",
-                  "correct": true
-                },
-                {
-                  "text": "5",
-                  "correct": false
-                },
-                {
-                  "text": "11",
-                  "correct": false
-                }
+                { "text": "6", "correct": true },
+                { "text": "5", "correct": false },
+                { "text": "11", "correct": false }
               ],
               "hint": "Product is $ac$.",
               "explanation": "Product 6 and sum 5: 2 and 3."
@@ -762,14 +564,8 @@
           "level": 2,
           "cognitive": "apply",
           "calc": [
-            {
-              "expr": "2*(1/2)^2 - 7*(1/2) + 3",
-              "equals": "0"
-            },
-            {
-              "expr": "1/2",
-              "equals": "0.5"
-            }
+            { "expr": "2*(1/2)^2 - 7*(1/2) + 3", "equals": "0" },
+            { "expr": "1/2", "equals": "0.5" }
           ],
           "body": {
             "en": {
@@ -792,14 +588,8 @@
             "en": {
               "stem": "Dividing $x^2 = 4x$ by $x$ gives all the roots.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "What about $x = 0$?",
               "explanation": "It loses $x = 0$. Factorise: $x(x - 4) = 0$, roots 0 and 4."
@@ -816,18 +606,9 @@
             "en": {
               "stem": "Which pair splits the middle term of $3x^2 - 10x + 8$?",
               "options": [
-                {
-                  "text": "−4 and −6",
-                  "correct": true
-                },
-                {
-                  "text": "−2 and −8",
-                  "correct": false
-                },
-                {
-                  "text": "4 and 6",
-                  "correct": false
-                }
+                { "text": "−4 and −6", "correct": true },
+                { "text": "−2 and −8", "correct": false },
+                { "text": "4 and 6", "correct": false }
               ],
               "hint": "Product $3 \\times 8 = 24$, sum −10.",
               "explanation": "−4 × −6 = 24 and −4 + (−6) = −10."
@@ -841,14 +622,8 @@
           "level": 3,
           "cognitive": "apply",
           "calc": [
-            {
-              "expr": "6*(2/3)^2 - 2/3 - 2",
-              "equals": "0"
-            },
-            {
-              "expr": "2/3",
-              "equals": "0.6666666667"
-            }
+            { "expr": "6*(2/3)^2 - 2/3 - 2", "equals": "0" },
+            { "expr": "2/3", "equals": "0.6666666667" }
           ],
           "body": {
             "en": {
@@ -868,14 +643,8 @@
           "cognitive": "apply",
           "hots": true,
           "calc": [
-            {
-              "expr": "(-1 + sqrt(1 + 4*306))/2",
-              "equals": "17"
-            },
-            {
-              "expr": "17*18",
-              "equals": "306"
-            }
+            { "expr": "(-1 + sqrt(1 + 4*306))/2", "equals": "17" },
+            { "expr": "17*18", "equals": "306" }
           ],
           "body": {
             "en": {
@@ -897,18 +666,9 @@
             "en": {
               "stem": "A student solves $x^2 - 9 = 0$ and writes only $x = 3$. What is missing?",
               "options": [
-                {
-                  "text": "$x = -3$",
-                  "correct": true
-                },
-                {
-                  "text": "$x = 9$",
-                  "correct": false
-                },
-                {
-                  "text": "Nothing",
-                  "correct": false
-                }
+                { "text": "$x = -3$", "correct": true },
+                { "text": "$x = 9$", "correct": false },
+                { "text": "Nothing", "correct": false }
               ],
               "hint": "$x^2 - 9 = (x - 3)(x + 3)$.",
               "explanation": "Both 3 and −3 satisfy it."
@@ -934,7 +694,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "553007279bdffef6"
+        }
+      }
     },
     {
       "slug": "g10-maths-quadratic-formula-roots",
@@ -957,10 +724,7 @@
               "type": "text",
               "text": "Every quadratic equation $ax^2 + bx + c = 0$ can be solved with the **quadratic formula**, even when factorising is hard:"
             },
-            {
-              "type": "math",
-              "tex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}"
-            },
+            { "type": "math", "tex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}" },
             {
               "type": "text",
               "title": "The discriminant",
@@ -975,18 +739,9 @@
               ],
               "answer": "$x = 2 + \\sqrt{3} \\approx 3.732$ or $x = 2 - \\sqrt{3} \\approx 0.268$",
               "calc": [
-                {
-                  "expr": "(-4)^2 - 4*1*1",
-                  "equals": "12"
-                },
-                {
-                  "expr": "(2+sqrt(3))^2 - 4*(2+sqrt(3)) + 1",
-                  "equals": "0"
-                },
-                {
-                  "expr": "(2-sqrt(3))^2 - 4*(2-sqrt(3)) + 1",
-                  "equals": "0"
-                }
+                { "expr": "(-4)^2 - 4*1*1", "equals": "12" },
+                { "expr": "(2+sqrt(3))^2 - 4*(2+sqrt(3)) + 1", "equals": "0" },
+                { "expr": "(2-sqrt(3))^2 - 4*(2-sqrt(3)) + 1", "equals": "0" }
               ]
             },
             {
@@ -994,12 +749,7 @@
               "problem": "Find the nature of the roots of $2x^2 - 4x + 3 = 0$.",
               "steps": ["$D = (-4)^2 - 4 \\times 2 \\times 3 = 16 - 24 = -8$.", "$D < 0$."],
               "answer": "No real roots",
-              "calc": [
-                {
-                  "expr": "(-4)^2 - 4*2*3",
-                  "equals": "-8"
-                }
-              ]
+              "calc": [{ "expr": "(-4)^2 - 4*2*3", "equals": "-8" }]
             },
             {
               "type": "tip",
@@ -1011,14 +761,8 @@
               "term": "quadratic formula",
               "meaning": "$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$"
             },
-            {
-              "term": "discriminant",
-              "meaning": "$D = b^2 - 4ac$"
-            },
-            {
-              "term": "real roots",
-              "meaning": "roots that are real numbers"
-            }
+            { "term": "discriminant", "meaning": "$D = b^2 - 4ac$" },
+            { "term": "real roots", "meaning": "roots that are real numbers" }
           ],
           "common_mistakes": [
             "Writing $-b^2$ instead of $b^2$ when $b$ is negative. $(-4)^2 = 16$, not $-16$.",
@@ -1035,12 +779,7 @@
           "level": 1,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "3^2 - 4*1*2",
-              "equals": "1"
-            }
-          ],
+          "calc": [{ "expr": "3^2 - 4*1*2", "equals": "1" }],
           "body": {
             "en": {
               "stem": "The discriminant of $x^2 + 3x + 2 = 0$ is ___",
@@ -1061,18 +800,9 @@
             "en": {
               "stem": "If $D = 0$, the equation has…",
               "options": [
-                {
-                  "text": "two equal real roots",
-                  "correct": true
-                },
-                {
-                  "text": "two distinct real roots",
-                  "correct": false
-                },
-                {
-                  "text": "no real roots",
-                  "correct": false
-                }
+                { "text": "two equal real roots", "correct": true },
+                { "text": "two distinct real roots", "correct": false },
+                { "text": "no real roots", "correct": false }
               ],
               "hint": "$\\sqrt{0} = 0$.",
               "explanation": "With $D = 0$ both roots equal $-\\frac{b}{2a}$."
@@ -1086,12 +816,7 @@
           "level": 2,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "(2 + sqrt((-2)^2 - 4*1*(-8)))/2",
-              "equals": "4"
-            }
-          ],
+          "calc": [{ "expr": "(2 + sqrt((-2)^2 - 4*1*(-8)))/2", "equals": "4" }],
           "body": {
             "en": {
               "stem": "The larger root of $x^2 - 2x - 8 = 0$ by the formula is ___",
@@ -1112,14 +837,8 @@
             "en": {
               "stem": "If $D < 0$, the equation has no real roots.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Square root of a negative number.",
               "explanation": "There is no real square root of a negative number."
@@ -1136,18 +855,9 @@
             "en": {
               "stem": "The discriminant of $ax^2 + bx + c = 0$ is…",
               "options": [
-                {
-                  "text": "$b^2 - 4ac$",
-                  "correct": true
-                },
-                {
-                  "text": "$b^2 + 4ac$",
-                  "correct": false
-                },
-                {
-                  "text": "$4ac - b^2$",
-                  "correct": false
-                }
+                { "text": "$b^2 - 4ac$", "correct": true },
+                { "text": "$b^2 + 4ac$", "correct": false },
+                { "text": "$4ac - b^2$", "correct": false }
               ],
               "hint": "It is under the root sign.",
               "explanation": "$D = b^2 - 4ac$."
@@ -1160,12 +870,7 @@
           "difficulty": 0.3,
           "level": 1,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "(-6)^2 - 4*1*9",
-              "equals": "0"
-            }
-          ],
+          "calc": [{ "expr": "(-6)^2 - 4*1*9", "equals": "0" }],
           "body": {
             "en": {
               "stem": "The discriminant of $x^2 - 6x + 9 = 0$ is ___",
@@ -1181,28 +886,14 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "2^2 - 4*3*1",
-              "equals": "-8"
-            }
-          ],
+          "calc": [{ "expr": "2^2 - 4*3*1", "equals": "-8" }],
           "body": {
             "en": {
               "stem": "The nature of the roots of $3x^2 + 2x + 1 = 0$ is…",
               "options": [
-                {
-                  "text": "no real roots",
-                  "correct": true
-                },
-                {
-                  "text": "two equal roots",
-                  "correct": false
-                },
-                {
-                  "text": "two distinct real roots",
-                  "correct": false
-                }
+                { "text": "no real roots", "correct": true },
+                { "text": "two equal roots", "correct": false },
+                { "text": "two distinct real roots", "correct": false }
               ],
               "hint": "Find $D$.",
               "explanation": "$D = 4 - 12 = -8 < 0$."
@@ -1216,14 +907,8 @@
           "level": 2,
           "cognitive": "apply",
           "calc": [
-            {
-              "expr": "4^2 - 4*4*1",
-              "equals": "0"
-            },
-            {
-              "expr": "4",
-              "equals": "4"
-            }
+            { "expr": "4^2 - 4*4*1", "equals": "0" },
+            { "expr": "4", "equals": "4" }
           ],
           "body": {
             "en": {
@@ -1245,14 +930,8 @@
             "en": {
               "stem": "$x^2 + 1 = 0$ has two real roots.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "$D = 0 - 4$.",
               "explanation": "$D = -4 < 0$: no real roots."
@@ -1265,12 +944,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "-1 + sqrt(5)",
-              "equals": "1.2360679775"
-            }
-          ],
+          "calc": [{ "expr": "-1 + sqrt(5)", "equals": "1.2360679775" }],
           "body": {
             "en": {
               "stem": "The positive root of $x^2 + 2x - 4 = 0$, to 3 decimal places, is ___",
@@ -1293,18 +967,9 @@
               "context": "A stone is thrown upwards from a 15 m high roof. Its height above the ground after $t$ seconds is $h = -5t^2 + 10t + 15$ metres.",
               "stem": "A ball's height is $h = -5t^2 + 10t + 15$. When does it hit the ground ($h = 0$)?",
               "options": [
-                {
-                  "text": "$t = 3$ s",
-                  "correct": true
-                },
-                {
-                  "text": "$t = -1$ s",
-                  "correct": false
-                },
-                {
-                  "text": "$t = 1$ s",
-                  "correct": false
-                }
+                { "text": "$t = 3$ s", "correct": true },
+                { "text": "$t = -1$ s", "correct": false },
+                { "text": "$t = 1$ s", "correct": false }
               ],
               "hint": "Solve and reject the negative time.",
               "explanation": "$t^2 - 2t - 3 = 0$, $(t - 3)(t + 1) = 0$; time cannot be negative, so 3 s."
@@ -1319,14 +984,8 @@
           "cognitive": "analyse",
           "hots": true,
           "calc": [
-            {
-              "expr": "6^2 - 36",
-              "equals": "0"
-            },
-            {
-              "expr": "6",
-              "equals": "6"
-            }
+            { "expr": "6^2 - 36", "equals": "0" },
+            { "expr": "6", "equals": "6" }
           ],
           "body": {
             "en": {
@@ -1372,7 +1031,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "82c255824760a95b"
+        }
+      }
     }
   ]
 }

@@ -4,19 +4,11 @@
   "grade": 1,
   "subject": "english",
   "number": 1,
-  "title": {
-    "en": "My Family and Me",
-    "hi": "मेरा परिवार और मैं",
-    "gu": "મારો પરિવાર અને હું"
-  },
+  "title": { "en": "My Family and Me", "hi": "मेरा परिवार और मैं", "gu": "મારો પરિવાર અને હું" },
   "ncert_ref": "Mridang (English, Class 1): theme-based learning outcomes",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "version": 1,
   "official_url": "https://ncert.nic.in/textbook.php",
@@ -29,67 +21,27 @@
         "m, f and s each have a sound at the start of words."
       ],
       "glossary": [
-        {
-          "term": "mother",
-          "meaning": "Maa"
-        },
-        {
-          "term": "father",
-          "meaning": "Papa"
-        },
-        {
-          "term": "thank you",
-          "meaning": "said when someone helps"
-        },
-        {
-          "term": "sound",
-          "meaning": "what a letter says"
-        }
+        { "term": "mother", "meaning": "Maa" },
+        { "term": "father", "meaning": "Papa" },
+        { "term": "thank you", "meaning": "said when someone helps" },
+        { "term": "sound", "meaning": "what a letter says" }
       ],
       "flashcards": [
-        {
-          "front": "Maa in English?",
-          "back": "mother"
-        },
-        {
-          "front": "Papa in English?",
-          "back": "father"
-        },
-        {
-          "front": "A girl in the family?",
-          "back": "sister"
-        },
-        {
-          "front": "Morning greeting?",
-          "back": "Good morning"
-        },
-        {
-          "front": "Polite word when asking?",
-          "back": "please"
-        },
-        {
-          "front": "First sound of mango?",
-          "back": "m"
-        },
-        {
-          "front": "First sound of fish?",
-          "back": "f"
-        },
-        {
-          "front": "First sound of sun?",
-          "back": "s"
-        }
+        { "front": "Maa in English?", "back": "mother" },
+        { "front": "Papa in English?", "back": "father" },
+        { "front": "A girl in the family?", "back": "sister" },
+        { "front": "Morning greeting?", "back": "Good morning" },
+        { "front": "Polite word when asking?", "back": "please" },
+        { "front": "First sound of mango?", "back": "m" },
+        { "front": "First sound of fish?", "back": "f" },
+        { "front": "First sound of sun?", "back": "s" }
       ]
     }
   },
   "concepts": [
     {
       "slug": "g1-english-family-words",
-      "title": {
-        "en": "Family words",
-        "hi": "परिवार के शब्द (अंग्रेज़ी)",
-        "gu": "કુટુંબના શબ્દો (અંગ્રેજી)"
-      },
+      "title": { "en": "Family words", "hi": "परिवार के शब्द (अंग्रेज़ी)", "gu": "કુટુંબના શબ્દો (અંગ્રેજી)" },
       "est_minutes": 7,
       "prerequisites": [],
       "lesson": {
@@ -125,22 +77,10 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "mother",
-              "meaning": "Maa"
-            },
-            {
-              "term": "father",
-              "meaning": "Papa"
-            },
-            {
-              "term": "sister",
-              "meaning": "a girl in your family"
-            },
-            {
-              "term": "brother",
-              "meaning": "a boy in your family"
-            }
+            { "term": "mother", "meaning": "Maa" },
+            { "term": "father", "meaning": "Papa" },
+            { "term": "sister", "meaning": "a girl in your family" },
+            { "term": "brother", "meaning": "a boy in your family" }
           ],
           "common_mistakes": [
             "Saying 'sister' for a boy. A boy is a brother.",
@@ -161,18 +101,9 @@
             "en": {
               "stem": "Which word means Maa?",
               "options": [
-                {
-                  "text": "mother",
-                  "correct": true
-                },
-                {
-                  "text": "father",
-                  "correct": false
-                },
-                {
-                  "text": "brother",
-                  "correct": false
-                }
+                { "text": "mother", "correct": true },
+                { "text": "father", "correct": false },
+                { "text": "brother", "correct": false }
               ],
               "hint": "M for Maa.",
               "explanation": "Mother means Maa."
@@ -190,14 +121,8 @@
             "en": {
               "stem": "A girl in your family is your…",
               "options": [
-                {
-                  "text": "sister",
-                  "correct": true
-                },
-                {
-                  "text": "brother",
-                  "correct": false
-                }
+                { "text": "sister", "correct": true },
+                { "text": "brother", "correct": false }
               ],
               "hint": "Girl.",
               "explanation": "A girl is a sister."
@@ -232,14 +157,8 @@
             "en": {
               "stem": "'father' means Papa.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Think of Papa.",
               "explanation": "Father means Papa."
@@ -256,14 +175,8 @@
             "en": {
               "stem": "A boy in your family is your…",
               "options": [
-                {
-                  "text": "brother",
-                  "correct": true
-                },
-                {
-                  "text": "sister",
-                  "correct": false
-                }
+                { "text": "brother", "correct": true },
+                { "text": "sister", "correct": false }
               ],
               "hint": "Boy.",
               "explanation": "A boy is a brother."
@@ -281,14 +194,8 @@
             "en": {
               "stem": "'grandmother' is an old woman in the family.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Dadi or Nani.",
               "explanation": "Grandmother is Dadi or Nani."
@@ -335,18 +242,9 @@
             "en": {
               "stem": "Which word is NOT a family word?",
               "options": [
-                {
-                  "text": "tree",
-                  "correct": true
-                },
-                {
-                  "text": "sister",
-                  "correct": false
-                },
-                {
-                  "text": "mother",
-                  "correct": false
-                }
+                { "text": "tree", "correct": true },
+                { "text": "sister", "correct": false },
+                { "text": "mother", "correct": false }
               ],
               "hint": "Is it a person?",
               "explanation": "A tree is not a family member."
@@ -363,18 +261,9 @@
             "en": {
               "stem": "Riya's mother's mother is Riya's…",
               "options": [
-                {
-                  "text": "grandmother",
-                  "correct": true
-                },
-                {
-                  "text": "sister",
-                  "correct": false
-                },
-                {
-                  "text": "aunt",
-                  "correct": false
-                }
+                { "text": "grandmother", "correct": true },
+                { "text": "sister", "correct": false },
+                { "text": "aunt", "correct": false }
               ],
               "hint": "Mother's mother.",
               "explanation": "Your mother's mother is your grandmother."
@@ -423,7 +312,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "fcf4171eb27a026a"
+        }
+      }
     },
     {
       "slug": "g1-english-about-me",
@@ -471,18 +367,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "hello",
-              "meaning": "a word to greet someone"
-            },
-            {
-              "term": "please",
-              "meaning": "a polite word when you ask"
-            },
-            {
-              "term": "thank you",
-              "meaning": "what we say when someone helps us"
-            }
+            { "term": "hello", "meaning": "a word to greet someone" },
+            { "term": "please", "meaning": "a polite word when you ask" },
+            { "term": "thank you", "meaning": "what we say when someone helps us" }
           ],
           "common_mistakes": [
             "Saying 'My name Asha'. Say 'My name **is** Asha'.",
@@ -503,14 +390,8 @@
             "en": {
               "stem": "In the morning we say…",
               "options": [
-                {
-                  "text": "Good morning",
-                  "correct": true
-                },
-                {
-                  "text": "Good night",
-                  "correct": false
-                }
+                { "text": "Good morning", "correct": true },
+                { "text": "Good night", "correct": false }
               ],
               "hint": "Morning time.",
               "explanation": "We say 'Good morning'."
@@ -544,14 +425,8 @@
             "en": {
               "stem": "When you ask for water, you say…",
               "options": [
-                {
-                  "text": "Please give me water.",
-                  "correct": true
-                },
-                {
-                  "text": "Give water!",
-                  "correct": false
-                }
+                { "text": "Please give me water.", "correct": true },
+                { "text": "Give water!", "correct": false }
               ],
               "hint": "Use a polite word.",
               "explanation": "Say 'please'."
@@ -569,14 +444,8 @@
             "en": {
               "stem": "'Hello' is a greeting.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "We say it when we meet.",
               "explanation": "Hello greets someone."
@@ -593,14 +462,8 @@
             "en": {
               "stem": "Someone helps you. You say…",
               "options": [
-                {
-                  "text": "Thank you",
-                  "correct": true
-                },
-                {
-                  "text": "Good night",
-                  "correct": false
-                }
+                { "text": "Thank you", "correct": true },
+                { "text": "Good night", "correct": false }
               ],
               "hint": "Polite word.",
               "explanation": "Say thank you."
@@ -618,14 +481,8 @@
             "en": {
               "stem": "We say 'Good night' at bedtime.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Night time.",
               "explanation": "Good night is for bedtime."
@@ -673,14 +530,8 @@
             "en": {
               "stem": "Which is a full sentence?",
               "options": [
-                {
-                  "text": "My name is Asha.",
-                  "correct": true
-                },
-                {
-                  "text": "Name Asha.",
-                  "correct": false
-                }
+                { "text": "My name is Asha.", "correct": true },
+                { "text": "Name Asha.", "correct": false }
               ],
               "hint": "It needs 'is'.",
               "explanation": "My name is Asha."
@@ -697,18 +548,9 @@
             "en": {
               "stem": "Ravi says, 'My name Ravi.' Which word is missing?",
               "options": [
-                {
-                  "text": "is",
-                  "correct": true
-                },
-                {
-                  "text": "am",
-                  "correct": false
-                },
-                {
-                  "text": "the",
-                  "correct": false
-                }
+                { "text": "is", "correct": true },
+                { "text": "am", "correct": false },
+                { "text": "the", "correct": false }
               ],
               "hint": "My name ___ Ravi.",
               "explanation": "My name is Ravi."
@@ -757,7 +599,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "eaface42bbdbe2c1"
+        }
+      }
     },
     {
       "slug": "g1-english-sounds-m-f-s",
@@ -801,14 +650,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "sound",
-              "meaning": "what we hear when we say a letter"
-            },
-            {
-              "term": "first sound",
-              "meaning": "the sound at the start of a word"
-            }
+            { "term": "sound", "meaning": "what we hear when we say a letter" },
+            { "term": "first sound", "meaning": "the sound at the start of a word" }
           ],
           "common_mistakes": [
             "Saying the letter name 'em' instead of the sound 'mmm'.",
@@ -829,18 +672,9 @@
             "en": {
               "stem": "Which word starts with m?",
               "options": [
-                {
-                  "text": "mango",
-                  "correct": true
-                },
-                {
-                  "text": "fish",
-                  "correct": false
-                },
-                {
-                  "text": "sun",
-                  "correct": false
-                }
+                { "text": "mango", "correct": true },
+                { "text": "fish", "correct": false },
+                { "text": "sun", "correct": false }
               ],
               "hint": "Lips close.",
               "explanation": "Mango starts with m."
@@ -858,18 +692,9 @@
             "en": {
               "stem": "Which word starts with f?",
               "options": [
-                {
-                  "text": "fan",
-                  "correct": true
-                },
-                {
-                  "text": "map",
-                  "correct": false
-                },
-                {
-                  "text": "sit",
-                  "correct": false
-                }
+                { "text": "fan", "correct": true },
+                { "text": "map", "correct": false },
+                { "text": "sit", "correct": false }
               ],
               "hint": "Teeth on lip.",
               "explanation": "Fan starts with f."
@@ -903,14 +728,8 @@
             "en": {
               "stem": "'fish' starts with f.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Say it slowly.",
               "explanation": "f-i-sh."
@@ -927,18 +746,9 @@
             "en": {
               "stem": "'mother' starts with…",
               "options": [
-                {
-                  "text": "m",
-                  "correct": true
-                },
-                {
-                  "text": "s",
-                  "correct": false
-                },
-                {
-                  "text": "f",
-                  "correct": false
-                }
+                { "text": "m", "correct": true },
+                { "text": "s", "correct": false },
+                { "text": "f", "correct": false }
               ],
               "hint": "Mmm.",
               "explanation": "Mother starts with m."
@@ -956,14 +766,8 @@
             "en": {
               "stem": "'sun' starts with m.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Ssss.",
               "explanation": "Sun starts with s."
@@ -1011,14 +815,8 @@
             "en": {
               "stem": "Which two words start with the same sound?",
               "options": [
-                {
-                  "text": "man and milk",
-                  "correct": true
-                },
-                {
-                  "text": "man and fan",
-                  "correct": false
-                }
+                { "text": "man and milk", "correct": true },
+                { "text": "man and fan", "correct": false }
               ],
               "hint": "First sounds.",
               "explanation": "Man and milk both start with m."
@@ -1035,18 +833,9 @@
             "en": {
               "stem": "Which word does NOT start with f?",
               "options": [
-                {
-                  "text": "van",
-                  "correct": true
-                },
-                {
-                  "text": "fox",
-                  "correct": false
-                },
-                {
-                  "text": "fan",
-                  "correct": false
-                }
+                { "text": "van", "correct": true },
+                { "text": "fox", "correct": false },
+                { "text": "fan", "correct": false }
               ],
               "hint": "v is not f.",
               "explanation": "Van starts with v."
@@ -1078,18 +867,9 @@
             "en": {
               "stem": "'sun', 'sit', 'six' all start with…",
               "options": [
-                {
-                  "text": "s",
-                  "correct": true
-                },
-                {
-                  "text": "m",
-                  "correct": false
-                },
-                {
-                  "text": "f",
-                  "correct": false
-                }
+                { "text": "s", "correct": true },
+                { "text": "m", "correct": false },
+                { "text": "f", "correct": false }
               ],
               "hint": "Snake sound.",
               "explanation": "They all start with s."
@@ -1107,7 +887,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "e1dd12d8a2247672"
+        }
+      }
     }
   ]
 }

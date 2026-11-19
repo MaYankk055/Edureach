@@ -4,19 +4,11 @@
   "grade": 2,
   "subject": "english",
   "number": 3,
-  "title": {
-    "en": "Going Places",
-    "hi": "कहीं जाना",
-    "gu": "ક્યાંક જવું"
-  },
+  "title": { "en": "Going Places", "hi": "कहीं जाना", "gu": "ક્યાંક જવું" },
   "ncert_ref": "Mridang (English, Class 2): theme-based learning outcomes",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "primary_lang": "en",
   "version": 1,
@@ -30,52 +22,19 @@
         "Directions: go straight, turn left, turn right, stop."
       ],
       "glossary": [
-        {
-          "term": "question mark",
-          "meaning": "?"
-        },
-        {
-          "term": "full stop",
-          "meaning": "."
-        },
-        {
-          "term": "left",
-          "meaning": "the L-hand side"
-        }
+        { "term": "question mark", "meaning": "?" },
+        { "term": "full stop", "meaning": "." },
+        { "term": "left", "meaning": "the L-hand side" }
       ],
       "flashcards": [
-        {
-          "front": "Place question word?",
-          "back": "Where"
-        },
-        {
-          "front": "Person question word?",
-          "back": "Who"
-        },
-        {
-          "front": "End of a question?",
-          "back": "?"
-        },
-        {
-          "front": "Write 'i' as?",
-          "back": "I"
-        },
-        {
-          "front": "Names start with?",
-          "back": "a capital"
-        },
-        {
-          "front": "Opposite of left?",
-          "back": "right"
-        },
-        {
-          "front": "Go forward?",
-          "back": "Go straight"
-        },
-        {
-          "front": "Left hand makes?",
-          "back": "L"
-        }
+        { "front": "Place question word?", "back": "Where" },
+        { "front": "Person question word?", "back": "Who" },
+        { "front": "End of a question?", "back": "?" },
+        { "front": "Write 'i' as?", "back": "I" },
+        { "front": "Names start with?", "back": "a capital" },
+        { "front": "Opposite of left?", "back": "right" },
+        { "front": "Go forward?", "back": "Go straight" },
+        { "front": "Left hand makes?", "back": "L" }
       ]
     }
   },
@@ -111,10 +70,7 @@
               "answer": "who",
               "no_calc": "grammar"
             },
-            {
-              "type": "tip",
-              "text": "A question ends with a question mark: ?"
-            },
+            { "type": "tip", "text": "A question ends with a question mark: ?" },
             {
               "type": "activity",
               "title": "Question game",
@@ -122,14 +78,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "question mark",
-              "meaning": "the sign ? at the end of a question"
-            },
-            {
-              "term": "where",
-              "meaning": "asks about a place"
-            }
+            { "term": "question mark", "meaning": "the sign ? at the end of a question" },
+            { "term": "where", "meaning": "asks about a place" }
           ],
           "common_mistakes": [
             "Ending a question with a full stop.",
@@ -150,14 +100,8 @@
             "en": {
               "stem": "___ is the railway station? (place)",
               "options": [
-                {
-                  "text": "Where",
-                  "correct": true
-                },
-                {
-                  "text": "Who",
-                  "correct": false
-                }
+                { "text": "Where", "correct": true },
+                { "text": "Who", "correct": false }
               ],
               "hint": "Place.",
               "explanation": "Where."
@@ -175,14 +119,8 @@
             "en": {
               "stem": "___ is your best friend? (person)",
               "options": [
-                {
-                  "text": "Who",
-                  "correct": true
-                },
-                {
-                  "text": "Where",
-                  "correct": false
-                }
+                { "text": "Who", "correct": true },
+                { "text": "Where", "correct": false }
               ],
               "hint": "Person.",
               "explanation": "Who."
@@ -200,14 +138,8 @@
             "en": {
               "stem": "A question ends with…",
               "options": [
-                {
-                  "text": "?",
-                  "correct": true
-                },
-                {
-                  "text": ".",
-                  "correct": false
-                }
+                { "text": "?", "correct": true },
+                { "text": ".", "correct": false }
               ],
               "hint": "Question mark.",
               "explanation": "?"
@@ -225,14 +157,8 @@
             "en": {
               "stem": "'When' asks about time.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Time.",
               "explanation": "Yes."
@@ -249,14 +175,8 @@
             "en": {
               "stem": "___ is in your bag? (thing)",
               "options": [
-                {
-                  "text": "What",
-                  "correct": true
-                },
-                {
-                  "text": "Who",
-                  "correct": false
-                }
+                { "text": "What", "correct": true },
+                { "text": "Who", "correct": false }
               ],
               "hint": "Thing.",
               "explanation": "What."
@@ -274,14 +194,8 @@
             "en": {
               "stem": "'Who' asks about a place.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Person.",
               "explanation": "Who asks about a person."
@@ -330,14 +244,8 @@
             "en": {
               "stem": "Which is a question?",
               "options": [
-                {
-                  "text": "Where is my pen?",
-                  "correct": true
-                },
-                {
-                  "text": "My pen is here.",
-                  "correct": false
-                }
+                { "text": "Where is my pen?", "correct": true },
+                { "text": "My pen is here.", "correct": false }
               ],
               "hint": "Question mark.",
               "explanation": "Where is my pen?"
@@ -354,14 +262,8 @@
             "en": {
               "stem": "'What is your name' is missing…",
               "options": [
-                {
-                  "text": "a question mark",
-                  "correct": true
-                },
-                {
-                  "text": "a full stop",
-                  "correct": false
-                }
+                { "text": "a question mark", "correct": true },
+                { "text": "a full stop", "correct": false }
               ],
               "hint": "It asks.",
               "explanation": "?"
@@ -394,14 +296,8 @@
             "en": {
               "stem": "Which question word fits: '___ do you go to school?' (by bus)",
               "options": [
-                {
-                  "text": "How",
-                  "correct": true
-                },
-                {
-                  "text": "Who",
-                  "correct": false
-                }
+                { "text": "How", "correct": true },
+                { "text": "Who", "correct": false }
               ],
               "hint": "Way of going.",
               "explanation": "How."
@@ -419,7 +315,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "6ba6607bbb91a478"
+        }
+      }
     },
     {
       "slug": "g2-english-capitals-full-stops",
@@ -467,14 +370,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "capital letter",
-              "meaning": "a big letter like A"
-            },
-            {
-              "term": "full stop",
-              "meaning": "the dot at the end of a sentence"
-            }
+            { "term": "capital letter", "meaning": "a big letter like A" },
+            { "term": "full stop", "meaning": "the dot at the end of a sentence" }
           ],
           "common_mistakes": ["Writing 'i' as small.", "Forgetting the full stop."],
           "local_example": "On a signboard: 'Rampur Railway Station'. Each name word starts with a capital."
@@ -492,14 +389,8 @@
             "en": {
               "stem": "Which is correct?",
               "options": [
-                {
-                  "text": "The sun is hot.",
-                  "correct": true
-                },
-                {
-                  "text": "the sun is hot",
-                  "correct": false
-                }
+                { "text": "The sun is hot.", "correct": true },
+                { "text": "the sun is hot", "correct": false }
               ],
               "hint": "Capital and full stop.",
               "explanation": "The sun is hot."
@@ -517,14 +408,8 @@
             "en": {
               "stem": "Which word needs a capital?",
               "options": [
-                {
-                  "text": "meena",
-                  "correct": true
-                },
-                {
-                  "text": "girl",
-                  "correct": false
-                }
+                { "text": "meena", "correct": true },
+                { "text": "girl", "correct": false }
               ],
               "hint": "A name.",
               "explanation": "Meena."
@@ -542,14 +427,8 @@
             "en": {
               "stem": "Which is correct?",
               "options": [
-                {
-                  "text": "I like mangoes.",
-                  "correct": true
-                },
-                {
-                  "text": "i like mangoes.",
-                  "correct": false
-                }
+                { "text": "I like mangoes.", "correct": true },
+                { "text": "i like mangoes.", "correct": false }
               ],
               "hint": "I is a capital.",
               "explanation": "I like mangoes."
@@ -567,14 +446,8 @@
             "en": {
               "stem": "A sentence ends with a full stop.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "The dot.",
               "explanation": "Yes."
@@ -591,14 +464,8 @@
             "en": {
               "stem": "A sentence starts with a…",
               "options": [
-                {
-                  "text": "capital letter",
-                  "correct": true
-                },
-                {
-                  "text": "small letter",
-                  "correct": false
-                }
+                { "text": "capital letter", "correct": true },
+                { "text": "small letter", "correct": false }
               ],
               "hint": "Big.",
               "explanation": "Capital."
@@ -616,14 +483,8 @@
             "en": {
               "stem": "'delhi' is written correctly.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "A name.",
               "explanation": "Delhi."
@@ -671,18 +532,9 @@
             "en": {
               "stem": "How many capitals in 'Asha and Ravi play.'?",
               "options": [
-                {
-                  "text": "2",
-                  "correct": true
-                },
-                {
-                  "text": "3",
-                  "correct": false
-                },
-                {
-                  "text": "1",
-                  "correct": false
-                }
+                { "text": "2", "correct": true },
+                { "text": "3", "correct": false },
+                { "text": "1", "correct": false }
               ],
               "hint": "Asha, Ravi.",
               "explanation": "2."
@@ -699,14 +551,8 @@
             "en": {
               "stem": "Which has a mistake?",
               "options": [
-                {
-                  "text": "we live in Pune.",
-                  "correct": true
-                },
-                {
-                  "text": "We live in Pune.",
-                  "correct": false
-                }
+                { "text": "we live in Pune.", "correct": true },
+                { "text": "We live in Pune.", "correct": false }
               ],
               "hint": "Start of sentence.",
               "explanation": "'we' needs a capital."
@@ -739,14 +585,8 @@
             "en": {
               "stem": "Which needs a capital?",
               "options": [
-                {
-                  "text": "monday",
-                  "correct": true
-                },
-                {
-                  "text": "day",
-                  "correct": false
-                }
+                { "text": "monday", "correct": true },
+                { "text": "day", "correct": false }
               ],
               "hint": "Days of the week.",
               "explanation": "Monday."
@@ -764,7 +604,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "e1d72b6deb3d20a1"
+        }
+      }
     },
     {
       "slug": "g2-english-directions",
@@ -808,18 +655,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "left",
-              "meaning": "the side of your L hand"
-            },
-            {
-              "term": "right",
-              "meaning": "the other side"
-            },
-            {
-              "term": "straight",
-              "meaning": "forward without turning"
-            }
+            { "term": "left", "meaning": "the side of your L hand" },
+            { "term": "right", "meaning": "the other side" },
+            { "term": "straight", "meaning": "forward without turning" }
           ],
           "common_mistakes": [
             "Mixing up left and right.",
@@ -840,14 +678,8 @@
             "en": {
               "stem": "'Go straight' means…",
               "options": [
-                {
-                  "text": "go forward",
-                  "correct": true
-                },
-                {
-                  "text": "turn",
-                  "correct": false
-                }
+                { "text": "go forward", "correct": true },
+                { "text": "turn", "correct": false }
               ],
               "hint": "Ahead.",
               "explanation": "Forward."
@@ -865,14 +697,8 @@
             "en": {
               "stem": "Your left thumb and finger make the letter…",
               "options": [
-                {
-                  "text": "L",
-                  "correct": true
-                },
-                {
-                  "text": "R",
-                  "correct": false
-                }
+                { "text": "L", "correct": true },
+                { "text": "R", "correct": false }
               ],
               "hint": "L for left.",
               "explanation": "L."
@@ -906,14 +732,8 @@
             "en": {
               "stem": "'Stop' means do not move.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Red light.",
               "explanation": "Yes."
@@ -930,14 +750,8 @@
             "en": {
               "stem": "Opposite of left?",
               "options": [
-                {
-                  "text": "right",
-                  "correct": true
-                },
-                {
-                  "text": "up",
-                  "correct": false
-                }
+                { "text": "right", "correct": true },
+                { "text": "up", "correct": false }
               ],
               "hint": "Two sides.",
               "explanation": "right."
@@ -955,14 +769,8 @@
             "en": {
               "stem": "'Go straight' means turn left.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Forward.",
               "explanation": "It means go forward."
@@ -1009,14 +817,8 @@
             "en": {
               "stem": "You face north and turn right. You now face…",
               "options": [
-                {
-                  "text": "east",
-                  "correct": true
-                },
-                {
-                  "text": "west",
-                  "correct": false
-                }
+                { "text": "east", "correct": true },
+                { "text": "west", "correct": false }
               ],
               "hint": "Right of north.",
               "explanation": "east."
@@ -1033,14 +835,8 @@
             "en": {
               "stem": "Turn left two times. You face…",
               "options": [
-                {
-                  "text": "backwards",
-                  "correct": true
-                },
-                {
-                  "text": "the same way",
-                  "correct": false
-                }
+                { "text": "backwards", "correct": true },
+                { "text": "the same way", "correct": false }
               ],
               "hint": "Two quarter turns.",
               "explanation": "Backwards."
@@ -1077,10 +873,7 @@
                   "text": "Go straight, turn right at the well, stop at the shop.",
                   "correct": true
                 },
-                {
-                  "text": "Go there.",
-                  "correct": false
-                }
+                { "text": "Go there.", "correct": false }
               ],
               "hint": "Details.",
               "explanation": "The first one."
@@ -1098,7 +891,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "4a8b26f8a5c1a961"
+        }
+      }
     }
   ]
 }

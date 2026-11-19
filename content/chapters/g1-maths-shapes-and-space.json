@@ -4,19 +4,11 @@
   "grade": 1,
   "subject": "maths",
   "number": 1,
-  "title": {
-    "en": "Shapes and Space",
-    "hi": "आकार और स्थान",
-    "gu": "આકાર અને સ્થાન"
-  },
+  "title": { "en": "Shapes and Space", "hi": "आकार और स्थान", "gu": "આકાર અને સ્થાન" },
   "ncert_ref": "Joyful Mathematics (Class 1): learning outcomes",
   "source": "ncert-joyful-mathematics",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "version": 1,
   "official_url": "https://ncert.nic.in/textbook.php",
@@ -29,56 +21,20 @@
         "Above, below, inside, outside, near and far tell where things are."
       ],
       "glossary": [
-        {
-          "term": "circle",
-          "meaning": "a round shape"
-        },
-        {
-          "term": "triangle",
-          "meaning": "3 sides"
-        },
-        {
-          "term": "square",
-          "meaning": "4 equal sides"
-        },
-        {
-          "term": "roll",
-          "meaning": "move by turning over"
-        }
+        { "term": "circle", "meaning": "a round shape" },
+        { "term": "triangle", "meaning": "3 sides" },
+        { "term": "square", "meaning": "4 equal sides" },
+        { "term": "roll", "meaning": "move by turning over" }
       ],
       "flashcards": [
-        {
-          "front": "Sides of a triangle?",
-          "back": "3"
-        },
-        {
-          "front": "Sides of a square?",
-          "back": "4"
-        },
-        {
-          "front": "Is a roti a circle?",
-          "back": "Yes"
-        },
-        {
-          "front": "Can a ball roll?",
-          "back": "Yes"
-        },
-        {
-          "front": "Can a brick roll?",
-          "back": "No, it slides"
-        },
-        {
-          "front": "The sky is … us.",
-          "back": "above"
-        },
-        {
-          "front": "Roots are … the ground.",
-          "back": "below"
-        },
-        {
-          "front": "The moon is near or far?",
-          "back": "Far"
-        }
+        { "front": "Sides of a triangle?", "back": "3" },
+        { "front": "Sides of a square?", "back": "4" },
+        { "front": "Is a roti a circle?", "back": "Yes" },
+        { "front": "Can a ball roll?", "back": "Yes" },
+        { "front": "Can a brick roll?", "back": "No, it slides" },
+        { "front": "The sky is … us.", "back": "above" },
+        { "front": "Roots are … the ground.", "back": "below" },
+        { "front": "The moon is near or far?", "back": "Far" }
       ]
     }
   },
@@ -133,18 +89,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "circle",
-              "meaning": "a round shape"
-            },
-            {
-              "term": "triangle",
-              "meaning": "a shape with 3 sides"
-            },
-            {
-              "term": "square",
-              "meaning": "a shape with 4 equal sides"
-            }
+            { "term": "circle", "meaning": "a round shape" },
+            { "term": "triangle", "meaning": "a shape with 3 sides" },
+            { "term": "square", "meaning": "a shape with 4 equal sides" }
           ],
           "common_mistakes": [
             "Calling every 4-sided shape a square. A square has 4 equal sides.",
@@ -165,18 +112,9 @@
             "en": {
               "stem": "Which shape is round?",
               "options": [
-                {
-                  "text": "Circle",
-                  "correct": true
-                },
-                {
-                  "text": "Square",
-                  "correct": false
-                },
-                {
-                  "text": "Triangle",
-                  "correct": false
-                }
+                { "text": "Circle", "correct": true },
+                { "text": "Square", "correct": false },
+                { "text": "Triangle", "correct": false }
               ],
               "hint": "Think of a coin.",
               "explanation": "A circle is round."
@@ -212,18 +150,9 @@
             "en": {
               "stem": "A door is long and thin. Which shape is it?",
               "options": [
-                {
-                  "text": "Rectangle",
-                  "correct": true
-                },
-                {
-                  "text": "Circle",
-                  "correct": false
-                },
-                {
-                  "text": "Triangle",
-                  "correct": false
-                }
+                { "text": "Rectangle", "correct": true },
+                { "text": "Circle", "correct": false },
+                { "text": "Triangle", "correct": false }
               ],
               "hint": "Two long sides, two short sides.",
               "explanation": "A door is a rectangle."
@@ -241,14 +170,8 @@
             "en": {
               "stem": "A square has 4 sides.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Count the sides.",
               "explanation": "Yes, a square has 4 sides."
@@ -265,18 +188,9 @@
             "en": {
               "stem": "Which has 3 sides?",
               "options": [
-                {
-                  "text": "Triangle",
-                  "correct": true
-                },
-                {
-                  "text": "Circle",
-                  "correct": false
-                },
-                {
-                  "text": "Square",
-                  "correct": false
-                }
+                { "text": "Triangle", "correct": true },
+                { "text": "Circle", "correct": false },
+                { "text": "Square", "correct": false }
               ],
               "hint": "Tri means three.",
               "explanation": "A triangle has 3 sides."
@@ -294,14 +208,8 @@
             "en": {
               "stem": "A circle has corners.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Run your finger round a bangle.",
               "explanation": "A circle has no corners."
@@ -335,18 +243,9 @@
             "en": {
               "stem": "A chapati is most like a…",
               "options": [
-                {
-                  "text": "circle",
-                  "correct": true
-                },
-                {
-                  "text": "square",
-                  "correct": false
-                },
-                {
-                  "text": "triangle",
-                  "correct": false
-                }
+                { "text": "circle", "correct": true },
+                { "text": "square", "correct": false },
+                { "text": "triangle", "correct": false }
               ],
               "hint": "It is round.",
               "explanation": "A chapati is round, like a circle."
@@ -375,12 +274,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "3+3",
-              "equals": "6"
-            }
-          ],
+          "calc": [{ "expr": "3+3", "equals": "6" }],
           "body": {
             "en": {
               "stem": "Two triangles have ___ sides in all.",
@@ -401,18 +295,9 @@
             "en": {
               "stem": "Which is NOT a rectangle?",
               "options": [
-                {
-                  "text": "A ball",
-                  "correct": true
-                },
-                {
-                  "text": "A book",
-                  "correct": false
-                },
-                {
-                  "text": "A door",
-                  "correct": false
-                }
+                { "text": "A ball", "correct": true },
+                { "text": "A book", "correct": false },
+                { "text": "A door", "correct": false }
               ],
               "hint": "A rectangle has 4 sides.",
               "explanation": "A ball is round. A book and a door are rectangles."
@@ -425,12 +310,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "4+3",
-              "equals": "7"
-            }
-          ],
+          "calc": [{ "expr": "4+3", "equals": "7" }],
           "body": {
             "en": {
               "stem": "One square and one triangle have ___ sides in all.",
@@ -452,15 +332,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "7dc729c7bfccc435"
+        }
+      }
     },
     {
       "slug": "g1-maths-solid-shapes",
-      "title": {
-        "en": "Balls, boxes and cones",
-        "hi": "गेंद, डिब्बे और शंकु",
-        "gu": "દડો, ખોખું અને શંકુ"
-      },
+      "title": { "en": "Balls, boxes and cones", "hi": "गेंद, डिब्बे और शंकु", "gu": "દડો, ખોખું અને શંકુ" },
       "est_minutes": 8,
       "prerequisites": ["g1-maths-flat-shapes"],
       "lesson": {
@@ -500,18 +383,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "roll",
-              "meaning": "turn over and over while moving"
-            },
-            {
-              "term": "slide",
-              "meaning": "move along without turning"
-            },
-            {
-              "term": "cone",
-              "meaning": "a shape with a round base and a point"
-            }
+            { "term": "roll", "meaning": "turn over and over while moving" },
+            { "term": "slide", "meaning": "move along without turning" },
+            { "term": "cone", "meaning": "a shape with a round base and a point" }
           ],
           "common_mistakes": [
             "Thinking a box can roll. Its flat faces make it slide.",
@@ -532,18 +406,9 @@
             "en": {
               "stem": "Which one can roll?",
               "options": [
-                {
-                  "text": "Ball",
-                  "correct": true
-                },
-                {
-                  "text": "Box",
-                  "correct": false
-                },
-                {
-                  "text": "Book",
-                  "correct": false
-                }
+                { "text": "Ball", "correct": true },
+                { "text": "Box", "correct": false },
+                { "text": "Book", "correct": false }
               ],
               "hint": "It is round.",
               "explanation": "A ball rolls."
@@ -562,14 +427,8 @@
             "en": {
               "stem": "A box can slide.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "It has flat faces.",
               "explanation": "A box slides on its flat faces."
@@ -587,18 +446,9 @@
             "en": {
               "stem": "An ice-cream cone has…",
               "options": [
-                {
-                  "text": "a point",
-                  "correct": true
-                },
-                {
-                  "text": "no shape",
-                  "correct": false
-                },
-                {
-                  "text": "six faces",
-                  "correct": false
-                }
+                { "text": "a point", "correct": true },
+                { "text": "no shape", "correct": false },
+                { "text": "six faces", "correct": false }
               ],
               "hint": "Look at its bottom.",
               "explanation": "A cone has a round base and a point."
@@ -615,18 +465,9 @@
             "en": {
               "stem": "Which is round all over?",
               "options": [
-                {
-                  "text": "Ball",
-                  "correct": true
-                },
-                {
-                  "text": "Brick",
-                  "correct": false
-                },
-                {
-                  "text": "Book",
-                  "correct": false
-                }
+                { "text": "Ball", "correct": true },
+                { "text": "Brick", "correct": false },
+                { "text": "Book", "correct": false }
               ],
               "hint": "You can kick it.",
               "explanation": "A ball is round all over."
@@ -644,14 +485,8 @@
             "en": {
               "stem": "A brick can roll.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Bricks are flat.",
               "explanation": "A brick slides; it cannot roll."
@@ -668,18 +503,9 @@
             "en": {
               "stem": "A dice is like a…",
               "options": [
-                {
-                  "text": "box",
-                  "correct": true
-                },
-                {
-                  "text": "ball",
-                  "correct": false
-                },
-                {
-                  "text": "cone",
-                  "correct": false
-                }
+                { "text": "box", "correct": true },
+                { "text": "ball", "correct": false },
+                { "text": "cone", "correct": false }
               ],
               "hint": "It has flat faces.",
               "explanation": "A dice is a small box shape."
@@ -696,18 +522,9 @@
             "en": {
               "stem": "Which can both roll and slide?",
               "options": [
-                {
-                  "text": "A tin",
-                  "correct": true
-                },
-                {
-                  "text": "A ball",
-                  "correct": false
-                },
-                {
-                  "text": "A brick",
-                  "correct": false
-                }
+                { "text": "A tin", "correct": true },
+                { "text": "A ball", "correct": false },
+                { "text": "A brick", "correct": false }
               ],
               "hint": "It has a round side and flat ends.",
               "explanation": "A tin rolls on its round side and slides on its flat end."
@@ -741,14 +558,8 @@
             "en": {
               "stem": "A cone has a point.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Think of a birthday cap.",
               "explanation": "A cone has a round base and a point."
@@ -765,18 +576,9 @@
             "en": {
               "stem": "Why does a ball roll but a box does not?",
               "options": [
-                {
-                  "text": "The ball is round all over",
-                  "correct": true
-                },
-                {
-                  "text": "The box is heavy",
-                  "correct": false
-                },
-                {
-                  "text": "The ball is new",
-                  "correct": false
-                }
+                { "text": "The ball is round all over", "correct": true },
+                { "text": "The box is heavy", "correct": false },
+                { "text": "The ball is new", "correct": false }
               ],
               "hint": "Look at the surfaces.",
               "explanation": "Round surfaces roll; flat faces slide."
@@ -789,12 +591,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "6+6",
-              "equals": "12"
-            }
-          ],
+          "calc": [{ "expr": "6+6", "equals": "12" }],
           "body": {
             "en": {
               "stem": "A box has 6 flat faces. How many faces do 2 boxes have?",
@@ -814,18 +611,9 @@
             "en": {
               "stem": "Which is best for a wheel?",
               "options": [
-                {
-                  "text": "A circle",
-                  "correct": true
-                },
-                {
-                  "text": "A square",
-                  "correct": false
-                },
-                {
-                  "text": "A triangle",
-                  "correct": false
-                }
+                { "text": "A circle", "correct": true },
+                { "text": "A square", "correct": false },
+                { "text": "A triangle", "correct": false }
               ],
               "hint": "Wheels must roll.",
               "explanation": "Round wheels roll smoothly."
@@ -843,7 +631,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "4ba7279eba9b0ff8"
+        }
+      }
     },
     {
       "slug": "g1-maths-position-words",
@@ -891,18 +686,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "above",
-              "meaning": "higher than"
-            },
-            {
-              "term": "below",
-              "meaning": "lower than"
-            },
-            {
-              "term": "inside",
-              "meaning": "in something"
-            }
+            { "term": "above", "meaning": "higher than" },
+            { "term": "below", "meaning": "lower than" },
+            { "term": "inside", "meaning": "in something" }
           ],
           "common_mistakes": [
             "Mixing up left and right. Your right hand is the one you usually write with (for most children).",
@@ -923,18 +709,9 @@
             "en": {
               "stem": "The sky is ___ us.",
               "options": [
-                {
-                  "text": "above",
-                  "correct": true
-                },
-                {
-                  "text": "below",
-                  "correct": false
-                },
-                {
-                  "text": "inside",
-                  "correct": false
-                }
+                { "text": "above", "correct": true },
+                { "text": "below", "correct": false },
+                { "text": "inside", "correct": false }
               ],
               "hint": "Look up.",
               "explanation": "The sky is above us."
@@ -953,14 +730,8 @@
             "en": {
               "stem": "The floor is below the ceiling.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Look down, then up.",
               "explanation": "The floor is lower than the ceiling."
@@ -978,18 +749,9 @@
             "en": {
               "stem": "A ball is in a box. The ball is…",
               "options": [
-                {
-                  "text": "inside",
-                  "correct": true
-                },
-                {
-                  "text": "outside",
-                  "correct": false
-                },
-                {
-                  "text": "above",
-                  "correct": false
-                }
+                { "text": "inside", "correct": true },
+                { "text": "outside", "correct": false },
+                { "text": "above", "correct": false }
               ],
               "hint": "In means…",
               "explanation": "The ball is inside the box."
@@ -1006,14 +768,8 @@
             "en": {
               "stem": "The moon is…",
               "options": [
-                {
-                  "text": "far",
-                  "correct": true
-                },
-                {
-                  "text": "near",
-                  "correct": false
-                }
+                { "text": "far", "correct": true },
+                { "text": "near", "correct": false }
               ],
               "hint": "Can you touch it?",
               "explanation": "The moon is very far."
@@ -1031,14 +787,8 @@
             "en": {
               "stem": "Your nose is near your mouth.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Touch both.",
               "explanation": "They are close together."
@@ -1055,14 +805,8 @@
             "en": {
               "stem": "Roots of a tree are ___ the ground.",
               "options": [
-                {
-                  "text": "below",
-                  "correct": true
-                },
-                {
-                  "text": "above",
-                  "correct": false
-                }
+                { "text": "below", "correct": true },
+                { "text": "above", "correct": false }
               ],
               "hint": "Dig down.",
               "explanation": "Roots grow below the ground."
@@ -1079,14 +823,8 @@
             "en": {
               "stem": "A cow is in the field, not in the shed. The cow is ___ the shed.",
               "options": [
-                {
-                  "text": "outside",
-                  "correct": true
-                },
-                {
-                  "text": "inside",
-                  "correct": false
-                }
+                { "text": "outside", "correct": true },
+                { "text": "inside", "correct": false }
               ],
               "hint": "Not in.",
               "explanation": "The cow is outside the shed."
@@ -1119,14 +857,8 @@
             "en": {
               "stem": "A fish in a pond is inside the water.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Where does it swim?",
               "explanation": "The fish is in the water."
@@ -1143,14 +875,8 @@
             "en": {
               "stem": "Ravi sits near the board. Mina sits at the back. Who is far from the board?",
               "options": [
-                {
-                  "text": "Mina",
-                  "correct": true
-                },
-                {
-                  "text": "Ravi",
-                  "correct": false
-                }
+                { "text": "Mina", "correct": true },
+                { "text": "Ravi", "correct": false }
               ],
               "hint": "The back is a long way off.",
               "explanation": "Mina is far; Ravi is near."
@@ -1167,14 +893,8 @@
             "en": {
               "stem": "A cup is above the table and the table is above the floor. The cup is ___ the floor.",
               "options": [
-                {
-                  "text": "above",
-                  "correct": true
-                },
-                {
-                  "text": "below",
-                  "correct": false
-                }
+                { "text": "above", "correct": true },
+                { "text": "below", "correct": false }
               ],
               "hint": "Up, then up again.",
               "explanation": "The cup is above the floor too."
@@ -1207,7 +927,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "8e434c446639aa12"
+        }
+      }
     }
   ]
 }

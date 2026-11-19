@@ -4,19 +4,11 @@
   "grade": 1,
   "subject": "english",
   "number": 4,
-  "title": {
-    "en": "Stories and Poems",
-    "hi": "कहानियाँ और कविताएँ",
-    "gu": "વાર્તાઓ અને કવિતાઓ"
-  },
+  "title": { "en": "Stories and Poems", "hi": "कहानियाँ और कविताएँ", "gu": "વાર્તાઓ અને કવિતાઓ" },
   "ncert_ref": "Mridang (English, Class 1): theme-based learning outcomes",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "version": 1,
   "official_url": "https://ncert.nic.in/textbook.php",
@@ -29,52 +21,19 @@
         "First, next and last tell the order of events."
       ],
       "glossary": [
-        {
-          "term": "poem",
-          "meaning": "short lines that often rhyme"
-        },
-        {
-          "term": "fable",
-          "meaning": "an old story with a lesson"
-        },
-        {
-          "term": "order",
-          "meaning": "what comes first, next, last"
-        }
+        { "term": "poem", "meaning": "short lines that often rhyme" },
+        { "term": "fable", "meaning": "an old story with a lesson" },
+        { "term": "order", "meaning": "what comes first, next, last" }
       ],
       "flashcards": [
-        {
-          "front": "Rhymes with rain?",
-          "back": "lane"
-        },
-        {
-          "front": "Frogs say?",
-          "back": "croak"
-        },
-        {
-          "front": "Crow put what in the pot?",
-          "back": "stones"
-        },
-        {
-          "front": "Lesson of the crow story?",
-          "back": "Think to find a way"
-        },
-        {
-          "front": "Word for at the end?",
-          "back": "last"
-        },
-        {
-          "front": "Seed, plant, …?",
-          "back": "flower"
-        },
-        {
-          "front": "Thirsty means?",
-          "back": "needing water"
-        },
-        {
-          "front": "Lines in the rain poem?",
-          "back": "4"
-        }
+        { "front": "Rhymes with rain?", "back": "lane" },
+        { "front": "Frogs say?", "back": "croak" },
+        { "front": "Crow put what in the pot?", "back": "stones" },
+        { "front": "Lesson of the crow story?", "back": "Think to find a way" },
+        { "front": "Word for at the end?", "back": "last" },
+        { "front": "Seed, plant, …?", "back": "flower" },
+        { "front": "Thirsty means?", "back": "needing water" },
+        { "front": "Lines in the rain poem?", "back": "4" }
       ]
     }
   },
@@ -122,14 +81,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "poem",
-              "meaning": "short lines that often rhyme"
-            },
-            {
-              "term": "rhyme",
-              "meaning": "words that end with the same sound"
-            }
+            { "term": "poem", "meaning": "short lines that often rhyme" },
+            { "term": "rhyme", "meaning": "words that end with the same sound" }
           ],
           "common_mistakes": [
             "Reading a poem too fast. Pause at the end of each line.",
@@ -150,14 +103,8 @@
             "en": {
               "stem": "What falls in the poem?",
               "options": [
-                {
-                  "text": "rain",
-                  "correct": true
-                },
-                {
-                  "text": "snow",
-                  "correct": false
-                }
+                { "text": "rain", "correct": true },
+                { "text": "snow", "correct": false }
               ],
               "hint": "Pitter, patter.",
               "explanation": "The rain falls."
@@ -175,14 +122,8 @@
             "en": {
               "stem": "Which word rhymes with 'quack'?",
               "options": [
-                {
-                  "text": "back",
-                  "correct": true
-                },
-                {
-                  "text": "rain",
-                  "correct": false
-                }
+                { "text": "back", "correct": true },
+                { "text": "rain", "correct": false }
               ],
               "hint": "Last line.",
               "explanation": "quack and back rhyme."
@@ -216,14 +157,8 @@
             "en": {
               "stem": "Ducks say quack in the poem.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Line 3.",
               "explanation": "Yes."
@@ -240,14 +175,8 @@
             "en": {
               "stem": "The rain falls on the roof and on the…",
               "options": [
-                {
-                  "text": "lane",
-                  "correct": true
-                },
-                {
-                  "text": "tree",
-                  "correct": false
-                }
+                { "text": "lane", "correct": true },
+                { "text": "tree", "correct": false }
               ],
               "hint": "Line 2.",
               "explanation": "On the lane."
@@ -265,14 +194,8 @@
             "en": {
               "stem": "'rain' and 'lane' rhyme.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Same ending.",
               "explanation": "Yes."
@@ -320,14 +243,8 @@
             "en": {
               "stem": "Does the child in the poem like the rain?",
               "options": [
-                {
-                  "text": "Yes",
-                  "correct": true
-                },
-                {
-                  "text": "No",
-                  "correct": false
-                }
+                { "text": "Yes", "correct": true },
+                { "text": "No", "correct": false }
               ],
               "hint": "'Please come back!'",
               "explanation": "The child wants the rain to come back."
@@ -344,18 +261,9 @@
             "en": {
               "stem": "Which sound word shows rain falling?",
               "options": [
-                {
-                  "text": "pitter, patter",
-                  "correct": true
-                },
-                {
-                  "text": "croak",
-                  "correct": false
-                },
-                {
-                  "text": "quack",
-                  "correct": false
-                }
+                { "text": "pitter, patter", "correct": true },
+                { "text": "croak", "correct": false },
+                { "text": "quack", "correct": false }
               ],
               "hint": "Line 1.",
               "explanation": "Pitter, patter is the rain."
@@ -388,14 +296,8 @@
             "en": {
               "stem": "Which animals are in the poem?",
               "options": [
-                {
-                  "text": "frogs and ducks",
-                  "correct": true
-                },
-                {
-                  "text": "cows and dogs",
-                  "correct": false
-                }
+                { "text": "frogs and ducks", "correct": true },
+                { "text": "cows and dogs", "correct": false }
               ],
               "hint": "Line 3.",
               "explanation": "Frogs and ducks."
@@ -413,7 +315,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "a94b0362ae8a0ecb"
+        }
+      }
     },
     {
       "slug": "g1-english-thirsty-crow",
@@ -457,18 +366,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "thirsty",
-              "meaning": "needing water to drink"
-            },
-            {
-              "term": "idea",
-              "meaning": "a clever thought"
-            },
-            {
-              "term": "fable",
-              "meaning": "an old story with a lesson"
-            }
+            { "term": "thirsty", "meaning": "needing water to drink" },
+            { "term": "idea", "meaning": "a clever thought" },
+            { "term": "fable", "meaning": "an old story with a lesson" }
           ],
           "common_mistakes": [
             "Thinking the crow added water. It added stones, and the water rose.",
@@ -489,14 +389,8 @@
             "en": {
               "stem": "Who is the story about?",
               "options": [
-                {
-                  "text": "a crow",
-                  "correct": true
-                },
-                {
-                  "text": "a cat",
-                  "correct": false
-                }
+                { "text": "a crow", "correct": true },
+                { "text": "a cat", "correct": false }
               ],
               "hint": "A bird.",
               "explanation": "A crow."
@@ -514,14 +408,8 @@
             "en": {
               "stem": "Why was the crow sad at first?",
               "options": [
-                {
-                  "text": "It could not reach the water",
-                  "correct": true
-                },
-                {
-                  "text": "It had no friends",
-                  "correct": false
-                }
+                { "text": "It could not reach the water", "correct": true },
+                { "text": "It had no friends", "correct": false }
               ],
               "hint": "Water at the bottom.",
               "explanation": "It could not reach the water."
@@ -556,14 +444,8 @@
             "en": {
               "stem": "The crow was thirsty.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "First line.",
               "explanation": "Yes."
@@ -580,14 +462,8 @@
             "en": {
               "stem": "What did the crow find?",
               "options": [
-                {
-                  "text": "a pot",
-                  "correct": true
-                },
-                {
-                  "text": "a well",
-                  "correct": false
-                }
+                { "text": "a pot", "correct": true },
+                { "text": "a well", "correct": false }
               ],
               "hint": "It saw a…",
               "explanation": "A pot."
@@ -605,14 +481,8 @@
             "en": {
               "stem": "The crow flew away happy.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Last line.",
               "explanation": "Yes."
@@ -659,14 +529,8 @@
             "en": {
               "stem": "The crow was…",
               "options": [
-                {
-                  "text": "clever",
-                  "correct": true
-                },
-                {
-                  "text": "lazy",
-                  "correct": false
-                }
+                { "text": "clever", "correct": true },
+                { "text": "lazy", "correct": false }
               ],
               "hint": "It had an idea.",
               "explanation": "It was clever."
@@ -683,14 +547,8 @@
             "en": {
               "stem": "What is the lesson of the story?",
               "options": [
-                {
-                  "text": "Think and you will find a way",
-                  "correct": true
-                },
-                {
-                  "text": "Never drink water",
-                  "correct": false
-                }
+                { "text": "Think and you will find a way", "correct": true },
+                { "text": "Never drink water", "correct": false }
               ],
               "hint": "The crow used an idea.",
               "explanation": "Thinking helps solve problems."
@@ -707,14 +565,8 @@
             "en": {
               "stem": "What happened first?",
               "options": [
-                {
-                  "text": "The crow was thirsty",
-                  "correct": true
-                },
-                {
-                  "text": "The crow dropped stones",
-                  "correct": false
-                }
+                { "text": "The crow was thirsty", "correct": true },
+                { "text": "The crow dropped stones", "correct": false }
               ],
               "hint": "Start of the story.",
               "explanation": "First it was thirsty."
@@ -755,15 +607,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "de871d967323992e"
+        }
+      }
     },
     {
       "slug": "g1-english-story-order",
-      "title": {
-        "en": "First, next, last",
-        "hi": "पहले, फिर, अंत में",
-        "gu": "પહેલાં, પછી, છેલ્લે"
-      },
+      "title": { "en": "First, next, last", "hi": "पहले, फिर, अंत में", "gu": "પહેલાં, પછી, છેલ્લે" },
       "est_minutes": 7,
       "prerequisites": ["g1-english-thirsty-crow"],
       "lesson": {
@@ -788,10 +643,7 @@
               "answer": "flower",
               "no_calc": "sequencing"
             },
-            {
-              "type": "tip",
-              "text": "Ask, 'What happened before this? What happened after?'"
-            },
+            { "type": "tip", "text": "Ask, 'What happened before this? What happened after?'" },
             {
               "type": "activity",
               "title": "Picture order",
@@ -799,18 +651,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "first",
-              "meaning": "at the start"
-            },
-            {
-              "term": "next",
-              "meaning": "after that"
-            },
-            {
-              "term": "last",
-              "meaning": "at the end"
-            }
+            { "term": "first", "meaning": "at the start" },
+            { "term": "next", "meaning": "after that" },
+            { "term": "last", "meaning": "at the end" }
           ],
           "common_mistakes": ["Telling the end of a story first.", "Mixing up 'first' and 'last'."],
           "local_example": "First the farmer sows seeds. Next the rain falls. Last the crop grows. That is the order on a farm."
@@ -828,14 +671,8 @@
             "en": {
               "stem": "What do you do first in the morning?",
               "options": [
-                {
-                  "text": "wake up",
-                  "correct": true
-                },
-                {
-                  "text": "go to bed",
-                  "correct": false
-                }
+                { "text": "wake up", "correct": true },
+                { "text": "go to bed", "correct": false }
               ],
               "hint": "Start of the day.",
               "explanation": "First we wake up."
@@ -853,14 +690,8 @@
             "en": {
               "stem": "Seed, ___, flower",
               "options": [
-                {
-                  "text": "plant",
-                  "correct": true
-                },
-                {
-                  "text": "fruit pie",
-                  "correct": false
-                }
+                { "text": "plant", "correct": true },
+                { "text": "fruit pie", "correct": false }
               ],
               "hint": "The seed grows.",
               "explanation": "Seed, plant, flower."
@@ -894,14 +725,8 @@
             "en": {
               "stem": "'last' means at the end.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "The end.",
               "explanation": "Yes."
@@ -918,14 +743,8 @@
             "en": {
               "stem": "Which comes first?",
               "options": [
-                {
-                  "text": "egg",
-                  "correct": true
-                },
-                {
-                  "text": "chick",
-                  "correct": false
-                }
+                { "text": "egg", "correct": true },
+                { "text": "chick", "correct": false }
               ],
               "hint": "A chick comes out of an…",
               "explanation": "Egg first, then chick."
@@ -943,14 +762,8 @@
             "en": {
               "stem": "We wear shoes before socks.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Socks go first.",
               "explanation": "Socks first, then shoes."
@@ -997,14 +810,8 @@
             "en": {
               "stem": "Order: rain, clouds, puddles. What comes first?",
               "options": [
-                {
-                  "text": "clouds",
-                  "correct": true
-                },
-                {
-                  "text": "puddles",
-                  "correct": false
-                }
+                { "text": "clouds", "correct": true },
+                { "text": "puddles", "correct": false }
               ],
               "hint": "Before rain.",
               "explanation": "Clouds come first."
@@ -1021,14 +828,8 @@
             "en": {
               "stem": "Which is the right order?",
               "options": [
-                {
-                  "text": "sow, water, grow",
-                  "correct": true
-                },
-                {
-                  "text": "grow, sow, water",
-                  "correct": false
-                }
+                { "text": "sow, water, grow", "correct": true },
+                { "text": "grow, sow, water", "correct": false }
               ],
               "hint": "Farm order.",
               "explanation": "Sow, water, grow."
@@ -1061,14 +862,8 @@
             "en": {
               "stem": "The crow story: what came next after finding the pot?",
               "options": [
-                {
-                  "text": "It could not reach the water",
-                  "correct": true
-                },
-                {
-                  "text": "It flew away happy",
-                  "correct": false
-                }
+                { "text": "It could not reach the water", "correct": true },
+                { "text": "It flew away happy", "correct": false }
               ],
               "hint": "Middle of the story.",
               "explanation": "It could not reach the water."
@@ -1086,7 +881,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "63bab2029c52dbd4"
+        }
+      }
     }
   ]
 }

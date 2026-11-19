@@ -4,19 +4,11 @@
   "grade": 1,
   "subject": "hindi",
   "number": 3,
-  "title": {
-    "en": "Games (Khel-Kood)",
-    "hi": "खेल-कूद",
-    "gu": "રમત-ગમત"
-  },
+  "title": { "en": "Games (Khel-Kood)", "hi": "खेल-कूद", "gu": "રમત-ગમત" },
   "ncert_ref": "सारंगी (हिंदी, कक्षा 1): विषय-आधारित सीखने के प्रतिफल",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": {
-    "en": "machine",
-    "hi": "original",
-    "gu": "machine"
-  },
+  "translation": { "en": "machine", "hi": "original", "gu": "machine" },
   "schema_version": 2,
   "primary_lang": "hi",
   "version": 1,
@@ -30,63 +22,26 @@
         "बिना मात्रा के शब्द: जल, नल, घर, बस, कमल।"
       ],
       "glossary": [
-        {
-          "term": "खेल",
-          "meaning": "मज़े के लिए कुछ करना"
-        },
-        {
-          "term": "टोली",
-          "meaning": "खिलाड़ियों का समूह"
-        },
-        {
-          "term": "मात्रा",
-          "meaning": "स्वर का चिह्न"
-        }
+        { "term": "खेल", "meaning": "मज़े के लिए कुछ करना" },
+        { "term": "टोली", "meaning": "खिलाड़ियों का समूह" },
+        { "term": "मात्रा", "meaning": "स्वर का चिह्न" }
       ],
       "flashcards": [
-        {
-          "front": "रस्सी से कौन-सा खेल?",
-          "back": "रस्सी कूद"
-        },
-        {
-          "front": "गेंद दूर भेजना?",
-          "back": "फेंकना"
-        },
-        {
-          "front": "ज + ल?",
-          "back": "जल"
-        },
-        {
-          "front": "घ + र?",
-          "back": "घर"
-        },
-        {
-          "front": "क + म + ल?",
-          "back": "कमल"
-        },
-        {
-          "front": "कबड्डी में दो टोलियाँ × 7?",
-          "back": "14"
-        },
-        {
-          "front": "लाल बत्ती पर?",
-          "back": "रुकना"
-        },
-        {
-          "front": "'माँ' में मात्रा है?",
-          "back": "हाँ, ा"
-        }
+        { "front": "रस्सी से कौन-सा खेल?", "back": "रस्सी कूद" },
+        { "front": "गेंद दूर भेजना?", "back": "फेंकना" },
+        { "front": "ज + ल?", "back": "जल" },
+        { "front": "घ + र?", "back": "घर" },
+        { "front": "क + म + ल?", "back": "कमल" },
+        { "front": "कबड्डी में दो टोलियाँ × 7?", "back": "14" },
+        { "front": "लाल बत्ती पर?", "back": "रुकना" },
+        { "front": "'माँ' में मात्रा है?", "back": "हाँ, ा" }
       ]
     }
   },
   "concepts": [
     {
       "slug": "g1-hindi-khel-naam",
-      "title": {
-        "en": "Names of games",
-        "hi": "खेलों के नाम",
-        "gu": "રમતોનાં નામ (હિન્દી)"
-      },
+      "title": { "en": "Names of games", "hi": "खेलों के नाम", "gu": "રમતોનાં નામ (હિન્દી)" },
       "est_minutes": 7,
       "prerequisites": [],
       "lesson": {
@@ -109,17 +64,9 @@
               "problem": "गिल्ली-डंडा में कितनी चीज़ें चाहिए?",
               "steps": ["एक गिल्ली।", "एक डंडा।"],
               "answer": "दो",
-              "calc": [
-                {
-                  "expr": "1+1",
-                  "equals": "2"
-                }
-              ]
+              "calc": [{ "expr": "1+1", "equals": "2" }]
             },
-            {
-              "type": "tip",
-              "text": "खेल में बारी का इंतज़ार करो और हार-जीत दोनों में हँसो।"
-            },
+            { "type": "tip", "text": "खेल में बारी का इंतज़ार करो और हार-जीत दोनों में हँसो।" },
             {
               "type": "activity",
               "title": "खेलो और लिखो",
@@ -127,14 +74,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "खेल",
-              "meaning": "मज़े के लिए कुछ करना"
-            },
-            {
-              "term": "टोली",
-              "meaning": "खिलाड़ियों का समूह"
-            }
+            { "term": "खेल", "meaning": "मज़े के लिए कुछ करना" },
+            { "term": "टोली", "meaning": "खिलाड़ियों का समूह" }
           ],
           "common_mistakes": ["सोचना कि खेल में सिर्फ़ जीतना ज़रूरी है।", "'खो-खो' को 'को-को' लिखना।"],
           "local_example": "गाँव के मैदान में शाम को बच्चे कबड्डी और खो-खो खेलते हैं।"
@@ -152,14 +93,8 @@
             "hi": {
               "stem": "किस खेल में रस्सी चाहिए?",
               "options": [
-                {
-                  "text": "रस्सी कूद",
-                  "correct": true
-                },
-                {
-                  "text": "कबड्डी",
-                  "correct": false
-                }
+                { "text": "रस्सी कूद", "correct": true },
+                { "text": "कबड्डी", "correct": false }
               ],
               "hint": "रस्सी।",
               "explanation": "रस्सी कूद।"
@@ -178,14 +113,8 @@
             "hi": {
               "stem": "गिल्ली-डंडा एक खेल है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "गिल्ली और डंडा।",
               "explanation": "हाँ।"
@@ -219,14 +148,8 @@
             "hi": {
               "stem": "कौन-सा खेल है?",
               "options": [
-                {
-                  "text": "खो-खो",
-                  "correct": true
-                },
-                {
-                  "text": "रोटी",
-                  "correct": false
-                }
+                { "text": "खो-खो", "correct": true },
+                { "text": "रोटी", "correct": false }
               ],
               "hint": "दौड़कर खेलते हैं।",
               "explanation": "खो-खो।"
@@ -244,14 +167,8 @@
             "hi": {
               "stem": "खेल में हारने पर रोना चाहिए।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "हँसो।",
               "explanation": "हार-जीत दोनों में हँसो।"
@@ -268,14 +185,8 @@
             "hi": {
               "stem": "गेंद से कौन-सा खेल खेलते हैं?",
               "options": [
-                {
-                  "text": "क्रिकेट",
-                  "correct": true
-                },
-                {
-                  "text": "रस्सी कूद",
-                  "correct": false
-                }
+                { "text": "क्रिकेट", "correct": true },
+                { "text": "रस्सी कूद", "correct": false }
               ],
               "hint": "बल्ला और गेंद।",
               "explanation": "क्रिकेट।"
@@ -323,14 +234,8 @@
             "hi": {
               "stem": "खेल में कौन-सी बात अच्छी है?",
               "options": [
-                {
-                  "text": "बारी का इंतज़ार करना",
-                  "correct": true
-                },
-                {
-                  "text": "धक्का देना",
-                  "correct": false
-                }
+                { "text": "बारी का इंतज़ार करना", "correct": true },
+                { "text": "धक्का देना", "correct": false }
               ],
               "hint": "अच्छा खिलाड़ी।",
               "explanation": "बारी का इंतज़ार।"
@@ -347,18 +252,9 @@
             "hi": {
               "stem": "कौन-सा खेल अलग है?",
               "options": [
-                {
-                  "text": "शतरंज",
-                  "correct": true
-                },
-                {
-                  "text": "कबड्डी",
-                  "correct": false
-                },
-                {
-                  "text": "खो-खो",
-                  "correct": false
-                }
+                { "text": "शतरंज", "correct": true },
+                { "text": "कबड्डी", "correct": false },
+                { "text": "खो-खो", "correct": false }
               ],
               "hint": "कौन-सा बैठकर खेलते हैं?",
               "explanation": "शतरंज बैठकर खेलते हैं।"
@@ -371,12 +267,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "7+7",
-              "equals": "14"
-            }
-          ],
+          "calc": [{ "expr": "7+7", "equals": "14" }],
           "body": {
             "hi": {
               "stem": "कबड्डी में दो टोलियाँ होती हैं। हर टोली में 7 खिलाड़ी हों तो कुल कितने खिलाड़ी?",
@@ -396,14 +287,8 @@
             "hi": {
               "stem": "रस्सी कूद से क्या होता है?",
               "options": [
-                {
-                  "text": "शरीर मज़बूत होता है",
-                  "correct": true
-                },
-                {
-                  "text": "भूख ख़त्म होती है",
-                  "correct": false
-                }
+                { "text": "शरीर मज़बूत होता है", "correct": true },
+                { "text": "भूख ख़त्म होती है", "correct": false }
               ],
               "hint": "व्यायाम।",
               "explanation": "शरीर मज़बूत होता है।"
@@ -421,7 +306,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "cdd7c5e185adf721"
+        }
+      }
     },
     {
       "slug": "g1-hindi-kaam-shabd",
@@ -454,10 +346,7 @@
               "answer": "दौड़ना",
               "no_calc": "समझ"
             },
-            {
-              "type": "tip",
-              "text": "हर शब्द पढ़ते समय वह काम करके दिखाओ।"
-            },
+            { "type": "tip", "text": "हर शब्द पढ़ते समय वह काम करके दिखाओ।" },
             {
               "type": "activity",
               "title": "शिक्षक कहें",
@@ -465,18 +354,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "दौड़ना",
-              "meaning": "तेज़ चलना"
-            },
-            {
-              "term": "फेंकना",
-              "meaning": "हाथ से दूर भेजना"
-            },
-            {
-              "term": "पकड़ना",
-              "meaning": "हाथ में ले लेना"
-            }
+            { "term": "दौड़ना", "meaning": "तेज़ चलना" },
+            { "term": "फेंकना", "meaning": "हाथ से दूर भेजना" },
+            { "term": "पकड़ना", "meaning": "हाथ में ले लेना" }
           ],
           "common_mistakes": ["'कुर्सी' को काम वाला शब्द समझना। कुर्सी एक चीज़ है।"],
           "local_example": "खेत में किसान बीज फेंकता (छिड़कता) है और पक्षियों को उड़ाता है।"
@@ -494,14 +374,8 @@
             "hi": {
               "stem": "कौन-सा काम बताने वाला शब्द है?",
               "options": [
-                {
-                  "text": "दौड़ना",
-                  "correct": true
-                },
-                {
-                  "text": "पेड़",
-                  "correct": false
-                }
+                { "text": "दौड़ना", "correct": true },
+                { "text": "पेड़", "correct": false }
               ],
               "hint": "क्या हम यह करते हैं?",
               "explanation": "दौड़ना काम है।"
@@ -519,14 +393,8 @@
             "hi": {
               "stem": "गेंद को दूर भेजना…",
               "options": [
-                {
-                  "text": "फेंकना",
-                  "correct": true
-                },
-                {
-                  "text": "पकड़ना",
-                  "correct": false
-                }
+                { "text": "फेंकना", "correct": true },
+                { "text": "पकड़ना", "correct": false }
               ],
               "hint": "हाथ से दूर।",
               "explanation": "फेंकना।"
@@ -560,14 +428,8 @@
             "hi": {
               "stem": "'बैठना' काम बताने वाला शब्द है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "हम बैठते हैं।",
               "explanation": "हाँ।"
@@ -584,14 +446,8 @@
             "hi": {
               "stem": "लाल बत्ती पर हम…",
               "options": [
-                {
-                  "text": "रुकते हैं",
-                  "correct": true
-                },
-                {
-                  "text": "दौड़ते हैं",
-                  "correct": false
-                }
+                { "text": "रुकते हैं", "correct": true },
+                { "text": "दौड़ते हैं", "correct": false }
               ],
               "hint": "रुकना।",
               "explanation": "रुकते हैं।"
@@ -609,14 +465,8 @@
             "hi": {
               "stem": "'कलम' काम बताने वाला शब्द है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "कलम चीज़ है।",
               "explanation": "कलम एक चीज़ है।"
@@ -664,14 +514,8 @@
             "hi": {
               "stem": "कौन-सा तेज़ है?",
               "options": [
-                {
-                  "text": "दौड़ना",
-                  "correct": true
-                },
-                {
-                  "text": "चलना",
-                  "correct": false
-                }
+                { "text": "दौड़ना", "correct": true },
+                { "text": "चलना", "correct": false }
               ],
               "hint": "तेज़ पैर।",
               "explanation": "दौड़ना।"
@@ -688,14 +532,8 @@
             "hi": {
               "stem": "किस वाक्य में काम वाला शब्द है?",
               "options": [
-                {
-                  "text": "रवि दौड़ता है।",
-                  "correct": true
-                },
-                {
-                  "text": "रवि लंबा है।",
-                  "correct": false
-                }
+                { "text": "रवि दौड़ता है।", "correct": true },
+                { "text": "रवि लंबा है।", "correct": false }
               ],
               "hint": "रवि क्या करता है?",
               "explanation": "दौड़ता।"
@@ -728,18 +566,9 @@
             "hi": {
               "stem": "कौन-सा काम वाला शब्द नहीं है?",
               "options": [
-                {
-                  "text": "गेंद",
-                  "correct": true
-                },
-                {
-                  "text": "फेंकना",
-                  "correct": false
-                },
-                {
-                  "text": "कूदना",
-                  "correct": false
-                }
+                { "text": "गेंद", "correct": true },
+                { "text": "फेंकना", "correct": false },
+                { "text": "कूदना", "correct": false }
               ],
               "hint": "चीज़।",
               "explanation": "गेंद एक चीज़ है।"
@@ -757,7 +586,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "95b0c7255010b8af"
+        }
+      }
     },
     {
       "slug": "g1-hindi-bina-matra",
@@ -790,10 +626,7 @@
               "answer": "कलम",
               "no_calc": "ध्वनि मिलाना"
             },
-            {
-              "type": "tip",
-              "text": "हर वर्ण के नीचे उँगली रखो, ध्वनि बोलो, फिर जल्दी-जल्दी मिलाओ।"
-            },
+            { "type": "tip", "text": "हर वर्ण के नीचे उँगली रखो, ध्वनि बोलो, फिर जल्दी-जल्दी मिलाओ।" },
             {
               "type": "activity",
               "title": "शब्द बनाओ",
@@ -801,14 +634,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "मात्रा",
-              "meaning": "स्वर का चिह्न"
-            },
-            {
-              "term": "शब्द",
-              "meaning": "वर्णों का मेल जिसका अर्थ हो"
-            }
+            { "term": "मात्रा", "meaning": "स्वर का चिह्न" },
+            { "term": "शब्द", "meaning": "वर्णों का मेल जिसका अर्थ हो" }
           ],
           "common_mistakes": ["वर्णों को अलग-अलग बोलना और मिलाना भूल जाना।", "'घर' को 'गर' पढ़ना।"],
           "local_example": "गाँव में नल से जल भरते हैं। 'नल' और 'जल' दोनों बिना मात्रा के शब्द हैं।"
@@ -826,14 +653,8 @@
             "hi": {
               "stem": "ज + ल = ?",
               "options": [
-                {
-                  "text": "जल",
-                  "correct": true
-                },
-                {
-                  "text": "नल",
-                  "correct": false
-                }
+                { "text": "जल", "correct": true },
+                { "text": "नल", "correct": false }
               ],
               "hint": "मिलाओ।",
               "explanation": "जल।"
@@ -851,14 +672,8 @@
             "hi": {
               "stem": "क + म + ल = ?",
               "options": [
-                {
-                  "text": "कमल",
-                  "correct": true
-                },
-                {
-                  "text": "कलम",
-                  "correct": false
-                }
+                { "text": "कमल", "correct": true },
+                { "text": "कलम", "correct": false }
               ],
               "hint": "क्रम से मिलाओ।",
               "explanation": "कमल।"
@@ -873,12 +688,7 @@
           "cognitive": "apply",
           "check": true,
           "body": {
-            "hi": {
-              "stem": "घ + र = ___",
-              "answer": "घर",
-              "hint": "मिलाओ।",
-              "explanation": "घर।"
-            }
+            "hi": { "stem": "घ + र = ___", "answer": "घर", "hint": "मिलाओ।", "explanation": "घर।" }
           }
         },
         {
@@ -892,14 +702,8 @@
             "hi": {
               "stem": "'बस' में कोई मात्रा नहीं है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "ब + स।",
               "explanation": "हाँ।"
@@ -916,14 +720,8 @@
             "hi": {
               "stem": "न + ल = ?",
               "options": [
-                {
-                  "text": "नल",
-                  "correct": true
-                },
-                {
-                  "text": "जल",
-                  "correct": false
-                }
+                { "text": "नल", "correct": true },
+                { "text": "जल", "correct": false }
               ],
               "hint": "मिलाओ।",
               "explanation": "नल।"
@@ -941,14 +739,8 @@
             "hi": {
               "stem": "'माँ' बिना मात्रा का शब्द है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "ा की मात्रा है।",
               "explanation": "माँ में ा मात्रा है।"
@@ -962,12 +754,7 @@
           "level": 2,
           "cognitive": "apply",
           "body": {
-            "hi": {
-              "stem": "ब + स = ___",
-              "answer": "बस",
-              "hint": "सवारी।",
-              "explanation": "बस।"
-            }
+            "hi": { "stem": "ब + स = ___", "answer": "बस", "hint": "सवारी।", "explanation": "बस।" }
           }
         },
         {
@@ -995,14 +782,8 @@
             "hi": {
               "stem": "कौन-सा शब्द बिना मात्रा का है?",
               "options": [
-                {
-                  "text": "घर",
-                  "correct": true
-                },
-                {
-                  "text": "गाय",
-                  "correct": false
-                }
+                { "text": "घर", "correct": true },
+                { "text": "गाय", "correct": false }
               ],
               "hint": "ा देखो।",
               "explanation": "घर।"
@@ -1019,14 +800,8 @@
             "hi": {
               "stem": "'कमल' और 'कलम' में क्या फ़र्क़ है?",
               "options": [
-                {
-                  "text": "म और ल की जगह बदली है",
-                  "correct": true
-                },
-                {
-                  "text": "कोई फ़र्क़ नहीं",
-                  "correct": false
-                }
+                { "text": "म और ल की जगह बदली है", "correct": true },
+                { "text": "कोई फ़र्क़ नहीं", "correct": false }
               ],
               "hint": "क्रम देखो।",
               "explanation": "म और ल की जगह बदली है।"
@@ -1058,18 +833,9 @@
             "hi": {
               "stem": "किस शब्द में तीन वर्ण हैं?",
               "options": [
-                {
-                  "text": "कमल",
-                  "correct": true
-                },
-                {
-                  "text": "घर",
-                  "correct": false
-                },
-                {
-                  "text": "बस",
-                  "correct": false
-                }
+                { "text": "कमल", "correct": true },
+                { "text": "घर", "correct": false },
+                { "text": "बस", "correct": false }
               ],
               "hint": "गिनो।",
               "explanation": "क-म-ल: तीन।"
@@ -1087,7 +853,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "12b52341b54f6fb9"
+        }
+      }
     }
   ]
 }

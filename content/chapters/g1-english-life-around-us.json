@@ -4,19 +4,11 @@
   "grade": 1,
   "subject": "english",
   "number": 2,
-  "title": {
-    "en": "Life Around Us",
-    "hi": "हमारे आसपास का जीवन",
-    "gu": "આપણી આસપાસનું જીવન"
-  },
+  "title": { "en": "Life Around Us", "hi": "हमारे आसपास का जीवन", "gu": "આપણી આસપાસનું જીવન" },
   "ncert_ref": "Mridang (English, Class 1): theme-based learning outcomes",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "version": 1,
   "official_url": "https://ncert.nic.in/textbook.php",
@@ -29,52 +21,19 @@
         "Blend sounds to read: c-a-t, cat. Words ending the same rhyme."
       ],
       "glossary": [
-        {
-          "term": "rhyme",
-          "meaning": "same ending sound"
-        },
-        {
-          "term": "blend",
-          "meaning": "say sounds together"
-        },
-        {
-          "term": "an",
-          "meaning": "before a, e, i, o, u"
-        }
+        { "term": "rhyme", "meaning": "same ending sound" },
+        { "term": "blend", "meaning": "say sounds together" },
+        { "term": "an", "meaning": "before a, e, i, o, u" }
       ],
       "flashcards": [
-        {
-          "front": "Cow says?",
-          "back": "moo"
-        },
-        {
-          "front": "Which lays eggs?",
-          "back": "hen"
-        },
-        {
-          "front": "___ apple?",
-          "back": "an"
-        },
-        {
-          "front": "___ tree?",
-          "back": "a"
-        },
-        {
-          "front": "Near thing: this or that?",
-          "back": "this"
-        },
-        {
-          "front": "c-a-t?",
-          "back": "cat"
-        },
-        {
-          "front": "Rhymes with mat?",
-          "back": "bat"
-        },
-        {
-          "front": "Goat says?",
-          "back": "maa"
-        }
+        { "front": "Cow says?", "back": "moo" },
+        { "front": "Which lays eggs?", "back": "hen" },
+        { "front": "___ apple?", "back": "an" },
+        { "front": "___ tree?", "back": "a" },
+        { "front": "Near thing: this or that?", "back": "this" },
+        { "front": "c-a-t?", "back": "cat" },
+        { "front": "Rhymes with mat?", "back": "bat" },
+        { "front": "Goat says?", "back": "maa" }
       ]
     }
   },
@@ -121,18 +80,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "cow",
-              "meaning": "gives milk"
-            },
-            {
-              "term": "hen",
-              "meaning": "lays eggs"
-            },
-            {
-              "term": "goat",
-              "meaning": "says maa"
-            }
+            { "term": "cow", "meaning": "gives milk" },
+            { "term": "hen", "meaning": "lays eggs" },
+            { "term": "goat", "meaning": "says maa" }
           ],
           "common_mistakes": [
             "Writing 'caw' for 'cow'. A crow says caw; a cow says moo.",
@@ -153,18 +103,9 @@
             "en": {
               "stem": "Which animal gives us milk?",
               "options": [
-                {
-                  "text": "cow",
-                  "correct": true
-                },
-                {
-                  "text": "dog",
-                  "correct": false
-                },
-                {
-                  "text": "cat",
-                  "correct": false
-                }
+                { "text": "cow", "correct": true },
+                { "text": "dog", "correct": false },
+                { "text": "cat", "correct": false }
               ],
               "hint": "It says moo.",
               "explanation": "A cow gives milk."
@@ -182,18 +123,9 @@
             "en": {
               "stem": "A dog says…",
               "options": [
-                {
-                  "text": "woof",
-                  "correct": true
-                },
-                {
-                  "text": "moo",
-                  "correct": false
-                },
-                {
-                  "text": "cluck",
-                  "correct": false
-                }
+                { "text": "woof", "correct": true },
+                { "text": "moo", "correct": false },
+                { "text": "cluck", "correct": false }
               ],
               "hint": "Bark.",
               "explanation": "A dog says woof."
@@ -227,14 +159,8 @@
             "en": {
               "stem": "A cat says mew.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Small and soft.",
               "explanation": "Cats say mew."
@@ -251,14 +177,8 @@
             "en": {
               "stem": "Which animal says maa?",
               "options": [
-                {
-                  "text": "goat",
-                  "correct": true
-                },
-                {
-                  "text": "dog",
-                  "correct": false
-                }
+                { "text": "goat", "correct": true },
+                { "text": "dog", "correct": false }
               ],
               "hint": "Like a baby goat.",
               "explanation": "A goat says maa."
@@ -276,14 +196,8 @@
             "en": {
               "stem": "A cow says woof.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Moo.",
               "explanation": "A cow says moo."
@@ -330,18 +244,9 @@
             "en": {
               "stem": "Which word is an animal?",
               "options": [
-                {
-                  "text": "dog",
-                  "correct": true
-                },
-                {
-                  "text": "pen",
-                  "correct": false
-                },
-                {
-                  "text": "cup",
-                  "correct": false
-                }
+                { "text": "dog", "correct": true },
+                { "text": "pen", "correct": false },
+                { "text": "cup", "correct": false }
               ],
               "hint": "Is it alive?",
               "explanation": "A dog is an animal."
@@ -358,18 +263,9 @@
             "en": {
               "stem": "Which animal is different?",
               "options": [
-                {
-                  "text": "fish",
-                  "correct": true
-                },
-                {
-                  "text": "cow",
-                  "correct": false
-                },
-                {
-                  "text": "goat",
-                  "correct": false
-                }
+                { "text": "fish", "correct": true },
+                { "text": "cow", "correct": false },
+                { "text": "goat", "correct": false }
               ],
               "hint": "Where does it live?",
               "explanation": "A fish lives in water; cows and goats live on land."
@@ -418,15 +314,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "1448f872ad772457"
+        }
+      }
     },
     {
       "slug": "g1-english-this-is",
-      "title": {
-        "en": "This is a …",
-        "hi": "यह एक … है (अंग्रेज़ी)",
-        "gu": "આ એક … છે (અંગ્રેજી)"
-      },
+      "title": { "en": "This is a …", "hi": "यह एक … है (अंग्रेज़ी)", "gu": "આ એક … છે (અંગ્રેજી)" },
       "est_minutes": 7,
       "prerequisites": ["g1-english-animal-words"],
       "lesson": {
@@ -463,18 +362,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "this",
-              "meaning": "for something near"
-            },
-            {
-              "term": "that",
-              "meaning": "for something far"
-            },
-            {
-              "term": "an",
-              "meaning": "used before a, e, i, o, u"
-            }
+            { "term": "this", "meaning": "for something near" },
+            { "term": "that", "meaning": "for something far" },
+            { "term": "an", "meaning": "used before a, e, i, o, u" }
           ],
           "common_mistakes": [
             "Saying 'a apple'. Say 'an apple'.",
@@ -495,14 +385,8 @@
             "en": {
               "stem": "___ apple",
               "options": [
-                {
-                  "text": "an",
-                  "correct": true
-                },
-                {
-                  "text": "a",
-                  "correct": false
-                }
+                { "text": "an", "correct": true },
+                { "text": "a", "correct": false }
               ],
               "hint": "Apple starts with a.",
               "explanation": "an apple"
@@ -520,14 +404,8 @@
             "en": {
               "stem": "___ cat",
               "options": [
-                {
-                  "text": "a",
-                  "correct": true
-                },
-                {
-                  "text": "an",
-                  "correct": false
-                }
+                { "text": "a", "correct": true },
+                { "text": "an", "correct": false }
               ],
               "hint": "Cat starts with c.",
               "explanation": "a cat"
@@ -545,14 +423,8 @@
             "en": {
               "stem": "The moon is far. We say…",
               "options": [
-                {
-                  "text": "That is the moon.",
-                  "correct": true
-                },
-                {
-                  "text": "This is the moon.",
-                  "correct": false
-                }
+                { "text": "That is the moon.", "correct": true },
+                { "text": "This is the moon.", "correct": false }
               ],
               "hint": "Far means that.",
               "explanation": "That is for far things."
@@ -570,14 +442,8 @@
             "en": {
               "stem": "We say 'an egg'.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Egg starts with e.",
               "explanation": "an egg"
@@ -594,14 +460,8 @@
             "en": {
               "stem": "___ tree",
               "options": [
-                {
-                  "text": "a",
-                  "correct": true
-                },
-                {
-                  "text": "an",
-                  "correct": false
-                }
+                { "text": "a", "correct": true },
+                { "text": "an", "correct": false }
               ],
               "hint": "t is not a vowel.",
               "explanation": "a tree"
@@ -619,14 +479,8 @@
             "en": {
               "stem": "'This' is for things near us.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Near or far?",
               "explanation": "This = near."
@@ -673,14 +527,8 @@
             "en": {
               "stem": "Which is right?",
               "options": [
-                {
-                  "text": "an ant",
-                  "correct": true
-                },
-                {
-                  "text": "a ant",
-                  "correct": false
-                }
+                { "text": "an ant", "correct": true },
+                { "text": "a ant", "correct": false }
               ],
               "hint": "Ant starts with a.",
               "explanation": "an ant"
@@ -697,14 +545,8 @@
             "en": {
               "stem": "Which is wrong?",
               "options": [
-                {
-                  "text": "a umbrella",
-                  "correct": true
-                },
-                {
-                  "text": "an umbrella",
-                  "correct": false
-                }
+                { "text": "a umbrella", "correct": true },
+                { "text": "an umbrella", "correct": false }
               ],
               "hint": "Umbrella starts with u.",
               "explanation": "It should be 'an umbrella'."
@@ -753,7 +595,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "21cf7c6e057447c3"
+        }
+      }
     },
     {
       "slug": "g1-english-short-a-words",
@@ -797,14 +646,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "rhyme",
-              "meaning": "words that end with the same sound"
-            },
-            {
-              "term": "blend",
-              "meaning": "say the sounds together quickly"
-            }
+            { "term": "rhyme", "meaning": "words that end with the same sound" },
+            { "term": "blend", "meaning": "say the sounds together quickly" }
           ],
           "common_mistakes": [
             "Reading the letters one by one and not blending them.",
@@ -825,18 +668,9 @@
             "en": {
               "stem": "c-a-t makes…",
               "options": [
-                {
-                  "text": "cat",
-                  "correct": true
-                },
-                {
-                  "text": "cut",
-                  "correct": false
-                },
-                {
-                  "text": "cot",
-                  "correct": false
-                }
+                { "text": "cat", "correct": true },
+                { "text": "cut", "correct": false },
+                { "text": "cot", "correct": false }
               ],
               "hint": "Blend the sounds.",
               "explanation": "c-a-t is cat."
@@ -854,18 +688,9 @@
             "en": {
               "stem": "Which rhymes with 'mat'?",
               "options": [
-                {
-                  "text": "bat",
-                  "correct": true
-                },
-                {
-                  "text": "map",
-                  "correct": false
-                },
-                {
-                  "text": "man",
-                  "correct": false
-                }
+                { "text": "bat", "correct": true },
+                { "text": "map", "correct": false },
+                { "text": "man", "correct": false }
               ],
               "hint": "Ends in -at.",
               "explanation": "Bat ends in -at."
@@ -899,14 +724,8 @@
             "en": {
               "stem": "'cat' and 'bat' rhyme.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Both end -at.",
               "explanation": "Yes, they rhyme."
@@ -923,14 +742,8 @@
             "en": {
               "stem": "r-a-t makes…",
               "options": [
-                {
-                  "text": "rat",
-                  "correct": true
-                },
-                {
-                  "text": "red",
-                  "correct": false
-                }
+                { "text": "rat", "correct": true },
+                { "text": "red", "correct": false }
               ],
               "hint": "Blend.",
               "explanation": "r-a-t is rat."
@@ -948,14 +761,8 @@
             "en": {
               "stem": "'mat' has 3 letters.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "m, a, t.",
               "explanation": "Yes, 3 letters."
@@ -1003,18 +810,9 @@
             "en": {
               "stem": "Which does NOT rhyme with 'hat'?",
               "options": [
-                {
-                  "text": "hut",
-                  "correct": true
-                },
-                {
-                  "text": "bat",
-                  "correct": false
-                },
-                {
-                  "text": "mat",
-                  "correct": false
-                }
+                { "text": "hut", "correct": true },
+                { "text": "bat", "correct": false },
+                { "text": "mat", "correct": false }
               ],
               "hint": "Ends differently.",
               "explanation": "Hut ends in -ut."
@@ -1031,18 +829,9 @@
             "en": {
               "stem": "Change c in 'cat' to f. The new word is…",
               "options": [
-                {
-                  "text": "fat",
-                  "correct": true
-                },
-                {
-                  "text": "fit",
-                  "correct": false
-                },
-                {
-                  "text": "cut",
-                  "correct": false
-                }
+                { "text": "fat", "correct": true },
+                { "text": "fit", "correct": false },
+                { "text": "cut", "correct": false }
               ],
               "hint": "f-a-t.",
               "explanation": "f-a-t is fat."
@@ -1074,14 +863,8 @@
             "en": {
               "stem": "Which group all rhyme?",
               "options": [
-                {
-                  "text": "cat, bat, hat",
-                  "correct": true
-                },
-                {
-                  "text": "cat, cot, cut",
-                  "correct": false
-                }
+                { "text": "cat, bat, hat", "correct": true },
+                { "text": "cat, cot, cut", "correct": false }
               ],
               "hint": "Same ending.",
               "explanation": "cat, bat, hat all end in -at."
@@ -1099,7 +882,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "32b976ccf4683cf0"
+        }
+      }
     }
   ]
 }

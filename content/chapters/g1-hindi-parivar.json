@@ -4,19 +4,11 @@
   "grade": 1,
   "subject": "hindi",
   "number": 1,
-  "title": {
-    "en": "Family (Parivar)",
-    "hi": "परिवार",
-    "gu": "કુટુંબ (પરિવાર)"
-  },
+  "title": { "en": "Family (Parivar)", "hi": "परिवार", "gu": "કુટુંબ (પરિવાર)" },
   "ncert_ref": "सारंगी (हिंदी, कक्षा 1): विषय-आधारित सीखने के प्रतिफल",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": {
-    "en": "machine",
-    "hi": "original",
-    "gu": "machine"
-  },
+  "translation": { "en": "machine", "hi": "original", "gu": "machine" },
   "schema_version": 2,
   "primary_lang": "hi",
   "version": 1,
@@ -30,63 +22,26 @@
         "लड़के के लिए 'मेरा', लड़की के लिए 'मेरी'।"
       ],
       "glossary": [
-        {
-          "term": "परिवार",
-          "meaning": "साथ रहने वाले अपने लोग"
-        },
-        {
-          "term": "वर्ण",
-          "meaning": "सबसे छोटी ध्वनि"
-        },
-        {
-          "term": "वाक्य",
-          "meaning": "पूरी बात"
-        }
+        { "term": "परिवार", "meaning": "साथ रहने वाले अपने लोग" },
+        { "term": "वर्ण", "meaning": "सबसे छोटी ध्वनि" },
+        { "term": "वाक्य", "meaning": "पूरी बात" }
       ],
       "flashcards": [
-        {
-          "front": "पिता की माँ?",
-          "back": "दादी"
-        },
-        {
-          "front": "माँ की माँ?",
-          "back": "नानी"
-        },
-        {
-          "front": "मछली किस वर्ण से?",
-          "back": "म"
-        },
-        {
-          "front": "पतंग किस वर्ण से?",
-          "back": "प"
-        },
-        {
-          "front": "बकरी किस वर्ण से?",
-          "back": "ब"
-        },
-        {
-          "front": "___ माँ (मेरा/मेरी)?",
-          "back": "मेरी"
-        },
-        {
-          "front": "___ भाई?",
-          "back": "मेरा"
-        },
-        {
-          "front": "वाक्य के अंत में?",
-          "back": "है"
-        }
+        { "front": "पिता की माँ?", "back": "दादी" },
+        { "front": "माँ की माँ?", "back": "नानी" },
+        { "front": "मछली किस वर्ण से?", "back": "म" },
+        { "front": "पतंग किस वर्ण से?", "back": "प" },
+        { "front": "बकरी किस वर्ण से?", "back": "ब" },
+        { "front": "___ माँ (मेरा/मेरी)?", "back": "मेरी" },
+        { "front": "___ भाई?", "back": "मेरा" },
+        { "front": "वाक्य के अंत में?", "back": "है" }
       ]
     }
   },
   "concepts": [
     {
       "slug": "g1-hindi-parivar-shabd",
-      "title": {
-        "en": "Family words in Hindi",
-        "hi": "परिवार के शब्द",
-        "gu": "કુટુંબના શબ્દો (હિન્દી)"
-      },
+      "title": { "en": "Family words in Hindi", "hi": "परिवार के शब्द", "gu": "કુટુંબના શબ્દો (હિન્દી)" },
       "est_minutes": 7,
       "prerequisites": [],
       "lesson": {
@@ -111,10 +66,7 @@
               "answer": "भाई",
               "no_calc": "शब्द पहचान"
             },
-            {
-              "type": "tip",
-              "text": "माँ की माँ को नानी कहते हैं। पिता की माँ को दादी कहते हैं।"
-            },
+            { "type": "tip", "text": "माँ की माँ को नानी कहते हैं। पिता की माँ को दादी कहते हैं।" },
             {
               "type": "activity",
               "title": "इशारा करो, बोलो",
@@ -122,18 +74,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "माँ",
-              "meaning": "जो हमें जन्म देती है"
-            },
-            {
-              "term": "दादी",
-              "meaning": "पिता की माँ"
-            },
-            {
-              "term": "नानी",
-              "meaning": "माँ की माँ"
-            }
+            { "term": "माँ", "meaning": "जो हमें जन्म देती है" },
+            { "term": "दादी", "meaning": "पिता की माँ" },
+            { "term": "नानी", "meaning": "माँ की माँ" }
           ],
           "common_mistakes": [
             "दादी और नानी में उलझना। दादी पिता की माँ हैं, नानी माँ की माँ।",
@@ -154,18 +97,9 @@
             "hi": {
               "stem": "पिता की माँ को क्या कहते हैं?",
               "options": [
-                {
-                  "text": "दादी",
-                  "correct": true
-                },
-                {
-                  "text": "नानी",
-                  "correct": false
-                },
-                {
-                  "text": "बहन",
-                  "correct": false
-                }
+                { "text": "दादी", "correct": true },
+                { "text": "नानी", "correct": false },
+                { "text": "बहन", "correct": false }
               ],
               "hint": "पिता की ओर।",
               "explanation": "पिता की माँ दादी हैं।"
@@ -183,14 +117,8 @@
             "hi": {
               "stem": "घर की लड़की तुम्हारी कौन है?",
               "options": [
-                {
-                  "text": "बहन",
-                  "correct": true
-                },
-                {
-                  "text": "भाई",
-                  "correct": false
-                }
+                { "text": "बहन", "correct": true },
+                { "text": "भाई", "correct": false }
               ],
               "hint": "लड़की।",
               "explanation": "लड़की बहन है।"
@@ -224,14 +152,8 @@
             "hi": {
               "stem": "पिता के पिता को दादा कहते हैं।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "पिता की ओर।",
               "explanation": "हाँ, दादा।"
@@ -248,14 +170,8 @@
             "hi": {
               "stem": "घर का लड़का तुम्हारा कौन है?",
               "options": [
-                {
-                  "text": "भाई",
-                  "correct": true
-                },
-                {
-                  "text": "बहन",
-                  "correct": false
-                }
+                { "text": "भाई", "correct": true },
+                { "text": "बहन", "correct": false }
               ],
               "hint": "लड़का।",
               "explanation": "लड़का भाई है।"
@@ -273,14 +189,8 @@
             "hi": {
               "stem": "नानी पिता की माँ हैं।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "नानी किसकी माँ?",
               "explanation": "नानी माँ की माँ हैं।"
@@ -327,18 +237,9 @@
             "hi": {
               "stem": "इनमें से कौन परिवार का शब्द नहीं है?",
               "options": [
-                {
-                  "text": "पेड़",
-                  "correct": true
-                },
-                {
-                  "text": "माँ",
-                  "correct": false
-                },
-                {
-                  "text": "भाई",
-                  "correct": false
-                }
+                { "text": "पेड़", "correct": true },
+                { "text": "माँ", "correct": false },
+                { "text": "भाई", "correct": false }
               ],
               "hint": "क्या वह व्यक्ति है?",
               "explanation": "पेड़ परिवार का सदस्य नहीं है।"
@@ -355,18 +256,9 @@
             "hi": {
               "stem": "रवि और मीना के माता-पिता एक हैं। मीना, रवि की कौन है?",
               "options": [
-                {
-                  "text": "बहन",
-                  "correct": true
-                },
-                {
-                  "text": "माँ",
-                  "correct": false
-                },
-                {
-                  "text": "दादी",
-                  "correct": false
-                }
+                { "text": "बहन", "correct": true },
+                { "text": "माँ", "correct": false },
+                { "text": "दादी", "correct": false }
               ],
               "hint": "मीना लड़की है।",
               "explanation": "मीना रवि की बहन है।"
@@ -416,15 +308,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "f866a744be8f90d1"
+        }
+      }
     },
     {
       "slug": "g1-hindi-varn-m-p-b",
-      "title": {
-        "en": "Hindi letters म, प, ब",
-        "hi": "वर्ण: म, प, ब",
-        "gu": "હિન્દી અક્ષર म, प, ब"
-      },
+      "title": { "en": "Hindi letters म, प, ब", "hi": "वर्ण: म, प, ब", "gu": "હિન્દી અક્ષર म, प, ब" },
       "est_minutes": 8,
       "prerequisites": ["g1-hindi-vowels"],
       "lesson": {
@@ -449,10 +344,7 @@
               "answer": "बस",
               "no_calc": "ध्वनि पहचान"
             },
-            {
-              "type": "tip",
-              "text": "म, प, ब बोलते समय दोनों होंठ मिलते हैं। बोलकर देखो!"
-            },
+            { "type": "tip", "text": "म, प, ब बोलते समय दोनों होंठ मिलते हैं। बोलकर देखो!" },
             {
               "type": "activity",
               "title": "उँगली से लिखो",
@@ -460,14 +352,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "वर्ण",
-              "meaning": "भाषा की सबसे छोटी ध्वनि"
-            },
-            {
-              "term": "ध्वनि",
-              "meaning": "जो हम सुनते हैं"
-            }
+            { "term": "वर्ण", "meaning": "भाषा की सबसे छोटी ध्वनि" },
+            { "term": "ध्वनि", "meaning": "जो हम सुनते हैं" }
           ],
           "common_mistakes": [
             "प और ब की ध्वनि में उलझना। प में हवा ज़्यादा निकलती है।",
@@ -488,18 +374,9 @@
             "hi": {
               "stem": "कौन-सा शब्द म से शुरू होता है?",
               "options": [
-                {
-                  "text": "मछली",
-                  "correct": true
-                },
-                {
-                  "text": "पानी",
-                  "correct": false
-                },
-                {
-                  "text": "बस",
-                  "correct": false
-                }
+                { "text": "मछली", "correct": true },
+                { "text": "पानी", "correct": false },
+                { "text": "बस", "correct": false }
               ],
               "hint": "होंठ मिलते हैं।",
               "explanation": "मछली म से शुरू होता है।"
@@ -517,18 +394,9 @@
             "hi": {
               "stem": "'पतंग' की पहली ध्वनि क्या है?",
               "options": [
-                {
-                  "text": "प",
-                  "correct": true
-                },
-                {
-                  "text": "त",
-                  "correct": false
-                },
-                {
-                  "text": "ग",
-                  "correct": false
-                }
+                { "text": "प", "correct": true },
+                { "text": "त", "correct": false },
+                { "text": "ग", "correct": false }
               ],
               "hint": "धीरे बोलो।",
               "explanation": "प-तंग।"
@@ -562,14 +430,8 @@
             "hi": {
               "stem": "'बस' ब से शुरू होता है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "धीरे बोलो।",
               "explanation": "हाँ।"
@@ -586,14 +448,8 @@
             "hi": {
               "stem": "'मटर' किससे शुरू होता है?",
               "options": [
-                {
-                  "text": "म",
-                  "correct": true
-                },
-                {
-                  "text": "प",
-                  "correct": false
-                }
+                { "text": "म", "correct": true },
+                { "text": "प", "correct": false }
               ],
               "hint": "म-ट-र।",
               "explanation": "म।"
@@ -611,14 +467,8 @@
             "hi": {
               "stem": "'पानी' म से शुरू होता है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "प-ा-नी।",
               "explanation": "पानी प से शुरू होता है।"
@@ -666,14 +516,8 @@
             "hi": {
               "stem": "किन दो शब्दों की पहली ध्वनि एक है?",
               "options": [
-                {
-                  "text": "बस और बतख",
-                  "correct": true
-                },
-                {
-                  "text": "बस और घर",
-                  "correct": false
-                }
+                { "text": "बस और बतख", "correct": true },
+                { "text": "बस और घर", "correct": false }
               ],
               "hint": "पहली ध्वनि सुनो।",
               "explanation": "बस और बतख दोनों ब से।"
@@ -690,18 +534,9 @@
             "hi": {
               "stem": "कौन-सा शब्द प से शुरू नहीं होता?",
               "options": [
-                {
-                  "text": "बतख",
-                  "correct": true
-                },
-                {
-                  "text": "पपीता",
-                  "correct": false
-                },
-                {
-                  "text": "पानी",
-                  "correct": false
-                }
+                { "text": "बतख", "correct": true },
+                { "text": "पपीता", "correct": false },
+                { "text": "पानी", "correct": false }
               ],
               "hint": "पहली ध्वनि।",
               "explanation": "बतख ब से शुरू होता है।"
@@ -733,14 +568,8 @@
             "hi": {
               "stem": "म, प, ब बोलते समय क्या होता है?",
               "options": [
-                {
-                  "text": "दोनों होंठ मिलते हैं",
-                  "correct": true
-                },
-                {
-                  "text": "जीभ बाहर आती है",
-                  "correct": false
-                }
+                { "text": "दोनों होंठ मिलते हैं", "correct": true },
+                { "text": "जीभ बाहर आती है", "correct": false }
               ],
               "hint": "बोलकर देखो।",
               "explanation": "तीनों में होंठ मिलते हैं।"
@@ -758,7 +587,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "ba49a0cc6066ace1"
+        }
+      }
     },
     {
       "slug": "g1-hindi-yah-mera",
@@ -803,18 +639,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "मेरा",
-              "meaning": "लड़के या पुरुष के लिए"
-            },
-            {
-              "term": "मेरी",
-              "meaning": "लड़की या स्त्री के लिए"
-            },
-            {
-              "term": "वाक्य",
-              "meaning": "शब्दों से बनी पूरी बात"
-            }
+            { "term": "मेरा", "meaning": "लड़के या पुरुष के लिए" },
+            { "term": "मेरी", "meaning": "लड़की या स्त्री के लिए" },
+            { "term": "वाक्य", "meaning": "शब्दों से बनी पूरी बात" }
           ],
           "common_mistakes": ["'मेरा माँ' कहना। सही है 'मेरी माँ'।", "वाक्य के अंत में 'है' भूल जाना।"],
           "local_example": "मेले में बच्चा अपनी दादी का परिचय देता है: \"ये मेरी दादी हैं।\""
@@ -832,14 +659,8 @@
             "hi": {
               "stem": "यह ___ माँ है।",
               "options": [
-                {
-                  "text": "मेरी",
-                  "correct": true
-                },
-                {
-                  "text": "मेरा",
-                  "correct": false
-                }
+                { "text": "मेरी", "correct": true },
+                { "text": "मेरा", "correct": false }
               ],
               "hint": "माँ स्त्री हैं।",
               "explanation": "मेरी माँ।"
@@ -857,14 +678,8 @@
             "hi": {
               "stem": "यह ___ भाई है।",
               "options": [
-                {
-                  "text": "मेरा",
-                  "correct": true
-                },
-                {
-                  "text": "मेरी",
-                  "correct": false
-                }
+                { "text": "मेरा", "correct": true },
+                { "text": "मेरी", "correct": false }
               ],
               "hint": "भाई लड़का है।",
               "explanation": "मेरा भाई।"
@@ -898,14 +713,8 @@
             "hi": {
               "stem": "'मेरी बहन' सही है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "बहन लड़की है।",
               "explanation": "हाँ।"
@@ -922,14 +731,8 @@
             "hi": {
               "stem": "___ घर",
               "options": [
-                {
-                  "text": "मेरा",
-                  "correct": true
-                },
-                {
-                  "text": "मेरी",
-                  "correct": false
-                }
+                { "text": "मेरा", "correct": true },
+                { "text": "मेरी", "correct": false }
               ],
               "hint": "घर पुल्लिंग है।",
               "explanation": "मेरा घर।"
@@ -947,14 +750,8 @@
             "hi": {
               "stem": "'मेरा माँ' सही है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "माँ स्त्री हैं।",
               "explanation": "सही: मेरी माँ।"
@@ -1001,14 +798,8 @@
             "hi": {
               "stem": "कौन-सा पूरा वाक्य है?",
               "options": [
-                {
-                  "text": "यह मेरी माँ है।",
-                  "correct": true
-                },
-                {
-                  "text": "मेरी माँ",
-                  "correct": false
-                }
+                { "text": "यह मेरी माँ है।", "correct": true },
+                { "text": "मेरी माँ", "correct": false }
               ],
               "hint": "'है' देखो।",
               "explanation": "यह मेरी माँ है।"
@@ -1025,14 +816,8 @@
             "hi": {
               "stem": "'यह मेरी भाई है।' में क्या ग़लत है?",
               "options": [
-                {
-                  "text": "मेरी की जगह मेरा",
-                  "correct": true
-                },
-                {
-                  "text": "है की जगह था",
-                  "correct": false
-                }
+                { "text": "मेरी की जगह मेरा", "correct": true },
+                { "text": "है की जगह था", "correct": false }
               ],
               "hint": "भाई लड़का है।",
               "explanation": "सही: यह मेरा भाई है।"
@@ -1082,7 +867,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "7c83c62570f82cd3"
+        }
+      }
     }
   ]
 }

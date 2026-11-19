@@ -4,19 +4,11 @@
   "grade": 8,
   "subject": "science",
   "number": 7,
-  "title": {
-    "en": "Force and Pressure",
-    "hi": "बल तथा दाब",
-    "gu": "બળ અને દબાણ"
-  },
+  "title": { "en": "Force and Pressure", "hi": "बल तथा दाब", "gu": "બળ અને દબાણ" },
   "ncert_ref": "Science (Class 8): Force and Pressure (older textbook; see curriculum_discrepancies.md)",
   "source": "ncert-curiosity",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "version": 1,
   "official_url": "https://ncert.nic.in/textbook.php",
@@ -33,68 +25,26 @@
         "Atmospheric pressure at sea level is about 100 kPa."
       ],
       "glossary": [
-        {
-          "term": "force",
-          "meaning": "a push or a pull"
-        },
-        {
-          "term": "net force",
-          "meaning": "total effect of all forces on an object"
-        },
-        {
-          "term": "pressure",
-          "meaning": "force per unit area"
-        },
-        {
-          "term": "pascal",
-          "meaning": "SI unit of pressure, 1 N/m²"
-        },
-        {
-          "term": "atmospheric pressure",
-          "meaning": "pressure of the air around us"
-        }
+        { "term": "force", "meaning": "a push or a pull" },
+        { "term": "net force", "meaning": "total effect of all forces on an object" },
+        { "term": "pressure", "meaning": "force per unit area" },
+        { "term": "pascal", "meaning": "SI unit of pressure, 1 N/m²" },
+        { "term": "atmospheric pressure", "meaning": "pressure of the air around us" }
       ],
       "flashcards": [
-        {
-          "front": "SI unit of force?",
-          "back": "Newton (N)"
-        },
-        {
-          "front": "SI unit of pressure?",
-          "back": "Pascal (Pa)"
-        },
-        {
-          "front": "Pressure = ?",
-          "back": "Force ÷ area"
-        },
+        { "front": "SI unit of force?", "back": "Newton (N)" },
+        { "front": "SI unit of pressure?", "back": "Pascal (Pa)" },
+        { "front": "Pressure = ?", "back": "Force ÷ area" },
         {
           "front": "Give a non-contact force.",
           "back": "Gravity, magnetic or electrostatic force"
         },
-        {
-          "front": "Why are knives sharp?",
-          "back": "Small area, large pressure"
-        },
-        {
-          "front": "Why do bags have wide straps?",
-          "back": "Large area, less pressure"
-        },
-        {
-          "front": "Where is water pressure greatest?",
-          "back": "At the bottom"
-        },
-        {
-          "front": "Air pressure at sea level?",
-          "back": "About 100 kPa"
-        },
-        {
-          "front": "30 N and 20 N in the same direction?",
-          "back": "Net force 50 N"
-        },
-        {
-          "front": "Why don't we get crushed by air?",
-          "back": "Body pressure balances it"
-        }
+        { "front": "Why are knives sharp?", "back": "Small area, large pressure" },
+        { "front": "Why do bags have wide straps?", "back": "Large area, less pressure" },
+        { "front": "Where is water pressure greatest?", "back": "At the bottom" },
+        { "front": "Air pressure at sea level?", "back": "About 100 kPa" },
+        { "front": "30 N and 20 N in the same direction?", "back": "Net force 50 N" },
+        { "front": "Why don't we get crushed by air?", "back": "Body pressure balances it" }
       ]
     }
   },
@@ -136,12 +86,7 @@
               "problem": "Two children push a cart east, with forces of 60 N and 40 N. What is the net force?",
               "steps": ["Both forces act in the same direction.", "Add them: 60 N + 40 N."],
               "answer": "100 N towards the east",
-              "calc": [
-                {
-                  "expr": "60 + 40",
-                  "equals": "100"
-                }
-              ]
+              "calc": [{ "expr": "60 + 40", "equals": "100" }]
             },
             {
               "type": "example",
@@ -152,12 +97,7 @@
                 "The net force is towards team A."
               ],
               "answer": "Team A wins; net force 50 N",
-              "calc": [
-                {
-                  "expr": "500 - 450",
-                  "equals": "50"
-                }
-              ]
+              "calc": [{ "expr": "500 - 450", "equals": "50" }]
             },
             {
               "type": "activity",
@@ -166,18 +106,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "force",
-              "meaning": "a push or a pull on an object"
-            },
-            {
-              "term": "newton (N)",
-              "meaning": "the SI unit of force"
-            },
-            {
-              "term": "net force",
-              "meaning": "the total effect of all forces on an object"
-            }
+            { "term": "force", "meaning": "a push or a pull on an object" },
+            { "term": "newton (N)", "meaning": "the SI unit of force" },
+            { "term": "net force", "meaning": "the total effect of all forces on an object" }
           ],
           "common_mistakes": [
             "Thinking a force is needed to keep a thing moving at steady speed on a smooth surface. A force changes motion; friction is what slows things down.",
@@ -198,18 +129,9 @@
             "en": {
               "stem": "A force is…",
               "options": [
-                {
-                  "text": "a push or a pull",
-                  "correct": true
-                },
-                {
-                  "text": "a kind of energy only",
-                  "correct": false
-                },
-                {
-                  "text": "the speed of an object",
-                  "correct": false
-                }
+                { "text": "a push or a pull", "correct": true },
+                { "text": "a kind of energy only", "correct": false },
+                { "text": "the speed of an object", "correct": false }
               ],
               "hint": "Think of what you do to a door.",
               "explanation": "A force is a push or a pull."
@@ -227,18 +149,9 @@
             "en": {
               "stem": "Which is a non-contact force?",
               "options": [
-                {
-                  "text": "Friction",
-                  "correct": false
-                },
-                {
-                  "text": "The pull of a magnet on iron",
-                  "correct": true
-                },
-                {
-                  "text": "Muscular force",
-                  "correct": false
-                }
+                { "text": "Friction", "correct": false },
+                { "text": "The pull of a magnet on iron", "correct": true },
+                { "text": "Muscular force", "correct": false }
               ],
               "hint": "It acts from a distance.",
               "explanation": "A magnet pulls iron without touching it."
@@ -252,12 +165,7 @@
           "level": 2,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "30+20",
-              "equals": "50"
-            }
-          ],
+          "calc": [{ "expr": "30+20", "equals": "50" }],
           "body": {
             "en": {
               "stem": "Forces of 30 N and 20 N push a box in the same direction. The net force is ___ N.",
@@ -294,14 +202,8 @@
             "en": {
               "stem": "A force can change the shape of an object.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Think of dough.",
               "explanation": "Pressing dough changes its shape."
@@ -318,18 +220,9 @@
             "en": {
               "stem": "Which force makes a mango fall from a tree?",
               "options": [
-                {
-                  "text": "Gravity",
-                  "correct": true
-                },
-                {
-                  "text": "Friction",
-                  "correct": false
-                },
-                {
-                  "text": "Magnetic force",
-                  "correct": false
-                }
+                { "text": "Gravity", "correct": true },
+                { "text": "Friction", "correct": false },
+                { "text": "Magnetic force", "correct": false }
               ],
               "hint": "It pulls everything towards the Earth.",
               "explanation": "The Earth's gravity pulls the mango down."
@@ -342,12 +235,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "80-30",
-              "equals": "50"
-            }
-          ],
+          "calc": [{ "expr": "80-30", "equals": "50" }],
           "body": {
             "en": {
               "stem": "Forces of 80 N east and 30 N west act on a cart. The net force is ___ N east.",
@@ -368,14 +256,8 @@
             "en": {
               "stem": "Two equal forces in opposite directions give a net force of zero.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Subtract them.",
               "explanation": "Equal and opposite forces cancel: the net force is 0."
@@ -408,18 +290,9 @@
             "en": {
               "stem": "A football rolling on grass slows down and stops. Which force stopped it?",
               "options": [
-                {
-                  "text": "Friction",
-                  "correct": true
-                },
-                {
-                  "text": "Gravity upwards",
-                  "correct": false
-                },
-                {
-                  "text": "Magnetic force",
-                  "correct": false
-                }
+                { "text": "Friction", "correct": true },
+                { "text": "Gravity upwards", "correct": false },
+                { "text": "Magnetic force", "correct": false }
               ],
               "hint": "It acts where the ball touches the grass.",
               "explanation": "Friction between the ball and the grass slows it down."
@@ -432,12 +305,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "700-650",
-              "equals": "50"
-            }
-          ],
+          "calc": [{ "expr": "700-650", "equals": "50" }],
           "body": {
             "en": {
               "stem": "In a tug of war, one team pulls with 650 N and the other with 700 N. The net force is ___ N.",
@@ -457,18 +325,9 @@
             "en": {
               "stem": "A boy pushes a heavy rock but it does not move. Which is true?",
               "options": [
-                {
-                  "text": "His force is balanced by friction",
-                  "correct": true
-                },
-                {
-                  "text": "He applied no force",
-                  "correct": false
-                },
-                {
-                  "text": "Force can only move things",
-                  "correct": false
-                }
+                { "text": "His force is balanced by friction", "correct": true },
+                { "text": "He applied no force", "correct": false },
+                { "text": "Force can only move things", "correct": false }
               ],
               "hint": "Is there a force even if nothing moves?",
               "explanation": "He does apply a force; friction from the ground balances it, so the net force is zero."
@@ -502,7 +361,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "319b22f1b2f94393"
+        }
+      }
     },
     {
       "slug": "g8-science-pressure-surfaces",
@@ -539,24 +405,14 @@
               "problem": "A box weighing 600 N rests on the floor on a face of area 0.04 m². Find the pressure.",
               "steps": ["Pressure = force ÷ area.", "= 600 N ÷ 0.04 m²."],
               "answer": "15,000 Pa",
-              "calc": [
-                {
-                  "expr": "600 / 0.04",
-                  "equals": "15000"
-                }
-              ]
+              "calc": [{ "expr": "600 / 0.04", "equals": "15000" }]
             },
             {
               "type": "example",
               "problem": "A nail is pushed with 50 N. Its tip has an area of 0.000001 m². Find the pressure at the tip.",
               "steps": ["Pressure = 50 ÷ 0.000001.", "A tiny area gives a huge pressure."],
               "answer": "50,000,000 Pa (5 × 10⁷ Pa)",
-              "calc": [
-                {
-                  "expr": "50 / 0.000001",
-                  "equals": "50000000"
-                }
-              ]
+              "calc": [{ "expr": "50 / 0.000001", "equals": "50000000" }]
             },
             {
               "type": "tip",
@@ -564,18 +420,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "pressure",
-              "meaning": "force acting on a unit area"
-            },
-            {
-              "term": "pascal (Pa)",
-              "meaning": "the SI unit of pressure: 1 N on 1 m²"
-            },
-            {
-              "term": "area",
-              "meaning": "the size of a surface"
-            }
+            { "term": "pressure", "meaning": "force acting on a unit area" },
+            { "term": "pascal (Pa)", "meaning": "the SI unit of pressure: 1 N on 1 m²" },
+            { "term": "area", "meaning": "the size of a surface" }
           ],
           "common_mistakes": [
             "Thinking a bigger force always means a bigger pressure. Pressure also depends on area.",
@@ -596,18 +443,9 @@
             "en": {
               "stem": "Pressure is…",
               "options": [
-                {
-                  "text": "force × area",
-                  "correct": false
-                },
-                {
-                  "text": "force ÷ area",
-                  "correct": true
-                },
-                {
-                  "text": "area ÷ force",
-                  "correct": false
-                }
+                { "text": "force × area", "correct": false },
+                { "text": "force ÷ area", "correct": true },
+                { "text": "area ÷ force", "correct": false }
               ],
               "hint": "Force spread over an area.",
               "explanation": "Pressure = force ÷ area."
@@ -621,12 +459,7 @@
           "level": 2,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "100/2",
-              "equals": "50"
-            }
-          ],
+          "calc": [{ "expr": "100/2", "equals": "50" }],
           "body": {
             "en": {
               "stem": "A force of 100 N acts on 2 m². The pressure is ___ Pa.",
@@ -647,18 +480,9 @@
             "en": {
               "stem": "Why is a knife sharpened?",
               "options": [
-                {
-                  "text": "To reduce the area and increase pressure",
-                  "correct": true
-                },
-                {
-                  "text": "To make it heavier",
-                  "correct": false
-                },
-                {
-                  "text": "To increase the area",
-                  "correct": false
-                }
+                { "text": "To reduce the area and increase pressure", "correct": true },
+                { "text": "To make it heavier", "correct": false },
+                { "text": "To increase the area", "correct": false }
               ],
               "hint": "A sharp edge is very thin.",
               "explanation": "A thin edge has a small area, so the pressure is large."
@@ -692,14 +516,8 @@
             "en": {
               "stem": "School bags have wide straps to reduce pressure on the shoulders.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Wide means more area.",
               "explanation": "A larger area spreads the force, so the pressure is less."
@@ -716,18 +534,9 @@
             "en": {
               "stem": "Which has the smallest area for the same push?",
               "options": [
-                {
-                  "text": "The point of a pin",
-                  "correct": true
-                },
-                {
-                  "text": "The flat end of a pin",
-                  "correct": false
-                },
-                {
-                  "text": "Your palm",
-                  "correct": false
-                }
+                { "text": "The point of a pin", "correct": true },
+                { "text": "The flat end of a pin", "correct": false },
+                { "text": "Your palm", "correct": false }
               ],
               "hint": "Which one pricks?",
               "explanation": "A pin's point has a tiny area, giving high pressure."
@@ -740,12 +549,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "400/0.02",
-              "equals": "20000"
-            }
-          ],
+          "calc": [{ "expr": "400/0.02", "equals": "20000" }],
           "body": {
             "en": {
               "stem": "A 400 N child stands on both feet of total area 0.02 m². The pressure is ___ Pa.",
@@ -767,14 +571,8 @@
             "en": {
               "stem": "If the area doubles and the force stays the same, the pressure doubles.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Area is in the bottom of the fraction.",
               "explanation": "Doubling the area halves the pressure."
@@ -803,12 +601,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "30/0.0015",
-              "equals": "20000"
-            }
-          ],
+          "calc": [{ "expr": "30/0.0015", "equals": "20000" }],
           "body": {
             "en": {
               "stem": "A force of 30 N acts on 15 cm² (= 0.0015 m²). The pressure is ___ Pa.",
@@ -829,18 +622,9 @@
             "en": {
               "stem": "A tractor with wide tyres and a car with narrow tyres weigh the same. On wet soil, which presses less into the ground?",
               "options": [
-                {
-                  "text": "The tractor",
-                  "correct": true
-                },
-                {
-                  "text": "The car",
-                  "correct": false
-                },
-                {
-                  "text": "Both the same",
-                  "correct": false
-                }
+                { "text": "The tractor", "correct": true },
+                { "text": "The car", "correct": false },
+                { "text": "Both the same", "correct": false }
               ],
               "hint": "Same force, different area.",
               "explanation": "Wide tyres spread the same force over more area: less pressure, less sinking."
@@ -853,12 +637,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "analyse",
-          "calc": [
-            {
-              "expr": "(600/0.02)/(600/0.04)",
-              "equals": "2"
-            }
-          ],
+          "calc": [{ "expr": "(600/0.02)/(600/0.04)", "equals": "2" }],
           "body": {
             "en": {
               "stem": "A 600 N person stands first on two feet (0.04 m²) and then on one foot (0.02 m²). By how many times does the pressure increase?",
@@ -887,7 +666,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "3605ab887122c81b"
+        }
+      }
     },
     {
       "slug": "g8-science-pressure-fluids",
@@ -930,12 +716,7 @@
               "problem": "About how much force does the air exert on a table top of area 1.5 m²? (Take atmospheric pressure as 1,00,000 Pa.)",
               "steps": ["Force = pressure × area.", "= 100,000 Pa × 1.5 m²."],
               "answer": "About 1,50,000 N",
-              "calc": [
-                {
-                  "expr": "100000 * 1.5",
-                  "equals": "150000"
-                }
-              ]
+              "calc": [{ "expr": "100000 * 1.5", "equals": "150000" }]
             },
             {
               "type": "activity",
@@ -944,18 +725,12 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "fluid",
-              "meaning": "a liquid or a gas"
-            },
+            { "term": "fluid", "meaning": "a liquid or a gas" },
             {
               "term": "atmospheric pressure",
               "meaning": "the pressure of the air around us, about 100 kPa at sea level"
             },
-            {
-              "term": "depth",
-              "meaning": "how far below the surface a point is"
-            }
+            { "term": "depth", "meaning": "how far below the surface a point is" }
           ],
           "common_mistakes": [
             "Thinking liquids press only downwards. They press on the sides too.",
@@ -977,14 +752,8 @@
             "en": {
               "stem": "A liquid presses on the sides of its container, not only on the bottom.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Think of the three jets.",
               "explanation": "Water spurts out sideways from holes, so it presses on the sides too."
@@ -1002,18 +771,9 @@
             "en": {
               "stem": "In a water bottle with three holes, which jet goes farthest?",
               "options": [
-                {
-                  "text": "The lowest one",
-                  "correct": true
-                },
-                {
-                  "text": "The top one",
-                  "correct": false
-                },
-                {
-                  "text": "All the same",
-                  "correct": false
-                }
+                { "text": "The lowest one", "correct": true },
+                { "text": "The top one", "correct": false },
+                { "text": "All the same", "correct": false }
               ],
               "hint": "Pressure and depth.",
               "explanation": "Pressure is greatest at the bottom, so the lowest jet goes farthest."
@@ -1027,12 +787,7 @@
           "level": 2,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "100000*2",
-              "equals": "200000"
-            }
-          ],
+          "calc": [{ "expr": "100000*2", "equals": "200000" }],
           "body": {
             "en": {
               "stem": "Atmospheric pressure is about 1,00,000 Pa. The force of air on 2 m² is about ___ N.",
@@ -1053,18 +808,9 @@
             "en": {
               "stem": "Which of these is a fluid?",
               "options": [
-                {
-                  "text": "Water",
-                  "correct": true
-                },
-                {
-                  "text": "A stone",
-                  "correct": false
-                },
-                {
-                  "text": "A brick",
-                  "correct": false
-                }
+                { "text": "Water", "correct": true },
+                { "text": "A stone", "correct": false },
+                { "text": "A brick", "correct": false }
               ],
               "hint": "Fluids flow.",
               "explanation": "Liquids and gases are fluids."
@@ -1082,14 +828,8 @@
             "en": {
               "stem": "Air has weight and exerts pressure.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Think of a sucker sticking to a wall.",
               "explanation": "Air presses on everything; that is atmospheric pressure."
@@ -1122,18 +862,9 @@
             "en": {
               "stem": "Why are dam walls thicker at the bottom?",
               "options": [
-                {
-                  "text": "Water pressure is greatest at the bottom",
-                  "correct": true
-                },
-                {
-                  "text": "To look strong",
-                  "correct": false
-                },
-                {
-                  "text": "Water is warmer at the bottom",
-                  "correct": false
-                }
+                { "text": "Water pressure is greatest at the bottom", "correct": true },
+                { "text": "To look strong", "correct": false },
+                { "text": "Water is warmer at the bottom", "correct": false }
               ],
               "hint": "Depth and pressure.",
               "explanation": "Pressure increases with depth, so the base must be stronger."
@@ -1167,14 +898,8 @@
             "en": {
               "stem": "Pressure in a pond is the same at the surface and at the bottom.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Depth matters.",
               "explanation": "Pressure is greater at the bottom."
@@ -1191,18 +916,9 @@
             "en": {
               "stem": "A diver goes from 2 m to 10 m deep in a lake. The water pressure on the diver…",
               "options": [
-                {
-                  "text": "increases",
-                  "correct": true
-                },
-                {
-                  "text": "decreases",
-                  "correct": false
-                },
-                {
-                  "text": "stays the same",
-                  "correct": false
-                }
+                { "text": "increases", "correct": true },
+                { "text": "decreases", "correct": false },
+                { "text": "stays the same", "correct": false }
               ],
               "hint": "Deeper means…",
               "explanation": "Liquid pressure increases with depth."
@@ -1215,12 +931,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "100000*0.5",
-              "equals": "50000"
-            }
-          ],
+          "calc": [{ "expr": "100000*0.5", "equals": "50000" }],
           "body": {
             "en": {
               "stem": "Air pressure of 1,00,000 Pa acts on a window of 0.5 m². The force is ___ N.",
@@ -1241,18 +952,9 @@
             "en": {
               "stem": "Why are we not crushed by atmospheric pressure?",
               "options": [
-                {
-                  "text": "The pressure inside our body balances it",
-                  "correct": true
-                },
-                {
-                  "text": "Air has no weight",
-                  "correct": false
-                },
-                {
-                  "text": "Our skin is very hard",
-                  "correct": false
-                }
+                { "text": "The pressure inside our body balances it", "correct": true },
+                { "text": "Air has no weight", "correct": false },
+                { "text": "Our skin is very hard", "correct": false }
               ],
               "hint": "Inside and outside.",
               "explanation": "The fluids inside our body press outwards equally."
@@ -1286,7 +988,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "440450c6ee29424e"
+        }
+      }
     }
   ]
 }

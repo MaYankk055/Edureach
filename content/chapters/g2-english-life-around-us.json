@@ -4,19 +4,11 @@
   "grade": 2,
   "subject": "english",
   "number": 2,
-  "title": {
-    "en": "Life Around Us",
-    "hi": "हमारे आसपास का जीवन",
-    "gu": "આપણી આસપાસનું જીવન"
-  },
+  "title": { "en": "Life Around Us", "hi": "हमारे आसपास का जीवन", "gu": "આપણી આસપાસનું જીવન" },
   "ncert_ref": "Mridang (English, Class 2): theme-based learning outcomes",
   "source": "ncert-english-1-12",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "primary_lang": "en",
   "version": 1,
@@ -30,63 +22,26 @@
         "is for one, are for many."
       ],
       "glossary": [
-        {
-          "term": "under",
-          "meaning": "below"
-        },
-        {
-          "term": "sh",
-          "meaning": "sound in ship"
-        },
-        {
-          "term": "many",
-          "meaning": "more than one"
-        }
+        { "term": "under", "meaning": "below" },
+        { "term": "sh", "meaning": "sound in ship" },
+        { "term": "many", "meaning": "more than one" }
       ],
       "flashcards": [
-        {
-          "front": "Book on top of table?",
-          "back": "on"
-        },
-        {
-          "front": "Milk inside glass?",
-          "back": "in"
-        },
-        {
-          "front": "sh word?",
-          "back": "fish"
-        },
-        {
-          "front": "ch word?",
-          "back": "chair"
-        },
-        {
-          "front": "one hen, two …?",
-          "back": "hens"
-        },
-        {
-          "front": "The cows … in the field?",
-          "back": "are"
-        },
-        {
-          "front": "The cat … black?",
-          "back": "is"
-        },
-        {
-          "front": "shin → ch?",
-          "back": "chin"
-        }
+        { "front": "Book on top of table?", "back": "on" },
+        { "front": "Milk inside glass?", "back": "in" },
+        { "front": "sh word?", "back": "fish" },
+        { "front": "ch word?", "back": "chair" },
+        { "front": "one hen, two …?", "back": "hens" },
+        { "front": "The cows … in the field?", "back": "are" },
+        { "front": "The cat … black?", "back": "is" },
+        { "front": "shin → ch?", "back": "chin" }
       ]
     }
   },
   "concepts": [
     {
       "slug": "g2-english-in-on-under",
-      "title": {
-        "en": "In, on, under",
-        "hi": "in, on, under",
-        "gu": "in, on, under"
-      },
+      "title": { "en": "In, on, under", "hi": "in, on, under", "gu": "in, on, under" },
       "est_minutes": 7,
       "prerequisites": ["g1-english-this-is"],
       "lesson": {
@@ -125,18 +80,9 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "in",
-              "meaning": "inside"
-            },
-            {
-              "term": "on",
-              "meaning": "touching the top"
-            },
-            {
-              "term": "under",
-              "meaning": "below"
-            }
+            { "term": "in", "meaning": "inside" },
+            { "term": "on", "meaning": "touching the top" },
+            { "term": "under", "meaning": "below" }
           ],
           "common_mistakes": [
             "Saying 'in the table' for something on top of it.",
@@ -157,14 +103,8 @@
             "en": {
               "stem": "The book is ___ the table (on top).",
               "options": [
-                {
-                  "text": "on",
-                  "correct": true
-                },
-                {
-                  "text": "under",
-                  "correct": false
-                }
+                { "text": "on", "correct": true },
+                { "text": "under", "correct": false }
               ],
               "hint": "On top.",
               "explanation": "on."
@@ -182,14 +122,8 @@
             "en": {
               "stem": "The shoes are ___ the bed (below).",
               "options": [
-                {
-                  "text": "under",
-                  "correct": true
-                },
-                {
-                  "text": "on",
-                  "correct": false
-                }
+                { "text": "under", "correct": true },
+                { "text": "on", "correct": false }
               ],
               "hint": "Below.",
               "explanation": "under."
@@ -223,14 +157,8 @@
             "en": {
               "stem": "'under' means below.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Below.",
               "explanation": "Yes."
@@ -247,14 +175,8 @@
             "en": {
               "stem": "The bird is ___ its nest.",
               "options": [
-                {
-                  "text": "in",
-                  "correct": true
-                },
-                {
-                  "text": "under",
-                  "correct": false
-                }
+                { "text": "in", "correct": true },
+                { "text": "under", "correct": false }
               ],
               "hint": "Inside.",
               "explanation": "in."
@@ -272,14 +194,8 @@
             "en": {
               "stem": "'on' means inside.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "On top.",
               "explanation": "on means on top."
@@ -327,14 +243,8 @@
             "en": {
               "stem": "The shop is close to my house. It is ___ my house.",
               "options": [
-                {
-                  "text": "near",
-                  "correct": true
-                },
-                {
-                  "text": "under",
-                  "correct": false
-                }
+                { "text": "near", "correct": true },
+                { "text": "under", "correct": false }
               ],
               "hint": "Close.",
               "explanation": "near."
@@ -351,14 +261,8 @@
             "en": {
               "stem": "Which sentence is right?",
               "options": [
-                {
-                  "text": "The pen is in the bag.",
-                  "correct": true
-                },
-                {
-                  "text": "The pen is on the bag (inside it).",
-                  "correct": false
-                }
+                { "text": "The pen is in the bag.", "correct": true },
+                { "text": "The pen is on the bag (inside it).", "correct": false }
               ],
               "hint": "Inside.",
               "explanation": "in the bag."
@@ -391,14 +295,8 @@
             "en": {
               "stem": "The well is close to the tree. The tree is ___ the well.",
               "options": [
-                {
-                  "text": "near",
-                  "correct": true
-                },
-                {
-                  "text": "on",
-                  "correct": false
-                }
+                { "text": "near", "correct": true },
+                { "text": "on", "correct": false }
               ],
               "hint": "Close.",
               "explanation": "near."
@@ -416,15 +314,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "83e707f32c51251a"
+        }
+      }
     },
     {
       "slug": "g2-english-sh-ch",
-      "title": {
-        "en": "Sounds: sh and ch",
-        "hi": "ध्वनियाँ: sh और ch",
-        "gu": "અવાજ: sh અને ch"
-      },
+      "title": { "en": "Sounds: sh and ch", "hi": "ध्वनियाँ: sh और ch", "gu": "અવાજ: sh અને ch" },
       "est_minutes": 7,
       "prerequisites": ["g2-english-ee-oo"],
       "lesson": {
@@ -449,10 +350,7 @@
               "answer": "chair",
               "no_calc": "phonics"
             },
-            {
-              "type": "tip",
-              "text": "sh is a soft, long sound. ch is short, like a sneeze: ch!"
-            },
+            { "type": "tip", "text": "sh is a soft, long sound. ch is short, like a sneeze: ch!" },
             {
               "type": "activity",
               "title": "I spy",
@@ -460,14 +358,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "sh",
-              "meaning": "the sound in ship"
-            },
-            {
-              "term": "ch",
-              "meaning": "the sound in chair"
-            }
+            { "term": "sh", "meaning": "the sound in ship" },
+            { "term": "ch", "meaning": "the sound in chair" }
           ],
           "common_mistakes": ["Reading 'sh' as s + h.", "Writing 'chip' for 'ship'."],
           "local_example": "In the market: fish (sh) and chillies (ch). Say the sounds."
@@ -485,14 +377,8 @@
             "en": {
               "stem": "Which has sh?",
               "options": [
-                {
-                  "text": "fish",
-                  "correct": true
-                },
-                {
-                  "text": "chick",
-                  "correct": false
-                }
+                { "text": "fish", "correct": true },
+                { "text": "chick", "correct": false }
               ],
               "hint": "Shhh.",
               "explanation": "fish."
@@ -510,14 +396,8 @@
             "en": {
               "stem": "Which has ch?",
               "options": [
-                {
-                  "text": "chair",
-                  "correct": true
-                },
-                {
-                  "text": "ship",
-                  "correct": false
-                }
+                { "text": "chair", "correct": true },
+                { "text": "ship", "correct": false }
               ],
               "hint": "Sneeze sound.",
               "explanation": "chair."
@@ -551,14 +431,8 @@
             "en": {
               "stem": "'shop' starts with sh.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Shhh.",
               "explanation": "Yes."
@@ -575,14 +449,8 @@
             "en": {
               "stem": "ch-i-ck makes…",
               "options": [
-                {
-                  "text": "chick",
-                  "correct": true
-                },
-                {
-                  "text": "shick",
-                  "correct": false
-                }
+                { "text": "chick", "correct": true },
+                { "text": "shick", "correct": false }
               ],
               "hint": "Blend.",
               "explanation": "chick."
@@ -600,14 +468,8 @@
             "en": {
               "stem": "'lunch' ends with sh.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "lun-ch.",
               "explanation": "It ends with ch."
@@ -655,14 +517,8 @@
             "en": {
               "stem": "Which pair has the same first sound?",
               "options": [
-                {
-                  "text": "ship, shop",
-                  "correct": true
-                },
-                {
-                  "text": "ship, chip",
-                  "correct": false
-                }
+                { "text": "ship, shop", "correct": true },
+                { "text": "ship, chip", "correct": false }
               ],
               "hint": "First sound.",
               "explanation": "ship and shop."
@@ -679,14 +535,8 @@
             "en": {
               "stem": "Change sh in 'shin' to ch. New word?",
               "options": [
-                {
-                  "text": "chin",
-                  "correct": true
-                },
-                {
-                  "text": "sin",
-                  "correct": false
-                }
+                { "text": "chin", "correct": true },
+                { "text": "sin", "correct": false }
               ],
               "hint": "ch-i-n.",
               "explanation": "chin."
@@ -718,14 +568,8 @@
             "en": {
               "stem": "Which group has only ch words?",
               "options": [
-                {
-                  "text": "chair, chick, lunch",
-                  "correct": true
-                },
-                {
-                  "text": "chair, ship, lunch",
-                  "correct": false
-                }
+                { "text": "chair, chick, lunch", "correct": true },
+                { "text": "chair, ship, lunch", "correct": false }
               ],
               "hint": "Ship has sh.",
               "explanation": "chair, chick, lunch."
@@ -743,15 +587,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "177374ad190f237d"
+        }
+      }
     },
     {
       "slug": "g2-english-one-many",
-      "title": {
-        "en": "One and many",
-        "hi": "एक और अनेक (अंग्रेज़ी)",
-        "gu": "એક અને અનેક (અંગ્રેજી)"
-      },
+      "title": { "en": "One and many", "hi": "एक और अनेक (अंग्रेज़ी)", "gu": "એક અને અનેક (અંગ્રેજી)" },
       "est_minutes": 7,
       "prerequisites": ["g1-english-animal-words"],
       "lesson": {
@@ -776,10 +623,7 @@
               "answer": "are",
               "no_calc": "grammar"
             },
-            {
-              "type": "tip",
-              "text": "Count first. One? is. More than one? are, and add -s."
-            },
+            { "type": "tip", "text": "Count first. One? is. More than one? are, and add -s." },
             {
               "type": "activity",
               "title": "Count and say",
@@ -787,14 +631,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "one",
-              "meaning": "a single thing"
-            },
-            {
-              "term": "many",
-              "meaning": "more than one"
-            }
+            { "term": "one", "meaning": "a single thing" },
+            { "term": "many", "meaning": "more than one" }
           ],
           "common_mistakes": [
             "Saying 'two cow'. Add -s: two cows.",
@@ -815,14 +653,8 @@
             "en": {
               "stem": "one hen, two ___",
               "options": [
-                {
-                  "text": "hens",
-                  "correct": true
-                },
-                {
-                  "text": "hen",
-                  "correct": false
-                }
+                { "text": "hens", "correct": true },
+                { "text": "hen", "correct": false }
               ],
               "hint": "Add -s.",
               "explanation": "hens."
@@ -840,14 +672,8 @@
             "en": {
               "stem": "The cows ___ in the field.",
               "options": [
-                {
-                  "text": "are",
-                  "correct": true
-                },
-                {
-                  "text": "is",
-                  "correct": false
-                }
+                { "text": "are", "correct": true },
+                { "text": "is", "correct": false }
               ],
               "hint": "Many cows.",
               "explanation": "are."
@@ -881,14 +707,8 @@
             "en": {
               "stem": "'two dogs' is right.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Add -s.",
               "explanation": "Yes."
@@ -905,14 +725,8 @@
             "en": {
               "stem": "The cat ___ black.",
               "options": [
-                {
-                  "text": "is",
-                  "correct": true
-                },
-                {
-                  "text": "are",
-                  "correct": false
-                }
+                { "text": "is", "correct": true },
+                { "text": "are", "correct": false }
               ],
               "hint": "One cat.",
               "explanation": "is."
@@ -930,14 +744,8 @@
             "en": {
               "stem": "'three tree' is right.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Add -s.",
               "explanation": "three trees."
@@ -984,14 +792,8 @@
             "en": {
               "stem": "Which is right?",
               "options": [
-                {
-                  "text": "The apples are red.",
-                  "correct": true
-                },
-                {
-                  "text": "The apples is red.",
-                  "correct": false
-                }
+                { "text": "The apples are red.", "correct": true },
+                { "text": "The apples is red.", "correct": false }
               ],
               "hint": "Many.",
               "explanation": "are."
@@ -1008,14 +810,8 @@
             "en": {
               "stem": "Which is wrong?",
               "options": [
-                {
-                  "text": "The bus are late.",
-                  "correct": true
-                },
-                {
-                  "text": "The bus is late.",
-                  "correct": false
-                }
+                { "text": "The bus are late.", "correct": true },
+                { "text": "The bus is late.", "correct": false }
               ],
               "hint": "One bus.",
               "explanation": "The bus is late."
@@ -1066,7 +862,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "934257c1a73494eb"
+        }
+      }
     }
   ]
 }

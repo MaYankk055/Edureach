@@ -4,19 +4,11 @@
   "grade": 2,
   "subject": "hindi",
   "number": 4,
-  "title": {
-    "en": "Our World (Hamari Duniya)",
-    "hi": "हमारी दुनिया",
-    "gu": "આપણી દુનિયા"
-  },
+  "title": { "en": "Our World (Hamari Duniya)", "hi": "हमारी दुनिया", "gu": "આપણી દુનિયા" },
   "ncert_ref": "सारंगी (हिंदी, कक्षा 2): विषय-आधारित सीखने के प्रतिफल",
   "source": "ncert-hindi-1-10",
   "origin": "ai_generated",
-  "translation": {
-    "en": "machine",
-    "hi": "original",
-    "gu": "machine"
-  },
+  "translation": { "en": "machine", "hi": "original", "gu": "machine" },
   "schema_version": 2,
   "primary_lang": "hi",
   "version": 1,
@@ -30,63 +22,26 @@
         "कविता में तुक: आए–लाए, बरसा–हरषा।"
       ],
       "glossary": [
-        {
-          "term": "ऋतु",
-          "meaning": "मौसम"
-        },
-        {
-          "term": "तुक",
-          "meaning": "मिलती ध्वनि"
-        },
-        {
-          "term": "हरषा",
-          "meaning": "ख़ुश हुआ"
-        }
+        { "term": "ऋतु", "meaning": "मौसम" },
+        { "term": "तुक", "meaning": "मिलती ध्वनि" },
+        { "term": "हरषा", "meaning": "ख़ुश हुआ" }
       ],
       "flashcards": [
-        {
-          "front": "सर्दी में क्या पहनते हैं?",
-          "back": "स्वेटर"
-        },
-        {
-          "front": "छाता किस ऋतु में?",
-          "back": "बरसात"
-        },
-        {
-          "front": "मोर में मात्रा?",
-          "back": "ो"
-        },
-        {
-          "front": "कौआ में मात्रा?",
-          "back": "ौ"
-        },
-        {
-          "front": "आए से तुक?",
-          "back": "लाए"
-        },
-        {
-          "front": "बरसात में कौन नाचा?",
-          "back": "मोर"
-        },
-        {
-          "front": "र + ो + ट + ी?",
-          "back": "रोटी"
-        },
-        {
-          "front": "गेहूँ किस ऋतु में?",
-          "back": "सर्दी"
-        }
+        { "front": "सर्दी में क्या पहनते हैं?", "back": "स्वेटर" },
+        { "front": "छाता किस ऋतु में?", "back": "बरसात" },
+        { "front": "मोर में मात्रा?", "back": "ो" },
+        { "front": "कौआ में मात्रा?", "back": "ौ" },
+        { "front": "आए से तुक?", "back": "लाए" },
+        { "front": "बरसात में कौन नाचा?", "back": "मोर" },
+        { "front": "र + ो + ट + ी?", "back": "रोटी" },
+        { "front": "गेहूँ किस ऋतु में?", "back": "सर्दी" }
       ]
     }
   },
   "concepts": [
     {
       "slug": "g2-hindi-ritu",
-      "title": {
-        "en": "Seasons in Hindi",
-        "hi": "ऋतुएँ",
-        "gu": "ઋતુઓ (હિન્દી)"
-      },
+      "title": { "en": "Seasons in Hindi", "hi": "ऋतुएँ", "gu": "ઋતુઓ (હિન્દી)" },
       "est_minutes": 7,
       "prerequisites": ["g1-hindi-aaspaas"],
       "lesson": {
@@ -111,25 +66,12 @@
               "answer": "बरसात",
               "no_calc": "समझ"
             },
-            {
-              "type": "tip",
-              "text": "ऋतु के साथ याद करो: गर्मी–पंखा, बरसात–छाता, सर्दी–स्वेटर।"
-            },
-            {
-              "type": "activity",
-              "title": "तीन चित्र",
-              "text": "हर ऋतु का एक चित्र बनाओ।"
-            }
+            { "type": "tip", "text": "ऋतु के साथ याद करो: गर्मी–पंखा, बरसात–छाता, सर्दी–स्वेटर।" },
+            { "type": "activity", "title": "तीन चित्र", "text": "हर ऋतु का एक चित्र बनाओ।" }
           ],
           "key_terms": [
-            {
-              "term": "ऋतु",
-              "meaning": "साल का एक मौसम"
-            },
-            {
-              "term": "बरसात",
-              "meaning": "बारिश वाली ऋतु"
-            }
+            { "term": "ऋतु", "meaning": "साल का एक मौसम" },
+            { "term": "बरसात", "meaning": "बारिश वाली ऋतु" }
           ],
           "common_mistakes": ["सोचना कि सर्दी में पंखा चाहिए।"],
           "local_example": "बरसात में किसान धान रोपते हैं; सर्दी में गेहूँ बोते हैं।"
@@ -147,14 +89,8 @@
             "hi": {
               "stem": "सर्दी में हम क्या पहनते हैं?",
               "options": [
-                {
-                  "text": "स्वेटर",
-                  "correct": true
-                },
-                {
-                  "text": "बनियान",
-                  "correct": false
-                }
+                { "text": "स्वेटर", "correct": true },
+                { "text": "बनियान", "correct": false }
               ],
               "hint": "ठंड।",
               "explanation": "स्वेटर।"
@@ -172,14 +108,8 @@
             "hi": {
               "stem": "छाता किस ऋतु में चाहिए?",
               "options": [
-                {
-                  "text": "बरसात",
-                  "correct": true
-                },
-                {
-                  "text": "सर्दी",
-                  "correct": false
-                }
+                { "text": "बरसात", "correct": true },
+                { "text": "सर्दी", "correct": false }
               ],
               "hint": "बारिश।",
               "explanation": "बरसात।"
@@ -213,14 +143,8 @@
             "hi": {
               "stem": "बरसात में बारिश होती है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "नाम से।",
               "explanation": "हाँ।"
@@ -237,14 +161,8 @@
             "hi": {
               "stem": "पंखा किस ऋतु में ज़्यादा चलता है?",
               "options": [
-                {
-                  "text": "गर्मी",
-                  "correct": true
-                },
-                {
-                  "text": "सर्दी",
-                  "correct": false
-                }
+                { "text": "गर्मी", "correct": true },
+                { "text": "सर्दी", "correct": false }
               ],
               "hint": "गरम।",
               "explanation": "गर्मी।"
@@ -262,14 +180,8 @@
             "hi": {
               "stem": "सर्दी में बहुत पसीना आता है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "ठंड।",
               "explanation": "गर्मी में पसीना आता है।"
@@ -319,14 +231,8 @@
             "hi": {
               "stem": "रज़ाई किस ऋतु में चाहिए?",
               "options": [
-                {
-                  "text": "सर्दी",
-                  "correct": true
-                },
-                {
-                  "text": "गर्मी",
-                  "correct": false
-                }
+                { "text": "सर्दी", "correct": true },
+                { "text": "गर्मी", "correct": false }
               ],
               "hint": "ठंड।",
               "explanation": "सर्दी।"
@@ -343,14 +249,8 @@
             "hi": {
               "stem": "कौन-सा जोड़ा ग़लत है?",
               "options": [
-                {
-                  "text": "सर्दी — पंखा",
-                  "correct": true
-                },
-                {
-                  "text": "बरसात — छाता",
-                  "correct": false
-                }
+                { "text": "सर्दी — पंखा", "correct": true },
+                { "text": "बरसात — छाता", "correct": false }
               ],
               "hint": "मिलाओ।",
               "explanation": "सर्दी में स्वेटर।"
@@ -383,14 +283,8 @@
             "hi": {
               "stem": "बरसात न हो तो खेतों का क्या होगा?",
               "options": [
-                {
-                  "text": "सूख जाएँगे",
-                  "correct": true
-                },
-                {
-                  "text": "हरे रहेंगे",
-                  "correct": false
-                }
+                { "text": "सूख जाएँगे", "correct": true },
+                { "text": "हरे रहेंगे", "correct": false }
               ],
               "hint": "पानी।",
               "explanation": "सूख जाएँगे।"
@@ -408,15 +302,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "c29e434d40baf7bf"
+        }
+      }
     },
     {
       "slug": "g2-hindi-o-au-matra",
-      "title": {
-        "en": "Matras ो and ौ",
-        "hi": "ो और ौ की मात्रा",
-        "gu": "ो અને ौ માત્રા"
-      },
+      "title": { "en": "Matras ो and ौ", "hi": "ो और ौ की मात्रा", "gu": "ो અને ौ માત્રા" },
       "est_minutes": 8,
       "prerequisites": ["g2-hindi-e-ai-matra"],
       "lesson": {
@@ -441,10 +338,7 @@
               "answer": "ौ",
               "no_calc": "मात्रा पहचान"
             },
-            {
-              "type": "tip",
-              "text": "ो में ऊपर एक रेखा, ौ में दो — जैसे े और ै।"
-            },
+            { "type": "tip", "text": "ो में ऊपर एक रेखा, ौ में दो — जैसे े और ै।" },
             {
               "type": "activity",
               "title": "रसोई के शब्द",
@@ -452,14 +346,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "ो",
-              "meaning": "ओ की मात्रा"
-            },
-            {
-              "term": "ौ",
-              "meaning": "औ की मात्रा"
-            }
+            { "term": "ो", "meaning": "ओ की मात्रा" },
+            { "term": "ौ", "meaning": "औ की मात्रा" }
           ],
           "common_mistakes": ["ो और ौ की रेखाएँ गिनना भूल जाना।"],
           "local_example": "बरसात में मोर नाचता है और नदी में नौका चलती है।"
@@ -477,14 +365,8 @@
             "hi": {
               "stem": "'मोर' में कौन-सी मात्रा है?",
               "options": [
-                {
-                  "text": "ो",
-                  "correct": true
-                },
-                {
-                  "text": "ौ",
-                  "correct": false
-                }
+                { "text": "ो", "correct": true },
+                { "text": "ौ", "correct": false }
               ],
               "hint": "एक रेखा।",
               "explanation": "ो।"
@@ -502,14 +384,8 @@
             "hi": {
               "stem": "'नौका' में कौन-सी मात्रा है?",
               "options": [
-                {
-                  "text": "ौ",
-                  "correct": true
-                },
-                {
-                  "text": "ो",
-                  "correct": false
-                }
+                { "text": "ौ", "correct": true },
+                { "text": "ो", "correct": false }
               ],
               "hint": "दो रेखाएँ।",
               "explanation": "ौ।"
@@ -543,14 +419,8 @@
             "hi": {
               "stem": "'ढोल' में ो है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "ढो।",
               "explanation": "हाँ।"
@@ -567,14 +437,8 @@
             "hi": {
               "stem": "क + ौ + आ = ?",
               "options": [
-                {
-                  "text": "कौआ",
-                  "correct": true
-                },
-                {
-                  "text": "कोआ",
-                  "correct": false
-                }
+                { "text": "कौआ", "correct": true },
+                { "text": "कोआ", "correct": false }
               ],
               "hint": "काला पक्षी।",
               "explanation": "कौआ।"
@@ -592,14 +456,8 @@
             "hi": {
               "stem": "'चौकी' में ो है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": false
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": true
-                }
+                { "text": "सही", "correct": false },
+                { "text": "ग़लत", "correct": true }
               ],
               "hint": "दो रेखाएँ।",
               "explanation": "चौकी में ौ है।"
@@ -647,14 +505,8 @@
             "hi": {
               "stem": "किसमें ो है?",
               "options": [
-                {
-                  "text": "कटोरी",
-                  "correct": true
-                },
-                {
-                  "text": "पौधा",
-                  "correct": false
-                }
+                { "text": "कटोरी", "correct": true },
+                { "text": "पौधा", "correct": false }
               ],
               "hint": "एक रेखा।",
               "explanation": "कटोरी।"
@@ -671,14 +523,8 @@
             "hi": {
               "stem": "सही वर्तनी?",
               "options": [
-                {
-                  "text": "पौधा",
-                  "correct": true
-                },
-                {
-                  "text": "पोधा",
-                  "correct": false
-                }
+                { "text": "पौधा", "correct": true },
+                { "text": "पोधा", "correct": false }
               ],
               "hint": "औ की आवाज़।",
               "explanation": "पौधा।"
@@ -711,18 +557,9 @@
             "hi": {
               "stem": "कौन-सा शब्द अलग है?",
               "options": [
-                {
-                  "text": "खेल",
-                  "correct": true
-                },
-                {
-                  "text": "मोर",
-                  "correct": false
-                },
-                {
-                  "text": "ढोल",
-                  "correct": false
-                }
+                { "text": "खेल", "correct": true },
+                { "text": "मोर", "correct": false },
+                { "text": "ढोल", "correct": false }
               ],
               "hint": "मात्रा देखो।",
               "explanation": "खेल में ो नहीं।"
@@ -740,15 +577,18 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "30b84f7284dc5e4a"
+        }
+      }
     },
     {
       "slug": "g2-hindi-kavita-badal",
-      "title": {
-        "en": "Poem: Black clouds",
-        "hi": "कविता: काले बादल",
-        "gu": "કવિતા: કાળાં વાદળ"
-      },
+      "title": { "en": "Poem: Black clouds", "hi": "कविता: काले बादल", "gu": "કવિતા: કાળાં વાદળ" },
       "est_minutes": 7,
       "prerequisites": ["g2-hindi-ritu"],
       "lesson": {
@@ -773,25 +613,12 @@
               "answer": "मोर",
               "no_calc": "पढ़ना"
             },
-            {
-              "type": "tip",
-              "text": "दोहराए शब्द (काले-काले, ठंडी-ठंडी) ज़ोर से पढ़ो, कविता में लय आती है।"
-            },
-            {
-              "type": "activity",
-              "title": "लय के साथ",
-              "text": "कविता को ढोल या ताली के साथ गाओ।"
-            }
+            { "type": "tip", "text": "दोहराए शब्द (काले-काले, ठंडी-ठंडी) ज़ोर से पढ़ो, कविता में लय आती है।" },
+            { "type": "activity", "title": "लय के साथ", "text": "कविता को ढोल या ताली के साथ गाओ।" }
           ],
           "key_terms": [
-            {
-              "term": "तुक",
-              "meaning": "पंक्ति के अंत में मिलती ध्वनि"
-            },
-            {
-              "term": "हरषा",
-              "meaning": "ख़ुश हुआ"
-            }
+            { "term": "तुक", "meaning": "पंक्ति के अंत में मिलती ध्वनि" },
+            { "term": "हरषा", "meaning": "ख़ुश हुआ" }
           ],
           "common_mistakes": ["कविता को जल्दी-जल्दी पढ़ना।"],
           "local_example": "बरसात आते ही खेत हरे होते हैं और किसान ख़ुश होते हैं।"
@@ -809,14 +636,8 @@
             "hi": {
               "stem": "कैसे बादल आए?",
               "options": [
-                {
-                  "text": "काले-काले",
-                  "correct": true
-                },
-                {
-                  "text": "सफ़ेद",
-                  "correct": false
-                }
+                { "text": "काले-काले", "correct": true },
+                { "text": "सफ़ेद", "correct": false }
               ],
               "hint": "पहली पंक्ति।",
               "explanation": "काले-काले।"
@@ -834,14 +655,8 @@
             "hi": {
               "stem": "'बरसा' से तुक मिलाता शब्द?",
               "options": [
-                {
-                  "text": "हरषा",
-                  "correct": true
-                },
-                {
-                  "text": "बादल",
-                  "correct": false
-                }
+                { "text": "हरषा", "correct": true },
+                { "text": "बादल", "correct": false }
               ],
               "hint": "अंतिम पंक्ति।",
               "explanation": "हरषा।"
@@ -875,14 +690,8 @@
             "hi": {
               "stem": "कविता में मोर नाचा।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "अंतिम पंक्ति।",
               "explanation": "हाँ।"
@@ -899,14 +708,8 @@
             "hi": {
               "stem": "पानी कहाँ बरसा?",
               "options": [
-                {
-                  "text": "खेतों में",
-                  "correct": true
-                },
-                {
-                  "text": "घर में",
-                  "correct": false
-                }
+                { "text": "खेतों में", "correct": true },
+                { "text": "घर में", "correct": false }
               ],
               "hint": "तीसरी पंक्ति।",
               "explanation": "खेतों में।"
@@ -924,14 +727,8 @@
             "hi": {
               "stem": "'आए' और 'लाए' में तुक है।",
               "options": [
-                {
-                  "text": "सही",
-                  "correct": true
-                },
-                {
-                  "text": "ग़लत",
-                  "correct": false
-                }
+                { "text": "सही", "correct": true },
+                { "text": "ग़लत", "correct": false }
               ],
               "hint": "अंत।",
               "explanation": "हाँ।"
@@ -980,14 +777,8 @@
             "hi": {
               "stem": "किसान ख़ुश क्यों हुआ?",
               "options": [
-                {
-                  "text": "खेतों को पानी मिला",
-                  "correct": true
-                },
-                {
-                  "text": "स्कूल की छुट्टी हुई",
-                  "correct": false
-                }
+                { "text": "खेतों को पानी मिला", "correct": true },
+                { "text": "स्कूल की छुट्टी हुई", "correct": false }
               ],
               "hint": "बारिश।",
               "explanation": "पानी मिला।"
@@ -1004,14 +795,8 @@
             "hi": {
               "stem": "कविता में कौन-से शब्द दोहराए गए हैं?",
               "options": [
-                {
-                  "text": "काले-काले, ठंडी-ठंडी",
-                  "correct": true
-                },
-                {
-                  "text": "मोर, किसान",
-                  "correct": false
-                }
+                { "text": "काले-काले, ठंडी-ठंडी", "correct": true },
+                { "text": "मोर, किसान", "correct": false }
               ],
               "hint": "देखो।",
               "explanation": "काले-काले, ठंडी-ठंडी।"
@@ -1043,19 +828,13 @@
           "cognitive": "analyse",
           "body": {
             "hi": {
-              "stem": "'मोर' में कौन-सी मात्रा है?",
+              "stem": "कविता के शब्द 'हवा' में कौन-सी मात्रा है?",
               "options": [
-                {
-                  "text": "ो",
-                  "correct": true
-                },
-                {
-                  "text": "ौ",
-                  "correct": false
-                }
+                { "text": "ा", "correct": true },
+                { "text": "ि", "correct": false }
               ],
-              "hint": "एक रेखा।",
-              "explanation": "ो।"
+              "hint": "'व' के बाद खड़ी रेखा देखो।",
+              "explanation": "हवा = ह + व + ा, यानी 'आ' की मात्रा (ा)।"
             }
           }
         }
@@ -1070,7 +849,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "46888cb0abb1efa7"
+        }
+      }
     }
   ]
 }

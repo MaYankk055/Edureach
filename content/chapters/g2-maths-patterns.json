@@ -4,19 +4,11 @@
   "grade": 2,
   "subject": "maths",
   "number": 5,
-  "title": {
-    "en": "Patterns",
-    "hi": "पैटर्न",
-    "gu": "ભાત"
-  },
+  "title": { "en": "Patterns", "hi": "पैटर्न", "gu": "ભાત" },
   "ncert_ref": "Joyful Mathematics (Class 2): learning outcomes",
   "source": "ncert-joyful-mathematics",
   "origin": "ai_generated",
-  "translation": {
-    "en": "original",
-    "hi": "machine",
-    "gu": "machine"
-  },
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
   "schema_version": 2,
   "primary_lang": "en",
   "version": 1,
@@ -30,63 +22,26 @@
         "Counting in 5s ends in 5 or 0; in 10s ends in 0."
       ],
       "glossary": [
-        {
-          "term": "rule",
-          "meaning": "how to get the next number"
-        },
-        {
-          "term": "row",
-          "meaning": "across"
-        },
-        {
-          "term": "column",
-          "meaning": "down"
-        }
+        { "term": "rule", "meaning": "how to get the next number" },
+        { "term": "row", "meaning": "across" },
+        { "term": "column", "meaning": "down" }
       ],
       "flashcards": [
-        {
-          "front": "5, 8, 11, ?",
-          "back": "14"
-        },
-        {
-          "front": "Rule of 40, 35, 30?",
-          "back": "Subtract 5"
-        },
-        {
-          "front": "Below 14 on a 100 chart?",
-          "back": "24"
-        },
-        {
-          "front": "Right of 56?",
-          "back": "57"
-        },
-        {
-          "front": "Is 45 in the 5s?",
-          "back": "Yes"
-        },
-        {
-          "front": "Legs of 6 birds?",
-          "back": "12"
-        },
-        {
-          "front": "Wrong in 3, 6, 9, 13?",
-          "back": "13"
-        },
-        {
-          "front": "Tens in 70?",
-          "back": "7"
-        }
+        { "front": "5, 8, 11, ?", "back": "14" },
+        { "front": "Rule of 40, 35, 30?", "back": "Subtract 5" },
+        { "front": "Below 14 on a 100 chart?", "back": "24" },
+        { "front": "Right of 56?", "back": "57" },
+        { "front": "Is 45 in the 5s?", "back": "Yes" },
+        { "front": "Legs of 6 birds?", "back": "12" },
+        { "front": "Wrong in 3, 6, 9, 13?", "back": "13" },
+        { "front": "Tens in 70?", "back": "7" }
       ]
     }
   },
   "concepts": [
     {
       "slug": "g2-maths-growing-patterns",
-      "title": {
-        "en": "Growing patterns",
-        "hi": "बढ़ते पैटर्न",
-        "gu": "વધતી ભાત"
-      },
+      "title": { "en": "Growing patterns", "hi": "बढ़ते पैटर्न", "gu": "વધતી ભાત" },
       "est_minutes": 8,
       "prerequisites": ["g1-maths-number-patterns"],
       "lesson": {
@@ -102,11 +57,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "count",
-                "groups": [1, 2, 3, 4],
-                "shape": "star"
-              },
+              "visual": { "kind": "count", "groups": [1, 2, 3, 4], "shape": "star" },
               "alt": "Groups of one, two, three and four stars",
               "caption": "Each group has 1 more star."
             },
@@ -115,24 +66,14 @@
               "problem": "Find the next number: 5, 8, 11, 14, ___",
               "steps": ["Each step adds 3.", "14 + 3."],
               "answer": "17",
-              "calc": [
-                {
-                  "expr": "14+3",
-                  "equals": "17"
-                }
-              ]
+              "calc": [{ "expr": "14+3", "equals": "17" }]
             },
             {
               "type": "example",
               "problem": "What is the rule: 30, 25, 20, 15?",
               "steps": ["Each number is 5 less."],
               "answer": "Subtract 5",
-              "calc": [
-                {
-                  "expr": "30-25",
-                  "equals": "5"
-                }
-              ]
+              "calc": [{ "expr": "30-25", "equals": "5" }]
             },
             {
               "type": "activity",
@@ -141,10 +82,7 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "rule",
-              "meaning": "what you do to get the next number"
-            },
+            { "term": "rule", "meaning": "what you do to get the next number" },
             {
               "term": "growing pattern",
               "meaning": "a pattern that gets bigger by the same amount"
@@ -165,12 +103,7 @@
           "level": 1,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "8+2",
-              "equals": "10"
-            }
-          ],
+          "calc": [{ "expr": "8+2", "equals": "10" }],
           "body": {
             "en": {
               "stem": "2, 4, 6, 8, ___",
@@ -187,12 +120,7 @@
           "level": 2,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "12+3",
-              "equals": "15"
-            }
-          ],
+          "calc": [{ "expr": "12+3", "equals": "15" }],
           "body": {
             "en": {
               "stem": "3, 6, 9, 12, ___",
@@ -213,14 +141,8 @@
             "en": {
               "stem": "Rule of 40, 35, 30, 25?",
               "options": [
-                {
-                  "text": "Subtract 5",
-                  "correct": true
-                },
-                {
-                  "text": "Add 5",
-                  "correct": false
-                }
+                { "text": "Subtract 5", "correct": true },
+                { "text": "Add 5", "correct": false }
               ],
               "hint": "Getting smaller.",
               "explanation": "Subtract 5."
@@ -233,12 +155,7 @@
           "difficulty": 0.3,
           "level": 1,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "30+10",
-              "equals": "40"
-            }
-          ],
+          "calc": [{ "expr": "30+10", "equals": "40" }],
           "body": {
             "en": {
               "stem": "10, 20, 30, ___",
@@ -259,14 +176,8 @@
             "en": {
               "stem": "1, 2, 3, 4 grows by 1.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Check.",
               "explanation": "Yes."
@@ -279,12 +190,7 @@
           "difficulty": 0.3,
           "level": 1,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "15+5",
-              "equals": "20"
-            }
-          ],
+          "calc": [{ "expr": "15+5", "equals": "20" }],
           "body": {
             "en": {
               "stem": "5, 10, 15, ___",
@@ -300,12 +206,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "40-5",
-              "equals": "35"
-            }
-          ],
+          "calc": [{ "expr": "40-5", "equals": "35" }],
           "body": {
             "en": {
               "stem": "50, 45, 40, ___",
@@ -325,14 +226,8 @@
             "en": {
               "stem": "Rule of 4, 8, 12, 16?",
               "options": [
-                {
-                  "text": "Add 4",
-                  "correct": true
-                },
-                {
-                  "text": "Add 2",
-                  "correct": false
-                }
+                { "text": "Add 4", "correct": true },
+                { "text": "Add 2", "correct": false }
               ],
               "hint": "8 − 4.",
               "explanation": "Add 4."
@@ -345,12 +240,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "10+2*3",
-              "equals": "16"
-            }
-          ],
+          "calc": [{ "expr": "10+2*3", "equals": "16" }],
           "body": {
             "en": {
               "stem": "A plant is 10 cm and grows 2 cm a day. Height after 3 days?",
@@ -366,12 +256,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "19+4",
-              "equals": "23"
-            }
-          ],
+          "calc": [{ "expr": "19+4", "equals": "23" }],
           "body": {
             "en": {
               "stem": "7, 11, 15, 19, ___",
@@ -391,18 +276,9 @@
             "en": {
               "stem": "Which number is wrong? 3, 6, 9, 13, 15",
               "options": [
-                {
-                  "text": "13",
-                  "correct": true
-                },
-                {
-                  "text": "9",
-                  "correct": false
-                },
-                {
-                  "text": "15",
-                  "correct": false
-                }
+                { "text": "13", "correct": true },
+                { "text": "9", "correct": false },
+                { "text": "15", "correct": false }
               ],
               "hint": "Add 3.",
               "explanation": "It should be 12."
@@ -415,12 +291,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "5+2",
-              "equals": "7"
-            }
-          ],
+          "calc": [{ "expr": "5+2", "equals": "7" }],
           "body": {
             "en": {
               "stem": "1 star, then 3, then 5 stars. How many in the next group?",
@@ -441,7 +312,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "eb2586ec185149f7"
+        }
+      }
     },
     {
       "slug": "g2-maths-hundred-chart",
@@ -465,12 +343,7 @@
             },
             {
               "type": "visual",
-              "visual": {
-                "kind": "grid",
-                "rows": 10,
-                "cols": 10,
-                "shaded": 10
-              },
+              "visual": { "kind": "grid", "rows": 10, "cols": 10, "shaded": 10 },
               "alt": "A ten by ten grid with the first row shaded",
               "caption": "Each row has 10 numbers."
             },
@@ -479,12 +352,7 @@
               "problem": "Start at 23. Move down 2 rows. Where are you?",
               "steps": ["Down 1 row: 33.", "Down 2 rows: 43."],
               "answer": "43",
-              "calc": [
-                {
-                  "expr": "23+10+10",
-                  "equals": "43"
-                }
-              ]
+              "calc": [{ "expr": "23+10+10", "equals": "43" }]
             },
             {
               "type": "example",
@@ -500,14 +368,8 @@
             }
           ],
           "key_terms": [
-            {
-              "term": "row",
-              "meaning": "a line going across"
-            },
-            {
-              "term": "column",
-              "meaning": "a line going down"
-            }
+            { "term": "row", "meaning": "a line going across" },
+            { "term": "column", "meaning": "a line going down" }
           ],
           "common_mistakes": [
             "Thinking moving down adds 1. It adds 10.",
@@ -524,12 +386,7 @@
           "level": 1,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "14+10",
-              "equals": "24"
-            }
-          ],
+          "calc": [{ "expr": "14+10", "equals": "24" }],
           "body": {
             "en": {
               "stem": "On a 100 chart, the number just below 14 is ___",
@@ -546,12 +403,7 @@
           "level": 2,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "56+3",
-              "equals": "59"
-            }
-          ],
+          "calc": [{ "expr": "56+3", "equals": "59" }],
           "body": {
             "en": {
               "stem": "Start at 56. Move right 3. You reach ___",
@@ -572,14 +424,8 @@
             "en": {
               "stem": "Moving down one row on a 100 chart…",
               "options": [
-                {
-                  "text": "adds 10",
-                  "correct": true
-                },
-                {
-                  "text": "adds 1",
-                  "correct": false
-                }
+                { "text": "adds 10", "correct": true },
+                { "text": "adds 1", "correct": false }
               ],
               "hint": "Next row.",
               "explanation": "Adds 10."
@@ -597,14 +443,8 @@
             "en": {
               "stem": "Moving right adds 1.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Next box.",
               "explanation": "Yes."
@@ -621,14 +461,8 @@
             "en": {
               "stem": "How many numbers in one row?",
               "options": [
-                {
-                  "text": "10",
-                  "correct": true
-                },
-                {
-                  "text": "100",
-                  "correct": false
-                }
+                { "text": "10", "correct": true },
+                { "text": "100", "correct": false }
               ],
               "hint": "Count.",
               "explanation": "10."
@@ -646,14 +480,8 @@
             "en": {
               "stem": "Numbers in one column end with the same digit.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "Look down.",
               "explanation": "Yes."
@@ -666,12 +494,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "47-10",
-              "equals": "37"
-            }
-          ],
+          "calc": [{ "expr": "47-10", "equals": "37" }],
           "body": {
             "en": {
               "stem": "Number just above 47 is ___",
@@ -687,12 +510,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "30+40",
-              "equals": "70"
-            }
-          ],
+          "calc": [{ "expr": "30+40", "equals": "70" }],
           "body": {
             "en": {
               "stem": "Start at 30. Move down 4 rows. You reach ___",
@@ -712,14 +530,8 @@
             "en": {
               "stem": "Numbers in the last column are…",
               "options": [
-                {
-                  "text": "10, 20, 30…",
-                  "correct": true
-                },
-                {
-                  "text": "1, 2, 3…",
-                  "correct": false
-                }
+                { "text": "10, 20, 30…", "correct": true },
+                { "text": "1, 2, 3…", "correct": false }
               ],
               "hint": "Right edge.",
               "explanation": "Tens."
@@ -732,12 +544,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "12+30+2",
-              "equals": "44"
-            }
-          ],
+          "calc": [{ "expr": "12+30+2", "equals": "44" }],
           "body": {
             "en": {
               "stem": "Start at 12. Move down 3 rows and right 2. Where are you?",
@@ -757,14 +564,8 @@
             "en": {
               "stem": "Which numbers are in the same column as 8?",
               "options": [
-                {
-                  "text": "18, 28, 38",
-                  "correct": true
-                },
-                {
-                  "text": "9, 10, 11",
-                  "correct": false
-                }
+                { "text": "18, 28, 38", "correct": true },
+                { "text": "9, 10, 11", "correct": false }
               ],
               "hint": "Same ones digit.",
               "explanation": "18, 28, 38."
@@ -777,12 +578,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "(96-6)/10",
-              "equals": "9"
-            }
-          ],
+          "calc": [{ "expr": "(96-6)/10", "equals": "9" }],
           "body": {
             "en": {
               "stem": "How many rows down from 6 to 96?",
@@ -803,7 +599,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "4206a00f79f1b7dd"
+        }
+      }
     },
     {
       "slug": "g2-maths-skip-count-pattern",
@@ -827,41 +630,23 @@
               "problem": "Count in 5s: 25, 30, 35, ___",
               "steps": ["Add 5."],
               "answer": "40",
-              "calc": [
-                {
-                  "expr": "35+5",
-                  "equals": "40"
-                }
-              ]
+              "calc": [{ "expr": "35+5", "equals": "40" }]
             },
             {
               "type": "example",
               "problem": "How many fingers on 4 hands? Count in 5s.",
               "steps": ["5, 10, 15, 20."],
               "answer": "20",
-              "calc": [
-                {
-                  "expr": "5*4",
-                  "equals": "20"
-                }
-              ]
+              "calc": [{ "expr": "5*4", "equals": "20" }]
             },
-            {
-              "type": "tip",
-              "text": "In the 5s pattern, the ones digit is always 5 or 0."
-            },
+            { "type": "tip", "text": "In the 5s pattern, the ones digit is always 5 or 0." },
             {
               "type": "activity",
               "title": "Clap count",
               "text": "Clap and count in 2s up to 20. Then in 5s up to 50."
             }
           ],
-          "key_terms": [
-            {
-              "term": "skip counting",
-              "meaning": "counting by jumping more than 1"
-            }
-          ],
+          "key_terms": [{ "term": "skip counting", "meaning": "counting by jumping more than 1" }],
           "common_mistakes": [
             "Skipping a number while counting in 5s.",
             "Thinking 25 is not in the 5s pattern."
@@ -877,19 +662,9 @@
           "level": 1,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "6+2",
-              "equals": "8"
-            }
-          ],
+          "calc": [{ "expr": "6+2", "equals": "8" }],
           "body": {
-            "en": {
-              "stem": "2, 4, 6, ___",
-              "answer": "8",
-              "hint": "Add 2.",
-              "explanation": "8."
-            }
+            "en": { "stem": "2, 4, 6, ___", "answer": "8", "hint": "Add 2.", "explanation": "8." }
           }
         },
         {
@@ -899,12 +674,7 @@
           "level": 2,
           "cognitive": "apply",
           "check": true,
-          "calc": [
-            {
-              "expr": "25+5",
-              "equals": "30"
-            }
-          ],
+          "calc": [{ "expr": "25+5", "equals": "30" }],
           "body": {
             "en": {
               "stem": "15, 20, 25, ___",
@@ -925,18 +695,9 @@
             "en": {
               "stem": "Which is in the 5s pattern?",
               "options": [
-                {
-                  "text": "45",
-                  "correct": true
-                },
-                {
-                  "text": "43",
-                  "correct": false
-                },
-                {
-                  "text": "47",
-                  "correct": false
-                }
+                { "text": "45", "correct": true },
+                { "text": "43", "correct": false },
+                { "text": "47", "correct": false }
               ],
               "hint": "Ends in 5 or 0.",
               "explanation": "45."
@@ -949,12 +710,7 @@
           "difficulty": 0.3,
           "level": 1,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "60+10",
-              "equals": "70"
-            }
-          ],
+          "calc": [{ "expr": "60+10", "equals": "70" }],
           "body": {
             "en": {
               "stem": "40, 50, 60, ___",
@@ -975,14 +731,8 @@
             "en": {
               "stem": "Counting in 2s gives even numbers.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": true
-                },
-                {
-                  "text": "False",
-                  "correct": false
-                }
+                { "text": "True", "correct": true },
+                { "text": "False", "correct": false }
               ],
               "hint": "2, 4, 6.",
               "explanation": "Yes."
@@ -1000,14 +750,8 @@
             "en": {
               "stem": "27 is in the 10s pattern.",
               "options": [
-                {
-                  "text": "True",
-                  "correct": false
-                },
-                {
-                  "text": "False",
-                  "correct": true
-                }
+                { "text": "True", "correct": false },
+                { "text": "False", "correct": true }
               ],
               "hint": "Ends in 0?",
               "explanation": "No."
@@ -1020,12 +764,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "2*6",
-              "equals": "12"
-            }
-          ],
+          "calc": [{ "expr": "2*6", "equals": "12" }],
           "body": {
             "en": {
               "stem": "Legs of 6 birds (count in 2s): ___",
@@ -1045,14 +784,8 @@
             "en": {
               "stem": "Ones digits when counting in 5s are…",
               "options": [
-                {
-                  "text": "5 and 0",
-                  "correct": true
-                },
-                {
-                  "text": "only 5",
-                  "correct": false
-                }
+                { "text": "5 and 0", "correct": true },
+                { "text": "only 5", "correct": false }
               ],
               "hint": "5, 10, 15, 20.",
               "explanation": "5 and 0."
@@ -1065,12 +798,7 @@
           "difficulty": 0.55,
           "level": 2,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "70/10",
-              "equals": "7"
-            }
-          ],
+          "calc": [{ "expr": "70/10", "equals": "7" }],
           "body": {
             "en": {
               "stem": "Count in 10s: how many tens make 70?",
@@ -1086,12 +814,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "5*7",
-              "equals": "35"
-            }
-          ],
+          "calc": [{ "expr": "5*7", "equals": "35" }],
           "body": {
             "en": {
               "stem": "₹5 coins: 7 coins make ₹___",
@@ -1111,18 +834,9 @@
             "en": {
               "stem": "Which number is in both the 2s and 5s patterns?",
               "options": [
-                {
-                  "text": "10",
-                  "correct": true
-                },
-                {
-                  "text": "15",
-                  "correct": false
-                },
-                {
-                  "text": "4",
-                  "correct": false
-                }
+                { "text": "10", "correct": true },
+                { "text": "15", "correct": false },
+                { "text": "4", "correct": false }
               ],
               "hint": "Even and ends in 0 or 5.",
               "explanation": "10."
@@ -1135,12 +849,7 @@
           "difficulty": 0.8,
           "level": 3,
           "cognitive": "apply",
-          "calc": [
-            {
-              "expr": "2*10",
-              "equals": "20"
-            }
-          ],
+          "calc": [{ "expr": "2*10", "equals": "20" }],
           "body": {
             "en": {
               "stem": "Count in 2s from 2. What is the 10th number?",
@@ -1161,7 +870,14 @@
           "status": "checked"
         }
       ],
-      "review": {}
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "4f2ad1b8464b5e64"
+        }
+      }
     }
   ]
 }
