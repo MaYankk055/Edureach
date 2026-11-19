@@ -19,7 +19,7 @@ jobs:
     env:
       AI_PROVIDER: mock # CI never calls paid or rate-limited APIs
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
@@ -46,7 +46,7 @@ jobs:
       NEXT_PUBLIC_SUPABASE_URL: https://e2etest.supabase.co
       NEXT_PUBLIC_SUPABASE_ANON_KEY: e2e-placeholder-key
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
@@ -67,7 +67,7 @@ jobs:
     name: Database (migrations, RLS tests, content load)
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Install Postgres 16 extensions (pgvector, pgTAP)
         run: |
           sudo apt-get update -q
@@ -93,7 +93,7 @@ jobs:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - uses: pnpm/action-setup@v4
