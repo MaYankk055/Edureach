@@ -210,7 +210,7 @@ describe("SQL helpers", () => {
 
   it("turns lesson blocks into search chunks", () => {
     const { repo } = validateRepo(fresh());
-    const body = repo!.chapters[0].data.concepts[0].lesson.en;
+    const body = repo!.chapters[0].data.concepts[0].lesson.en!;
     const chunks = lessonChunks(body);
     expect(chunks.length).toBeGreaterThanOrEqual(body.blocks.length);
     expect(chunks.every((t) => t.trim().length > 0)).toBe(true);

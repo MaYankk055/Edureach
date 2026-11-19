@@ -1,0 +1,1173 @@
+{
+  "key": "g1-maths-measurement",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "maths",
+  "number": 4,
+  "title": {
+    "en": "Measurement",
+    "hi": "माप",
+    "gu": "માપન"
+  },
+  "ncert_ref": "Joyful Mathematics (Class 1): learning outcomes",
+  "source": "ncert-joyful-mathematics",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "Line things up at one end to compare length.",
+        "Body units like handspans and steps measure length.",
+        "A bigger unit gives a smaller count.",
+        "Heavier things pull down more; a big thing can be light.",
+        "Count cups to see which container holds more."
+      ],
+      "glossary": [
+        {
+          "term": "longer",
+          "meaning": "goes further"
+        },
+        {
+          "term": "handspan",
+          "meaning": "thumb to little finger"
+        },
+        {
+          "term": "heavier",
+          "meaning": "pulls down more"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Start both ends where?",
+          "back": "At the same line"
+        },
+        {
+          "front": "Bigger steps, more or fewer steps?",
+          "back": "Fewer"
+        },
+        {
+          "front": "Pumpkin or chilli: heavier?",
+          "back": "Pumpkin"
+        },
+        {
+          "front": "Is a big balloon heavy?",
+          "back": "No, it is light"
+        },
+        {
+          "front": "Bucket or cup: holds more?",
+          "back": "Bucket"
+        },
+        {
+          "front": "6 handspans − 4 handspans?",
+          "back": "2"
+        },
+        {
+          "front": "On a balance, the heavier side goes…",
+          "back": "down"
+        },
+        {
+          "front": "A unit is…",
+          "back": "what we measure with"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g1-maths-long-short",
+      "title": {
+        "en": "Long and short, tall and short",
+        "hi": "लंबा और छोटा",
+        "gu": "લાંબું અને ટૂંકું"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Compare lengths: longer, shorter", "Compare heights: taller, shorter"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Put two things side by side. Start them at the same line. The one that goes further is **longer**.\n\nFor people and trees we say **taller** and **shorter**."
+            },
+            {
+              "type": "example",
+              "problem": "A pencil and a crayon start at the same line. The pencil goes further. Which is longer?",
+              "steps": ["Line them up at one end.", "See which goes further."],
+              "answer": "The pencil is longer.",
+              "no_calc": "comparing, no arithmetic"
+            },
+            {
+              "type": "example",
+              "problem": "Papa stands next to Raju. Papa's head is higher. Who is taller?",
+              "steps": ["Stand on the same floor.", "Compare the heads."],
+              "answer": "Papa is taller.",
+              "no_calc": "comparing, no arithmetic"
+            },
+            {
+              "type": "tip",
+              "text": "Always start both things at the same line. Otherwise the comparison is unfair."
+            },
+            {
+              "type": "activity",
+              "title": "Longer or shorter",
+              "text": "Find something longer than your hand and something shorter than your hand."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "longer",
+              "meaning": "goes further when lined up"
+            },
+            {
+              "term": "taller",
+              "meaning": "higher from the ground"
+            }
+          ],
+          "common_mistakes": [
+            "Comparing without lining up the ends.",
+            "Saying 'big' when you mean 'long'."
+          ],
+          "local_example": "A snake gourd is longer than a brinjal. Put them side by side at the market and see."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A rope and a thread start together. The rope goes further. Which is longer?",
+              "options": [
+                {
+                  "text": "Rope",
+                  "correct": true
+                },
+                {
+                  "text": "Thread",
+                  "correct": false
+                }
+              ],
+              "hint": "Further means longer.",
+              "explanation": "The rope is longer."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Who is usually taller?",
+              "options": [
+                {
+                  "text": "A tree",
+                  "correct": true
+                },
+                {
+                  "text": "A plant in a pot",
+                  "correct": false
+                }
+              ],
+              "hint": "Look up.",
+              "explanation": "Trees are usually taller."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "We must start both things at the same line to compare.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Fair comparing.",
+              "explanation": "Same start makes it fair."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which is longer?",
+              "options": [
+                {
+                  "text": "A train",
+                  "correct": true
+                },
+                {
+                  "text": "A car",
+                  "correct": false
+                }
+              ],
+              "hint": "Count the parts.",
+              "explanation": "A train is longer."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A giraffe is taller than a goat.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Long neck.",
+              "explanation": "A giraffe is very tall."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which is shorter?",
+              "options": [
+                {
+                  "text": "A spoon",
+                  "correct": true
+                },
+                {
+                  "text": "A broom",
+                  "correct": false
+                }
+              ],
+              "hint": "Think of the size.",
+              "explanation": "A spoon is shorter."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Mina is taller than Ravi. Ravi is ___ than Mina.",
+              "options": [
+                {
+                  "text": "shorter",
+                  "correct": true
+                },
+                {
+                  "text": "taller",
+                  "correct": false
+                }
+              ],
+              "hint": "The opposite.",
+              "explanation": "Ravi is shorter."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Is your finger longer or shorter than your arm?",
+              "answer": "shorter",
+              "hint": "Compare them.",
+              "explanation": "A finger is shorter than an arm."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "A pencil that is sharpened many times becomes longer.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Sharpening cuts it.",
+              "explanation": "It becomes shorter."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "A is longer than B. B is longer than C. Which is the shortest?",
+              "options": [
+                {
+                  "text": "C",
+                  "correct": true
+                },
+                {
+                  "text": "A",
+                  "correct": false
+                },
+                {
+                  "text": "B",
+                  "correct": false
+                }
+              ],
+              "hint": "Line them up.",
+              "explanation": "C is the shortest."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Asha is taller than Lata. Lata is taller than Gita. Who is tallest?",
+              "options": [
+                {
+                  "text": "Asha",
+                  "correct": true
+                },
+                {
+                  "text": "Gita",
+                  "correct": false
+                },
+                {
+                  "text": "Lata",
+                  "correct": false
+                }
+              ],
+              "hint": "Order them.",
+              "explanation": "Asha is the tallest."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Name a thing in your classroom that is taller than you.",
+              "answer": "door",
+              "accept": ["cupboard", "almirah", "wall", "window"],
+              "hint": "Look up.",
+              "explanation": "A door or a cupboard is taller."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-maths-measure-handspan",
+      "title": {
+        "en": "Measuring with hands and feet",
+        "hi": "बालिश्त और कदम से नापना",
+        "gu": "વેંત અને પગલાંથી માપવું"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-long-short", "g1-maths-count-to-20"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Measure length with handspans, steps and clips",
+            "Understand why the count changes with the unit"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We can measure with our body. A **handspan** is the stretch from thumb to little finger. A **step** is one footstep.\n\nCount how many handspans fit along a table."
+            },
+            {
+              "type": "example",
+              "problem": "A table is 6 handspans long. A bench is 4 handspans long. Which is longer, and by how many handspans?",
+              "steps": ["6 is more than 4.", "6 − 4 = 2."],
+              "answer": "The table, by 2 handspans",
+              "calc": [
+                {
+                  "expr": "6-4",
+                  "equals": "2"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "Raju measures a room: 10 steps. Papa measures it: 7 steps. Why different?",
+              "steps": ["Papa's steps are bigger.", "Bigger steps, fewer steps."],
+              "answer": "Papa's steps are longer, so he needs fewer.",
+              "calc": [
+                {
+                  "expr": "10-7",
+                  "equals": "3"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "A bigger unit gives a smaller count. A smaller unit gives a bigger count."
+            },
+            {
+              "type": "activity",
+              "title": "Bed measure",
+              "text": "Measure your bed with handspans. Ask an adult to measure it too. Compare the counts."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "handspan",
+              "meaning": "the stretch of a hand from thumb to little finger"
+            },
+            {
+              "term": "unit",
+              "meaning": "the thing we use to measure, like a step"
+            }
+          ],
+          "common_mistakes": [
+            "Leaving gaps between handspans.",
+            "Thinking the room got bigger when the count is bigger."
+          ],
+          "local_example": "Farmers measure small plots in steps. The same plot is fewer steps for a tall man than for a child."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "2+2",
+              "equals": "4"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A book is 2 handspans. Two books end to end are ___ handspans.",
+              "answer": "4",
+              "hint": "2 and 2.",
+              "explanation": "2 + 2 = 4."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Who needs fewer steps to cross a room?",
+              "options": [
+                {
+                  "text": "A tall man",
+                  "correct": true
+                },
+                {
+                  "text": "A small child",
+                  "correct": false
+                }
+              ],
+              "hint": "Bigger steps.",
+              "explanation": "Bigger steps mean fewer steps."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "5-3",
+              "equals": "2"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A mat is 5 handspans; a towel is 3. The mat is longer by ___",
+              "answer": "2",
+              "hint": "5 − 3.",
+              "explanation": "5 − 3 = 2 handspans."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A handspan is used to measure length.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Hand stretch.",
+              "explanation": "We can measure length with handspans."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which is a body unit?",
+              "options": [
+                {
+                  "text": "A step",
+                  "correct": true
+                },
+                {
+                  "text": "A spoon",
+                  "correct": false
+                },
+                {
+                  "text": "A bag",
+                  "correct": false
+                }
+              ],
+              "hint": "Part of the body.",
+              "explanation": "A step is a body unit."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "We should leave gaps between handspans.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Gaps make it wrong.",
+              "explanation": "No gaps: put them end to end."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "8-3",
+              "equals": "5"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A path is 8 steps. Ravi walked 3. Steps left: ___",
+              "answer": "5",
+              "hint": "8 − 3.",
+              "explanation": "8 − 3 = 5 steps."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Asha's handspan is small. Her count for a table will be…",
+              "options": [
+                {
+                  "text": "bigger",
+                  "correct": true
+                },
+                {
+                  "text": "smaller",
+                  "correct": false
+                }
+              ],
+              "hint": "Small unit, big count.",
+              "explanation": "A small unit gives a bigger count."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "4+4",
+              "equals": "8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A wall is 4 handspans wide. Another is 4 too. Together they are how many handspans?",
+              "answer": "8",
+              "hint": "Add them.",
+              "explanation": "4 + 4 = 8."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "12-9",
+              "equals": "3"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A room is 12 steps long and 9 steps wide. Long side minus wide side: ___ steps.",
+              "answer": "3",
+              "hint": "12 − 9.",
+              "explanation": "12 − 9 = 3."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Two children measure one table and get 6 and 8 handspans. Why?",
+              "options": [
+                {
+                  "text": "Their hands are different sizes",
+                  "correct": true
+                },
+                {
+                  "text": "The table moved",
+                  "correct": false
+                },
+                {
+                  "text": "One cannot count",
+                  "correct": false
+                }
+              ],
+              "hint": "Compare hands.",
+              "explanation": "Different units give different counts."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "3+3+3",
+              "equals": "9"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A rope is 3 handspans. How many handspans are 3 such ropes?",
+              "answer": "9",
+              "hint": "3 + 3 + 3.",
+              "explanation": "3 + 3 + 3 = 9."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-maths-heavy-light",
+      "title": {
+        "en": "Heavy and light, more and less",
+        "hi": "भारी और हल्का",
+        "gu": "ભારે અને હલકું"
+      },
+      "est_minutes": 7,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": ["Compare weight: heavier, lighter", "Compare how much a container holds"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Lift two things. The one that pulls your hand down more is **heavier**. The other is **lighter**.\n\nA bucket holds more water than a glass. A glass holds **less**."
+            },
+            {
+              "type": "example",
+              "problem": "A brick and a feather. Which is heavier?",
+              "steps": ["Lift both.", "The brick pulls down more."],
+              "answer": "The brick is heavier.",
+              "no_calc": "comparing, no arithmetic"
+            },
+            {
+              "type": "example",
+              "problem": "A glass fills a jug with 4 glasses of water. A mug fills it with 2 mugs. Which holds more, the glass or the mug?",
+              "steps": ["Fewer fills means a bigger container.", "The mug needs fewer fills."],
+              "answer": "The mug holds more.",
+              "calc": [
+                {
+                  "expr": "4-2",
+                  "equals": "2"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "A big thing is not always heavy. A big balloon is light."
+            },
+            {
+              "type": "activity",
+              "title": "Hanger balance",
+              "text": "Make a hanger balance with two cups. Put a pencil in one and an eraser in the other. Which side goes down?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "heavier",
+              "meaning": "pulls down more"
+            },
+            {
+              "term": "lighter",
+              "meaning": "pulls down less"
+            },
+            {
+              "term": "holds more",
+              "meaning": "can take in more water or grain"
+            }
+          ],
+          "common_mistakes": [
+            "Thinking bigger always means heavier.",
+            "Comparing containers that are not full."
+          ],
+          "local_example": "At the market, a bag of potatoes is heavier than a bag of leafy greens of the same size."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which is heavier?",
+              "options": [
+                {
+                  "text": "A pumpkin",
+                  "correct": true
+                },
+                {
+                  "text": "A chilli",
+                  "correct": false
+                }
+              ],
+              "hint": "Lift both.",
+              "explanation": "A pumpkin is heavier."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which holds more water?",
+              "options": [
+                {
+                  "text": "A bucket",
+                  "correct": true
+                },
+                {
+                  "text": "A cup",
+                  "correct": false
+                }
+              ],
+              "hint": "Think of size.",
+              "explanation": "A bucket holds more."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "analyse",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A big balloon is always heavier than a small stone.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Balloons are full of air.",
+              "explanation": "A balloon is big but light."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A feather is light.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "It floats.",
+              "explanation": "A feather is very light."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which is lighter?",
+              "options": [
+                {
+                  "text": "A leaf",
+                  "correct": true
+                },
+                {
+                  "text": "A book",
+                  "correct": false
+                }
+              ],
+              "hint": "It can blow away.",
+              "explanation": "A leaf is lighter."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which holds less?",
+              "options": [
+                {
+                  "text": "A spoon",
+                  "correct": true
+                },
+                {
+                  "text": "A pot",
+                  "correct": false
+                }
+              ],
+              "hint": "It is small.",
+              "explanation": "A spoon holds less."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "On a balance, side A goes down. Side A is…",
+              "options": [
+                {
+                  "text": "heavier",
+                  "correct": true
+                },
+                {
+                  "text": "lighter",
+                  "correct": false
+                }
+              ],
+              "hint": "Heavy sinks.",
+              "explanation": "The heavier side goes down."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "3+3",
+              "equals": "6"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A jug fills 3 glasses. Two jugs fill ___ glasses.",
+              "answer": "6",
+              "hint": "3 and 3.",
+              "explanation": "3 + 3 = 6."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Name something lighter than your school bag.",
+              "answer": "pencil",
+              "accept": ["eraser", "paper", "pen", "feather"],
+              "hint": "Think small things.",
+              "explanation": "A pencil, an eraser or a paper is lighter."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "A bottle fills 5 cups. A jug fills 8 cups. Which holds more?",
+              "options": [
+                {
+                  "text": "The jug",
+                  "correct": true
+                },
+                {
+                  "text": "The bottle",
+                  "correct": false
+                }
+              ],
+              "hint": "More cups.",
+              "explanation": "The jug fills more cups, so it holds more."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "8-5",
+              "equals": "3"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "In the question above, the jug holds ___ cups more than the bottle.",
+              "answer": "3",
+              "hint": "8 − 5.",
+              "explanation": "8 − 5 = 3."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which is a fair way to compare two pots?",
+              "options": [
+                {
+                  "text": "Fill both to the top, count cups",
+                  "correct": true
+                },
+                {
+                  "text": "Look at their colour",
+                  "correct": false
+                },
+                {
+                  "text": "Count their handles",
+                  "correct": false
+                }
+              ],
+              "hint": "Use the same cup.",
+              "explanation": "Count cups of water to fill each."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

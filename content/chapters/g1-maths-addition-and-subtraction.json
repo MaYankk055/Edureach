@@ -1,0 +1,1188 @@
+{
+  "key": "g1-maths-addition-and-subtraction",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "maths",
+  "number": 3,
+  "title": {
+    "en": "Addition and Subtraction",
+    "hi": "जोड़ और घटाना",
+    "gu": "સરવાળો અને બાદબાકી"
+  },
+  "ncert_ref": "Joyful Mathematics (Class 1): learning outcomes",
+  "source": "ncert-joyful-mathematics",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "Adding puts things together: 3 + 2 = 5.",
+        "Subtracting takes things away: 5 − 2 = 3.",
+        "'More', 'came', 'got' mean add; 'ate', 'gave', 'flew away' mean subtract.",
+        "Check a take-away by adding back."
+      ],
+      "glossary": [
+        {
+          "term": "add",
+          "meaning": "put together"
+        },
+        {
+          "term": "subtract",
+          "meaning": "take away"
+        },
+        {
+          "term": "sum",
+          "meaning": "answer of adding"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "2 + 3?",
+          "back": "5"
+        },
+        {
+          "front": "9 − 3?",
+          "back": "6"
+        },
+        {
+          "front": "+ means?",
+          "back": "Add"
+        },
+        {
+          "front": "− means?",
+          "back": "Take away"
+        },
+        {
+          "front": "'Ate' means add or subtract?",
+          "back": "Subtract"
+        },
+        {
+          "front": "5 + 0?",
+          "back": "5"
+        },
+        {
+          "front": "Check 9 − 4 = 5 with?",
+          "back": "5 + 4 = 9"
+        },
+        {
+          "front": "6 + 4?",
+          "back": "10"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g1-maths-putting-together",
+      "title": {
+        "en": "Putting together",
+        "hi": "मिलाना (जोड़)",
+        "gu": "ભેગું કરવું (સરવાળો)"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-count-to-20"],
+      "lesson": {
+        "en": {
+          "objectives": ["Add by putting things together", "Write an addition with + and ="],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "When we put things together, we **add**. 3 mangoes and 2 mangoes make 5 mangoes. We write 3 + 2 = 5."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [3, 2],
+                "shape": "star"
+              },
+              "alt": "Three stars and two stars",
+              "caption": "3 and 2 make 5."
+            },
+            {
+              "type": "example",
+              "problem": "4 birds sit on a wire. 3 more come. How many now?",
+              "steps": ["Put them together.", "Count all: 1 … 7."],
+              "answer": "4 + 3 = 7 birds",
+              "calc": [
+                {
+                  "expr": "4+3",
+                  "equals": "7"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "Add 5 + 5.",
+              "steps": ["Show 5 fingers on each hand.", "Count all fingers."],
+              "answer": "10",
+              "calc": [
+                {
+                  "expr": "5+5",
+                  "equals": "10"
+                }
+              ]
+            },
+            {
+              "type": "activity",
+              "title": "Spoon sums",
+              "text": "Take 2 spoons and 4 spoons. Put them together. Count them. Write the sum."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "add",
+              "meaning": "put together"
+            },
+            {
+              "term": "sum",
+              "meaning": "the answer of adding"
+            }
+          ],
+          "common_mistakes": [
+            "Counting the first group twice.",
+            "Writing the answer before the = sign."
+          ],
+          "local_example": "Dadi gives 2 laddoos to Raju and 3 to Meena. Together they have 5 laddoos."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "2+3",
+              "equals": "5"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "2 + 3 = ___",
+              "answer": "5",
+              "hint": "Count all.",
+              "explanation": "2 and 3 make 5."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "4+4",
+              "equals": "8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "4 + 4 = ___",
+              "answer": "8",
+              "hint": "Fingers can help.",
+              "explanation": "4 and 4 make 8."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "6 cows and 3 cows. How many cows?",
+              "options": [
+                {
+                  "text": "9",
+                  "correct": true
+                },
+                {
+                  "text": "8",
+                  "correct": false
+                },
+                {
+                  "text": "3",
+                  "correct": false
+                }
+              ],
+              "hint": "Put together.",
+              "explanation": "6 + 3 = 9."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "1+1",
+              "equals": "2"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "1 + 1 = ___",
+              "answer": "2",
+              "hint": "One and one.",
+              "explanation": "1 + 1 = 2."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "+ means add.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "The plus sign.",
+              "explanation": "+ means put together."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "5+0",
+              "equals": "5"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "5 + 0 = ___",
+              "answer": "5",
+              "hint": "Adding nothing.",
+              "explanation": "Adding 0 changes nothing."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "7+2",
+              "equals": "9"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "7 + 2 = ___",
+              "answer": "9",
+              "hint": "Count on from 7.",
+              "explanation": "8, 9."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "3+4",
+              "equals": "7"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Ravi has 3 balloons. He gets 4 more. How many balloons now?",
+              "answer": "7",
+              "hint": "3 + 4.",
+              "explanation": "3 + 4 = 7."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which is the same as 2 + 5?",
+              "options": [
+                {
+                  "text": "5 + 2",
+                  "correct": true
+                },
+                {
+                  "text": "5 − 2",
+                  "correct": false
+                },
+                {
+                  "text": "2 + 2",
+                  "correct": false
+                }
+              ],
+              "hint": "Swap the numbers.",
+              "explanation": "Both make 7."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "6+6",
+              "equals": "12"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "6 + 6 = ___",
+              "answer": "12",
+              "hint": "Double six.",
+              "explanation": "6 + 6 = 12."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which two make 10?",
+              "options": [
+                {
+                  "text": "6 and 4",
+                  "correct": true
+                },
+                {
+                  "text": "5 and 4",
+                  "correct": false
+                },
+                {
+                  "text": "7 and 2",
+                  "correct": false
+                }
+              ],
+              "hint": "Add each pair.",
+              "explanation": "6 + 4 = 10."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "2+3+4",
+              "equals": "9"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "2 + 3 + 4 = ?",
+              "answer": "9",
+              "hint": "Add two at a time.",
+              "explanation": "2 + 3 = 5, then 5 + 4 = 9."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-maths-taking-away",
+      "title": {
+        "en": "Taking away",
+        "hi": "निकालना (घटाना)",
+        "gu": "કાઢી લેવું (બાદબાકી)"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-putting-together"],
+      "lesson": {
+        "en": {
+          "objectives": ["Subtract by taking things away", "Write a subtraction with − and ="],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "When we take some away, we **subtract**. 5 bananas, eat 2, 3 are left. We write 5 − 2 = 3."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 0,
+                "to": 10,
+                "marks": [8, 5],
+                "jumps": [
+                  {
+                    "from": 8,
+                    "to": 7
+                  },
+                  {
+                    "from": 7,
+                    "to": 6
+                  },
+                  {
+                    "from": 6,
+                    "to": 5
+                  }
+                ]
+              },
+              "alt": "Number line with three jumps back from 8 to 5",
+              "caption": "8 − 3 = 5"
+            },
+            {
+              "type": "example",
+              "problem": "7 sparrows sit on a roof. 2 fly away. How many stay?",
+              "steps": ["Start at 7.", "Count back 2: 6, 5."],
+              "answer": "5 sparrows",
+              "calc": [
+                {
+                  "expr": "7-2",
+                  "equals": "5"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "10 − 4 = ?",
+              "steps": ["Show 10 fingers.", "Fold 4.", "Count the rest."],
+              "answer": "6",
+              "calc": [
+                {
+                  "expr": "10-4",
+                  "equals": "6"
+                }
+              ]
+            },
+            {
+              "type": "activity",
+              "title": "Hide the pebbles",
+              "text": "Put 8 pebbles in a row. Hide 3 under your palm. How many can you see?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "subtract",
+              "meaning": "take away"
+            },
+            {
+              "term": "left",
+              "meaning": "what remains after taking away"
+            }
+          ],
+          "common_mistakes": [
+            "Counting back the starting number too. For 7 − 2, say 6, 5, not 7, 6.",
+            "Adding when the story says 'gave away' or 'ate'."
+          ],
+          "local_example": "A shopkeeper has 9 brooms. He sells 4. He has 5 brooms left."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "5-1",
+              "equals": "4"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "5 − 1 = ___",
+              "answer": "4",
+              "hint": "Count back one.",
+              "explanation": "5 − 1 = 4."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "9-3",
+              "equals": "6"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "9 − 3 = ___",
+              "answer": "6",
+              "hint": "Count back 3 from 9.",
+              "explanation": "8, 7, 6."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "8 apples. 2 are eaten. How many left?",
+              "options": [
+                {
+                  "text": "6",
+                  "correct": true
+                },
+                {
+                  "text": "10",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": false
+                }
+              ],
+              "hint": "Take away.",
+              "explanation": "8 − 2 = 6."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "3-3",
+              "equals": "0"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "3 − 3 = ___",
+              "answer": "0",
+              "hint": "Take all away.",
+              "explanation": "Nothing is left."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "− means take away.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "The minus sign.",
+              "explanation": "− means subtract."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "6-0",
+              "equals": "6"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "6 − 0 = ___",
+              "answer": "6",
+              "hint": "Take away nothing.",
+              "explanation": "6 − 0 = 6."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "10-5",
+              "equals": "5"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "10 − 5 = ___",
+              "answer": "5",
+              "hint": "Fold 5 fingers.",
+              "explanation": "10 − 5 = 5."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "7-3",
+              "equals": "4"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "There are 7 chairs. 3 are taken out. How many are left?",
+              "answer": "4",
+              "hint": "7 − 3.",
+              "explanation": "7 − 3 = 4."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "If 2 birds fly away from 5, more birds are left than before.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Taking away makes fewer.",
+              "explanation": "5 − 2 = 3 is fewer than 5."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "12-4",
+              "equals": "8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "12 − 4 = ___",
+              "answer": "8",
+              "hint": "Count back 4.",
+              "explanation": "11, 10, 9, 8."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which story is a take-away?",
+              "options": [
+                {
+                  "text": "Raju ate 2 of his 5 rotis",
+                  "correct": true
+                },
+                {
+                  "text": "Raju got 2 more rotis",
+                  "correct": false
+                },
+                {
+                  "text": "Raju had 5 rotis",
+                  "correct": false
+                }
+              ],
+              "hint": "Look for 'ate' or 'gave'.",
+              "explanation": "Eating 2 takes them away."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "10-3-2",
+              "equals": "5"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Mina had 10 bangles. 3 broke and 2 were lost. How many are left?",
+              "answer": "5",
+              "hint": "Take 3, then 2.",
+              "explanation": "10 − 3 = 7; 7 − 2 = 5."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-maths-add-or-subtract",
+      "title": {
+        "en": "Add or take away?",
+        "hi": "जोड़ें या घटाएँ?",
+        "gu": "ઉમેરવું કે બાદ કરવું?"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-taking-away"],
+      "lesson": {
+        "en": {
+          "objectives": ["Choose to add or subtract in a story", "Check an answer"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Read the story. If things come together, **add**. If things go away, **subtract**.\n\nWords like 'more', 'came', 'got' mean add. Words like 'ate', 'gave', 'flew away' mean subtract."
+            },
+            {
+              "type": "example",
+              "problem": "5 ducks swim. 2 more come. How many?",
+              "steps": ["'More come' means add.", "5 + 2."],
+              "answer": "7 ducks",
+              "calc": [
+                {
+                  "expr": "5+2",
+                  "equals": "7"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "6 rotis. Papa eats 2. How many left?",
+              "steps": ["'Eats' means take away.", "6 − 2."],
+              "answer": "4 rotis",
+              "calc": [
+                {
+                  "expr": "6-2",
+                  "equals": "4"
+                }
+              ]
+            },
+            {
+              "type": "tip",
+              "text": "Check: 4 + 2 = 6. Adding back gives the start. So 6 − 2 = 4 is right."
+            },
+            {
+              "type": "activity",
+              "title": "Story time",
+              "text": "Tell a friend a short story with toys. Ask: add or take away?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "story sum",
+              "meaning": "a small story that needs adding or subtracting"
+            }
+          ],
+          "common_mistakes": [
+            "Adding in every story. Read the action word first.",
+            "Forgetting to check the answer."
+          ],
+          "local_example": "A milkman has 8 litres of milk. He sells 5 litres. Take away: 3 litres are left."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "'3 more came' means…",
+              "options": [
+                {
+                  "text": "add",
+                  "correct": true
+                },
+                {
+                  "text": "take away",
+                  "correct": false
+                }
+              ],
+              "hint": "More.",
+              "explanation": "More means add."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "4-2",
+              "equals": "2"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "4 cats. 2 run away. How many stay? ___",
+              "answer": "2",
+              "hint": "Run away = take away.",
+              "explanation": "4 − 2 = 2."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "3+4",
+              "equals": "7"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "3 pens. Papa gives 4 more. How many pens? ___",
+              "answer": "7",
+              "hint": "Gives more = add.",
+              "explanation": "3 + 4 = 7."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'She ate 2' means…",
+              "options": [
+                {
+                  "text": "take away",
+                  "correct": true
+                },
+                {
+                  "text": "add",
+                  "correct": false
+                }
+              ],
+              "hint": "Eaten food is gone.",
+              "explanation": "Ate means take away."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'Got 3 more' means add.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "More.",
+              "explanation": "Getting more means add."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "'Flew away' means…",
+              "options": [
+                {
+                  "text": "take away",
+                  "correct": true
+                },
+                {
+                  "text": "add",
+                  "correct": false
+                }
+              ],
+              "hint": "They left.",
+              "explanation": "Flew away means subtract."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "8-3",
+              "equals": "5"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "8 leaves. 3 fall. How many on the plant? ___",
+              "answer": "5",
+              "hint": "Fall = go away.",
+              "explanation": "8 − 3 = 5."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "2+5",
+              "equals": "7"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "2 boys. 5 girls join. How many children? ___",
+              "answer": "7",
+              "hint": "Join = add.",
+              "explanation": "2 + 5 = 7."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "To check 9 − 4 = 5, do…",
+              "options": [
+                {
+                  "text": "5 + 4",
+                  "correct": true
+                },
+                {
+                  "text": "5 − 4",
+                  "correct": false
+                },
+                {
+                  "text": "9 + 4",
+                  "correct": false
+                }
+              ],
+              "hint": "Add back.",
+              "explanation": "5 + 4 = 9, so it is right."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "6+3-2",
+              "equals": "7"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Raju has 6 marbles. He wins 3 and loses 2. How many now?",
+              "answer": "7",
+              "hint": "Add 3, then take 2.",
+              "explanation": "6 + 3 = 9; 9 − 2 = 7."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "7 − 3 = 4 is right because 4 + 3 = 7.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Add back to check.",
+              "explanation": "Adding back gives 7, so it is right."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "10-4+3",
+              "equals": "9"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A bus has 10 people. 4 get off and 3 get on. How many now?",
+              "answer": "9",
+              "hint": "Take 4, add 3.",
+              "explanation": "10 − 4 = 6; 6 + 3 = 9."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

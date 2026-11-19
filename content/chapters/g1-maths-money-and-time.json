@@ -1,0 +1,1162 @@
+{
+  "key": "g1-maths-money-and-time",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "maths",
+  "number": 6,
+  "title": {
+    "en": "Money and Time",
+    "hi": "पैसे और समय",
+    "gu": "પૈસા અને સમય"
+  },
+  "ncert_ref": "Joyful Mathematics (Class 1): learning outcomes",
+  "source": "ncert-joyful-mathematics",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "Coins are metal, notes are paper; ₹ means rupees.",
+        "Add coin values, not the number of coins.",
+        "A week has 7 days, Monday to Sunday.",
+        "The short hand shows the hour; long hand on 12 means o'clock."
+      ],
+      "glossary": [
+        {
+          "term": "coin",
+          "meaning": "metal money"
+        },
+        {
+          "term": "note",
+          "meaning": "paper money"
+        },
+        {
+          "term": "week",
+          "meaning": "7 days"
+        },
+        {
+          "term": "o'clock",
+          "meaning": "long hand on 12"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "₹5 + ₹2?",
+          "back": "₹7"
+        },
+        {
+          "front": "Change from ₹10 for ₹2?",
+          "back": "₹8"
+        },
+        {
+          "front": "Days in a week?",
+          "back": "7"
+        },
+        {
+          "front": "After Friday?",
+          "back": "Saturday"
+        },
+        {
+          "front": "Hour hand is…",
+          "back": "the short hand"
+        },
+        {
+          "front": "Long hand on 12 means…",
+          "back": "o'clock"
+        },
+        {
+          "front": "Two ₹5 coins?",
+          "back": "₹10"
+        },
+        {
+          "front": "1 hour after 4 o'clock?",
+          "back": "5 o'clock"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g1-maths-coins-notes",
+      "title": {
+        "en": "Coins and notes",
+        "hi": "सिक्के और नोट",
+        "gu": "સિક્કા અને નોટ"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-putting-together"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Know ₹1, ₹2, ₹5, ₹10 coins and ₹10, ₹20 notes",
+            "Add small amounts of money"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We use money to buy things. **Coins** are round and hard. **Notes** are paper. ₹ means rupees."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "money",
+                "items": [1, 2, 5, 10]
+              },
+              "alt": "Four coins: one rupee, two rupees, five rupees and ten rupees",
+              "caption": "₹1, ₹2, ₹5 and ₹10 coins."
+            },
+            {
+              "type": "example",
+              "problem": "You have a ₹2 coin and a ₹5 coin. How much money?",
+              "steps": ["Add the coins.", "2 + 5."],
+              "answer": "₹7",
+              "calc": [
+                {
+                  "expr": "2+5",
+                  "equals": "7"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "A pencil costs ₹5. You have ₹10. How much is left?",
+              "steps": ["Take away the cost.", "10 − 5."],
+              "answer": "₹5",
+              "calc": [
+                {
+                  "expr": "10-5",
+                  "equals": "5"
+                }
+              ]
+            },
+            {
+              "type": "activity",
+              "title": "Play shop",
+              "text": "Play shop at home with paper coins. Sell a pencil for ₹3. Give change from ₹5."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "coin",
+              "meaning": "round metal money"
+            },
+            {
+              "term": "note",
+              "meaning": "paper money"
+            },
+            {
+              "term": "₹",
+              "meaning": "the sign for rupees"
+            }
+          ],
+          "common_mistakes": [
+            "Counting the number of coins instead of their value. Three ₹1 coins are ₹3, not 'three coins of ₹5'.",
+            "Forgetting the ₹ sign."
+          ],
+          "local_example": "At the weekly haat, a bunch of coriander costs ₹5. Meena pays with a ₹10 coin and gets ₹5 back."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "1+1",
+              "equals": "2"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "₹1 + ₹1 = ₹___",
+              "answer": "2",
+              "hint": "Add.",
+              "explanation": "1 + 1 = 2."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "5+2",
+              "equals": "7"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "₹5 + ₹2 = ₹___",
+              "answer": "7",
+              "hint": "Add the coins.",
+              "explanation": "5 + 2 = 7."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "10-2",
+              "equals": "8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "You have ₹10. A toffee costs ₹2. You have ₹___ left.",
+              "answer": "8",
+              "hint": "10 − 2.",
+              "explanation": "10 − 2 = 8."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "₹ means rupees.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "The money sign.",
+              "explanation": "₹ is the rupee sign."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which is paper money?",
+              "options": [
+                {
+                  "text": "A note",
+                  "correct": true
+                },
+                {
+                  "text": "A coin",
+                  "correct": false
+                }
+              ],
+              "hint": "It can fold.",
+              "explanation": "Notes are paper."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which coin is worth more?",
+              "options": [
+                {
+                  "text": "₹10",
+                  "correct": true
+                },
+                {
+                  "text": "₹1",
+                  "correct": false
+                }
+              ],
+              "hint": "Look at the number.",
+              "explanation": "₹10 is more than ₹1."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "5+5",
+              "equals": "10"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Two ₹5 coins make ₹___",
+              "answer": "10",
+              "hint": "5 + 5.",
+              "explanation": "5 + 5 = 10."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "3+5",
+              "equals": "8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A banana costs ₹3 and an apple ₹5. How much for both?",
+              "answer": "8",
+              "hint": "Add.",
+              "explanation": "3 + 5 = ₹8."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Three ₹1 coins are worth ₹3.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Add their values.",
+              "explanation": "1 + 1 + 1 = 3."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "10+5+2",
+              "equals": "17"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "₹10 + ₹5 + ₹2 = ₹___",
+              "answer": "17",
+              "hint": "Add one at a time.",
+              "explanation": "10 + 5 = 15; 15 + 2 = 17."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which makes ₹10?",
+              "options": [
+                {
+                  "text": "₹5 + ₹5",
+                  "correct": true
+                },
+                {
+                  "text": "₹2 + ₹5",
+                  "correct": false
+                },
+                {
+                  "text": "₹1 + ₹5",
+                  "correct": false
+                }
+              ],
+              "hint": "Add each pair.",
+              "explanation": "5 + 5 = 10."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "20-15",
+              "equals": "5"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "A ball costs ₹15. You pay with a ₹20 note. How much change?",
+              "answer": "5",
+              "hint": "20 − 15.",
+              "explanation": "20 − 15 = ₹5."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-maths-day-week",
+      "title": {
+        "en": "Morning, night and days of the week",
+        "hi": "सुबह, रात और सप्ताह के दिन",
+        "gu": "સવાર, રાત અને અઠવાડિયાના દિવસો"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-maths-patterns-around-us"],
+      "lesson": {
+        "en": {
+          "objectives": ["Put daily events in order", "Name the days of the week in order"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We wake up in the **morning**. We go to school. We play in the **evening**. We sleep at **night**.\n\nA **week** has 7 days: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday."
+            },
+            {
+              "type": "example",
+              "problem": "What do you do first: brush your teeth or go to bed at night?",
+              "steps": ["Brushing is in the morning.", "Bed is at night."],
+              "answer": "Brush teeth first.",
+              "no_calc": "ordering events"
+            },
+            {
+              "type": "example",
+              "problem": "Today is Tuesday. What day is tomorrow?",
+              "steps": ["Days go in order.", "After Tuesday comes Wednesday."],
+              "answer": "Wednesday",
+              "no_calc": "ordering days"
+            },
+            {
+              "type": "tip",
+              "text": "Sing the days as a song. The order stays in your head."
+            },
+            {
+              "type": "activity",
+              "title": "My day",
+              "text": "Draw 3 pictures: morning, afternoon, night. What do you do at each time?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "morning",
+              "meaning": "the start of the day"
+            },
+            {
+              "term": "week",
+              "meaning": "7 days"
+            },
+            {
+              "term": "tomorrow",
+              "meaning": "the day after today"
+            }
+          ],
+          "common_mistakes": [
+            "Mixing up yesterday and tomorrow. Yesterday is before today; tomorrow is after.",
+            "Forgetting Sunday when counting the days."
+          ],
+          "local_example": "In many villages the weekly market (haat) comes on the same day every week, for example every Thursday."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "We sleep at…",
+              "options": [
+                {
+                  "text": "night",
+                  "correct": true
+                },
+                {
+                  "text": "noon",
+                  "correct": false
+                }
+              ],
+              "hint": "It is dark.",
+              "explanation": "We sleep at night."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "no_calc": "counting, no arithmetic",
+          "body": {
+            "en": {
+              "stem": "A week has ___ days.",
+              "answer": "7",
+              "accept": ["seven"],
+              "hint": "Count them.",
+              "explanation": "Monday to Sunday is 7 days."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Today is Friday. Tomorrow is…",
+              "options": [
+                {
+                  "text": "Saturday",
+                  "correct": true
+                },
+                {
+                  "text": "Thursday",
+                  "correct": false
+                }
+              ],
+              "hint": "The next day.",
+              "explanation": "Saturday comes after Friday."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "The sun rises in the morning.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Early in the day.",
+              "explanation": "Mornings start with sunrise."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which day comes after Monday?",
+              "options": [
+                {
+                  "text": "Tuesday",
+                  "correct": true
+                },
+                {
+                  "text": "Sunday",
+                  "correct": false
+                }
+              ],
+              "hint": "Sing the days.",
+              "explanation": "Tuesday is after Monday."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "We eat dinner in the morning.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Dinner is late.",
+              "explanation": "We eat dinner at night."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Today is Wednesday. Yesterday was…",
+              "options": [
+                {
+                  "text": "Tuesday",
+                  "correct": true
+                },
+                {
+                  "text": "Thursday",
+                  "correct": false
+                }
+              ],
+              "hint": "The day before.",
+              "explanation": "Tuesday was yesterday."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which day comes between Saturday and Monday?",
+              "answer": "Sunday",
+              "hint": "Days in order.",
+              "explanation": "Saturday, Sunday, Monday."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which happens first in the day?",
+              "options": [
+                {
+                  "text": "Waking up",
+                  "correct": true
+                },
+                {
+                  "text": "Going to bed",
+                  "correct": false
+                }
+              ],
+              "hint": "Morning first.",
+              "explanation": "We wake up first."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "7-6",
+              "equals": "1"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "School is 6 days a week. Holiday days in a week: ___",
+              "answer": "1",
+              "hint": "7 − 6.",
+              "explanation": "7 − 6 = 1 day."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "The haat comes every Thursday. If today is Thursday, the next haat is in…",
+              "options": [
+                {
+                  "text": "7 days",
+                  "correct": true
+                },
+                {
+                  "text": "1 day",
+                  "correct": false
+                },
+                {
+                  "text": "2 days",
+                  "correct": false
+                }
+              ],
+              "hint": "Once a week.",
+              "explanation": "Next Thursday is 7 days away."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Today is Sunday. What day was it 2 days ago?",
+              "answer": "Friday",
+              "hint": "Go back two days.",
+              "explanation": "Saturday, then Friday."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-maths-clock-hours",
+      "title": {
+        "en": "Telling time in hours",
+        "hi": "घड़ी में घंटे देखना",
+        "gu": "ઘડિયાળમાં કલાક જોવા"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-count-to-20"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Read the time 'o'clock' on a clock face",
+            "Know the short hand shows the hour"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A clock has a **short hand** and a **long hand**. The short hand shows the **hour**. When the long hand points to 12, we say 'o'clock'."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "clock",
+                "hour": 3,
+                "minute": 0
+              },
+              "alt": "A clock face with the short hand on 3 and the long hand on 12",
+              "caption": "3 o'clock"
+            },
+            {
+              "type": "example",
+              "problem": "The short hand is on 7 and the long hand is on 12. What time is it?",
+              "steps": ["Long hand on 12 means o'clock.", "Short hand on 7."],
+              "answer": "7 o'clock",
+              "no_calc": "reading a clock"
+            },
+            {
+              "type": "example",
+              "problem": "School starts at 9 o'clock and ends at 1 o'clock. Is 1 o'clock before or after 9 o'clock that day?",
+              "steps": ["9 o'clock is morning.", "1 o'clock is afternoon."],
+              "answer": "After",
+              "no_calc": "reading a clock"
+            },
+            {
+              "type": "activity",
+              "title": "Paper clock",
+              "text": "Make a paper plate clock with two paper hands. Show your school time."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "short hand",
+              "meaning": "shows the hour"
+            },
+            {
+              "term": "long hand",
+              "meaning": "shows the minutes"
+            },
+            {
+              "term": "o'clock",
+              "meaning": "when the long hand is on 12"
+            }
+          ],
+          "common_mistakes": [
+            "Reading the long hand as the hour.",
+            "Forgetting that the long hand must be on 12 for 'o'clock'."
+          ],
+          "local_example": "The village bus leaves at 8 o'clock. Children wait at the stop before the short hand reaches 8."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which hand shows the hour?",
+              "options": [
+                {
+                  "text": "The short hand",
+                  "correct": true
+                },
+                {
+                  "text": "The long hand",
+                  "correct": false
+                }
+              ],
+              "hint": "It is the small one.",
+              "explanation": "The short hand shows the hour."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "no_calc": "reading a clock",
+          "body": {
+            "en": {
+              "stem": "Short hand on 5, long hand on 12. It is ___ o'clock.",
+              "answer": "5",
+              "hint": "Read the short hand.",
+              "explanation": "It is 5 o'clock."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "For 'o'clock', the long hand points to…",
+              "options": [
+                {
+                  "text": "12",
+                  "correct": true
+                },
+                {
+                  "text": "6",
+                  "correct": false
+                },
+                {
+                  "text": "1",
+                  "correct": false
+                }
+              ],
+              "hint": "Top of the clock.",
+              "explanation": "Long hand on 12 means o'clock."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A clock has two hands.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Short and long.",
+              "explanation": "A clock has a short and a long hand."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "How many numbers are on a clock face?",
+              "options": [
+                {
+                  "text": "12",
+                  "correct": true
+                },
+                {
+                  "text": "10",
+                  "correct": false
+                },
+                {
+                  "text": "24",
+                  "correct": false
+                }
+              ],
+              "hint": "Count 1 to …",
+              "explanation": "A clock shows 1 to 12."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "The long hand shows the hour.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Which is the hour hand?",
+              "explanation": "The short hand shows the hour."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "no_calc": "reading a clock",
+          "body": {
+            "en": {
+              "stem": "Short hand on 10, long hand on 12. It is ___ o'clock.",
+              "answer": "10",
+              "hint": "Short hand.",
+              "explanation": "10 o'clock."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "no_calc": "reading a clock",
+          "body": {
+            "en": {
+              "stem": "Lunch at 1 o'clock. Where is the short hand?",
+              "answer": "1",
+              "hint": "The hour.",
+              "explanation": "On 1."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "One hour after 4 o'clock is…",
+              "options": [
+                {
+                  "text": "5 o'clock",
+                  "correct": true
+                },
+                {
+                  "text": "3 o'clock",
+                  "correct": false
+                }
+              ],
+              "hint": "Count on one.",
+              "explanation": "4 + 1 = 5."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "6-4",
+              "equals": "2"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Play starts at 4 o'clock and ends at 6 o'clock. Play lasts ___ hours.",
+              "answer": "2",
+              "hint": "6 − 4.",
+              "explanation": "6 − 4 = 2 hours."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "The bus leaves at 8 o'clock. It is 7 o'clock. How long to wait?",
+              "options": [
+                {
+                  "text": "1 hour",
+                  "correct": true
+                },
+                {
+                  "text": "8 hours",
+                  "correct": false
+                },
+                {
+                  "text": "15 hours",
+                  "correct": false
+                }
+              ],
+              "hint": "8 − 7.",
+              "explanation": "8 − 7 = 1 hour."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "12-9",
+              "equals": "3"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "You go to sleep at 9 o'clock at night. How many hours is it until 12 o'clock midnight?",
+              "answer": "3",
+              "hint": "Count 10, 11, 12.",
+              "explanation": "From 9 to 12 is 3 hours."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

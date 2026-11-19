@@ -1,0 +1,1175 @@
+{
+  "key": "g1-maths-patterns",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "maths",
+  "number": 5,
+  "title": {
+    "en": "Patterns",
+    "hi": "पैटर्न",
+    "gu": "ભાત"
+  },
+  "ncert_ref": "Joyful Mathematics (Class 1): learning outcomes",
+  "source": "ncert-joyful-mathematics",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "A pattern has a part that repeats.",
+        "Find the whole repeating part before continuing.",
+        "Number patterns go up or down by the same jump: 2, 4, 6, 8.",
+        "Days, seasons and floor tiles make patterns."
+      ],
+      "glossary": [
+        {
+          "term": "pattern",
+          "meaning": "something that repeats"
+        },
+        {
+          "term": "count in twos",
+          "meaning": "2, 4, 6, 8"
+        },
+        {
+          "term": "repeating part",
+          "meaning": "the group that comes again and again"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Circle, triangle, circle, ?",
+          "back": "Triangle"
+        },
+        {
+          "front": "2, 4, 6, ?",
+          "back": "8"
+        },
+        {
+          "front": "5, 10, 15, ?",
+          "back": "20"
+        },
+        {
+          "front": "After Sunday?",
+          "back": "Monday"
+        },
+        {
+          "front": "Days in a week?",
+          "back": "7"
+        },
+        {
+          "front": "Wrong number in 2, 4, 6, 7, 10?",
+          "back": "7"
+        },
+        {
+          "front": "Legs on 3 cows?",
+          "back": "12"
+        },
+        {
+          "front": "Do sounds make patterns?",
+          "back": "Yes"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g1-maths-shape-patterns",
+      "title": {
+        "en": "Shape and colour patterns",
+        "hi": "आकृति और रंग के पैटर्न",
+        "gu": "આકાર અને રંગની ભાત"
+      },
+      "est_minutes": 7,
+      "prerequisites": ["g1-maths-flat-shapes"],
+      "lesson": {
+        "en": {
+          "objectives": ["Find what repeats in a pattern", "Continue a pattern"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **pattern** repeats again and again. Circle, triangle, circle, triangle… The part that repeats is circle-triangle."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "shapes",
+                "items": ["circle", "triangle", "circle", "triangle", "circle"]
+              },
+              "alt": "Circle, triangle, circle, triangle, circle",
+              "caption": "What comes next?"
+            },
+            {
+              "type": "example",
+              "problem": "Circle, triangle, circle, triangle, circle, ___?",
+              "steps": ["The repeating part is circle-triangle.", "After circle comes triangle."],
+              "answer": "Triangle",
+              "no_calc": "pattern, no arithmetic"
+            },
+            {
+              "type": "example",
+              "problem": "Red, red, blue, red, red, blue, ___?",
+              "steps": ["The repeating part is red-red-blue.", "Start again with red."],
+              "answer": "Red",
+              "no_calc": "pattern, no arithmetic"
+            },
+            {
+              "type": "activity",
+              "title": "Nature pattern",
+              "text": "Make a pattern with leaves and flowers: leaf, flower, leaf, flower. Ask a friend to continue it."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "pattern",
+              "meaning": "something that repeats in order"
+            },
+            {
+              "term": "repeat",
+              "meaning": "happen again"
+            }
+          ],
+          "common_mistakes": [
+            "Looking only at the last item. Find the whole part that repeats.",
+            "Changing the pattern halfway."
+          ],
+          "local_example": "Rangoli at Diwali often repeats the same shapes and colours around a circle."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Square, star, square, star, ___",
+              "options": [
+                {
+                  "text": "square",
+                  "correct": true
+                },
+                {
+                  "text": "star",
+                  "correct": false
+                },
+                {
+                  "text": "circle",
+                  "correct": false
+                }
+              ],
+              "hint": "What comes after star?",
+              "explanation": "The pattern repeats square-star."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A pattern repeats.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Again and again.",
+              "explanation": "Patterns repeat."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A, B, B, A, B, B, A, ___",
+              "options": [
+                {
+                  "text": "B",
+                  "correct": true
+                },
+                {
+                  "text": "A",
+                  "correct": false
+                },
+                {
+                  "text": "C",
+                  "correct": false
+                }
+              ],
+              "hint": "The part is A-B-B.",
+              "explanation": "After A comes B."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Up, down, up, down, ___",
+              "options": [
+                {
+                  "text": "up",
+                  "correct": true
+                },
+                {
+                  "text": "down",
+                  "correct": false
+                }
+              ],
+              "hint": "Take turns.",
+              "explanation": "Up comes next."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Clap, stamp, clap, stamp, ___",
+              "options": [
+                {
+                  "text": "clap",
+                  "correct": true
+                },
+                {
+                  "text": "stamp",
+                  "correct": false
+                }
+              ],
+              "hint": "What starts it?",
+              "explanation": "Clap comes next."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Red, blue, red, blue is a pattern.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Does it repeat?",
+              "explanation": "Yes, red-blue repeats."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Leaf, leaf, flower, leaf, leaf, ___",
+              "options": [
+                {
+                  "text": "flower",
+                  "correct": true
+                },
+                {
+                  "text": "leaf",
+                  "correct": false
+                }
+              ],
+              "hint": "The part is leaf-leaf-flower.",
+              "explanation": "Flower comes next."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "In 'sun, moon, sun, moon', what is the repeating part? (two words)",
+              "answer": "sun moon",
+              "accept": ["sun, moon", "sun-moon", "sun and moon"],
+              "hint": "Look at the first two.",
+              "explanation": "Sun-moon repeats."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Circle, square, triangle, circle, square, triangle is a pattern.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Three shapes repeat.",
+              "explanation": "Circle-square-triangle repeats."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which is NOT a pattern?",
+              "options": [
+                {
+                  "text": "Red, blue, green, yellow",
+                  "correct": true
+                },
+                {
+                  "text": "Red, blue, red, blue",
+                  "correct": false
+                },
+                {
+                  "text": "Red, red, blue, red, red, blue",
+                  "correct": false
+                }
+              ],
+              "hint": "Does anything repeat?",
+              "explanation": "Red, blue, green, yellow does not repeat."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Star, circle, circle, star, circle, circle. What is the 7th shape?",
+              "options": [
+                {
+                  "text": "star",
+                  "correct": true
+                },
+                {
+                  "text": "circle",
+                  "correct": false
+                }
+              ],
+              "hint": "The part has 3 shapes.",
+              "explanation": "The 7th starts the part again: star."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "counting, no arithmetic",
+          "body": {
+            "en": {
+              "stem": "In 'A, B, C, A, B, C', how many letters repeat each time?",
+              "answer": "3",
+              "hint": "Count A, B, C.",
+              "explanation": "Three letters repeat."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-maths-number-patterns",
+      "title": {
+        "en": "Number patterns",
+        "hi": "संख्या पैटर्न",
+        "gu": "સંખ્યાની ભાત"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-shape-patterns", "g1-maths-count-to-20"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Continue counting patterns in 1s, 2s, 5s and 10s",
+            "Find the missing number"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Numbers can make patterns too. 2, 4, 6, 8 goes up by 2 each time. 5, 10, 15, 20 goes up by 5."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 0,
+                "to": 12,
+                "marks": [2, 4, 6, 8, 10],
+                "jumps": [
+                  {
+                    "from": 2,
+                    "to": 4
+                  },
+                  {
+                    "from": 4,
+                    "to": 6
+                  },
+                  {
+                    "from": 6,
+                    "to": 8
+                  },
+                  {
+                    "from": 8,
+                    "to": 10
+                  }
+                ]
+              },
+              "alt": "Jumps of two on a number line from 2 to 10",
+              "caption": "Jumps of 2: 2, 4, 6, 8, 10."
+            },
+            {
+              "type": "example",
+              "problem": "2, 4, 6, 8, ___?",
+              "steps": ["Each jump is 2.", "8 + 2."],
+              "answer": "10",
+              "calc": [
+                {
+                  "expr": "8+2",
+                  "equals": "10"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "10, 20, 30, ___?",
+              "steps": ["Each jump is 10.", "30 + 10."],
+              "answer": "40",
+              "calc": [
+                {
+                  "expr": "30+10",
+                  "equals": "40"
+                }
+              ]
+            },
+            {
+              "type": "activity",
+              "title": "Counting in twos",
+              "text": "Count pairs of shoes at home in twos: 2, 4, 6…"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "count in twos",
+              "meaning": "2, 4, 6, 8…"
+            },
+            {
+              "term": "missing number",
+              "meaning": "the number left out of a pattern"
+            }
+          ],
+          "common_mistakes": ["Adding 1 when the pattern adds 2.", "Not checking all the jumps."],
+          "local_example": "Cows have 4 legs. 1 cow, 4 legs. 2 cows, 8 legs. 3 cows, 12 legs. The legs go up by 4."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "4+1",
+              "equals": "5"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "1, 2, 3, 4, ___",
+              "answer": "5",
+              "hint": "Add 1.",
+              "explanation": "4 + 1 = 5."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "15+5",
+              "equals": "20"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "5, 10, 15, ___",
+              "answer": "20",
+              "hint": "Add 5.",
+              "explanation": "15 + 5 = 20."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "4+2",
+              "equals": "6"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "2, 4, ___, 8",
+              "answer": "6",
+              "hint": "Jumps of 2.",
+              "explanation": "4 + 2 = 6."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "30+10",
+              "equals": "40"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "10, 20, 30, ___",
+              "answer": "40",
+              "hint": "Add 10.",
+              "explanation": "30 + 10 = 40."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "1, 3, 5, 7 goes up by 2.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Check each jump.",
+              "explanation": "Each jump is 2."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "8+1",
+              "equals": "9"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "6, 7, 8, ___",
+              "answer": "9",
+              "hint": "Add 1.",
+              "explanation": "8 + 1 = 9."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "16-2",
+              "equals": "14"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "20, 18, 16, ___ (going down)",
+              "answer": "14",
+              "hint": "Take 2.",
+              "explanation": "16 − 2 = 14."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "3, 6, 9, 12 goes up by…",
+              "options": [
+                {
+                  "text": "3",
+                  "correct": true
+                },
+                {
+                  "text": "2",
+                  "correct": false
+                },
+                {
+                  "text": "6",
+                  "correct": false
+                }
+              ],
+              "hint": "6 − 3.",
+              "explanation": "Each jump is 3."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "5*3",
+              "equals": "15"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "One hand has 5 fingers. How many fingers on 3 hands?",
+              "answer": "15",
+              "hint": "5, 10, 15.",
+              "explanation": "Count in fives: 15."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "4*3",
+              "equals": "12"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "1 cow has 4 legs. 3 cows have ___ legs.",
+              "answer": "12",
+              "hint": "4, 8, 12.",
+              "explanation": "Count in fours: 12."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "40-5",
+              "equals": "35"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "50, 45, 40, ___",
+              "answer": "35",
+              "hint": "Take 5.",
+              "explanation": "40 − 5 = 35."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which number is wrong? 2, 4, 6, 7, 10",
+              "options": [
+                {
+                  "text": "7",
+                  "correct": true
+                },
+                {
+                  "text": "4",
+                  "correct": false
+                },
+                {
+                  "text": "10",
+                  "correct": false
+                }
+              ],
+              "hint": "Jumps of 2.",
+              "explanation": "It should be 8, not 7."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-maths-patterns-around-us",
+      "title": {
+        "en": "Patterns around us",
+        "hi": "हमारे आसपास के पैटर्न",
+        "gu": "આપણી આસપાસની ભાત"
+      },
+      "est_minutes": 6,
+      "prerequisites": ["g1-maths-shape-patterns"],
+      "lesson": {
+        "en": {
+          "objectives": ["Spot patterns at home and outside", "Make your own pattern"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Patterns are everywhere. Floor tiles, a saree border, a basket, the days of the week."
+            },
+            {
+              "type": "example",
+              "problem": "Days go Monday, Tuesday … Sunday, then Monday again. What comes after Sunday?",
+              "steps": ["The week repeats.", "After Sunday the week starts again."],
+              "answer": "Monday",
+              "no_calc": "pattern, no arithmetic"
+            },
+            {
+              "type": "example",
+              "problem": "Floor tiles go white, black, white, black. The 6th tile is?",
+              "steps": ["The part is white-black.", "Even tiles are black."],
+              "answer": "Black",
+              "no_calc": "pattern, no arithmetic"
+            },
+            {
+              "type": "tip",
+              "text": "Say the pattern aloud. Hearing the repeat helps you find it."
+            },
+            {
+              "type": "activity",
+              "title": "Pattern detective",
+              "text": "Look at a mat, a saree border or a basket at home. Draw its pattern."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "border",
+              "meaning": "a pattern along an edge"
+            }
+          ],
+          "common_mistakes": [
+            "Thinking patterns only use shapes. Sounds, days and actions make patterns too."
+          ],
+          "local_example": "Women weaving a mat in the village use two colours of reed, one after the other, to make a repeating pattern."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What comes after Sunday?",
+              "options": [
+                {
+                  "text": "Monday",
+                  "correct": true
+                },
+                {
+                  "text": "Saturday",
+                  "correct": false
+                }
+              ],
+              "hint": "The week repeats.",
+              "explanation": "Monday comes after Sunday."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Day and night make a pattern.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Does it repeat?",
+              "explanation": "Day, night, day, night repeats."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Tiles: white, black, white, black. The 8th tile is…",
+              "options": [
+                {
+                  "text": "black",
+                  "correct": true
+                },
+                {
+                  "text": "white",
+                  "correct": false
+                }
+              ],
+              "hint": "Even tiles.",
+              "explanation": "Every 2nd tile is black."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "A saree border can have a pattern.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Look at the edge.",
+              "explanation": "Borders often repeat a design."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which can make a pattern?",
+              "options": [
+                {
+                  "text": "Claps and stamps",
+                  "correct": true
+                },
+                {
+                  "text": "One clap only",
+                  "correct": false
+                }
+              ],
+              "hint": "Needs repeating.",
+              "explanation": "Clap, stamp, clap, stamp repeats."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Patterns are only in maths books.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "Look around.",
+              "explanation": "Patterns are everywhere."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Name the day after Wednesday.",
+              "answer": "Thursday",
+              "hint": "Days in order.",
+              "explanation": "Thursday comes after Wednesday."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Summer, rains, winter, summer, rains, ___",
+              "options": [
+                {
+                  "text": "winter",
+                  "correct": true
+                },
+                {
+                  "text": "summer",
+                  "correct": false
+                }
+              ],
+              "hint": "Seasons repeat.",
+              "explanation": "Winter comes next."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Morning, afternoon, evening, night repeats every day.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Every day.",
+              "explanation": "This order repeats daily."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "A mat has red, red, green, red, red, green. The 9th strip is…",
+              "options": [
+                {
+                  "text": "green",
+                  "correct": true
+                },
+                {
+                  "text": "red",
+                  "correct": false
+                }
+              ],
+              "hint": "The part has 3 strips.",
+              "explanation": "Strips 3, 6 and 9 are green."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "counting, no arithmetic",
+          "body": {
+            "en": {
+              "stem": "How many days are in a week?",
+              "answer": "7",
+              "hint": "Count Monday to Sunday.",
+              "explanation": "A week has 7 days."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which is a pattern?",
+              "options": [
+                {
+                  "text": "Tick, tock, tick, tock",
+                  "correct": true
+                },
+                {
+                  "text": "Tick, bang, pop, ring",
+                  "correct": false
+                }
+              ],
+              "hint": "Look for a repeat.",
+              "explanation": "Tick-tock repeats."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

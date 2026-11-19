@@ -116,6 +116,8 @@ export function validateRepo(raw: RawRepo): ValidationResult {
     if (!sourceKeys.has(ch.source)) at(`source ${ch.source} is not in content/sources.json`);
 
     for (const c of ch.concepts) {
+      if (!c.lesson[ch.primary_lang])
+        at(`${c.slug}: needs the lesson in its primary language (${ch.primary_lang})`);
       if (slugs.has(c.slug)) at(`concept slug ${c.slug} is also used in ${slugs.get(c.slug)}`);
       slugs.set(c.slug, file);
       const qids = new Set<string>();

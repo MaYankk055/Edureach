@@ -21,6 +21,12 @@ export function VisualFigure({ visual, alt }: { visual: Visual; alt: string }) {
         return <NumberLineSvg {...visual} />;
       case "grid":
         return <GridSvg rows={visual.rows} cols={visual.cols} shaded={visual.shaded} />;
+      case "shapes":
+        return <ShapesSvg items={visual.items} />;
+      case "clock":
+        return <ClockSvg hour={visual.hour} minute={visual.minute} />;
+      case "money":
+        return <MoneySvg items={visual.items} />;
     }
   })();
   return (
@@ -226,6 +232,143 @@ function GridSvg({ rows, cols, shaded }: { rows: number; cols: number; shaded: n
         />
       ))}
       <rect x={0} y={0} width={w} height={h} fill="none" stroke={PRIMARY} strokeWidth={2.5} />
+    </svg>
+  );
+}
+
+function ShapesSvg({
+  items,
+}: {
+  items: ("circle" | "square" | "triangle" | "rectangle" | "star")[];
+}) {
+  const w = 64;
+  const width = items.length * w;
+  return (
+    <svg viewBox={`0 0 ${width} 64`} width={width} className="h-auto max-w-full">
+      {items.map((it, i) => {
+        const cx = i * w + w / 2;
+        const common = { fill: SOFT, stroke: PRIMARY, strokeWidth: 3 };
+        if (it === "circle") return <circle key={i} cx={cx} cy={32} r={24} {...common} />;
+        if (it === "square")
+          return <rect key={i} x={cx - 23} y={9} width={46} height={46} rx={3} {...common} />;
+        if (it === "rectangle")
+          return <rect key={i} x={cx - 28} y={18} width={56} height={30} rx={3} {...common} />;
+        if (it === "triangle")
+          return <path key={i} d={`M${cx},8 L${cx + 26},54 L${cx - 26},54 Z`} {...common} />;
+        return <path key={i} d={starPath(cx, 32, 26, 11)} {...common} />;
+      })}
+    </svg>
+  );
+}
+
+function ClockSvg({ hour, minute }: { hour: number; minute: number }) {
+  const r = 70;
+  const c = 80;
+  const hand = (deg: number, len: number) => {
+    const a = ((deg - 90) * Math.PI) / 180;
+    return { x2: c + len * Math.cos(a), y2: c + len * Math.sin(a) };
+  };
+  const hourDeg = ((hour % 12) + minute / 60) * 30;
+  return (
+    <svg viewBox="0 0 160 160" width={160} className="h-auto max-w-full">
+      <circle cx={c} cy={c} r={r} fill={CARD} stroke={PRIMARY} strokeWidth={4} />
+      {Array.from({ length: 12 }, (_, i) => {
+        const n = i + 1;
+        const a = ((n * 30 - 90) * Math.PI) / 180;
+        return (
+          <text
+            key={n}
+            x={c + 54 * Math.cos(a)}
+            y={c + 54 * Math.sin(a) + 6}
+            textAnchor="middle"
+            fontSize={16}
+            fontWeight={700}
+            fill="var(--ink)"
+          >
+            {n}
+          </text>
+        );
+      })}
+      <line
+        x1={c}
+        y1={c}
+        {...hand(hourDeg, 34)}
+        stroke={PRIMARY}
+        strokeWidth={6}
+        strokeLinecap="round"
+      />
+      <line
+        x1={c}
+        y1={c}
+        {...hand(minute * 6, 52)}
+        stroke={ACCENT}
+        strokeWidth={4}
+        strokeLinecap="round"
+      />
+      <circle cx={c} cy={c} r={5} fill="var(--ink)" />
+    </svg>
+  );
+}
+
+function MoneySvg({ items }: { items: (1 | 2 | 5 | 10 | 20 | 50 | 100)[] }) {
+  const widths = items.map((v) => (v >= 20 ? 86 : 56));
+  const parts = items.map((v, i) => ({
+    v,
+    note: v >= 20,
+    w: widths[i],
+    x: widths.slice(0, i).reduce((a, b) => a + b + 10, 0),
+  }));
+  const x = widths.reduce((a, b) => a + b + 10, 0);
+  const width = Math.max(10, x - 10);
+  return (
+    <svg viewBox={`0 0 ${width} 60`} width={width} className="h-auto max-w-full">
+      {parts.map((p, i) =>
+        p.note ? (
+          <g key={i}>
+            <rect
+              x={p.x}
+              y={8}
+              width={p.w}
+              height={44}
+              rx={6}
+              fill={SOFT}
+              stroke={PRIMARY}
+              strokeWidth={2.5}
+            />
+            <text
+              x={p.x + p.w / 2}
+              y={37}
+              textAnchor="middle"
+              fontSize={18}
+              fontWeight={700}
+              fill="var(--ink)"
+            >
+              ₹{p.v}
+            </text>
+          </g>
+        ) : (
+          <g key={i}>
+            <circle
+              cx={p.x + 28}
+              cy={30}
+              r={26}
+              fill="var(--accent-soft)"
+              stroke={ACCENT}
+              strokeWidth={2.5}
+            />
+            <text
+              x={p.x + 28}
+              y={36}
+              textAnchor="middle"
+              fontSize={17}
+              fontWeight={700}
+              fill="var(--ink)"
+            >
+              ₹{p.v}
+            </text>
+          </g>
+        ),
+      )}
     </svg>
   );
 }

@@ -1,0 +1,1194 @@
+{
+  "key": "g1-maths-numbers-1-to-100",
+  "board": "CBSE",
+  "grade": 1,
+  "subject": "maths",
+  "number": 2,
+  "title": {
+    "en": "Numbers 1 to 100",
+    "hi": "1 से 100 तक की संख्याएँ",
+    "gu": "1 થી 100 સુધીની સંખ્યાઓ"
+  },
+  "ncert_ref": "Joyful Mathematics (Class 1): learning outcomes",
+  "source": "ncert-joyful-mathematics",
+  "origin": "ai_generated",
+  "translation": {
+    "en": "original",
+    "hi": "machine",
+    "gu": "machine"
+  },
+  "schema_version": 2,
+  "version": 1,
+  "official_url": "https://ncert.nic.in/textbook.php",
+  "summary": {
+    "en": {
+      "key_points": [
+        "Count by touching each thing once.",
+        "14 is 1 ten and 4 ones.",
+        "Count in tens: 10, 20 … 100; 100 is 10 tens.",
+        "Compare tens first, then ones."
+      ],
+      "glossary": [
+        {
+          "term": "tens",
+          "meaning": "groups of ten"
+        },
+        {
+          "term": "ones",
+          "meaning": "single things"
+        },
+        {
+          "term": "hundred",
+          "meaning": "10 tens"
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "After 19?",
+          "back": "20"
+        },
+        {
+          "front": "4 tens and 2 ones?",
+          "back": "42"
+        },
+        {
+          "front": "Tens in 100?",
+          "back": "10"
+        },
+        {
+          "front": "Bigger: 46 or 64?",
+          "back": "64"
+        },
+        {
+          "front": "One less than 60?",
+          "back": "59"
+        },
+        {
+          "front": "Count in tens after 30?",
+          "back": "40"
+        },
+        {
+          "front": "Between 70 and 72?",
+          "back": "71"
+        },
+        {
+          "front": "Biggest with 2 and 8?",
+          "back": "82"
+        }
+      ]
+    }
+  },
+  "concepts": [
+    {
+      "slug": "g1-maths-count-to-20",
+      "title": {
+        "en": "Counting to 20",
+        "hi": "20 तक गिनती",
+        "gu": "20 સુધી ગણતરી"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-counting-to-nine"],
+      "lesson": {
+        "en": {
+          "objectives": ["Count objects up to 20", "Read and write numbers up to 20"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "We count to know how many. Touch each thing once. Say one number each time."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [10, 4],
+                "shape": "dot"
+              },
+              "alt": "Ten dots and four more dots",
+              "caption": "10 and 4 more make 14."
+            },
+            {
+              "type": "text",
+              "title": "Beyond ten",
+              "text": "After 10 come 11, 12, 13 and so on up to 20. 14 means 1 ten and 4 ones."
+            },
+            {
+              "type": "example",
+              "problem": "Count the dots: one full ten and 4 more.",
+              "steps": ["Ten is 10.", "Count on: 11, 12, 13, 14."],
+              "answer": "14 dots",
+              "calc": [
+                {
+                  "expr": "10 + 4",
+                  "equals": "14"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "What comes just after 17?",
+              "steps": ["Count: 16, 17, 18."],
+              "answer": "18",
+              "calc": [
+                {
+                  "expr": "17 + 1",
+                  "equals": "18"
+                }
+              ]
+            },
+            {
+              "type": "activity",
+              "title": "Two tens",
+              "text": "Count 20 small stones. Make two lines of 10. Is it easier to count now?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "count",
+              "meaning": "say numbers in order to find how many"
+            },
+            {
+              "term": "ten",
+              "meaning": "a group of 10"
+            }
+          ],
+          "common_mistakes": [
+            "Touching one thing twice while counting.",
+            "Saying 'tenteen' for 11. Learn: eleven, twelve, thirteen."
+          ],
+          "local_example": "A hen has 12 chicks. Count them as they walk in a line: 1, 2, 3 … 12."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "7+1",
+              "equals": "8"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "5, 6, 7, ___",
+              "answer": "8",
+              "hint": "Count on by one.",
+              "explanation": "After 7 comes 8."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which number is 1 ten and 3 ones?",
+              "options": [
+                {
+                  "text": "13",
+                  "correct": true
+                },
+                {
+                  "text": "31",
+                  "correct": false
+                },
+                {
+                  "text": "4",
+                  "correct": false
+                }
+              ],
+              "hint": "Ten and three more.",
+              "explanation": "10 + 3 = 13."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "20-1",
+              "equals": "19"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "What comes just before 20? ___",
+              "answer": "19",
+              "hint": "Count back one.",
+              "explanation": "19 comes before 20."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "12+1",
+              "equals": "13"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "10, 11, 12, ___",
+              "answer": "13",
+              "hint": "Count on.",
+              "explanation": "After 12 comes 13."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "15 comes after 14.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Count 13, 14, …",
+              "explanation": "14, then 15."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which is bigger?",
+              "options": [
+                {
+                  "text": "18",
+                  "correct": true
+                },
+                {
+                  "text": "8",
+                  "correct": false
+                }
+              ],
+              "hint": "18 has a ten.",
+              "explanation": "18 is bigger than 8."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "10+6",
+              "equals": "16"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Ten and 6 more make ___",
+              "answer": "16",
+              "hint": "10 and 6.",
+              "explanation": "10 + 6 = 16."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "5+5",
+              "equals": "10"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "How many fingers on two hands?",
+              "answer": "10",
+              "hint": "Count both hands.",
+              "explanation": "5 + 5 = 10 fingers."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "In 17, the 1 means…",
+              "options": [
+                {
+                  "text": "1 ten",
+                  "correct": true
+                },
+                {
+                  "text": "1 one",
+                  "correct": false
+                }
+              ],
+              "hint": "The left digit.",
+              "explanation": "17 is 1 ten and 7 ones."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "16+2",
+              "equals": "18"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "12, 14, 16, ___ (count in twos)",
+              "answer": "18",
+              "hint": "Add 2 each time.",
+              "explanation": "16 + 2 = 18."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Which number is between 11 and 13?",
+              "options": [
+                {
+                  "text": "12",
+                  "correct": true
+                },
+                {
+                  "text": "14",
+                  "correct": false
+                },
+                {
+                  "text": "10",
+                  "correct": false
+                }
+              ],
+              "hint": "Count 11, …, 13.",
+              "explanation": "11, 12, 13."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "20-10",
+              "equals": "10"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "There are 20 children. 10 sit in one row. How many sit in the other row?",
+              "answer": "10",
+              "hint": "Two equal rows.",
+              "explanation": "20 − 10 = 10."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-maths-tens-to-100",
+      "title": {
+        "en": "Counting in tens to 100",
+        "hi": "दस-दस करके 100 तक",
+        "gu": "દસ-દસ કરીને 100 સુધી"
+      },
+      "est_minutes": 9,
+      "prerequisites": ["g1-maths-count-to-20"],
+      "lesson": {
+        "en": {
+          "objectives": ["Count in tens: 10, 20 … 100", "Read numbers up to 100 as tens and ones"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Counting big numbers is easy in tens. 10, 20, 30, 40, 50, 60, 70, 80, 90, 100."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "count",
+                "groups": [10, 10, 10, 5],
+                "shape": "square"
+              },
+              "alt": "Three groups of ten squares and five more",
+              "caption": "3 tens and 5 ones make 35."
+            },
+            {
+              "type": "text",
+              "title": "Tens and ones",
+              "text": "35 means 3 tens and 5 ones. 100 is 10 tens."
+            },
+            {
+              "type": "example",
+              "problem": "How much is 4 tens and 2 ones?",
+              "steps": ["4 tens is 40.", "40 and 2 more is 42."],
+              "answer": "42",
+              "calc": [
+                {
+                  "expr": "4*10 + 2",
+                  "equals": "42"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "How many tens make 100?",
+              "steps": ["Count in tens: 10, 20 … 100.", "That is 10 counts."],
+              "answer": "10 tens",
+              "calc": [
+                {
+                  "expr": "100/10",
+                  "equals": "10"
+                }
+              ]
+            },
+            {
+              "type": "activity",
+              "title": "Stick bundles",
+              "text": "Make bundles of 10 sticks with a rubber band. Show 23 with bundles and loose sticks."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "tens",
+              "meaning": "groups of ten"
+            },
+            {
+              "term": "ones",
+              "meaning": "single things"
+            },
+            {
+              "term": "hundred",
+              "meaning": "10 tens, written 100"
+            }
+          ],
+          "common_mistakes": [
+            "Writing 'forty-two' as 402. It is 4 tens and 2 ones: 42.",
+            "Reading 24 and 42 the same. The tens digit comes first."
+          ],
+          "local_example": "Eggs at the shop come in trays. Count trays of 10: 10, 20, 30."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "30+10",
+              "equals": "40"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "10, 20, 30, ___",
+              "answer": "40",
+              "hint": "Add 10.",
+              "explanation": "30 + 10 = 40."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "calc": [
+            {
+              "expr": "6*10+3",
+              "equals": "63"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "6 tens and 3 ones = ___",
+              "answer": "63",
+              "hint": "60 and 3.",
+              "explanation": "60 + 3 = 63."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "How many tens are in 100?",
+              "options": [
+                {
+                  "text": "10",
+                  "correct": true
+                },
+                {
+                  "text": "100",
+                  "correct": false
+                },
+                {
+                  "text": "1",
+                  "correct": false
+                }
+              ],
+              "hint": "Count in tens.",
+              "explanation": "100 is 10 tens."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "fill",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "60+10",
+              "equals": "70"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "50, 60, ___",
+              "answer": "70",
+              "hint": "Add 10.",
+              "explanation": "60 + 10 = 70."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "100 comes after 99.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Count 98, 99, …",
+              "explanation": "After 99 comes 100."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which is 2 tens?",
+              "options": [
+                {
+                  "text": "20",
+                  "correct": true
+                },
+                {
+                  "text": "12",
+                  "correct": false
+                },
+                {
+                  "text": "2",
+                  "correct": false
+                }
+              ],
+              "hint": "Ten and ten.",
+              "explanation": "2 tens = 20."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "no_calc": "reading the place value",
+          "body": {
+            "en": {
+              "stem": "In 58, the number of tens is ___",
+              "answer": "5",
+              "hint": "The first digit.",
+              "explanation": "58 = 5 tens and 8 ones."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "Which is bigger?",
+              "options": [
+                {
+                  "text": "71",
+                  "correct": true
+                },
+                {
+                  "text": "17",
+                  "correct": false
+                }
+              ],
+              "hint": "Compare tens.",
+              "explanation": "71 has 7 tens; 17 has 1 ten."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "short",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "9*10",
+              "equals": "90"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "Write the number: 9 tens and 0 ones.",
+              "answer": "90",
+              "hint": "Nine tens.",
+              "explanation": "9 tens = 90."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "79+1",
+              "equals": "80"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "What comes just after 79? ___",
+              "answer": "80",
+              "hint": "79 + 1.",
+              "explanation": "79 + 1 = 80."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Asha has 3 bundles of 10 sticks and 4 loose sticks. How many sticks?",
+              "options": [
+                {
+                  "text": "34",
+                  "correct": true
+                },
+                {
+                  "text": "43",
+                  "correct": false
+                },
+                {
+                  "text": "7",
+                  "correct": false
+                }
+              ],
+              "hint": "Tens first.",
+              "explanation": "30 + 4 = 34."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "fill",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "100-10",
+              "equals": "90"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "100 − 10 = ___ (count back one ten)",
+              "answer": "90",
+              "hint": "One ten less.",
+              "explanation": "100 − 10 = 90."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    },
+    {
+      "slug": "g1-maths-compare-order",
+      "title": {
+        "en": "More, less and order",
+        "hi": "ज़्यादा, कम और क्रम",
+        "gu": "વધારે, ઓછું અને ક્રમ"
+      },
+      "est_minutes": 8,
+      "prerequisites": ["g1-maths-tens-to-100"],
+      "lesson": {
+        "en": {
+          "objectives": ["Compare two numbers up to 100", "Put numbers in order"],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "To compare, look at the tens first. More tens means a bigger number. If the tens are the same, look at the ones."
+            },
+            {
+              "type": "example",
+              "problem": "Which is more: 46 or 64?",
+              "steps": ["46 has 4 tens. 64 has 6 tens.", "6 tens is more."],
+              "answer": "64 is more.",
+              "calc": [
+                {
+                  "expr": "64 - 46",
+                  "equals": "18"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "problem": "Put in order, smallest first: 35, 12, 50.",
+              "steps": ["12 has 1 ten. 35 has 3 tens. 50 has 5 tens."],
+              "answer": "12, 35, 50",
+              "no_calc": "ordering"
+            },
+            {
+              "type": "tip",
+              "text": "Same tens? Then look at the ones. 47 is more than 42."
+            },
+            {
+              "type": "activity",
+              "title": "Number cards",
+              "text": "Write numbers on cards. Mix them. Put them in order from smallest to biggest."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "more",
+              "meaning": "bigger in number"
+            },
+            {
+              "term": "less",
+              "meaning": "smaller in number"
+            },
+            {
+              "term": "order",
+              "meaning": "arrange from small to big or big to small"
+            }
+          ],
+          "common_mistakes": [
+            "Looking at the ones first. Always compare the tens first.",
+            "Thinking 9 is more than 19 because 9 is a big digit."
+          ],
+          "local_example": "Ramu has 28 goats and Shyam has 32. Shyam has more goats."
+        }
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which is more?",
+              "options": [
+                {
+                  "text": "53",
+                  "correct": true
+                },
+                {
+                  "text": "35",
+                  "correct": false
+                }
+              ],
+              "hint": "Compare tens.",
+              "explanation": "53 has 5 tens."
+            }
+          }
+        },
+        {
+          "id": "q2",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "understand",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which is less?",
+              "options": [
+                {
+                  "text": "42",
+                  "correct": true
+                },
+                {
+                  "text": "47",
+                  "correct": false
+                }
+              ],
+              "hint": "Same tens. Look at ones.",
+              "explanation": "2 is less than 7, so 42 is less."
+            }
+          }
+        },
+        {
+          "id": "q3",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Smallest to biggest:",
+              "options": [
+                {
+                  "text": "9, 19, 90",
+                  "correct": true
+                },
+                {
+                  "text": "19, 9, 90",
+                  "correct": false
+                },
+                {
+                  "text": "90, 19, 9",
+                  "correct": false
+                }
+              ],
+              "hint": "Count the tens.",
+              "explanation": "9, then 19, then 90."
+            }
+          }
+        },
+        {
+          "id": "b1",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "20 is more than 12.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": true
+                },
+                {
+                  "text": "False",
+                  "correct": false
+                }
+              ],
+              "hint": "Compare tens.",
+              "explanation": "2 tens is more than 1 ten."
+            }
+          }
+        },
+        {
+          "id": "b2",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "remember",
+          "body": {
+            "en": {
+              "stem": "Which is the biggest?",
+              "options": [
+                {
+                  "text": "100",
+                  "correct": true
+                },
+                {
+                  "text": "99",
+                  "correct": false
+                },
+                {
+                  "text": "10",
+                  "correct": false
+                }
+              ],
+              "hint": "Count to 100.",
+              "explanation": "100 is the biggest."
+            }
+          }
+        },
+        {
+          "id": "b3",
+          "type": "mcq",
+          "format": "true_false",
+          "difficulty": 0.3,
+          "level": 1,
+          "cognitive": "understand",
+          "body": {
+            "en": {
+              "stem": "9 is more than 19.",
+              "options": [
+                {
+                  "text": "True",
+                  "correct": false
+                },
+                {
+                  "text": "False",
+                  "correct": true
+                }
+              ],
+              "hint": "19 has a ten.",
+              "explanation": "19 is more than 9."
+            }
+          }
+        },
+        {
+          "id": "b4",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "39+1",
+              "equals": "40"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "One more than 39 is ___",
+              "answer": "40",
+              "hint": "39 + 1.",
+              "explanation": "39 + 1 = 40."
+            }
+          }
+        },
+        {
+          "id": "b5",
+          "type": "fill",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "calc": [
+            {
+              "expr": "60-1",
+              "equals": "59"
+            }
+          ],
+          "body": {
+            "en": {
+              "stem": "One less than 60 is ___",
+              "answer": "59",
+              "hint": "60 − 1.",
+              "explanation": "60 − 1 = 59."
+            }
+          }
+        },
+        {
+          "id": "b6",
+          "type": "mcq",
+          "difficulty": 0.55,
+          "level": 2,
+          "cognitive": "apply",
+          "body": {
+            "en": {
+              "stem": "Which number is between 70 and 72?",
+              "options": [
+                {
+                  "text": "71",
+                  "correct": true
+                },
+                {
+                  "text": "73",
+                  "correct": false
+                },
+                {
+                  "text": "17",
+                  "correct": false
+                }
+              ],
+              "hint": "Count 70, …, 72.",
+              "explanation": "70, 71, 72."
+            }
+          }
+        },
+        {
+          "id": "b7",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "arranging digits",
+          "body": {
+            "en": {
+              "stem": "Biggest number you can make with the digits 2 and 8?",
+              "answer": "82",
+              "hint": "Big digit in the tens place.",
+              "explanation": "8 tens and 2 ones = 82."
+            }
+          }
+        },
+        {
+          "id": "b8",
+          "type": "mcq",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "analyse",
+          "body": {
+            "en": {
+              "stem": "Meena has 45 beads; Lata has 54. Who has more?",
+              "options": [
+                {
+                  "text": "Lata",
+                  "correct": true
+                },
+                {
+                  "text": "Meena",
+                  "correct": false
+                }
+              ],
+              "hint": "Compare tens.",
+              "explanation": "54 has 5 tens."
+            }
+          }
+        },
+        {
+          "id": "b9",
+          "type": "short",
+          "difficulty": 0.8,
+          "level": 3,
+          "cognitive": "apply",
+          "no_calc": "arranging digits",
+          "body": {
+            "en": {
+              "stem": "Smallest number you can make with the digits 7 and 3?",
+              "answer": "37",
+              "hint": "Small digit in the tens place.",
+              "explanation": "3 tens and 7 ones = 37."
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "NCERT Joyful Mathematics (Class 1) (official textbook)",
+          "url": "https://ncert.nic.in/textbook.php",
+          "licence": "Reference only (© NCERT)",
+          "author": "NCERT",
+          "attribution": "Aligned to the learning outcomes of NCERT Joyful Mathematics (Class 1). Read the full chapter on the official NCERT site; no NCERT text is reproduced here.",
+          "status": "checked"
+        }
+      ],
+      "review": {}
+    }
+  ]
+}

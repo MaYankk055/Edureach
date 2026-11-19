@@ -213,20 +213,20 @@ function checkCalcs(where: string, calcs: { expr: string; equals: string }[], ou
 export function calcIssues(ch: ChapterFile): QualityIssue[] {
   const out: QualityIssue[] = [];
   for (const c of ch.concepts) {
-    c.lesson.en.blocks.forEach((b, i) => {
+    c.lesson[ch.primary_lang]!.blocks.forEach((b, i) => {
       if (b.type === "example" && b.calc) checkCalcs(`${c.slug} example ${i + 1}`, b.calc, out);
     });
     for (const q of c.questions) {
       if (q.calc) checkCalcs(`${c.slug}/${q.id}`, q.calc, out);
       // A numeric typed answer must match its calc.
       if ((q.type === "fill" || q.type === "short") && q.calc?.length) {
-        const n = numericAnswer(q.body.en.answer);
+        const n = numericAnswer(q.body[ch.primary_lang]!.answer);
         if (n !== null) {
           try {
-            if (!q.calc.some((k) => matchesAnswer(evaluate(k.expr), q.body.en.answer)))
+            if (!q.calc.some((k) => matchesAnswer(evaluate(k.expr), q.body[ch.primary_lang]!.answer)))
               out.push({
                 level: "error",
-                message: `${c.slug}/${q.id}: answer ${q.body.en.answer} does not match its calc`,
+                message: `${c.slug}/${q.id}: answer ${q.body[ch.primary_lang]!.answer} does not match its calc`,
               });
           } catch {
             /* reported by checkCalcs */
@@ -245,7 +245,7 @@ function band(grade: number) {
 function conceptIssues(ch: ChapterFile, c: SourceConcept, out: QualityIssue[]) {
   const at = (m: string, level: QualityIssue["level"] = "error") =>
     out.push({ level, message: `${c.slug}: ${m}` });
-  const L = c.lesson.en;
+  const L = c.lesson[ch.primary_lang]!;
   if (L.objectives.length < 2) at("needs 2–4 learning objectives");
   if (!L.blocks.some((b) => b.type === "text")) at("needs an explanation (a text block)");
   const examples = L.blocks.filter((b) => b.type === "example");
@@ -275,7 +275,7 @@ function conceptIssues(ch: ChapterFile, c: SourceConcept, out: QualityIssue[]) {
   );
   if (formats.size < 3) at(`mix question types (has ${[...formats].join(", ")})`);
   for (const q of c.questions) {
-    const b = q.body.en;
+    const b = q.body[ch.primary_lang]!;
     if (!q.level || !q.cognitive) at(`${q.id}: needs level (1–3) and cognitive level`);
     if (!b.hint) at(`${q.id}: needs a hint`);
     if (
@@ -307,7 +307,7 @@ export function v2Issues(ch: ChapterFile, reference?: Set<string>): QualityIssue
   if (ch.concepts.length < 3 || ch.concepts.length > 6)
     at(`needs 3–6 concepts (has ${ch.concepts.length})`);
   if (!ch.official_url) at("needs official_url (the official NCERT chapter link)");
-  const s = ch.summary?.en;
+  const s = ch.summary?.[ch.primary_lang];
   if (!s) at("needs a chapter summary");
   else {
     if (s.key_points.length < 4) at("summary needs at least 4 key points");
@@ -322,7 +322,7 @@ export function v2Issues(ch: ChapterFile, reference?: Set<string>): QualityIssue
   for (const c of ch.concepts) conceptIssues(ch, c, out);
   if (reference?.size)
     for (const c of ch.concepts) {
-      const o = overlap(lessonProse(c.lesson.en), reference);
+      const o = overlap(lessonProse(c.lesson[ch.primary_lang]!), reference);
       if (o > COPY_THRESHOLD)
         at(
           `${c.slug}: ${Math.round(o * 100)}% of 8-word runs match reference text (possible copying)`,

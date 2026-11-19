@@ -192,7 +192,7 @@
       "id": "53c436c7-fc00-578e-a638-665eec3e9411",
       "slug": "g1-maths-shapes-and-space",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-maths-shapes-and-space.json"
     },
     {
       "class": 1,
@@ -208,7 +208,7 @@
       "id": "f10f94cd-056a-5b89-9475-c6d670c0694e",
       "slug": "g1-maths-numbers-1-to-100",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-maths-numbers-1-to-100.json"
     },
     {
       "class": 1,
@@ -224,7 +224,7 @@
       "id": "b9f7c7b9-2f18-51ad-8bf7-78f465ee6552",
       "slug": "g1-maths-addition-and-subtraction",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-maths-addition-and-subtraction.json"
     },
     {
       "class": 1,
@@ -240,7 +240,7 @@
       "id": "876e5a3c-7a57-53a2-9c87-d0b5d3882d51",
       "slug": "g1-maths-measurement",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-maths-measurement.json"
     },
     {
       "class": 1,
@@ -256,7 +256,7 @@
       "id": "b87af246-2664-5769-b92d-9f711ab0ff7c",
       "slug": "g1-maths-patterns",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-maths-patterns.json"
     },
     {
       "class": 1,
@@ -272,7 +272,7 @@
       "id": "ac2bb390-881b-5984-a96f-4f03104a88cb",
       "slug": "g1-maths-money-and-time",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g1-maths-money-and-time.json"
     },
     {
       "class": 1,
@@ -3904,7 +3904,7 @@
       "id": "e6790be4-32cf-5a55-8f30-9e84065a7d31",
       "slug": "g8-science-force-and-pressure",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g8-science-force-and-pressure.json"
     },
     {
       "class": 8,
@@ -5552,7 +5552,7 @@
       "id": "07c8b2c9-299d-5b94-b0bb-32ce9bf639f2",
       "slug": "g10-maths-quadratic-equations",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g10-maths-quadratic-equations.json"
     },
     {
       "class": 10,
@@ -9744,7 +9744,7 @@
       "id": "365f1535-3b33-56bc-8c2b-2e21d1eaf7bf",
       "slug": "g12-physics-current-electricity",
       "board": "NCERT/CBSE",
-      "content_file": null
+      "content_file": "content/chapters/g12-physics-current-electricity.json"
     },
     {
       "class": 12,

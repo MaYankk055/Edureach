@@ -69,6 +69,38 @@ export const VisualSchema = z.discriminatedUnion("kind", [
     cols: z.number().int().min(1).max(12),
     shaded: z.number().int().min(0).max(144).default(0),
   }),
+  /** A row of flat shapes, e.g. for naming and counting shapes (Classes 1–3). */
+  z.object({
+    kind: z.literal("shapes"),
+    items: z
+      .array(z.enum(["circle", "square", "triangle", "rectangle", "star"]))
+      .min(1)
+      .max(10),
+  }),
+  /** An analogue clock face showing a time (hour 1–12, minute 0–55 in steps of 5). */
+  z.object({
+    kind: z.literal("clock"),
+    hour: z.number().int().min(1).max(12),
+    minute: z.number().int().min(0).max(55).multipleOf(5).default(0),
+  }),
+  /** Indian coins and notes in rupees, drawn as labelled circles (coins) and rectangles (notes). */
+  z.object({
+    kind: z.literal("money"),
+    items: z
+      .array(
+        z.union([
+          z.literal(1),
+          z.literal(2),
+          z.literal(5),
+          z.literal(10),
+          z.literal(20),
+          z.literal(50),
+          z.literal(100),
+        ]),
+      )
+      .min(1)
+      .max(10),
+  }),
 ]);
 export type Visual = z.infer<typeof VisualSchema>;
 
@@ -169,11 +201,12 @@ export const QuestionTypeSchema = z.enum(["mcq", "fill"]);
 export type QuestionType = z.infer<typeof QuestionTypeSchema>;
 
 /**
- * One body per language. English is required; Hindi and Gujarati may be added later (Phase 5).
+ * One body per language. The chapter's `primary_lang` (English unless it is a Hindi-language
+ * chapter written in Hindi) is required; the others may be added later (Phase 5).
  * A concept is available in a language only when its lesson and every question have that language.
  */
 const perLang = <T extends z.ZodType>(body: T) =>
-  z.object({ en: body, hi: body.optional(), gu: body.optional() });
+  z.object({ en: body.optional(), hi: body.optional(), gu: body.optional() });
 
 export const CognitiveSchema = z.enum(["remember", "understand", "apply", "analyse"]);
 
@@ -293,6 +326,11 @@ export const ChapterFileSchema = z.object({
    * tagged question bank, common mistakes, local example, calc checks); the validator enforces it.
    */
   schema_version: z.union([z.literal(1), z.literal(2)]).default(1),
+  /**
+   * The language the chapter is written in first. Language subjects are not translated (Phase 5
+   * rule): Hindi chapters are written in Hindi, so their primary language is `hi`.
+   */
+  primary_lang: z.enum(LOCALES).default("en"),
   /** Content version, raised on each substantive edit. */
   version: z.number().int().min(1).default(1),
   /** Link to the official NCERT chapter page, where learners can read the full text. */
@@ -303,7 +341,7 @@ export const ChapterFileSchema = z.object({
   /** Chapter summary (key points), glossary and 8–10 flashcards, per language (v2). */
   summary: z
     .object({
-      en: z.lazy(() => SummaryBodySchema),
+      en: z.lazy(() => SummaryBodySchema).optional(),
       hi: z.lazy(() => SummaryBodySchema).optional(),
       gu: z.lazy(() => SummaryBodySchema).optional(),
     })
