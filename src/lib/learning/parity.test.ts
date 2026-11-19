@@ -49,7 +49,11 @@ beforeAll(async () => {
 
   // Twelve days of mixed practice across six concepts, with retries after feedback.
   const rand = lcg(42);
-  const concepts = repo.chapters.flatMap((c) => c.data.concepts).slice(0, 6);
+  // Concepts written in all three languages (new drafts may be English-only until Phase 5).
+  const concepts = repo.chapters
+    .flatMap((c) => c.data.concepts)
+    .filter((c) => c.lesson.en && c.lesson.hi && c.lesson.gu)
+    .slice(0, 6);
   let t = START;
   for (let day = 0; day < 12; day++) {
     // Two days off in a row break the streak (one would be a rest day).
