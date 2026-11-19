@@ -68,7 +68,7 @@ export function ForYou({
           <div className="flex gap-2">
             <Link
               href="/placement"
-              className="bg-primary inline-flex min-h-12 items-center rounded-2xl px-4 font-bold text-white"
+              className="bg-primary text-on-solid inline-flex min-h-12 items-center rounded-2xl px-4 font-bold"
             >
               {t("placementCardStart")}
             </Link>

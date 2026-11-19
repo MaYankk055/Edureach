@@ -319,7 +319,7 @@ const BAND_STYLE: Record<Band, string> = {
   low: "bg-danger-soft text-danger",
   mid: "bg-accent-soft text-accent-ink",
   high: "bg-primary-soft text-primary-strong",
-  mastered: "bg-success text-white",
+  mastered: "bg-success text-on-solid",
 };
 
 function HeatmapPanel({

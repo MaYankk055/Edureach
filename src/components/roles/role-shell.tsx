@@ -10,6 +10,7 @@ import { Wordmark } from "@/components/ui/logo";
 import { getSupabase } from "@/lib/supabase/client";
 import { useAccountRole } from "@/lib/use-role";
 import { useApp } from "@/stores/app";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 /**
  * Page frame for the adult screens (teacher, parent, admin). They live outside the learner shell:
@@ -64,15 +65,18 @@ export function RoleShell({
           <Link href="/home" className="w-fit rounded-xl">
             <Wordmark compact />
           </Link>
-          {back ? (
-            <Link
-              href={back.href}
-              className="text-primary-strong hover:bg-primary-soft flex min-h-12 items-center gap-1.5 rounded-xl px-2 font-semibold"
-            >
-              <ArrowLeft aria-hidden className="size-5" />
-              {back.label}
-            </Link>
-          ) : null}
+          <div className="flex items-center gap-2">
+            {back ? (
+              <Link
+                href={back.href}
+                className="text-primary-strong hover:bg-primary-soft flex min-h-12 items-center gap-1.5 rounded-xl px-2 font-semibold"
+              >
+                <ArrowLeft aria-hidden className="size-5" />
+                {back.label}
+              </Link>
+            ) : null}
+            <ThemeToggle />
+          </div>
         </div>
         <header>
           <h1 className="font-display [&_svg]:text-primary flex items-center gap-2 text-3xl font-bold [&_svg]:size-8">

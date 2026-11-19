@@ -36,7 +36,7 @@ export function Choice({
         aria-hidden
         className={cn(
           "grid size-6 shrink-0 place-items-center rounded-full border-2",
-          selected ? "border-primary bg-primary text-white" : "border-line",
+          selected ? "border-primary bg-primary text-on-solid" : "border-line",
         )}
       >
         {selected ? <Check className="size-4" strokeWidth={3} /> : null}

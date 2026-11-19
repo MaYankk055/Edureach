@@ -68,7 +68,7 @@ export default function AppLayout({ children }: LayoutProps<"/">) {
     <div className="flex min-h-dvh flex-col">
       <a
         href="#main"
-        className="bg-accent sr-only z-50 rounded-lg p-3 font-semibold focus:not-sr-only focus:fixed focus:top-2 focus:left-2"
+        className="bg-accent text-on-accent sr-only z-50 rounded-lg p-3 font-semibold focus:not-sr-only focus:fixed focus:top-2 focus:left-2"
       >
         {t("a11y.skipToContent")}
       </a>

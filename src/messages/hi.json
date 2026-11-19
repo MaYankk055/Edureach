@@ -201,7 +201,13 @@
     "guestAccount": "साइन इन नहीं है। प्रगति सिर्फ़ इस फ़ोन पर है।",
     "signedInAs": "{email} से साइन इन",
     "about": "जानकारी",
-    "reviewContent": "सामग्री की समीक्षा करो"
+    "reviewContent": "सामग्री की समीक्षा करो",
+    "theme": "थीम",
+    "themeSystem": "फ़ोन जैसा",
+    "themeLight": "हल्का",
+    "themeDark": "गहरा",
+    "switchToDark": "डार्क मोड चालू करें",
+    "switchToLight": "लाइट मोड चालू करें"
   },
   "offline": {
     "title": "आप ऑफ़लाइन हैं",

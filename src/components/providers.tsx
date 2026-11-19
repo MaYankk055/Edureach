@@ -4,6 +4,7 @@ import { useEffect, useState, useSyncExternalStore, type ReactNode } from "react
 import { NextIntlClientProvider } from "next-intl";
 import { useLiveQuery } from "dexie-react-hooks";
 import { db, type LocalProfile } from "@/lib/db";
+import { applyTheme, onSystemThemeChange } from "@/lib/theme";
 import { getSupabase } from "@/lib/supabase/client";
 import { pullServerProfiles } from "@/lib/profiles/service";
 import { useApp } from "@/stores/app";
@@ -69,6 +70,13 @@ export function Providers({ children }: { children: ReactNode }) {
     html.dataset.contrast = s?.contrast ?? "normal";
     html.style.fontSize = `${(s?.textScale ?? 1) * 100}%`;
   }, [locale, profile?.settings]);
+
+  // Dark mode: apply the device's theme choice, and follow the phone when it's "system".
+  const theme = useApp((s) => s.theme);
+  useEffect(() => {
+    applyTheme(theme);
+    return theme === "system" ? onSystemThemeChange(() => applyTheme(theme)) : undefined;
+  }, [theme]);
 
   // Keep the Supabase session in the store; pull this account's profiles after sign-in.
   useEffect(() => {

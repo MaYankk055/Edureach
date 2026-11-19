@@ -22,6 +22,9 @@
   --color-wash: var(--wash);
   --color-card: var(--card);
   --color-focus: var(--focus);
+  /* Text on solid primary / success / danger fills, and on the accent fill. */
+  --color-on-solid: var(--on-solid);
+  --color-on-accent: var(--on-accent);
 
   --font-display: "Baloo 2", "Baloo Bhai 2", "Noto Sans", system-ui, sans-serif;
   --font-sans: "Noto Sans", "Noto Sans Devanagari", "Noto Sans Gujarati", system-ui, sans-serif;
@@ -47,6 +50,38 @@
   --wash: #f1f5f9;
   --card: #ffffff;
   --focus: #1a3e9e;
+  --on-solid: #ffffff;
+  --on-accent: #0f172a;
+  color-scheme: light;
+}
+
+/* Dark theme (Settings → Theme, or the phone's setting when "System" is chosen; the choice is
+   applied to <html data-theme> before first paint by the script in app/layout.tsx).
+   Solid fills are light here, so text on them (on-solid) turns dark. Every text/background pair
+   used in the app keeps at least 4.5:1 contrast. */
+html[data-theme="dark"] {
+  --primary: #8ab0ff;
+  --primary-strong: #6b93ee;
+  --primary-soft: #1b2a4d;
+  --teal: #5ccfc0;
+  --teal-soft: #11302d;
+  --accent: #f5a524;
+  --accent-ink: #fbbf5a;
+  --accent-soft: #3a2a10;
+  --success: #5fd38a;
+  --success-soft: #12301e;
+  --danger: #ff8a80;
+  --danger-soft: #3a1614;
+  --ink: #e5ecf6;
+  --muted: #a3b3ca;
+  --line: #2c3a55;
+  --bg: #0b1220;
+  --wash: #18223a;
+  --card: #121b2e;
+  --focus: #b7cdff;
+  --on-solid: #0b1220;
+  --on-accent: #0f172a;
+  color-scheme: dark;
 }
 
 /* High-contrast mode (per learner setting). */
@@ -67,6 +102,29 @@ html[data-contrast="high"] {
   --wash: #ffffff;
   --bg: #ffffff;
   --focus: #000000;
+}
+
+/* High contrast on the dark theme: black page, white text, bright outlines. */
+html[data-theme="dark"][data-contrast="high"] {
+  --primary: #b7cdff;
+  --primary-strong: #ffffff;
+  --primary-soft: #000000;
+  --teal: #7ff5e4;
+  --teal-soft: #000000;
+  --accent-ink: #ffd27a;
+  --accent-soft: #000000;
+  --success: #8ef5b0;
+  --success-soft: #000000;
+  --danger: #ffb3ab;
+  --danger-soft: #000000;
+  --ink: #ffffff;
+  --muted: #ffffff;
+  --line: #ffffff;
+  --wash: #000000;
+  --bg: #000000;
+  --card: #000000;
+  --focus: #ffd27a;
+  --on-solid: #000000;
 }
 
 html {

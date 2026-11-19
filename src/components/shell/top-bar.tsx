@@ -2,8 +2,20 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { Flame, Languages, LogIn, LogOut, Menu, Settings, Star, UsersRound } from "lucide-react";
+import {
+  Flame,
+  Languages,
+  LogIn,
+  LogOut,
+  Menu,
+  Moon,
+  Settings,
+  Star,
+  Sun,
+  UsersRound,
+} from "lucide-react";
 import { useTranslations } from "next-intl";
+import { ThemeToggle, useShownTheme } from "@/components/theme-toggle";
 import { Avatar } from "@/components/ui/avatar";
 import { LogoMark, Wordmark } from "@/components/ui/logo";
 import type { LocalProfile } from "@/lib/db";
@@ -12,6 +24,7 @@ import { useLearner } from "@/lib/learning/learner";
 import { updateProfile } from "@/lib/profiles/service";
 import { useOnline } from "@/lib/use-online";
 import { cn } from "@/lib/utils";
+import { useApp } from "@/stores/app";
 
 export function TopBar({
   profile,
@@ -93,6 +106,8 @@ export function TopBar({
         </select>
       </label>
 
+      <ThemeToggle className="hidden sm:grid" />
+
       <AccountMenu
         profile={profile}
         signedIn={signedIn}
@@ -116,6 +131,8 @@ function AccountMenu({
 }) {
   const t = useTranslations();
   const [open, setOpen] = useState(false);
+  const dark = useShownTheme() === "dark";
+  const setTheme = useApp((s) => s.setTheme);
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -166,6 +183,18 @@ function AccountMenu({
           >
             <UsersRound aria-hidden />
             {t("nav.switchLearner")}
+          </button>
+          <button
+            role="menuitem"
+            type="button"
+            className={item}
+            onClick={() => {
+              setOpen(false);
+              setTheme(dark ? "light" : "dark");
+            }}
+          >
+            {dark ? <Sun aria-hidden /> : <Moon aria-hidden />}
+            {dark ? t("settings.switchToLight") : t("settings.switchToDark")}
           </button>
           <Link role="menuitem" href="/settings" className={item} onClick={() => setOpen(false)}>
             <Settings aria-hidden />

@@ -4,6 +4,7 @@ import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import type { Session } from "@supabase/supabase-js";
 import { DEFAULT_LOCALE, type Locale } from "@/lib/i18n/config";
+import type { ThemeChoice } from "@/lib/theme";
 
 interface AppState {
   /** Profile currently using the app on this device. */
@@ -15,10 +16,13 @@ interface AppState {
   authReady: boolean;
   /** Class code typed on the sign-in screen, applied to the next profile created. */
   pendingClassCode: string | null;
+  /** Light, dark or follow the phone. Per device, so it applies before anyone signs in. */
+  theme: ThemeChoice;
   setActiveProfile: (id: string | null) => void;
   setDeviceLocale: (l: Locale) => void;
   setSession: (s: Session | null) => void;
   setPendingClassCode: (code: string | null) => void;
+  setTheme: (t: ThemeChoice) => void;
 }
 
 export const useApp = create<AppState>()(
@@ -29,10 +33,12 @@ export const useApp = create<AppState>()(
       session: null,
       authReady: false,
       pendingClassCode: null,
+      theme: "system",
       setActiveProfile: (id) => set({ activeProfileId: id }),
       setDeviceLocale: (deviceLocale) => set({ deviceLocale }),
       setSession: (session) => set({ session, authReady: true }),
       setPendingClassCode: (pendingClassCode) => set({ pendingClassCode }),
+      setTheme: (theme) => set({ theme }),
     }),
     {
       name: "edureach-app",
@@ -41,6 +47,7 @@ export const useApp = create<AppState>()(
         activeProfileId: s.activeProfileId,
         deviceLocale: s.deviceLocale,
         pendingClassCode: s.pendingClassCode,
+        theme: s.theme,
       }),
     },
   ),

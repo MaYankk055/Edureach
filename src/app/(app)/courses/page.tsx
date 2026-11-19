@@ -52,7 +52,7 @@ export default function CoursesPage() {
                 className={cn(
                   "min-h-12 min-w-12 rounded-xl border-[1.5px] px-3 font-bold whitespace-nowrap",
                   g === grade
-                    ? "border-primary bg-primary text-white"
+                    ? "border-primary bg-primary text-on-solid"
                     : "border-line bg-card hover:border-primary/50",
                 )}
               >

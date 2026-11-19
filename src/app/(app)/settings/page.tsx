@@ -73,6 +73,8 @@ export default function SettingsPage() {
   const t = useTranslations();
   const profile = useActiveProfile();
   const session = useApp((s) => s.session);
+  const theme = useApp((s) => s.theme);
+  const setTheme = useApp((s) => s.setTheme);
   const role = useAccountRole();
   const [pinMode, setPinMode] = useState(false);
   const [pin, setPinValue] = useState("");
@@ -126,6 +128,16 @@ export default function SettingsPage() {
           options={[
             { value: "default", label: t("settings.fontDefault") },
             { value: "easy", label: t("settings.fontEasy") },
+          ]}
+        />
+        <Segmented
+          legend={t("settings.theme")}
+          value={theme}
+          onChange={setTheme}
+          options={[
+            { value: "system", label: t("settings.themeSystem") },
+            { value: "light", label: t("settings.themeLight") },
+            { value: "dark", label: t("settings.themeDark") },
           ]}
         />
         <Segmented

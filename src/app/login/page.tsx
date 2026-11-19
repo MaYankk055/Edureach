@@ -13,6 +13,7 @@ import {
   Users,
   WifiOff,
 } from "lucide-react";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { LanguagePicker } from "@/components/language-picker";
 import { useActiveProfile } from "@/components/providers";
 import { Button } from "@/components/ui/button";
@@ -179,7 +180,8 @@ export default function LoginPage() {
         className="bg-primary-soft pointer-events-none absolute -right-24 -bottom-24 size-96 rounded-full"
       />
 
-      <div className="relative flex w-full max-w-[460px] justify-end sm:absolute sm:top-6 sm:right-7 sm:w-auto sm:max-w-none">
+      <div className="relative flex w-full max-w-[460px] items-center justify-end gap-2 sm:absolute sm:top-6 sm:right-7 sm:w-auto sm:max-w-none">
+        <ThemeToggle />
         <LanguagePicker value={locale} onChange={changeLocale} />
       </div>
 
@@ -188,14 +190,14 @@ export default function LoginPage() {
         <Facts />
 
         <section className="border-line bg-card w-full overflow-hidden rounded-3xl border-[1.5px] shadow-[0_2px_0_var(--line),0_24px_48px_-24px_rgba(34,81,204,0.3)]">
-          <div className="bg-primary relative overflow-hidden px-7 pt-6 pb-5 text-white">
+          <div className="bg-primary text-on-solid relative overflow-hidden px-7 pt-6 pb-5">
             <span
               aria-hidden
               className="bg-accent absolute -top-14 -right-11 size-32 rounded-full opacity-90"
             />
             <span
               aria-hidden
-              className="absolute top-[62px] right-11 size-11 rounded-full border-[3px] border-dashed border-white/45"
+              className="border-on-solid/45 absolute top-[62px] right-11 size-11 rounded-full border-[3px] border-dashed"
             />
             <h1 className="font-display relative pr-20 text-[28px] leading-[1.1] font-bold">
               {t("title")}

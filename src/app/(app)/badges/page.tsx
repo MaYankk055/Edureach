@@ -63,7 +63,7 @@ export default function BadgesPage() {
               <span
                 className={cn(
                   "grid size-12 shrink-0 place-items-center rounded-full",
-                  done ? "bg-accent text-ink" : "bg-wash text-muted",
+                  done ? "bg-accent text-on-accent" : "bg-wash text-muted",
                 )}
               >
                 {done ? (

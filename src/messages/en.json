@@ -201,7 +201,13 @@
     "guestAccount": "Not signed in. Progress is only on this phone.",
     "signedInAs": "Signed in as {email}",
     "about": "About",
-    "reviewContent": "Review content"
+    "reviewContent": "Review content",
+    "theme": "Theme",
+    "themeSystem": "Same as phone",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "switchToDark": "Switch to dark mode",
+    "switchToLight": "Switch to light mode"
   },
   "offline": {
     "title": "You are offline",

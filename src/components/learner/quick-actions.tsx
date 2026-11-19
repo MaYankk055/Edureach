@@ -30,8 +30,8 @@ export function QuickActions({
       title: t("continue"),
       hint: continueTo?.hint ?? t("continueEmpty"),
       icon: BookOpen,
-      tone: "bg-primary text-white border-primary",
-      iconTone: "bg-white/15",
+      tone: "bg-primary text-on-solid border-primary",
+      iconTone: "bg-on-solid/15",
     },
     {
       href: "/practice",

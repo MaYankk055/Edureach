@@ -381,7 +381,7 @@ export function Chat({
                 className={cn(
                   "max-w-[88%] rounded-2xl px-4 py-3 text-[16px] leading-relaxed whitespace-pre-line",
                   turn.role === "user"
-                    ? "bg-primary text-white"
+                    ? "bg-primary text-on-solid"
                     : turn.refusal
                       ? "bg-accent-soft border-accent/40 border-[1.5px]"
                       : "bg-card border-line border-[1.5px]",

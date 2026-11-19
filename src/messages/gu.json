@@ -201,7 +201,13 @@
     "guestAccount": "સાઇન ઇન નથી. પ્રગતિ ફક્ત આ ફોન પર છે.",
     "signedInAs": "{email} તરીકે સાઇન ઇન",
     "about": "માહિતી",
-    "reviewContent": "સામગ્રીની સમીક્ષા કરો"
+    "reviewContent": "સામગ્રીની સમીક્ષા કરો",
+    "theme": "થીમ",
+    "themeSystem": "ફોન જેવું",
+    "themeLight": "આછું",
+    "themeDark": "ઘેરું",
+    "switchToDark": "ડાર્ક મોડ ચાલુ કરો",
+    "switchToLight": "લાઇટ મોડ ચાલુ કરો"
   },
   "offline": {
     "title": "તમે ઑફલાઇન છો",
