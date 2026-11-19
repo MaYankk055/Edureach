@@ -42,8 +42,17 @@ async function asReviewer<T>(fn: () => Promise<T>): Promise<T> {
   }
 }
 
+/** Counted from the content files, so adding lessons doesn't break these tests. */
+let concepts = 0;
+let questionsPerLang = 0;
+
 beforeAll(async () => {
   raw = unreviewedRepo();
+  for (const c of raw.chapters)
+    for (const k of (c.json as { concepts: { questions: unknown[] }[] }).concepts) {
+      concepts++;
+      questionsPerLang += k.questions.length;
+    }
   db = await contentDatabase(process.cwd(), sqlFor(raw));
   await db.exec(
     `insert into auth.users (id, email) values ('${REVIEWER}', 'reviewer@example.test')`,
@@ -57,8 +66,8 @@ afterAll(async () => {
 
 describe("seeded content in Postgres", () => {
   it("loads every lesson and question with a source that has a licence", async () => {
-    expect(await count("select count(*) from public.lessons")).toBe(32 * 3);
-    expect(await count("select count(*) from public.questions")).toBe(32 * 3 * 5);
+    expect(await count("select count(*) from public.lessons")).toBe(concepts * 3);
+    expect(await count("select count(*) from public.questions")).toBe(questionsPerLang * 3);
     expect(
       await count(`select count(*) from public.lessons l join public.sources s on s.id = l.source_id
                    where btrim(s.licence) = '' or btrim(s.attribution) = '' or s.url !~ '^https?://'`),
@@ -68,14 +77,16 @@ describe("seeded content in Postgres", () => {
   it("hides unreviewed AI content from anonymous visitors", async () => {
     expect(await count("select count(*) from public.lessons where status = 'published'")).toBe(0);
     expect(await count("select count(*) from public.lessons", "anon")).toBe(0);
-    expect(await count("select count(*) from public.concepts", "anon")).toBe(32);
+    expect(await count("select count(*) from public.concepts", "anon")).toBe(concepts);
   });
 
   it("opens one review-queue item per lesson", async () => {
-    expect(await count("select count(*) from public.review_queue where state = 'open'")).toBe(96);
+    expect(await count("select count(*) from public.review_queue where state = 'open'")).toBe(
+      concepts * 3,
+    );
     expect(
       await count("select count(*) from public.review_queue where reason = 'machine_translated'"),
-    ).toBe(64);
+    ).toBe(concepts * 2);
   });
 
   it("still refuses AI-written lessons inserted as published", async () => {
@@ -88,8 +99,8 @@ describe("seeded content in Postgres", () => {
 
   it("is idempotent: running the SQL again changes nothing", async () => {
     await db.exec(sqlFor(raw));
-    expect(await count("select count(*) from public.lessons")).toBe(96);
-    expect(await count("select count(*) from public.review_queue")).toBe(96);
+    expect(await count("select count(*) from public.lessons")).toBe(concepts * 3);
+    expect(await count("select count(*) from public.review_queue")).toBe(concepts * 3);
     expect(await count("select count(*) from public.content_chunks")).toBeGreaterThan(96);
   });
 

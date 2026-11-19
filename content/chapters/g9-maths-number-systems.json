@@ -1,0 +1,679 @@
+{
+  "key": "g9-maths-number-systems",
+  "board": "CBSE",
+  "grade": 9,
+  "subject": "maths",
+  "number": 1,
+  "title": { "en": "Number systems", "hi": "संख्या पद्धति", "gu": "સંખ્યા પદ્ધતિ" },
+  "ncert_ref": "Mathematics (Class 9), Chapter 1: Number Systems",
+  "source": "ncert-mathematics-9-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g9-maths-rational-irrational",
+      "title": {
+        "en": "Rational and irrational numbers",
+        "hi": "परिमेय और अपरिमेय संख्याएँ",
+        "gu": "સંમેય અને અસંમેય સંખ્યાઓ"
+      },
+      "est_minutes": 10,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Tell rational numbers from irrational numbers",
+            "Know what real numbers are",
+            "Place numbers on the number line"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **rational number** can be written as p/q, where p and q are integers and q is not 0. So 3 (= 3/1), −2/5, 0.75 (= 3/4) and 0 are all rational.\n\nA number that **cannot** be written as p/q is **irrational**. √2, √3 and π are irrational."
+            },
+            {
+              "type": "visual",
+              "visual": { "kind": "fraction", "parts": 4, "shaded": 3 },
+              "alt": "A bar cut into 4 equal parts with 3 shaded",
+              "caption": "0.75 = 3/4, so 0.75 is rational."
+            },
+            {
+              "type": "text",
+              "title": "Real numbers",
+              "text": "Rational and irrational numbers together make the **real numbers**. Every real number has exactly one point on the number line, and every point on the line is a real number."
+            },
+            {
+              "type": "example",
+              "problem": "Is √9 rational or irrational? What about √8?",
+              "steps": [
+                "√9 = 3, and 3 = 3/1.",
+                "8 is not a perfect square, so √8 = 2√2, which cannot be written as p/q."
+              ],
+              "answer": "√9 is rational; √8 is irrational."
+            },
+            {
+              "type": "tip",
+              "text": "The square root of a whole number is rational only if the number is a perfect square: √16 = 4 is rational, √15 is not."
+            },
+            {
+              "type": "text",
+              "title": "Mixing them",
+              "text": "The sum of a rational and an irrational number is irrational: 2 + √3 is irrational. But two irrationals can give a rational: √2 × √2 = 2."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "rational number",
+              "meaning": "a number that can be written as p/q with integers p, q and q ≠ 0"
+            },
+            {
+              "term": "irrational number",
+              "meaning": "a real number that cannot be written as p/q"
+            },
+            { "term": "real numbers", "meaning": "all rational and irrational numbers together" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "परिमेय और अपरिमेय संख्याओं में अंतर पहचानना",
+            "जानना कि वास्तविक संख्याएँ क्या हैं",
+            "संख्याओं को संख्या रेखा पर दिखाना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**परिमेय संख्या** को p/q के रूप में लिखा जा सकता है, जहाँ p और q पूर्णांक हैं और q शून्य नहीं है। इसलिए 3 (= 3/1), −2/5, 0.75 (= 3/4) और 0 सभी परिमेय हैं।\n\nजिस संख्या को p/q के रूप में **नहीं** लिखा जा सकता, वह **अपरिमेय** है। √2, √3 और π अपरिमेय हैं।"
+            },
+            {
+              "type": "visual",
+              "visual": { "kind": "fraction", "parts": 4, "shaded": 3 },
+              "alt": "4 बराबर भागों में बँटी पट्टी, जिसके 3 भाग रंगे हैं",
+              "caption": "0.75 = 3/4, इसलिए 0.75 परिमेय है।"
+            },
+            {
+              "type": "text",
+              "title": "वास्तविक संख्याएँ",
+              "text": "परिमेय और अपरिमेय संख्याएँ मिलकर **वास्तविक संख्याएँ** बनाती हैं। हर वास्तविक संख्या का संख्या रेखा पर ठीक एक बिंदु होता है, और रेखा का हर बिंदु एक वास्तविक संख्या है।"
+            },
+            {
+              "type": "example",
+              "problem": "√9 परिमेय है या अपरिमेय? और √8?",
+              "steps": [
+                "√9 = 3, और 3 = 3/1।",
+                "8 पूर्ण वर्ग नहीं है, इसलिए √8 = 2√2, जिसे p/q के रूप में नहीं लिखा जा सकता।"
+              ],
+              "answer": "√9 परिमेय है; √8 अपरिमेय है।"
+            },
+            {
+              "type": "tip",
+              "text": "किसी पूर्ण संख्या का वर्गमूल तभी परिमेय होता है जब वह संख्या पूर्ण वर्ग हो: √16 = 4 परिमेय है, √15 नहीं।"
+            },
+            {
+              "type": "text",
+              "title": "दोनों को मिलाना",
+              "text": "एक परिमेय और एक अपरिमेय संख्या का योग अपरिमेय होता है: 2 + √3 अपरिमेय है। लेकिन दो अपरिमेय संख्याओं से परिमेय संख्या मिल सकती है: √2 × √2 = 2।"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "परिमेय संख्या",
+              "meaning": "वह संख्या जिसे p/q के रूप में लिखा जा सके, जहाँ p, q पूर्णांक हों और q ≠ 0"
+            },
+            { "term": "अपरिमेय संख्या", "meaning": "वह वास्तविक संख्या जिसे p/q के रूप में न लिखा जा सके" },
+            { "term": "वास्तविक संख्याएँ", "meaning": "सभी परिमेय और अपरिमेय संख्याएँ मिलाकर" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "સંમેય અને અસંમેય સંખ્યાઓ વચ્ચેનો તફાવત ઓળખવો",
+            "વાસ્તવિક સંખ્યાઓ શું છે તે જાણવું",
+            "સંખ્યાઓને સંખ્યારેખા પર દર્શાવવી"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**સંમેય સંખ્યા** ને p/q સ્વરૂપે લખી શકાય, જ્યાં p અને q પૂર્ણાંકો છે અને q શૂન્ય નથી. તેથી 3 (= 3/1), −2/5, 0.75 (= 3/4) અને 0 બધી સંમેય છે.\n\nજે સંખ્યાને p/q સ્વરૂપે **ન** લખી શકાય તે **અસંમેય** છે. √2, √3 અને π અસંમેય છે."
+            },
+            {
+              "type": "visual",
+              "visual": { "kind": "fraction", "parts": 4, "shaded": 3 },
+              "alt": "4 સરખા ભાગમાં વહેંચાયેલી પટ્ટી, જેના 3 ભાગ રંગેલા છે",
+              "caption": "0.75 = 3/4, તેથી 0.75 સંમેય છે."
+            },
+            {
+              "type": "text",
+              "title": "વાસ્તવિક સંખ્યાઓ",
+              "text": "સંમેય અને અસંમેય સંખ્યાઓ મળીને **વાસ્તવિક સંખ્યાઓ** બને છે. દરેક વાસ્તવિક સંખ્યાને સંખ્યારેખા પર બરાબર એક બિંદુ હોય છે, અને રેખાનું દરેક બિંદુ એક વાસ્તવિક સંખ્યા છે."
+            },
+            {
+              "type": "example",
+              "problem": "√9 સંમેય છે કે અસંમેય? અને √8?",
+              "steps": [
+                "√9 = 3, અને 3 = 3/1.",
+                "8 પૂર્ણ વર્ગ નથી, તેથી √8 = 2√2, જેને p/q સ્વરૂપે લખી શકાતું નથી."
+              ],
+              "answer": "√9 સંમેય છે; √8 અસંમેય છે."
+            },
+            {
+              "type": "tip",
+              "text": "કોઈ પૂર્ણ સંખ્યાનું વર્ગમૂળ ત્યારે જ સંમેય હોય જ્યારે તે સંખ્યા પૂર્ણ વર્ગ હોય: √16 = 4 સંમેય છે, √15 નથી."
+            },
+            {
+              "type": "text",
+              "title": "બંનેને ભેગી કરવી",
+              "text": "એક સંમેય અને એક અસંમેય સંખ્યાનો સરવાળો અસંમેય હોય છે: 2 + √3 અસંમેય છે. પણ બે અસંમેય સંખ્યાઓથી સંમેય સંખ્યા મળી શકે: √2 × √2 = 2."
+            }
+          ],
+          "key_terms": [
+            { "term": "સંમેય સંખ્યા", "meaning": "જે સંખ્યાને p/q સ્વરૂપે લખી શકાય, જ્યાં p, q પૂર્ણાંક અને q ≠ 0" },
+            { "term": "અસંમેય સંખ્યા", "meaning": "જે વાસ્તવિક સંખ્યાને p/q સ્વરૂપે ન લખી શકાય" },
+            { "term": "વાસ્તવિક સંખ્યાઓ", "meaning": "બધી સંમેય અને અસંમેય સંખ્યાઓ સાથે મળીને" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "which-irrational",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which of these is irrational?",
+              "options": [
+                { "text": "0.5", "correct": false },
+                { "text": "√25", "correct": false },
+                { "text": "√7", "correct": true },
+                { "text": "−4/9", "correct": false }
+              ],
+              "hint": "Which square root is not of a perfect square?",
+              "explanation": "7 is not a perfect square, so √7 cannot be written as p/q. 0.5 = 1/2 and √25 = 5 are rational."
+            },
+            "hi": {
+              "stem": "इनमें से कौन-सी संख्या अपरिमेय है?",
+              "options": [
+                { "text": "0.5", "correct": false },
+                { "text": "√25", "correct": false },
+                { "text": "√7", "correct": true },
+                { "text": "−4/9", "correct": false }
+              ],
+              "hint": "किसका वर्गमूल पूर्ण वर्ग का नहीं है?",
+              "explanation": "7 पूर्ण वर्ग नहीं है, इसलिए √7 को p/q के रूप में नहीं लिखा जा सकता। 0.5 = 1/2 और √25 = 5 परिमेय हैं।"
+            },
+            "gu": {
+              "stem": "આમાંથી કઈ સંખ્યા અસંમેય છે?",
+              "options": [
+                { "text": "0.5", "correct": false },
+                { "text": "√25", "correct": false },
+                { "text": "√7", "correct": true },
+                { "text": "−4/9", "correct": false }
+              ],
+              "hint": "કોનું વર્ગમૂળ પૂર્ણ વર્ગનું નથી?",
+              "explanation": "7 પૂર્ણ વર્ગ નથી, તેથી √7 ને p/q સ્વરૂપે લખી શકાતું નથી. 0.5 = 1/2 અને √25 = 5 સંમેય છે."
+            }
+          }
+        },
+        {
+          "id": "sqrt-36",
+          "type": "fill",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "√36 = ___, so √36 is a rational number.",
+              "answer": "6",
+              "explanation": "6 × 6 = 36, and 6 = 6/1 is rational."
+            },
+            "hi": {
+              "stem": "√36 = ___, इसलिए √36 एक परिमेय संख्या है।",
+              "answer": "6",
+              "explanation": "6 × 6 = 36, और 6 = 6/1 परिमेय है।"
+            },
+            "gu": {
+              "stem": "√36 = ___, તેથી √36 સંમેય સંખ્યા છે.",
+              "answer": "6",
+              "explanation": "6 × 6 = 36, અને 6 = 6/1 સંમેય છે."
+            }
+          }
+        },
+        {
+          "id": "sum-type",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "What kind of number is 5 + √2?",
+              "options": [
+                { "text": "Rational", "correct": false },
+                { "text": "Irrational", "correct": true },
+                { "text": "Not a real number", "correct": false }
+              ],
+              "explanation": "A rational number plus an irrational number is always irrational."
+            },
+            "hi": {
+              "stem": "5 + √2 किस प्रकार की संख्या है?",
+              "options": [
+                { "text": "परिमेय", "correct": false },
+                { "text": "अपरिमेय", "correct": true },
+                { "text": "वास्तविक संख्या नहीं", "correct": false }
+              ],
+              "explanation": "एक परिमेय और एक अपरिमेय संख्या का योग हमेशा अपरिमेय होता है।"
+            },
+            "gu": {
+              "stem": "5 + √2 કયા પ્રકારની સંખ્યા છે?",
+              "options": [
+                { "text": "સંમેય", "correct": false },
+                { "text": "અસંમેય", "correct": true },
+                { "text": "વાસ્તવિક સંખ્યા નથી", "correct": false }
+              ],
+              "explanation": "એક સંમેય અને એક અસંમેય સંખ્યાનો સરવાળો હંમેશાં અસંમેય હોય છે."
+            }
+          }
+        },
+        {
+          "id": "product-root",
+          "type": "mcq",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "√3 × √3 is…",
+              "options": [
+                { "text": "rational", "correct": true },
+                { "text": "irrational", "correct": false }
+              ],
+              "explanation": "√3 × √3 = 3, which is rational. Two irrationals can multiply to a rational."
+            },
+            "hi": {
+              "stem": "√3 × √3 …",
+              "options": [
+                { "text": "परिमेय है", "correct": true },
+                { "text": "अपरिमेय है", "correct": false }
+              ],
+              "explanation": "√3 × √3 = 3, जो परिमेय है। दो अपरिमेय संख्याओं का गुणनफल परिमेय हो सकता है।"
+            },
+            "gu": {
+              "stem": "√3 × √3 …",
+              "options": [
+                { "text": "સંમેય છે", "correct": true },
+                { "text": "અસંમેય છે", "correct": false }
+              ],
+              "explanation": "√3 × √3 = 3, જે સંમેય છે. બે અસંમેય સંખ્યાઓનો ગુણાકાર સંમેય હોઈ શકે."
+            }
+          }
+        },
+        {
+          "id": "as-fraction",
+          "type": "fill",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "Write 0.25 as a fraction in lowest terms: ___",
+              "answer": "1/4",
+              "hint": "0.25 = 25/100.",
+              "explanation": "0.25 = 25/100 = 1/4."
+            },
+            "hi": {
+              "stem": "0.25 को सबसे सरल भिन्न के रूप में लिखो: ___",
+              "answer": "1/4",
+              "hint": "0.25 = 25/100।",
+              "explanation": "0.25 = 25/100 = 1/4।"
+            },
+            "gu": {
+              "stem": "0.25 ને અતિ સંક્ષિપ્ત અપૂર્ણાંક તરીકે લખો: ___",
+              "answer": "1/4",
+              "hint": "0.25 = 25/100.",
+              "explanation": "0.25 = 25/100 = 1/4."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "d2bc82b7a4ac77a8",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "dbef2ee49f688549",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "2023f4c886b388a6",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    },
+    {
+      "slug": "g9-maths-decimal-expansions",
+      "title": { "en": "Decimal expansions", "hi": "दशमलव प्रसार", "gu": "દશાંશ વિસ્તરણ" },
+      "est_minutes": 10,
+      "prerequisites": ["g9-maths-rational-irrational"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Find the decimal expansion of a fraction",
+            "Tell terminating from recurring decimals",
+            "Write a recurring decimal as p/q"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Divide p by q to get the decimal form of p/q. Two things can happen:\n\n1. The division ends: 3/8 = 0.375. This is a **terminating** decimal.\n2. The digits repeat for ever: 1/3 = 0.333… and 2/11 = 0.1818… These are **non-terminating recurring** decimals. We write 0.3̄ or 0.18̄ with a bar over the repeating block."
+            },
+            {
+              "type": "text",
+              "title": "Irrational numbers",
+              "text": "Every rational number has a terminating or a recurring expansion. An **irrational** number has an expansion that never ends and never repeats: √2 = 1.41421356… and π = 3.14159265…"
+            },
+            {
+              "type": "example",
+              "title": "Recurring decimal to p/q",
+              "problem": "Write 0.777… as a fraction.",
+              "steps": [
+                "Let x = 0.777…",
+                "Then 10x = 7.777…",
+                "Subtract: 10x − x = 7, so 9x = 7.",
+                "x = 7/9."
+              ],
+              "answer": "0.777… = 7/9"
+            },
+            {
+              "type": "tip",
+              "text": "A fraction in lowest terms terminates only when its denominator has no prime factors other than 2 and 5. 7/20 terminates (20 = 2 × 2 × 5); 1/6 does not (6 has the factor 3)."
+            },
+            {
+              "type": "activity",
+              "title": "Repeating sevens",
+              "text": "With a calculator, find 1/7, 2/7 and 3/7. Which six digits keep repeating? Do you see the same digits in each?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "terminating decimal",
+              "meaning": "a decimal that ends after some digits, like 0.375"
+            },
+            {
+              "term": "recurring decimal",
+              "meaning": "a decimal in which a block of digits repeats for ever, like 0.1818…"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "किसी भिन्न का दशमलव प्रसार निकालना",
+            "सांत और आवर्ती दशमलव में अंतर पहचानना",
+            "आवर्ती दशमलव को p/q के रूप में लिखना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "p/q का दशमलव रूप पाने के लिए p को q से भाग दो। दो चीज़ें हो सकती हैं:\n\n1. भाग ख़त्म हो जाता है: 3/8 = 0.375। यह **सांत** दशमलव है।\n2. अंक हमेशा दोहराते रहते हैं: 1/3 = 0.333… और 2/11 = 0.1818… ये **असांत आवर्ती** दशमलव हैं। दोहराने वाले भाग पर रेखा लगाकर हम 0.3̄ या 0.18̄ लिखते हैं।"
+            },
+            {
+              "type": "text",
+              "title": "अपरिमेय संख्याएँ",
+              "text": "हर परिमेय संख्या का प्रसार सांत या आवर्ती होता है। **अपरिमेय** संख्या का प्रसार न कभी ख़त्म होता है, न दोहराता है: √2 = 1.41421356… और π = 3.14159265…"
+            },
+            {
+              "type": "example",
+              "title": "आवर्ती दशमलव से p/q",
+              "problem": "0.777… को भिन्न के रूप में लिखो।",
+              "steps": [
+                "मान लो x = 0.777…",
+                "तब 10x = 7.777…",
+                "घटाओ: 10x − x = 7, इसलिए 9x = 7।",
+                "x = 7/9।"
+              ],
+              "answer": "0.777… = 7/9"
+            },
+            {
+              "type": "tip",
+              "text": "सबसे सरल रूप वाली भिन्न तभी सांत होती है जब उसके हर में 2 और 5 के अलावा कोई अभाज्य गुणनखंड न हो। 7/20 सांत है (20 = 2 × 2 × 5); 1/6 नहीं (6 में गुणनखंड 3 है)।"
+            },
+            {
+              "type": "activity",
+              "title": "सात का खेल",
+              "text": "कैलकुलेटर से 1/7, 2/7 और 3/7 निकालो। कौन-से छह अंक बार-बार आते हैं? क्या हर बार वही अंक दिखते हैं?"
+            }
+          ],
+          "key_terms": [
+            { "term": "सांत दशमलव", "meaning": "वह दशमलव जो कुछ अंकों के बाद ख़त्म हो जाए, जैसे 0.375" },
+            {
+              "term": "आवर्ती दशमलव",
+              "meaning": "वह दशमलव जिसमें अंकों का एक समूह हमेशा दोहराता रहे, जैसे 0.1818…"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "અપૂર્ણાંકનું દશાંશ વિસ્તરણ શોધવું",
+            "સાંત અને આવૃત્ત દશાંશ વચ્ચે તફાવત ઓળખવો",
+            "આવૃત્ત દશાંશને p/q સ્વરૂપે લખવો"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "p/q નું દશાંશ સ્વરૂપ મેળવવા p ને q વડે ભાગો. બે વસ્તુ થઈ શકે:\n\n1. ભાગાકાર પૂરો થાય: 3/8 = 0.375. આ **સાંત** દશાંશ છે.\n2. અંકો હંમેશાં પુનરાવર્તિત થાય: 1/3 = 0.333… અને 2/11 = 0.1818… આ **અનંત આવૃત્ત** દશાંશ છે. પુનરાવર્તિત ભાગ પર રેખા મૂકીને આપણે 0.3̄ કે 0.18̄ લખીએ છીએ."
+            },
+            {
+              "type": "text",
+              "title": "અસંમેય સંખ્યાઓ",
+              "text": "દરેક સંમેય સંખ્યાનું વિસ્તરણ સાંત અથવા આવૃત્ત હોય છે. **અસંમેય** સંખ્યાનું વિસ્તરણ ક્યારેય પૂરું થતું નથી અને પુનરાવર્તિત પણ થતું નથી: √2 = 1.41421356… અને π = 3.14159265…"
+            },
+            {
+              "type": "example",
+              "title": "આવૃત્ત દશાંશથી p/q",
+              "problem": "0.777… ને અપૂર્ણાંક તરીકે લખો.",
+              "steps": [
+                "ધારો કે x = 0.777…",
+                "તો 10x = 7.777…",
+                "બાદ કરો: 10x − x = 7, તેથી 9x = 7.",
+                "x = 7/9."
+              ],
+              "answer": "0.777… = 7/9"
+            },
+            {
+              "type": "tip",
+              "text": "અતિ સંક્ષિપ્ત અપૂર્ણાંક ત્યારે જ સાંત હોય જ્યારે તેના છેદમાં 2 અને 5 સિવાય કોઈ અવિભાજ્ય અવયવ ન હોય. 7/20 સાંત છે (20 = 2 × 2 × 5); 1/6 નથી (6 માં અવયવ 3 છે)."
+            },
+            {
+              "type": "activity",
+              "title": "સાતની રમત",
+              "text": "કેલ્ક્યુલેટરથી 1/7, 2/7 અને 3/7 શોધો. કયા છ અંકો વારંવાર આવે છે? શું દરેકમાં એ જ અંકો દેખાય છે?"
+            }
+          ],
+          "key_terms": [
+            { "term": "સાંત દશાંશ", "meaning": "જે દશાંશ થોડા અંકો પછી પૂરો થાય, જેમ કે 0.375" },
+            {
+              "term": "આવૃત્ત દશાંશ",
+              "meaning": "જે દશાંશમાં અંકોનો એક સમૂહ હંમેશાં પુનરાવર્તિત થાય, જેમ કે 0.1818…"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "three-eighths",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "3/8 written as a decimal is ___",
+              "answer": "0.375",
+              "hint": "Divide 3 by 8.",
+              "explanation": "3 ÷ 8 = 0.375. The division ends, so it terminates."
+            },
+            "hi": {
+              "stem": "3/8 दशमलव में ___ है",
+              "answer": "0.375",
+              "hint": "3 को 8 से भाग दो।",
+              "explanation": "3 ÷ 8 = 0.375। भाग ख़त्म हो जाता है, इसलिए यह सांत है।"
+            },
+            "gu": {
+              "stem": "3/8 દશાંશમાં ___ છે",
+              "answer": "0.375",
+              "hint": "3 ને 8 વડે ભાગો.",
+              "explanation": "3 ÷ 8 = 0.375. ભાગાકાર પૂરો થાય છે, તેથી તે સાંત છે."
+            }
+          }
+        },
+        {
+          "id": "which-terminates",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which fraction has a terminating decimal expansion?",
+              "options": [
+                { "text": "1/3", "correct": false },
+                { "text": "1/6", "correct": false },
+                { "text": "2/9", "correct": false },
+                { "text": "7/20", "correct": true }
+              ],
+              "hint": "Look at the prime factors of the denominator.",
+              "explanation": "20 = 2 × 2 × 5 has only the factors 2 and 5, so 7/20 = 0.35 terminates. The others have the factor 3."
+            },
+            "hi": {
+              "stem": "किस भिन्न का दशमलव प्रसार सांत है?",
+              "options": [
+                { "text": "1/3", "correct": false },
+                { "text": "1/6", "correct": false },
+                { "text": "2/9", "correct": false },
+                { "text": "7/20", "correct": true }
+              ],
+              "hint": "हर के अभाज्य गुणनखंड देखो।",
+              "explanation": "20 = 2 × 2 × 5 में केवल 2 और 5 गुणनखंड हैं, इसलिए 7/20 = 0.35 सांत है। बाक़ी में गुणनखंड 3 है।"
+            },
+            "gu": {
+              "stem": "કયા અપૂર્ણાંકનું દશાંશ વિસ્તરણ સાંત છે?",
+              "options": [
+                { "text": "1/3", "correct": false },
+                { "text": "1/6", "correct": false },
+                { "text": "2/9", "correct": false },
+                { "text": "7/20", "correct": true }
+              ],
+              "hint": "છેદના અવિભાજ્ય અવયવો જુઓ.",
+              "explanation": "20 = 2 × 2 × 5 માં ફક્ત 2 અને 5 અવયવો છે, તેથી 7/20 = 0.35 સાંત છે. બાકીનામાં અવયવ 3 છે."
+            }
+          }
+        },
+        {
+          "id": "recurring-to-fraction",
+          "type": "fill",
+          "difficulty": 0.6,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "0.555… = 5/___",
+              "answer": "9",
+              "hint": "Let x = 0.555… and find 10x − x.",
+              "explanation": "10x − x = 5, so 9x = 5 and x = 5/9."
+            },
+            "hi": {
+              "stem": "0.555… = 5/___",
+              "answer": "9",
+              "hint": "मान लो x = 0.555… और 10x − x निकालो।",
+              "explanation": "10x − x = 5, इसलिए 9x = 5 और x = 5/9।"
+            },
+            "gu": {
+              "stem": "0.555… = 5/___",
+              "answer": "9",
+              "hint": "ધારો કે x = 0.555… અને 10x − x શોધો.",
+              "explanation": "10x − x = 5, તેથી 9x = 5 અને x = 5/9."
+            }
+          }
+        },
+        {
+          "id": "pi-expansion",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "The decimal expansion of π is…",
+              "options": [
+                { "text": "terminating", "correct": false },
+                { "text": "non-terminating recurring", "correct": false },
+                { "text": "non-terminating non-recurring", "correct": true }
+              ],
+              "explanation": "π is irrational, so its digits never end and never repeat in a block."
+            },
+            "hi": {
+              "stem": "π का दशमलव प्रसार…",
+              "options": [
+                { "text": "सांत है", "correct": false },
+                { "text": "असांत आवर्ती है", "correct": false },
+                { "text": "असांत अनावर्ती है", "correct": true }
+              ],
+              "explanation": "π अपरिमेय है, इसलिए इसके अंक न ख़त्म होते हैं, न किसी समूह में दोहराते हैं।"
+            },
+            "gu": {
+              "stem": "π નું દશાંશ વિસ્તરણ…",
+              "options": [
+                { "text": "સાંત છે", "correct": false },
+                { "text": "અનંત આવૃત્ત છે", "correct": false },
+                { "text": "અનંત અનાવૃત્ત છે", "correct": true }
+              ],
+              "explanation": "π અસંમેય છે, તેથી તેના અંકો ક્યારેય પૂરા થતા નથી અને કોઈ સમૂહમાં પુનરાવર્તિત થતા નથી."
+            }
+          }
+        },
+        {
+          "id": "one-eleventh",
+          "type": "fill",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "1/11 = 0.0909… The repeating block is ___",
+              "answer": "09",
+              "explanation": "1 ÷ 11 = 0.090909…, so the block 09 repeats."
+            },
+            "hi": {
+              "stem": "1/11 = 0.0909… दोहराने वाला समूह ___ है",
+              "answer": "09",
+              "explanation": "1 ÷ 11 = 0.090909…, इसलिए समूह 09 दोहराता है।"
+            },
+            "gu": {
+              "stem": "1/11 = 0.0909… પુનરાવર્તિત સમૂહ ___ છે",
+              "answer": "09",
+              "explanation": "1 ÷ 11 = 0.090909…, તેથી સમૂહ 09 પુનરાવર્તિત થાય છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "a59642ff9c0e3a18",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "c7b9e339df91f354",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "edab0da119efa6cd",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    }
+  ]
+}

@@ -24,6 +24,9 @@ function bearer(request: Request) {
 
 const noStore = { "cache-control": "no-store" };
 
+// The provider gives up after 28 s (two hedged models); leave room for auth, retrieval and saving.
+export const maxDuration = 60;
+
 export async function POST(request: Request) {
   if (!burst.allow(clientKey(request))) {
     return Response.json(

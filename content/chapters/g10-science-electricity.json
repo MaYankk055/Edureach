@@ -1,0 +1,680 @@
+{
+  "key": "g10-science-electricity",
+  "board": "CBSE",
+  "grade": 10,
+  "subject": "science",
+  "number": 1,
+  "title": { "en": "Electricity", "hi": "विद्युत", "gu": "વિદ્યુત" },
+  "ncert_ref": "Science (Class 10), Chapter: Electricity",
+  "source": "ncert-science-9-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g10-science-ohms-law",
+      "title": {
+        "en": "Current, potential difference and Ohm's law",
+        "hi": "धारा, विभवांतर और ओम का नियम",
+        "gu": "પ્રવાહ, વિદ્યુતસ્થિતિમાનનો તફાવત અને ઓહ્મનો નિયમ"
+      },
+      "est_minutes": 12,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Define electric current and potential difference",
+            "Use Ohm's law, V = IR",
+            "Know the units ampere, volt and ohm"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Electric current** is the rate at which charge flows: I = Q ÷ t. Its unit is the **ampere** (A). A current of 1 A means 1 coulomb of charge passes a point every second. It is measured with an **ammeter**, joined in series."
+            },
+            {
+              "type": "text",
+              "title": "Potential difference",
+              "text": "Charge flows only when there is a **potential difference** (V) between two points, just as water flows only from a higher level to a lower one. A cell provides it. Its unit is the **volt** (V), measured with a **voltmeter** joined in parallel."
+            },
+            {
+              "type": "text",
+              "title": "Ohm's law",
+              "text": "For a metal wire at a steady temperature, the current is proportional to the potential difference:\n\n**V = I × R**\n\nR is the **resistance** of the wire, measured in **ohms** (Ω). This is **Ohm's law**."
+            },
+            {
+              "type": "example",
+              "problem": "A bulb has a resistance of 20 Ω and is connected to a 6 V battery. What current flows?",
+              "steps": ["V = IR, so I = V ÷ R.", "I = 6 V ÷ 20 Ω."],
+              "answer": "I = 0.3 A"
+            },
+            {
+              "type": "tip",
+              "text": "Cover the quantity you want in the triangle V over I × R: cover V to get I × R, cover I to get V ÷ R, cover R to get V ÷ I."
+            },
+            {
+              "type": "text",
+              "title": "What resistance depends on",
+              "text": "Resistance depends on the wire: a longer wire has more resistance, a thicker wire has less, and the material matters. Copper and aluminium have low resistance, which is why they are used for electrical wires."
+            }
+          ],
+          "key_terms": [
+            { "term": "electric current", "meaning": "the rate of flow of charge, in amperes (A)" },
+            {
+              "term": "potential difference",
+              "meaning": "the work done to move a unit charge between two points, in volts (V)"
+            },
+            { "term": "resistance", "meaning": "how much a conductor opposes current, in ohms (Ω)" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "विद्युत धारा और विभवांतर की परिभाषा जानना",
+            "ओम का नियम V = IR लगाना",
+            "मात्रक ऐम्पियर, वोल्ट और ओम जानना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**विद्युत धारा** आवेश के बहने की दर है: I = Q ÷ t। इसका मात्रक **ऐम्पियर** (A) है। 1 A धारा का अर्थ है कि किसी बिंदु से हर सेकंड 1 कूलॉम आवेश गुज़रता है। इसे **ऐमीटर** से मापते हैं, जो श्रेणी में जोड़ा जाता है।"
+            },
+            {
+              "type": "text",
+              "title": "विभवांतर",
+              "text": "आवेश तभी बहता है जब दो बिंदुओं के बीच **विभवांतर** (V) हो, जैसे पानी केवल ऊँचे स्तर से नीचे स्तर की ओर बहता है। सेल यह विभवांतर देता है। इसका मात्रक **वोल्ट** (V) है, जिसे समांतर में जुड़े **वोल्टमीटर** से मापते हैं।"
+            },
+            {
+              "type": "text",
+              "title": "ओम का नियम",
+              "text": "स्थिर ताप पर धातु के तार में धारा विभवांतर के समानुपाती होती है:\n\n**V = I × R**\n\nR तार का **प्रतिरोध** है, जिसे **ओम** (Ω) में मापते हैं। यही **ओम का नियम** है।"
+            },
+            {
+              "type": "example",
+              "problem": "एक बल्ब का प्रतिरोध 20 Ω है और वह 6 V की बैटरी से जुड़ा है। कितनी धारा बहेगी?",
+              "steps": ["V = IR, इसलिए I = V ÷ R।", "I = 6 V ÷ 20 Ω।"],
+              "answer": "I = 0.3 A"
+            },
+            {
+              "type": "tip",
+              "text": "त्रिभुज में ऊपर V और नीचे I × R लिखो। जो राशि चाहिए उसे ढको: V ढकने पर I × R, I ढकने पर V ÷ R, R ढकने पर V ÷ I।"
+            },
+            {
+              "type": "text",
+              "title": "प्रतिरोध किन बातों पर निर्भर है",
+              "text": "प्रतिरोध तार पर निर्भर करता है: लंबे तार का प्रतिरोध अधिक होता है, मोटे तार का कम, और पदार्थ से भी फ़र्क पड़ता है। ताँबे और ऐलुमिनियम का प्रतिरोध कम होता है, इसलिए बिजली के तार इन्हीं से बनते हैं।"
+            }
+          ],
+          "key_terms": [
+            { "term": "विद्युत धारा", "meaning": "आवेश के बहने की दर, ऐम्पियर (A) में" },
+            {
+              "term": "विभवांतर",
+              "meaning": "दो बिंदुओं के बीच एकांक आवेश को ले जाने में किया गया कार्य, वोल्ट (V) में"
+            },
+            { "term": "प्रतिरोध", "meaning": "चालक धारा का कितना विरोध करता है, ओम (Ω) में" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "વિદ્યુતપ્રવાહ અને વિદ્યુતસ્થિતિમાનના તફાવતની વ્યાખ્યા જાણવી",
+            "ઓહ્મનો નિયમ V = IR વાપરવો",
+            "એકમ ઍમ્પિયર, વોલ્ટ અને ઓહ્મ જાણવા"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**વિદ્યુતપ્રવાહ** એ વિદ્યુતભાર વહેવાનો દર છે: I = Q ÷ t. તેનો એકમ **ઍમ્પિયર** (A) છે. 1 A પ્રવાહનો અર્થ છે કે કોઈ બિંદુ પાસેથી દર સેકન્ડે 1 કુલંબ વિદ્યુતભાર પસાર થાય છે. તેને **એમીટર** વડે માપવામાં આવે છે, જે શ્રેણીમાં જોડાય છે."
+            },
+            {
+              "type": "text",
+              "title": "વિદ્યુતસ્થિતિમાનનો તફાવત",
+              "text": "વિદ્યુતભાર ત્યારે જ વહે છે જ્યારે બે બિંદુઓ વચ્ચે **વિદ્યુતસ્થિતિમાનનો તફાવત** (V) હોય, જેમ પાણી ફક્ત ઊંચા સ્તરથી નીચા સ્તર તરફ વહે છે. કોષ આ તફાવત આપે છે. તેનો એકમ **વોલ્ટ** (V) છે, જેને સમાંતરમાં જોડેલા **વોલ્ટમીટર** વડે મપાય છે."
+            },
+            {
+              "type": "text",
+              "title": "ઓહ્મનો નિયમ",
+              "text": "સ્થિર તાપમાને ધાતુના તારમાં પ્રવાહ વિદ્યુતસ્થિતિમાનના તફાવતના સમપ્રમાણમાં હોય છે:\n\n**V = I × R**\n\nR એ તારનો **અવરોધ** છે, જેને **ઓહ્મ** (Ω) માં મપાય છે. આ જ **ઓહ્મનો નિયમ** છે."
+            },
+            {
+              "type": "example",
+              "problem": "એક બલ્બનો અવરોધ 20 Ω છે અને તે 6 V ની બૅટરી સાથે જોડાયેલો છે. કેટલો પ્રવાહ વહેશે?",
+              "steps": ["V = IR, તેથી I = V ÷ R.", "I = 6 V ÷ 20 Ω."],
+              "answer": "I = 0.3 A"
+            },
+            {
+              "type": "tip",
+              "text": "ત્રિકોણમાં ઉપર V અને નીચે I × R લખો. જે રાશિ જોઈએ તેને ઢાંકો: V ઢાંકતાં I × R, I ઢાંકતાં V ÷ R, R ઢાંકતાં V ÷ I."
+            },
+            {
+              "type": "text",
+              "title": "અવરોધ શેના પર આધાર રાખે છે",
+              "text": "અવરોધ તાર પર આધાર રાખે છે: લાંબા તારનો અવરોધ વધુ હોય, જાડા તારનો ઓછો, અને પદાર્થથી પણ ફરક પડે છે. તાંબા અને ઍલ્યુમિનિયમનો અવરોધ ઓછો હોય છે, તેથી વીજળીના તાર તેમાંથી બને છે."
+            }
+          ],
+          "key_terms": [
+            { "term": "વિદ્યુતપ્રવાહ", "meaning": "વિદ્યુતભાર વહેવાનો દર, ઍમ્પિયર (A) માં" },
+            {
+              "term": "વિદ્યુતસ્થિતિમાનનો તફાવત",
+              "meaning": "બે બિંદુઓ વચ્ચે એકમ વિદ્યુતભારને લઈ જવામાં થતું કાર્ય, વોલ્ટ (V) માં"
+            },
+            { "term": "અવરોધ", "meaning": "વાહક પ્રવાહનો કેટલો વિરોધ કરે છે, ઓહ્મ (Ω) માં" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "find-current",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A 12 V battery is connected to a 4 Ω resistor. The current is ___ A.",
+              "answer": "3",
+              "hint": "I = V ÷ R",
+              "explanation": "I = 12 ÷ 4 = 3 A."
+            },
+            "hi": {
+              "stem": "12 V की बैटरी 4 Ω के प्रतिरोधक से जुड़ी है। धारा ___ A है।",
+              "answer": "3",
+              "hint": "I = V ÷ R",
+              "explanation": "I = 12 ÷ 4 = 3 A।"
+            },
+            "gu": {
+              "stem": "12 V ની બૅટરી 4 Ω ના અવરોધક સાથે જોડાયેલી છે. પ્રવાહ ___ A છે.",
+              "answer": "3",
+              "hint": "I = V ÷ R",
+              "explanation": "I = 12 ÷ 4 = 3 A."
+            }
+          }
+        },
+        {
+          "id": "find-resistance",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A current of 0.5 A flows through a wire when 10 V is applied. Its resistance is ___ Ω.",
+              "answer": "20",
+              "hint": "R = V ÷ I",
+              "explanation": "R = 10 ÷ 0.5 = 20 Ω."
+            },
+            "hi": {
+              "stem": "10 V लगाने पर एक तार में 0.5 A धारा बहती है। उसका प्रतिरोध ___ Ω है।",
+              "answer": "20",
+              "hint": "R = V ÷ I",
+              "explanation": "R = 10 ÷ 0.5 = 20 Ω।"
+            },
+            "gu": {
+              "stem": "10 V લગાડતાં એક તારમાં 0.5 A પ્રવાહ વહે છે. તેનો અવરોધ ___ Ω છે.",
+              "answer": "20",
+              "hint": "R = V ÷ I",
+              "explanation": "R = 10 ÷ 0.5 = 20 Ω."
+            }
+          }
+        },
+        {
+          "id": "ammeter",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "How is an ammeter connected in a circuit?",
+              "options": [
+                { "text": "In series", "correct": true },
+                { "text": "In parallel", "correct": false },
+                { "text": "Either way", "correct": false }
+              ],
+              "explanation": "An ammeter measures the current through a part of the circuit, so all of that current must pass through it: it goes in series."
+            },
+            "hi": {
+              "stem": "ऐमीटर को परिपथ में कैसे जोड़ते हैं?",
+              "options": [
+                { "text": "श्रेणी में", "correct": true },
+                { "text": "समांतर में", "correct": false },
+                { "text": "किसी भी तरह", "correct": false }
+              ],
+              "explanation": "ऐमीटर परिपथ के किसी भाग से बहने वाली धारा मापता है, इसलिए पूरी धारा उससे गुज़रनी चाहिए: वह श्रेणी में जुड़ता है।"
+            },
+            "gu": {
+              "stem": "એમીટરને પરિપથમાં કેવી રીતે જોડાય છે?",
+              "options": [
+                { "text": "શ્રેણીમાં", "correct": true },
+                { "text": "સમાંતરમાં", "correct": false },
+                { "text": "કોઈ પણ રીતે", "correct": false }
+              ],
+              "explanation": "એમીટર પરિપથના કોઈ ભાગમાંથી વહેતો પ્રવાહ માપે છે, તેથી બધો પ્રવાહ તેમાંથી પસાર થવો જોઈએ: તે શ્રેણીમાં જોડાય છે."
+            }
+          }
+        },
+        {
+          "id": "resistance-unit",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "body": {
+            "en": {
+              "stem": "The SI unit of resistance is the…",
+              "options": [
+                { "text": "volt", "correct": false },
+                { "text": "ampere", "correct": false },
+                { "text": "ohm", "correct": true },
+                { "text": "coulomb", "correct": false }
+              ],
+              "explanation": "Resistance is measured in ohms (Ω)."
+            },
+            "hi": {
+              "stem": "प्रतिरोध का SI मात्रक है…",
+              "options": [
+                { "text": "वोल्ट", "correct": false },
+                { "text": "ऐम्पियर", "correct": false },
+                { "text": "ओम", "correct": true },
+                { "text": "कूलॉम", "correct": false }
+              ],
+              "explanation": "प्रतिरोध ओम (Ω) में मापा जाता है।"
+            },
+            "gu": {
+              "stem": "અવરોધનો SI એકમ છે…",
+              "options": [
+                { "text": "વોલ્ટ", "correct": false },
+                { "text": "ઍમ્પિયર", "correct": false },
+                { "text": "ઓહ્મ", "correct": true },
+                { "text": "કુલંબ", "correct": false }
+              ],
+              "explanation": "અવરોધ ઓહ્મ (Ω) માં મપાય છે."
+            }
+          }
+        },
+        {
+          "id": "longer-wire",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "If a wire is replaced by a longer wire of the same material and thickness, its resistance…",
+              "options": [
+                { "text": "decreases", "correct": false },
+                { "text": "increases", "correct": true },
+                { "text": "stays the same", "correct": false }
+              ],
+              "explanation": "Resistance is proportional to length, so a longer wire has more resistance."
+            },
+            "hi": {
+              "stem": "अगर किसी तार को उसी पदार्थ और मोटाई के लंबे तार से बदलें, तो प्रतिरोध…",
+              "options": [
+                { "text": "घटता है", "correct": false },
+                { "text": "बढ़ता है", "correct": true },
+                { "text": "वही रहता है", "correct": false }
+              ],
+              "explanation": "प्रतिरोध लंबाई के समानुपाती होता है, इसलिए लंबे तार का प्रतिरोध अधिक होता है।"
+            },
+            "gu": {
+              "stem": "જો કોઈ તારને એ જ પદાર્થ અને જાડાઈના લાંબા તાર વડે બદલીએ, તો અવરોધ…",
+              "options": [
+                { "text": "ઘટે છે", "correct": false },
+                { "text": "વધે છે", "correct": true },
+                { "text": "એ જ રહે છે", "correct": false }
+              ],
+              "explanation": "અવરોધ લંબાઈના સમપ્રમાણમાં હોય છે, તેથી લાંબા તારનો અવરોધ વધુ હોય છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "2dcc2140b9a626b8",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "927f708b48d29876",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "004a8db2b01c56fb",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    },
+    {
+      "slug": "g10-science-series-parallel",
+      "title": {
+        "en": "Resistors in series and parallel",
+        "hi": "श्रेणी और समांतर क्रम में प्रतिरोधक",
+        "gu": "શ્રેણી અને સમાંતર જોડાણમાં અવરોધકો"
+      },
+      "est_minutes": 12,
+      "prerequisites": ["g10-science-ohms-law"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Find the total resistance in series",
+            "Find the total resistance in parallel",
+            "Explain why homes use parallel wiring"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "In **series**, resistors are joined end to end, so the same current flows through each. The total resistance is the sum:\n\n**Rₛ = R₁ + R₂ + R₃**\n\nThe total is always more than the largest resistor."
+            },
+            {
+              "type": "text",
+              "title": "Parallel",
+              "text": "In **parallel**, each resistor is joined across the same two points, so each gets the same potential difference. The total resistance follows\n\n**1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃**\n\nThe total is always less than the smallest resistor."
+            },
+            {
+              "type": "example",
+              "problem": "Find the total resistance of 6 Ω and 3 Ω (a) in series, (b) in parallel.",
+              "steps": [
+                "(a) Rₛ = 6 + 3 = 9 Ω.",
+                "(b) 1/Rₚ = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2.",
+                "So Rₚ = 2 Ω."
+              ],
+              "answer": "9 Ω in series, 2 Ω in parallel"
+            },
+            {
+              "type": "text",
+              "title": "Wiring at home",
+              "text": "Homes are wired in **parallel**. Each appliance gets the full mains voltage, each can be switched on or off by itself, and if one bulb fuses the others keep working. In a series string, one broken bulb would switch off all of them."
+            },
+            {
+              "type": "tip",
+              "text": "Quick check for two resistors in parallel: Rₚ = (R₁ × R₂) ÷ (R₁ + R₂). For 6 Ω and 3 Ω: 18 ÷ 9 = 2 Ω."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "series",
+              "meaning": "joined end to end, so the same current flows through each part"
+            },
+            {
+              "term": "parallel",
+              "meaning": "joined across the same two points, so each part has the same potential difference"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "श्रेणी क्रम में कुल प्रतिरोध निकालना",
+            "समांतर क्रम में कुल प्रतिरोध निकालना",
+            "समझाना कि घरों में समांतर वायरिंग क्यों होती है"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**श्रेणी क्रम** में प्रतिरोधक एक के बाद एक जुड़े होते हैं, इसलिए हर एक से वही धारा बहती है। कुल प्रतिरोध योग होता है:\n\n**Rₛ = R₁ + R₂ + R₃**\n\nकुल प्रतिरोध हमेशा सबसे बड़े प्रतिरोधक से अधिक होता है।"
+            },
+            {
+              "type": "text",
+              "title": "समांतर क्रम",
+              "text": "**समांतर क्रम** में हर प्रतिरोधक उन्हीं दो बिंदुओं के बीच जुड़ा होता है, इसलिए हर एक पर वही विभवांतर होता है। कुल प्रतिरोध का नियम है\n\n**1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃**\n\nकुल प्रतिरोध हमेशा सबसे छोटे प्रतिरोधक से कम होता है।"
+            },
+            {
+              "type": "example",
+              "problem": "6 Ω और 3 Ω का कुल प्रतिरोध निकालो (क) श्रेणी में, (ख) समांतर में।",
+              "steps": [
+                "(क) Rₛ = 6 + 3 = 9 Ω।",
+                "(ख) 1/Rₚ = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2।",
+                "इसलिए Rₚ = 2 Ω।"
+              ],
+              "answer": "श्रेणी में 9 Ω, समांतर में 2 Ω"
+            },
+            {
+              "type": "text",
+              "title": "घर की वायरिंग",
+              "text": "घरों की वायरिंग **समांतर** होती है। हर उपकरण को पूरा मेन वोल्टेज मिलता है, हर एक को अलग से चालू या बंद किया जा सकता है, और अगर एक बल्ब फ़्यूज़ हो जाए तो बाक़ी चलते रहते हैं। श्रेणी वाली लड़ी में एक बल्ब ख़राब होने पर सभी बंद हो जाते।"
+            },
+            {
+              "type": "tip",
+              "text": "समांतर में दो प्रतिरोधकों के लिए जल्दी जाँच: Rₚ = (R₁ × R₂) ÷ (R₁ + R₂)। 6 Ω और 3 Ω के लिए: 18 ÷ 9 = 2 Ω।"
+            }
+          ],
+          "key_terms": [
+            { "term": "श्रेणी क्रम", "meaning": "एक के बाद एक जुड़े, इसलिए हर भाग से वही धारा बहती है" },
+            {
+              "term": "समांतर क्रम",
+              "meaning": "उन्हीं दो बिंदुओं के बीच जुड़े, इसलिए हर भाग पर वही विभवांतर होता है"
+            }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "શ્રેણી જોડાણમાં કુલ અવરોધ શોધવો",
+            "સમાંતર જોડાણમાં કુલ અવરોધ શોધવો",
+            "સમજાવવું કે ઘરોમાં સમાંતર વાયરિંગ કેમ હોય છે"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**શ્રેણી જોડાણ** માં અવરોધકો એક પછી એક જોડાયેલા હોય છે, તેથી દરેકમાંથી એ જ પ્રવાહ વહે છે. કુલ અવરોધ સરવાળો હોય છે:\n\n**Rₛ = R₁ + R₂ + R₃**\n\nકુલ અવરોધ હંમેશાં સૌથી મોટા અવરોધક કરતાં વધુ હોય છે."
+            },
+            {
+              "type": "text",
+              "title": "સમાંતર જોડાણ",
+              "text": "**સમાંતર જોડાણ** માં દરેક અવરોધક એ જ બે બિંદુઓ વચ્ચે જોડાયેલો હોય છે, તેથી દરેક પર એ જ વિદ્યુતસ્થિતિમાનનો તફાવત હોય છે. કુલ અવરોધનો નિયમ છે\n\n**1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃**\n\nકુલ અવરોધ હંમેશાં સૌથી નાના અવરોધક કરતાં ઓછો હોય છે."
+            },
+            {
+              "type": "example",
+              "problem": "6 Ω અને 3 Ω નો કુલ અવરોધ શોધો (અ) શ્રેણીમાં, (બ) સમાંતરમાં.",
+              "steps": [
+                "(અ) Rₛ = 6 + 3 = 9 Ω.",
+                "(બ) 1/Rₚ = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2.",
+                "તેથી Rₚ = 2 Ω."
+              ],
+              "answer": "શ્રેણીમાં 9 Ω, સમાંતરમાં 2 Ω"
+            },
+            {
+              "type": "text",
+              "title": "ઘરનું વાયરિંગ",
+              "text": "ઘરોનું વાયરિંગ **સમાંતર** હોય છે. દરેક ઉપકરણને પૂરો મેઇન વોલ્ટેજ મળે છે, દરેકને અલગથી ચાલુ કે બંધ કરી શકાય છે, અને જો એક બલ્બ ઊડી જાય તો બાકીના ચાલુ રહે છે. શ્રેણીવાળી હારમાં એક બલ્બ બગડે તો બધા બંધ થઈ જાય."
+            },
+            {
+              "type": "tip",
+              "text": "સમાંતરમાં બે અવરોધકો માટે ઝડપી ચકાસણી: Rₚ = (R₁ × R₂) ÷ (R₁ + R₂). 6 Ω અને 3 Ω માટે: 18 ÷ 9 = 2 Ω."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "શ્રેણી જોડાણ",
+              "meaning": "એક પછી એક જોડાયેલા, તેથી દરેક ભાગમાંથી એ જ પ્રવાહ વહે છે"
+            },
+            {
+              "term": "સમાંતર જોડાણ",
+              "meaning": "એ જ બે બિંદુઓ વચ્ચે જોડાયેલા, તેથી દરેક ભાગ પર એ જ વિદ્યુતસ્થિતિમાનનો તફાવત હોય છે"
+            }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "series-sum",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Resistors of 2 Ω, 3 Ω and 5 Ω are joined in series. The total resistance is ___ Ω.",
+              "answer": "10",
+              "hint": "In series, add them.",
+              "explanation": "2 + 3 + 5 = 10 Ω."
+            },
+            "hi": {
+              "stem": "2 Ω, 3 Ω और 5 Ω के प्रतिरोधक श्रेणी में जुड़े हैं। कुल प्रतिरोध ___ Ω है।",
+              "answer": "10",
+              "hint": "श्रेणी में इन्हें जोड़ो।",
+              "explanation": "2 + 3 + 5 = 10 Ω।"
+            },
+            "gu": {
+              "stem": "2 Ω, 3 Ω અને 5 Ω ના અવરોધકો શ્રેણીમાં જોડાયેલા છે. કુલ અવરોધ ___ Ω છે.",
+              "answer": "10",
+              "hint": "શ્રેણીમાં તેમનો સરવાળો કરો.",
+              "explanation": "2 + 3 + 5 = 10 Ω."
+            }
+          }
+        },
+        {
+          "id": "parallel-equal",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Two 10 Ω resistors are joined in parallel. The total resistance is ___ Ω.",
+              "answer": "5",
+              "hint": "1/R = 1/10 + 1/10",
+              "explanation": "1/R = 2/10 = 1/5, so R = 5 Ω."
+            },
+            "hi": {
+              "stem": "10 Ω के दो प्रतिरोधक समांतर में जुड़े हैं। कुल प्रतिरोध ___ Ω है।",
+              "answer": "5",
+              "hint": "1/R = 1/10 + 1/10",
+              "explanation": "1/R = 2/10 = 1/5, इसलिए R = 5 Ω।"
+            },
+            "gu": {
+              "stem": "10 Ω ના બે અવરોધકો સમાંતરમાં જોડાયેલા છે. કુલ અવરોધ ___ Ω છે.",
+              "answer": "5",
+              "hint": "1/R = 1/10 + 1/10",
+              "explanation": "1/R = 2/10 = 1/5, તેથી R = 5 Ω."
+            }
+          }
+        },
+        {
+          "id": "home-wiring",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Why are household appliances connected in parallel?",
+              "options": [
+                { "text": "To make the total resistance larger", "correct": false },
+                {
+                  "text": "So each gets the full voltage and can work on its own",
+                  "correct": true
+                },
+                { "text": "So the same current flows through all of them", "correct": false }
+              ],
+              "explanation": "In parallel every appliance gets the full mains voltage and can be switched on or off without affecting the others."
+            },
+            "hi": {
+              "stem": "घर के उपकरण समांतर में क्यों जोड़े जाते हैं?",
+              "options": [
+                { "text": "कुल प्रतिरोध बढ़ाने के लिए", "correct": false },
+                { "text": "ताकि हर एक को पूरा वोल्टेज मिले और वह अपने-आप चल सके", "correct": true },
+                { "text": "ताकि सब में वही धारा बहे", "correct": false }
+              ],
+              "explanation": "समांतर में हर उपकरण को पूरा मेन वोल्टेज मिलता है और उसे दूसरों पर असर डाले बिना चालू या बंद किया जा सकता है।"
+            },
+            "gu": {
+              "stem": "ઘરનાં ઉપકરણો સમાંતરમાં કેમ જોડાય છે?",
+              "options": [
+                { "text": "કુલ અવરોધ વધારવા", "correct": false },
+                { "text": "જેથી દરેકને પૂરો વોલ્ટેજ મળે અને તે પોતાની રીતે ચાલી શકે", "correct": true },
+                { "text": "જેથી બધામાં એ જ પ્રવાહ વહે", "correct": false }
+              ],
+              "explanation": "સમાંતરમાં દરેક ઉપકરણને પૂરો મેઇન વોલ્ટેજ મળે છે અને તેને બીજાને અસર કર્યા વિના ચાલુ કે બંધ કરી શકાય છે."
+            }
+          }
+        },
+        {
+          "id": "parallel-less",
+          "type": "mcq",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "4 Ω and 12 Ω are joined in parallel. The total resistance is…",
+              "options": [
+                { "text": "3 Ω", "correct": true },
+                { "text": "8 Ω", "correct": false },
+                { "text": "16 Ω", "correct": false },
+                { "text": "48 Ω", "correct": false }
+              ],
+              "hint": "Use (R₁ × R₂) ÷ (R₁ + R₂).",
+              "explanation": "(4 × 12) ÷ (4 + 12) = 48 ÷ 16 = 3 Ω, less than the smaller resistor."
+            },
+            "hi": {
+              "stem": "4 Ω और 12 Ω समांतर में जुड़े हैं। कुल प्रतिरोध है…",
+              "options": [
+                { "text": "3 Ω", "correct": true },
+                { "text": "8 Ω", "correct": false },
+                { "text": "16 Ω", "correct": false },
+                { "text": "48 Ω", "correct": false }
+              ],
+              "hint": "(R₁ × R₂) ÷ (R₁ + R₂) का प्रयोग करो।",
+              "explanation": "(4 × 12) ÷ (4 + 12) = 48 ÷ 16 = 3 Ω, जो छोटे प्रतिरोधक से भी कम है।"
+            },
+            "gu": {
+              "stem": "4 Ω અને 12 Ω સમાંતરમાં જોડાયેલા છે. કુલ અવરોધ છે…",
+              "options": [
+                { "text": "3 Ω", "correct": true },
+                { "text": "8 Ω", "correct": false },
+                { "text": "16 Ω", "correct": false },
+                { "text": "48 Ω", "correct": false }
+              ],
+              "hint": "(R₁ × R₂) ÷ (R₁ + R₂) વાપરો.",
+              "explanation": "(4 × 12) ÷ (4 + 12) = 48 ÷ 16 = 3 Ω, જે નાના અવરોધક કરતાં પણ ઓછો છે."
+            }
+          }
+        },
+        {
+          "id": "series-current",
+          "type": "fill",
+          "difficulty": 0.7,
+          "body": {
+            "en": {
+              "stem": "A 4 Ω and an 8 Ω resistor are in series with a 6 V battery. The current is ___ A.",
+              "answer": "0.5",
+              "accept": [".5", "1/2"],
+              "hint": "First find the total resistance.",
+              "explanation": "R = 4 + 8 = 12 Ω, so I = 6 ÷ 12 = 0.5 A."
+            },
+            "hi": {
+              "stem": "4 Ω और 8 Ω के प्रतिरोधक 6 V की बैटरी के साथ श्रेणी में हैं। धारा ___ A है।",
+              "answer": "0.5",
+              "accept": [".5", "1/2"],
+              "hint": "पहले कुल प्रतिरोध निकालो।",
+              "explanation": "R = 4 + 8 = 12 Ω, इसलिए I = 6 ÷ 12 = 0.5 A।"
+            },
+            "gu": {
+              "stem": "4 Ω અને 8 Ω ના અવરોધકો 6 V ની બૅટરી સાથે શ્રેણીમાં છે. પ્રવાહ ___ A છે.",
+              "answer": "0.5",
+              "accept": [".5", "1/2"],
+              "hint": "પહેલાં કુલ અવરોધ શોધો.",
+              "explanation": "R = 4 + 8 = 12 Ω, તેથી I = 6 ÷ 12 = 0.5 A."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "6a3e6e243f057a2b",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "cae48ec332b9db53",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "8fe9cd5575f2ffd5",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    }
+  ]
+}

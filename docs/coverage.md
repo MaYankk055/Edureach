@@ -11,13 +11,13 @@ queried as the anonymous role. Do not edit by hand.
 
 | Measure                      | English | Hindi   | Gujarati |
 | ---------------------------- | ------- | ------- | -------- |
-| Lessons published            | 32 / 32 | 32 / 32 | 32 / 32  |
+| Lessons published            | 48 / 48 | 48 / 48 | 48 / 48  |
 | Lessons waiting for review   | 0       | 0       | 0        |
-| Questions published          | 160     | 160     | 160      |
+| Questions published          | 240     | 240     | 240      |
 | Questions waiting for review | 0       | 0       | 0        |
 
-Subjects with content: 16 of 57 in the curriculum tree.
-Chapters: 16. Concepts: 32.
+Subjects with content: 24 of 57 in the curriculum tree.
+Chapters: 24. Concepts: 48.
 Items without a source licence and attribution: **0**.
 
 ## Subjects with content
@@ -40,20 +40,28 @@ Items without a source licence and attribution: **0**.
 | 7     | Science                  | 1        | 2        | 2 (100 %) / 2 (100 %) / 2 (100 %) | 0 / 0 / 0              | 10 / 10 / 10                       |
 | 8     | Mathematics              | 1        | 2        | 2 (100 %) / 2 (100 %) / 2 (100 %) | 0 / 0 / 0              | 10 / 10 / 10                       |
 | 8     | Science                  | 1        | 2        | 2 (100 %) / 2 (100 %) / 2 (100 %) | 0 / 0 / 0              | 10 / 10 / 10                       |
+| 9     | Mathematics              | 1        | 2        | 2 (100 %) / 2 (100 %) / 2 (100 %) | 0 / 0 / 0              | 10 / 10 / 10                       |
+| 9     | Science                  | 1        | 2        | 2 (100 %) / 2 (100 %) / 2 (100 %) | 0 / 0 / 0              | 10 / 10 / 10                       |
+| 10    | Mathematics              | 1        | 2        | 2 (100 %) / 2 (100 %) / 2 (100 %) | 0 / 0 / 0              | 10 / 10 / 10                       |
+| 10    | Science                  | 1        | 2        | 2 (100 %) / 2 (100 %) / 2 (100 %) | 0 / 0 / 0              | 10 / 10 / 10                       |
+| 11    | Mathematics              | 1        | 2        | 2 (100 %) / 2 (100 %) / 2 (100 %) | 0 / 0 / 0              | 10 / 10 / 10                       |
+| 11    | Physics                  | 1        | 2        | 2 (100 %) / 2 (100 %) / 2 (100 %) | 0 / 0 / 0              | 10 / 10 / 10                       |
+| 12    | Mathematics              | 1        | 2        | 2 (100 %) / 2 (100 %) / 2 (100 %) | 0 / 0 / 0              | 10 / 10 / 10                       |
+| 12    | Physics                  | 1        | 2        | 2 (100 %) / 2 (100 %) / 2 (100 %) | 0 / 0 / 0              | 10 / 10 / 10                       |
 
 ## Subjects in the tree without content yet
 
-| Class | Subjects                                                     |
-| ----- | ------------------------------------------------------------ |
-| 1     | English, Hindi                                               |
-| 2     | English, Hindi                                               |
-| 3     | English, Hindi                                               |
-| 4     | English, Hindi                                               |
-| 5     | English, Hindi                                               |
-| 6     | English, Hindi, Social Science                               |
-| 7     | English, Hindi, Social Science                               |
-| 8     | English, Hindi, Social Science                               |
-| 9     | English, Hindi, Mathematics, Science, Social Science         |
-| 10    | English, Hindi, Mathematics, Science, Social Science         |
-| 11    | Biology, Chemistry, Economics, English, Mathematics, Physics |
-| 12    | Biology, Chemistry, Economics, English, Mathematics, Physics |
+| Class | Subjects                               |
+| ----- | -------------------------------------- |
+| 1     | English, Hindi                         |
+| 2     | English, Hindi                         |
+| 3     | English, Hindi                         |
+| 4     | English, Hindi                         |
+| 5     | English, Hindi                         |
+| 6     | English, Hindi, Social Science         |
+| 7     | English, Hindi, Social Science         |
+| 8     | English, Hindi, Social Science         |
+| 9     | English, Hindi, Social Science         |
+| 10    | English, Hindi, Social Science         |
+| 11    | Biology, Chemistry, Economics, English |
+| 12    | Biology, Chemistry, Economics, English |

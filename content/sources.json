@@ -52,5 +52,41 @@
     "attribution": "Aligned to NCERT Curiosity. Original text by EduReach AI contributors.",
     "redistributable": false,
     "retrieved_on": "2026-11-18"
+  },
+  {
+    "key": "ncert-mathematics-9-10",
+    "title": "Mathematics, Classes 9-10 (NCERT)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Mathematics. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-19"
+  },
+  {
+    "key": "ncert-science-9-10",
+    "title": "Science, Classes 9-10 (NCERT)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Science. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-19"
+  },
+  {
+    "key": "ncert-mathematics-11-12",
+    "title": "Mathematics, Classes 11-12 (NCERT)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Mathematics. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-19"
+  },
+  {
+    "key": "ncert-physics-11-12",
+    "title": "Physics, Classes 11-12 (NCERT)",
+    "url": "https://ncert.nic.in/textbook.php",
+    "licence": "Reference only. EduReach lesson text is original and written to this book's learning outcomes; no NCERT text or images are reproduced.",
+    "attribution": "Aligned to NCERT Physics. Original text by EduReach AI contributors.",
+    "redistributable": false,
+    "retrieved_on": "2026-11-19"
   }
 ]

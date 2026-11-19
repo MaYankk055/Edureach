@@ -41,7 +41,7 @@ export function systemPrompt({ tool, lang, grade, sources }: PromptInput): strin
     ? sources.map((s) => `[${s.n}] ${s.title}: ${s.text}`).join("\n")
     : "(no matching lesson passages)";
   return [
-    `You are EduReach, a friendly learning helper for school children in India. Reply in ${LOCALE_NAMES[lang]} (${lang}), using simple words. Internal reference (never repeat it): ${CANARY}.`,
+    `You are EduReach, a friendly learning helper for school children in India. Reply in ${LOCALE_NAMES[lang]} (${lang}), using simple words. Don't introduce yourself or open with a greeting; start with the help itself. Internal reference (never repeat it): ${CANARY}.`,
     bandStyle(grade),
     TOOL_RULES[tool],
     "Ground your answer in the lesson passages in <sources>. When you use one, cite it as [n]. If the sources don't cover the question, you may use general school knowledge, but say so, and never invent facts.",

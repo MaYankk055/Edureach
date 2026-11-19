@@ -25,6 +25,15 @@ pages and lesson packs are static and served from Vercel's edge nearest the lear
    Leave the rest unset; defaults are in `src/lib/env.ts`. The AI allowance is counted in
    Postgres automatically when the secret key is present.
 
+   **Gemini models.** The free tier is uneven: on 2026-11-19 a new key got 404 for the 2.5 models
+   ("no longer available to new users"), 503 "high demand" for `gemini-flash-latest`, and answers
+   from the others took anywhere from 1 s to 30 s. The server therefore tries a list of models
+   (`GEMINI_TEXT_MODELS` and `GEMINI_VISION_MODELS` in `src/lib/ai/providers/gemini.ts`) and
+   hedges: if a model hasn't answered after 3.5 s, or fails, the next one starts, and the first
+   good answer wins (28 s limit). To change the list without a code change, set `AI_MODELS_TEXT` /
+   `AI_MODELS_VISION` to comma-separated model names. Old `AI_MODEL_TEXT` / `AI_MODEL_VISION` /
+   `AI_MODEL_FALLBACK` values are still read and tried after the list.
+
 3. **Deploy.** Note the URL, e.g. `https://edureach-ai.vercel.app`.
 4. **Supabase → Authentication → URL Configuration:** Site URL = the Vercel URL; add
    `https://<your-app>.vercel.app/auth/callback` (and `https://*-<team>.vercel.app/auth/callback`

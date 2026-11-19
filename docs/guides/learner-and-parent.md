@@ -1,6 +1,6 @@
 # EduReach guide for learners and parents
 
-EduReach is a free study app for classes 1–8 (CBSE), in English, Hindi and Gujarati. It works on
+EduReach is a free study app for classes 1–12 (CBSE), in English, Hindi and Gujarati. It works on
 an ordinary Android phone, and most of it works without internet.
 
 ## Getting started

@@ -1,0 +1,668 @@
+{
+  "key": "g11-maths-sets",
+  "board": "CBSE",
+  "grade": 11,
+  "subject": "maths",
+  "number": 1,
+  "title": { "en": "Sets", "hi": "समुच्चय", "gu": "ગણ" },
+  "ncert_ref": "Mathematics (Class 11), Chapter 1: Sets",
+  "source": "ncert-mathematics-11-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g11-maths-sets-basics",
+      "title": {
+        "en": "Sets and their representation",
+        "hi": "समुच्चय और उनका निरूपण",
+        "gu": "ગણ અને તેમનું નિરૂપણ"
+      },
+      "est_minutes": 10,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Know what a set is",
+            "Write a set in roster and set-builder form",
+            "Use ∈, ∉, ⊂ and the empty set"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **set** is a well-defined collection of objects, called its **elements**. \"The vowels of the English alphabet\" is a set; \"the good students in a class\" is not, because \"good\" is not well defined.\n\nWe write a ∈ A when a is an element of A, and a ∉ A when it is not."
+            },
+            {
+              "type": "text",
+              "title": "Two ways to write a set",
+              "text": "**Roster form** lists the elements: V = {a, e, i, o, u}.\n**Set-builder form** describes them: V = {x : x is a vowel of the English alphabet}.\n\nIn roster form, each element is written once and order does not matter: {1, 2, 3} = {3, 1, 2}."
+            },
+            {
+              "type": "example",
+              "problem": "Write A = {x : x is a natural number and x² < 30} in roster form.",
+              "steps": [
+                "Square natural numbers: 1² = 1, 2² = 4, 3² = 9, 4² = 16, 5² = 25, 6² = 36.",
+                "Only 1 to 5 give squares less than 30."
+              ],
+              "answer": "A = {1, 2, 3, 4, 5}"
+            },
+            {
+              "type": "text",
+              "title": "Empty set and subsets",
+              "text": "A set with no elements is the **empty set**, written ∅ or { }. Example: {x : x is a natural number and x < 1} = ∅.\n\nA is a **subset** of B (A ⊂ B) if every element of A is also in B. A set with n elements has 2ⁿ subsets."
+            },
+            {
+              "type": "tip",
+              "text": "{0} is not empty: it has one element, 0. Only ∅ has no elements."
+            }
+          ],
+          "key_terms": [
+            { "term": "set", "meaning": "a well-defined collection of objects" },
+            { "term": "element", "meaning": "an object that belongs to a set" },
+            { "term": "subset", "meaning": "A ⊂ B when every element of A is in B" },
+            { "term": "empty set", "meaning": "the set with no elements, ∅" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "जानना कि समुच्चय क्या है",
+            "समुच्चय को सूची रूप और समुच्चय-निर्माण रूप में लिखना",
+            "∈, ∉, ⊂ और रिक्त समुच्चय का प्रयोग करना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**समुच्चय** वस्तुओं का सुपरिभाषित संग्रह है, जिन्हें उसके **अवयव** कहते हैं। \"अंग्रेज़ी वर्णमाला के स्वर\" एक समुच्चय है; \"कक्षा के अच्छे विद्यार्थी\" नहीं, क्योंकि \"अच्छा\" सुपरिभाषित नहीं है।\n\nजब a, A का अवयव हो तब a ∈ A लिखते हैं, और जब न हो तब a ∉ A।"
+            },
+            {
+              "type": "text",
+              "title": "समुच्चय लिखने के दो तरीक़े",
+              "text": "**सूची रूप** में अवयव लिखे जाते हैं: V = {a, e, i, o, u}।\n**समुच्चय-निर्माण रूप** में उनका वर्णन होता है: V = {x : x अंग्रेज़ी वर्णमाला का एक स्वर है}।\n\nसूची रूप में हर अवयव एक बार लिखा जाता है और क्रम से फ़र्क नहीं पड़ता: {1, 2, 3} = {3, 1, 2}।"
+            },
+            {
+              "type": "example",
+              "problem": "A = {x : x एक प्राकृत संख्या है और x² < 30} को सूची रूप में लिखो।",
+              "steps": [
+                "प्राकृत संख्याओं के वर्ग: 1² = 1, 2² = 4, 3² = 9, 4² = 16, 5² = 25, 6² = 36।",
+                "केवल 1 से 5 तक के वर्ग 30 से कम हैं।"
+              ],
+              "answer": "A = {1, 2, 3, 4, 5}"
+            },
+            {
+              "type": "text",
+              "title": "रिक्त समुच्चय और उपसमुच्चय",
+              "text": "जिस समुच्चय में कोई अवयव न हो, वह **रिक्त समुच्चय** है, जिसे ∅ या { } लिखते हैं। उदाहरण: {x : x एक प्राकृत संख्या है और x < 1} = ∅।\n\nA, B का **उपसमुच्चय** है (A ⊂ B) अगर A का हर अवयव B में भी हो। n अवयवों वाले समुच्चय के 2ⁿ उपसमुच्चय होते हैं।"
+            },
+            { "type": "tip", "text": "{0} रिक्त नहीं है: इसमें एक अवयव 0 है। केवल ∅ में कोई अवयव नहीं होता।" }
+          ],
+          "key_terms": [
+            { "term": "समुच्चय", "meaning": "वस्तुओं का सुपरिभाषित संग्रह" },
+            { "term": "अवयव", "meaning": "समुच्चय से संबंधित वस्तु" },
+            { "term": "उपसमुच्चय", "meaning": "A ⊂ B जब A का हर अवयव B में हो" },
+            { "term": "रिक्त समुच्चय", "meaning": "बिना अवयव वाला समुच्चय, ∅" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "ગણ શું છે તે જાણવું",
+            "ગણને યાદીની રીતે અને ગુણધર્મની રીતે લખવો",
+            "∈, ∉, ⊂ અને ખાલી ગણનો ઉપયોગ કરવો"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**ગણ** એ વસ્તુઓનો સુવ્યાખ્યાયિત સમૂહ છે, જેને તેના **ઘટકો** કહે છે. \"અંગ્રેજી મૂળાક્ષરોના સ્વરો\" એક ગણ છે; \"વર્ગના સારા વિદ્યાર્થીઓ\" નથી, કારણ કે \"સારા\" સુવ્યાખ્યાયિત નથી.\n\nજ્યારે a એ A નો ઘટક હોય ત્યારે a ∈ A લખીએ, અને ન હોય ત્યારે a ∉ A."
+            },
+            {
+              "type": "text",
+              "title": "ગણ લખવાની બે રીત",
+              "text": "**યાદીની રીત** માં ઘટકો લખાય છે: V = {a, e, i, o, u}.\n**ગુણધર્મની રીત** માં તેમનું વર્ણન થાય છે: V = {x : x અંગ્રેજી મૂળાક્ષરોનો સ્વર છે}.\n\nયાદીની રીતમાં દરેક ઘટક એક જ વાર લખાય છે અને ક્રમથી ફરક પડતો નથી: {1, 2, 3} = {3, 1, 2}."
+            },
+            {
+              "type": "example",
+              "problem": "A = {x : x પ્રાકૃતિક સંખ્યા છે અને x² < 30} ને યાદીની રીતે લખો.",
+              "steps": [
+                "પ્રાકૃતિક સંખ્યાઓના વર્ગ: 1² = 1, 2² = 4, 3² = 9, 4² = 16, 5² = 25, 6² = 36.",
+                "ફક્ત 1 થી 5 ના વર્ગ 30 કરતાં ઓછા છે."
+              ],
+              "answer": "A = {1, 2, 3, 4, 5}"
+            },
+            {
+              "type": "text",
+              "title": "ખાલી ગણ અને ઉપગણ",
+              "text": "જે ગણમાં કોઈ ઘટક ન હોય તે **ખાલી ગણ** છે, જેને ∅ કે { } લખાય. ઉદાહરણ: {x : x પ્રાકૃતિક સંખ્યા છે અને x < 1} = ∅.\n\nજો A નો દરેક ઘટક B માં પણ હોય તો A એ B નો **ઉપગણ** છે (A ⊂ B). n ઘટકોવાળા ગણના 2ⁿ ઉપગણ હોય છે."
+            },
+            { "type": "tip", "text": "{0} ખાલી નથી: તેમાં એક ઘટક 0 છે. ફક્ત ∅ માં કોઈ ઘટક હોતો નથી." }
+          ],
+          "key_terms": [
+            { "term": "ગણ", "meaning": "વસ્તુઓનો સુવ્યાખ્યાયિત સમૂહ" },
+            { "term": "ઘટક", "meaning": "ગણમાં સમાયેલી વસ્તુ" },
+            { "term": "ઉપગણ", "meaning": "A ⊂ B જ્યારે A નો દરેક ઘટક B માં હોય" },
+            { "term": "ખાલી ગણ", "meaning": "ઘટક વગરનો ગણ, ∅" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "well-defined",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which of these is a set?",
+              "options": [
+                { "text": "The tall buildings of Mumbai", "correct": false },
+                { "text": "The months with 31 days", "correct": true },
+                { "text": "The tasty fruits", "correct": false }
+              ],
+              "hint": "Is there a clear rule to decide membership?",
+              "explanation": "Whether a month has 31 days is clear for every month. \"Tall\" and \"tasty\" are matters of opinion."
+            },
+            "hi": {
+              "stem": "इनमें से कौन-सा समुच्चय है?",
+              "options": [
+                { "text": "मुंबई की ऊँची इमारतें", "correct": false },
+                { "text": "31 दिनों वाले महीने", "correct": true },
+                { "text": "स्वादिष्ट फल", "correct": false }
+              ],
+              "hint": "क्या सदस्यता तय करने का कोई स्पष्ट नियम है?",
+              "explanation": "किसी महीने में 31 दिन हैं या नहीं, यह हर महीने के लिए स्पष्ट है। \"ऊँची\" और \"स्वादिष्ट\" राय की बातें हैं।"
+            },
+            "gu": {
+              "stem": "આમાંથી કયો ગણ છે?",
+              "options": [
+                { "text": "મુંબઈની ઊંચી ઇમારતો", "correct": false },
+                { "text": "31 દિવસવાળા મહિના", "correct": true },
+                { "text": "સ્વાદિષ્ટ ફળો", "correct": false }
+              ],
+              "hint": "શું સભ્યપદ નક્કી કરવાનો કોઈ સ્પષ્ટ નિયમ છે?",
+              "explanation": "કોઈ મહિનામાં 31 દિવસ છે કે નહીં, તે દરેક મહિના માટે સ્પષ્ટ છે. \"ઊંચી\" અને \"સ્વાદિષ્ટ\" અભિપ્રાયની બાબતો છે."
+            }
+          }
+        },
+        {
+          "id": "count-subsets",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A set with 3 elements has ___ subsets.",
+              "answer": "8",
+              "hint": "Use 2ⁿ.",
+              "explanation": "2³ = 8, counting ∅ and the set itself."
+            },
+            "hi": {
+              "stem": "3 अवयवों वाले समुच्चय के ___ उपसमुच्चय होते हैं।",
+              "answer": "8",
+              "hint": "2ⁿ का प्रयोग करो।",
+              "explanation": "2³ = 8, जिसमें ∅ और स्वयं समुच्चय भी गिने गए हैं।"
+            },
+            "gu": {
+              "stem": "3 ઘટકોવાળા ગણના ___ ઉપગણ હોય છે.",
+              "answer": "8",
+              "hint": "2ⁿ વાપરો.",
+              "explanation": "2³ = 8, જેમાં ∅ અને ગણ પોતે પણ ગણાય છે."
+            }
+          }
+        },
+        {
+          "id": "empty-or-not",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which set is empty?",
+              "options": [
+                { "text": "{0}", "correct": false },
+                { "text": "{x : x is an even prime}", "correct": false },
+                { "text": "{x : x is a natural number between 4 and 5}", "correct": true }
+              ],
+              "explanation": "No natural number lies between 4 and 5. {0} has the element 0, and 2 is an even prime."
+            },
+            "hi": {
+              "stem": "कौन-सा समुच्चय रिक्त है?",
+              "options": [
+                { "text": "{0}", "correct": false },
+                { "text": "{x : x एक सम अभाज्य संख्या है}", "correct": false },
+                { "text": "{x : x, 4 और 5 के बीच की प्राकृत संख्या है}", "correct": true }
+              ],
+              "explanation": "4 और 5 के बीच कोई प्राकृत संख्या नहीं है। {0} में अवयव 0 है, और 2 एक सम अभाज्य संख्या है।"
+            },
+            "gu": {
+              "stem": "કયો ગણ ખાલી છે?",
+              "options": [
+                { "text": "{0}", "correct": false },
+                { "text": "{x : x યુગ્મ અવિભાજ્ય સંખ્યા છે}", "correct": false },
+                { "text": "{x : x એ 4 અને 5 વચ્ચેની પ્રાકૃતિક સંખ્યા છે}", "correct": true }
+              ],
+              "explanation": "4 અને 5 વચ્ચે કોઈ પ્રાકૃતિક સંખ્યા નથી. {0} માં ઘટક 0 છે, અને 2 યુગ્મ અવિભાજ્ય સંખ્યા છે."
+            }
+          }
+        },
+        {
+          "id": "roster-size",
+          "type": "fill",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "{x : x is a natural number and x < 7} has ___ elements.",
+              "answer": "6",
+              "explanation": "The set is {1, 2, 3, 4, 5, 6}."
+            },
+            "hi": {
+              "stem": "{x : x एक प्राकृत संख्या है और x < 7} में ___ अवयव हैं।",
+              "answer": "6",
+              "explanation": "समुच्चय {1, 2, 3, 4, 5, 6} है।"
+            },
+            "gu": {
+              "stem": "{x : x પ્રાકૃતિક સંખ્યા છે અને x < 7} માં ___ ઘટકો છે.",
+              "answer": "6",
+              "explanation": "ગણ {1, 2, 3, 4, 5, 6} છે."
+            }
+          }
+        },
+        {
+          "id": "subset-true",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "If A = {1, 2} and B = {1, 2, 3}, which is true?",
+              "options": [
+                { "text": "A ⊂ B", "correct": true },
+                { "text": "B ⊂ A", "correct": false },
+                { "text": "A = B", "correct": false }
+              ],
+              "explanation": "Every element of A (1 and 2) is in B, so A ⊂ B. 3 is in B but not in A."
+            },
+            "hi": {
+              "stem": "अगर A = {1, 2} और B = {1, 2, 3}, तो कौन-सा सही है?",
+              "options": [
+                { "text": "A ⊂ B", "correct": true },
+                { "text": "B ⊂ A", "correct": false },
+                { "text": "A = B", "correct": false }
+              ],
+              "explanation": "A का हर अवयव (1 और 2) B में है, इसलिए A ⊂ B। 3, B में है पर A में नहीं।"
+            },
+            "gu": {
+              "stem": "જો A = {1, 2} અને B = {1, 2, 3}, તો શું સાચું છે?",
+              "options": [
+                { "text": "A ⊂ B", "correct": true },
+                { "text": "B ⊂ A", "correct": false },
+                { "text": "A = B", "correct": false }
+              ],
+              "explanation": "A નો દરેક ઘટક (1 અને 2) B માં છે, તેથી A ⊂ B. 3 એ B માં છે પણ A માં નથી."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "17fdcfeb1ab25feb",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "acd6be555af42fb7",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "a0b9fde5aeb2c0f3",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    },
+    {
+      "slug": "g11-maths-set-operations",
+      "title": {
+        "en": "Union, intersection and complement",
+        "hi": "सम्मिलन, सर्वनिष्ठ और पूरक",
+        "gu": "યોગગણ, છેદગણ અને પૂરકગણ"
+      },
+      "est_minutes": 10,
+      "prerequisites": ["g11-maths-sets-basics"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Find A ∪ B, A ∩ B and A − B",
+            "Find the complement of a set",
+            "Use n(A ∪ B) = n(A) + n(B) − n(A ∩ B)"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "For sets A and B:\n\n**Union** A ∪ B: elements in A or B or both.\n**Intersection** A ∩ B: elements in both A and B.\n**Difference** A − B: elements in A but not in B.\n\nIf A ∩ B = ∅, the sets are **disjoint**."
+            },
+            {
+              "type": "example",
+              "problem": "A = {1, 2, 3, 4}, B = {3, 4, 5}. Find A ∪ B, A ∩ B and A − B.",
+              "steps": [
+                "A ∪ B: everything in either set, written once.",
+                "A ∩ B: the common elements.",
+                "A − B: remove 3 and 4 from A."
+              ],
+              "answer": "A ∪ B = {1, 2, 3, 4, 5}, A ∩ B = {3, 4}, A − B = {1, 2}"
+            },
+            {
+              "type": "text",
+              "title": "Complement",
+              "text": "The **universal set** U holds every element under discussion. The **complement** A′ is everything in U that is not in A: A′ = U − A."
+            },
+            {
+              "type": "text",
+              "title": "Counting elements",
+              "text": "For counting: **n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**. We subtract n(A ∩ B) because the common elements were counted twice."
+            },
+            {
+              "type": "example",
+              "problem": "In a class of 40, 25 students like cricket, 20 like football and 10 like both. How many like at least one of the two?",
+              "steps": ["n(C ∪ F) = n(C) + n(F) − n(C ∩ F).", "= 25 + 20 − 10."],
+              "answer": "35 students"
+            },
+            {
+              "type": "tip",
+              "text": "Draw a Venn diagram: two overlapping circles inside a rectangle U. Fill in the overlap first, then the rest of each circle."
+            }
+          ],
+          "key_terms": [
+            { "term": "union", "meaning": "A ∪ B, the elements in A or B or both" },
+            { "term": "intersection", "meaning": "A ∩ B, the elements in both A and B" },
+            { "term": "complement", "meaning": "A′, the elements of U not in A" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "A ∪ B, A ∩ B और A − B निकालना",
+            "किसी समुच्चय का पूरक निकालना",
+            "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) का प्रयोग करना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "समुच्चय A और B के लिए:\n\n**सम्मिलन** A ∪ B: वे अवयव जो A में या B में या दोनों में हैं।\n**सर्वनिष्ठ** A ∩ B: वे अवयव जो A और B दोनों में हैं।\n**अंतर** A − B: वे अवयव जो A में हैं पर B में नहीं।\n\nअगर A ∩ B = ∅, तो समुच्चय **असंयुक्त** हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "A = {1, 2, 3, 4}, B = {3, 4, 5}। A ∪ B, A ∩ B और A − B निकालो।",
+              "steps": [
+                "A ∪ B: किसी भी समुच्चय में जो है, एक बार लिखो।",
+                "A ∩ B: साझा अवयव।",
+                "A − B: A में से 3 और 4 हटाओ।"
+              ],
+              "answer": "A ∪ B = {1, 2, 3, 4, 5}, A ∩ B = {3, 4}, A − B = {1, 2}"
+            },
+            {
+              "type": "text",
+              "title": "पूरक",
+              "text": "**सार्वत्रिक समुच्चय** U में चर्चा के सभी अवयव होते हैं। **पूरक** A′ में U के वे सब अवयव हैं जो A में नहीं हैं: A′ = U − A।"
+            },
+            {
+              "type": "text",
+              "title": "अवयव गिनना",
+              "text": "गिनती के लिए: **n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**। हम n(A ∩ B) घटाते हैं क्योंकि साझा अवयव दो बार गिने गए थे।"
+            },
+            {
+              "type": "example",
+              "problem": "40 विद्यार्थियों की कक्षा में 25 को क्रिकेट, 20 को फ़ुटबॉल और 10 को दोनों पसंद हैं। कितनों को कम से कम एक खेल पसंद है?",
+              "steps": ["n(C ∪ F) = n(C) + n(F) − n(C ∩ F)।", "= 25 + 20 − 10।"],
+              "answer": "35 विद्यार्थी"
+            },
+            {
+              "type": "tip",
+              "text": "वेन आरेख बनाओ: आयत U के अंदर दो एक-दूसरे को काटते वृत्त। पहले साझा भाग भरो, फिर हर वृत्त का बाक़ी भाग।"
+            }
+          ],
+          "key_terms": [
+            { "term": "सम्मिलन", "meaning": "A ∪ B, वे अवयव जो A या B या दोनों में हों" },
+            { "term": "सर्वनिष्ठ", "meaning": "A ∩ B, वे अवयव जो A और B दोनों में हों" },
+            { "term": "पूरक", "meaning": "A′, U के वे अवयव जो A में न हों" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "A ∪ B, A ∩ B અને A − B શોધવા",
+            "કોઈ ગણનો પૂરકગણ શોધવો",
+            "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) નો ઉપયોગ કરવો"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "ગણ A અને B માટે:\n\n**યોગગણ** A ∪ B: જે ઘટકો A માં કે B માં કે બંનેમાં છે.\n**છેદગણ** A ∩ B: જે ઘટકો A અને B બંનેમાં છે.\n**તફાવતગણ** A − B: જે ઘટકો A માં છે પણ B માં નથી.\n\nજો A ∩ B = ∅, તો ગણો **અલગ્ન** છે."
+            },
+            {
+              "type": "example",
+              "problem": "A = {1, 2, 3, 4}, B = {3, 4, 5}. A ∪ B, A ∩ B અને A − B શોધો.",
+              "steps": [
+                "A ∪ B: કોઈ પણ ગણમાં જે છે તે એક વાર લખો.",
+                "A ∩ B: સામાન્ય ઘટકો.",
+                "A − B: A માંથી 3 અને 4 કાઢો."
+              ],
+              "answer": "A ∪ B = {1, 2, 3, 4, 5}, A ∩ B = {3, 4}, A − B = {1, 2}"
+            },
+            {
+              "type": "text",
+              "title": "પૂરકગણ",
+              "text": "**સાર્વત્રિક ગણ** U માં ચર્ચાના બધા ઘટકો હોય છે. **પૂરકગણ** A′ માં U ના એ બધા ઘટકો છે જે A માં નથી: A′ = U − A."
+            },
+            {
+              "type": "text",
+              "title": "ઘટકો ગણવા",
+              "text": "ગણતરી માટે: **n(A ∪ B) = n(A) + n(B) − n(A ∩ B)**. આપણે n(A ∩ B) બાદ કરીએ છીએ કારણ કે સામાન્ય ઘટકો બે વાર ગણાયા હતા."
+            },
+            {
+              "type": "example",
+              "problem": "40 વિદ્યાર્થીઓના વર્ગમાં 25 ને ક્રિકેટ, 20 ને ફૂટબૉલ અને 10 ને બંને ગમે છે. કેટલાને ઓછામાં ઓછી એક રમત ગમે છે?",
+              "steps": ["n(C ∪ F) = n(C) + n(F) − n(C ∩ F).", "= 25 + 20 − 10."],
+              "answer": "35 વિદ્યાર્થીઓ"
+            },
+            {
+              "type": "tip",
+              "text": "વેન આકૃતિ દોરો: લંબચોરસ U ની અંદર એકબીજાને છેદતાં બે વર્તુળ. પહેલાં સામાન્ય ભાગ ભરો, પછી દરેક વર્તુળનો બાકીનો ભાગ."
+            }
+          ],
+          "key_terms": [
+            { "term": "યોગગણ", "meaning": "A ∪ B, જે ઘટકો A કે B કે બંનેમાં હોય" },
+            { "term": "છેદગણ", "meaning": "A ∩ B, જે ઘટકો A અને B બંનેમાં હોય" },
+            { "term": "પૂરકગણ", "meaning": "A′, U ના એ ઘટકો જે A માં ન હોય" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "intersection",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "If A = {2, 4, 6, 8} and B = {4, 8, 12}, then A ∩ B =",
+              "options": [
+                { "text": "{2, 4, 6, 8, 12}", "correct": false },
+                { "text": "{4, 8}", "correct": true },
+                { "text": "{2, 6}", "correct": false },
+                { "text": "{12}", "correct": false }
+              ],
+              "explanation": "4 and 8 are the only elements in both sets."
+            },
+            "hi": {
+              "stem": "अगर A = {2, 4, 6, 8} और B = {4, 8, 12}, तो A ∩ B =",
+              "options": [
+                { "text": "{2, 4, 6, 8, 12}", "correct": false },
+                { "text": "{4, 8}", "correct": true },
+                { "text": "{2, 6}", "correct": false },
+                { "text": "{12}", "correct": false }
+              ],
+              "explanation": "केवल 4 और 8 दोनों समुच्चयों में हैं।"
+            },
+            "gu": {
+              "stem": "જો A = {2, 4, 6, 8} અને B = {4, 8, 12}, તો A ∩ B =",
+              "options": [
+                { "text": "{2, 4, 6, 8, 12}", "correct": false },
+                { "text": "{4, 8}", "correct": true },
+                { "text": "{2, 6}", "correct": false },
+                { "text": "{12}", "correct": false }
+              ],
+              "explanation": "ફક્ત 4 અને 8 બંને ગણમાં છે."
+            }
+          }
+        },
+        {
+          "id": "union-count",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "n(A) = 12, n(B) = 9 and n(A ∩ B) = 4. Then n(A ∪ B) = ___",
+              "answer": "17",
+              "hint": "Subtract the overlap once.",
+              "explanation": "12 + 9 − 4 = 17."
+            },
+            "hi": {
+              "stem": "n(A) = 12, n(B) = 9 और n(A ∩ B) = 4 है। तो n(A ∪ B) = ___",
+              "answer": "17",
+              "hint": "साझा भाग एक बार घटाओ।",
+              "explanation": "12 + 9 − 4 = 17।"
+            },
+            "gu": {
+              "stem": "n(A) = 12, n(B) = 9 અને n(A ∩ B) = 4 છે. તો n(A ∪ B) = ___",
+              "answer": "17",
+              "hint": "સામાન્ય ભાગ એક વાર બાદ કરો.",
+              "explanation": "12 + 9 − 4 = 17."
+            }
+          }
+        },
+        {
+          "id": "complement",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "U = {1, 2, 3, 4, 5, 6} and A = {1, 3, 5}. Then A′ =",
+              "options": [
+                { "text": "{1, 3, 5}", "correct": false },
+                { "text": "{1, 2, 3, 4, 5, 6}", "correct": false },
+                { "text": "{2, 4, 6}", "correct": true },
+                { "text": "∅", "correct": false }
+              ],
+              "explanation": "A′ holds the elements of U that are not in A: 2, 4 and 6."
+            },
+            "hi": {
+              "stem": "U = {1, 2, 3, 4, 5, 6} और A = {1, 3, 5} है। तो A′ =",
+              "options": [
+                { "text": "{1, 3, 5}", "correct": false },
+                { "text": "{1, 2, 3, 4, 5, 6}", "correct": false },
+                { "text": "{2, 4, 6}", "correct": true },
+                { "text": "∅", "correct": false }
+              ],
+              "explanation": "A′ में U के वे अवयव हैं जो A में नहीं: 2, 4 और 6।"
+            },
+            "gu": {
+              "stem": "U = {1, 2, 3, 4, 5, 6} અને A = {1, 3, 5} છે. તો A′ =",
+              "options": [
+                { "text": "{1, 3, 5}", "correct": false },
+                { "text": "{1, 2, 3, 4, 5, 6}", "correct": false },
+                { "text": "{2, 4, 6}", "correct": true },
+                { "text": "∅", "correct": false }
+              ],
+              "explanation": "A′ માં U ના એ ઘટકો છે જે A માં નથી: 2, 4 અને 6."
+            }
+          }
+        },
+        {
+          "id": "both-sports",
+          "type": "fill",
+          "difficulty": 0.7,
+          "body": {
+            "en": {
+              "stem": "Of 50 people, 30 drink tea, 25 drink coffee and every person drinks at least one. ___ drink both.",
+              "answer": "5",
+              "hint": "n(T ∪ C) = 50.",
+              "explanation": "50 = 30 + 25 − n(T ∩ C), so n(T ∩ C) = 5."
+            },
+            "hi": {
+              "stem": "50 लोगों में से 30 चाय पीते हैं, 25 कॉफ़ी पीते हैं, और हर व्यक्ति कम से कम एक पीता है। ___ लोग दोनों पीते हैं।",
+              "answer": "5",
+              "hint": "n(T ∪ C) = 50।",
+              "explanation": "50 = 30 + 25 − n(T ∩ C), इसलिए n(T ∩ C) = 5।"
+            },
+            "gu": {
+              "stem": "50 લોકોમાંથી 30 ચા પીએ છે, 25 કૉફી પીએ છે, અને દરેક વ્યક્તિ ઓછામાં ઓછું એક પીએ છે. ___ લોકો બંને પીએ છે.",
+              "answer": "5",
+              "hint": "n(T ∪ C) = 50.",
+              "explanation": "50 = 30 + 25 − n(T ∩ C), તેથી n(T ∩ C) = 5."
+            }
+          }
+        },
+        {
+          "id": "disjoint",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "Which pair of sets is disjoint?",
+              "options": [
+                { "text": "{1, 3, 5} and {2, 4, 6}", "correct": true },
+                { "text": "{1, 2} and {2, 3}", "correct": false },
+                { "text": "{a, b} and {b, a}", "correct": false }
+              ],
+              "explanation": "{1, 3, 5} and {2, 4, 6} have no element in common, so their intersection is ∅."
+            },
+            "hi": {
+              "stem": "कौन-सा जोड़ा असंयुक्त समुच्चयों का है?",
+              "options": [
+                { "text": "{1, 3, 5} and {2, 4, 6}", "correct": true },
+                { "text": "{1, 2} and {2, 3}", "correct": false },
+                { "text": "{a, b} and {b, a}", "correct": false }
+              ],
+              "explanation": "{1, 3, 5} और {2, 4, 6} में कोई साझा अवयव नहीं है, इसलिए उनका सर्वनिष्ठ ∅ है।"
+            },
+            "gu": {
+              "stem": "કઈ જોડી અલગ્ન ગણોની છે?",
+              "options": [
+                { "text": "{1, 3, 5} and {2, 4, 6}", "correct": true },
+                { "text": "{1, 2} and {2, 3}", "correct": false },
+                { "text": "{a, b} and {b, a}", "correct": false }
+              ],
+              "explanation": "{1, 3, 5} અને {2, 4, 6} માં કોઈ સામાન્ય ઘટક નથી, તેથી તેમનો છેદગણ ∅ છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "a013d596cecf539d",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "773c8b055b59b332",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "6daecc544a08af7c",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    }
+  ]
+}

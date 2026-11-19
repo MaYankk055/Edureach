@@ -9,10 +9,15 @@ const serverSchema = z.object({
   AI_PROVIDER: z.enum(["mock", "gemini", "anthropic"]).default("mock"),
   GEMINI_API_KEY: z.string().optional(),
   ANTHROPIC_API_KEY: z.string().optional(),
-  AI_MODEL_TEXT: z.string().default("gemini-flash-lite-latest"),
-  AI_MODEL_VISION: z.string().default("gemini-flash-latest"),
-  /** Tried when the configured Gemini models are busy (the "-latest" aliases often are). */
-  AI_MODEL_FALLBACK: z.string().default("gemini-3.5-flash-lite"),
+  /**
+   * Gemini models to try in order, comma-separated. Unset uses the measured list in
+   * providers/gemini.ts. The single-model AI_MODEL_* variables below, if set, are tried after them.
+   */
+  AI_MODELS_TEXT: z.string().optional(),
+  AI_MODELS_VISION: z.string().optional(),
+  AI_MODEL_TEXT: z.string().optional(),
+  AI_MODEL_VISION: z.string().optional(),
+  AI_MODEL_FALLBACK: z.string().optional(),
   AI_DAILY_LIMIT: z.coerce.number().int().min(0).max(1000).default(30),
   /** Where the daily AI allowance is counted: Postgres (default with a service key) or memory (dev). */
   AI_LIMITER: z.enum(["postgres", "memory"]).optional(),

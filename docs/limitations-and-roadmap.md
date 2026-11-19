@@ -4,9 +4,10 @@
 
 ### Content
 
-- **Small and mostly unreviewed.** 16 chapters, 32 topics across classes 1–8 (CBSE Maths, EVS,
-  Science). Lessons were written with AI help. 2 topics were approved by the owner; the other 30
-  were approved on 2026-11-19 by an **AI review delegated by the owner** (every English lesson and
+- **Small and mostly unreviewed.** 24 chapters, 48 topics across classes 1–12 (CBSE Maths, EVS and
+  Science for classes 1–10; Maths and Physics for classes 11–12), one chapter in each.
+  Lessons were written with AI help. 2 topics were approved by the owner; the other 46 were
+  approved on 2026-11-19 by an **AI review delegated by the owner** (every English lesson and
   question read for accuracy; Hindi and Gujarati checked against English for answers, numbers and
   structure, with a wording spot-check). A human teacher's spot-check is still advised before the
   pilot, and is listed below.
@@ -67,7 +68,7 @@
 
 5. Fit BKT parameters per topic from pilot data; recalibrate placement.
 6. Sync badges and lesson progress; restore everything on a new phone after sign-in.
-7. More content: classes 9–10 Maths and Science; more chapters for classes 1–8; images.
+7. More content: more chapters for every class; Chemistry, Biology and the language subjects; images.
 8. Semantic retrieval (embeddings in pgvector, already in the schema) alongside keywords.
 9. Speech input for classes 1–3 (voice-first mode, FR-SAFE).
 10. Teacher quizzes with fixed questions and due dates; printable worksheets.

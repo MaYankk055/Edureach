@@ -1,0 +1,697 @@
+{
+  "key": "g9-science-motion",
+  "board": "CBSE",
+  "grade": 9,
+  "subject": "science",
+  "number": 1,
+  "title": { "en": "Motion", "hi": "गति", "gu": "ગતિ" },
+  "ncert_ref": "Science (Class 9), Chapter: Motion",
+  "source": "ncert-science-9-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g9-science-distance-speed",
+      "title": {
+        "en": "Distance, displacement and speed",
+        "hi": "दूरी, विस्थापन और चाल",
+        "gu": "અંતર, સ્થાનાંતર અને ઝડપ"
+      },
+      "est_minutes": 10,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Tell distance from displacement",
+            "Calculate speed and average speed",
+            "Convert km/h to m/s"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Distance** is the total length of the path an object travels. **Displacement** is the shortest straight-line length from the start to the end, in a given direction.\n\nIf you walk 3 m east and then 3 m back west, the distance is 6 m but the displacement is 0 m, because you are back where you started."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 0,
+                "to": 10,
+                "marks": [0, 4, 7],
+                "jumps": [
+                  { "from": 0, "to": 7 },
+                  { "from": 7, "to": 4 }
+                ]
+              },
+              "alt": "A number line from 0 to 10 with a jump from 0 to 7 and then back to 4",
+              "caption": "Go to 7 m, come back to 4 m: distance 10 m, displacement 4 m."
+            },
+            {
+              "type": "text",
+              "title": "Speed",
+              "text": "**Speed** = distance ÷ time. Its SI unit is metres per second (m/s). When speed changes along the way, **average speed** = total distance ÷ total time."
+            },
+            {
+              "type": "example",
+              "problem": "A bus covers 120 km in 3 hours. What is its average speed in m/s?",
+              "steps": [
+                "Average speed = 120 km ÷ 3 h = 40 km/h.",
+                "1 km/h = 1000 m ÷ 3600 s = 5/18 m/s.",
+                "40 × 5/18 = 11.1 m/s (about)."
+              ],
+              "answer": "About 11.1 m/s"
+            },
+            {
+              "type": "tip",
+              "text": "To change km/h to m/s multiply by 5/18; to change m/s to km/h multiply by 18/5. So 72 km/h = 20 m/s."
+            }
+          ],
+          "key_terms": [
+            { "term": "distance", "meaning": "the total length of the path travelled" },
+            {
+              "term": "displacement",
+              "meaning": "the shortest distance from start to end, with direction"
+            },
+            { "term": "speed", "meaning": "distance travelled per unit time" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "दूरी और विस्थापन में अंतर पहचानना",
+            "चाल और औसत चाल निकालना",
+            "km/h को m/s में बदलना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**दूरी** वस्तु द्वारा तय किए गए पूरे रास्ते की लंबाई है। **विस्थापन** आरंभ से अंत तक की सबसे छोटी सीधी लंबाई है, एक दी गई दिशा में।\n\nअगर तुम 3 m पूर्व चलो और फिर 3 m वापस पश्चिम, तो दूरी 6 m है लेकिन विस्थापन 0 m, क्योंकि तुम वहीं लौट आए जहाँ से चले थे।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 0,
+                "to": 10,
+                "marks": [0, 4, 7],
+                "jumps": [
+                  { "from": 0, "to": 7 },
+                  { "from": 7, "to": 4 }
+                ]
+              },
+              "alt": "0 से 10 तक की संख्या रेखा, जिस पर 0 से 7 तक और फिर वापस 4 तक छलाँग है",
+              "caption": "7 m तक जाओ, 4 m पर लौटो: दूरी 10 m, विस्थापन 4 m।"
+            },
+            {
+              "type": "text",
+              "title": "चाल",
+              "text": "**चाल** = दूरी ÷ समय। इसका SI मात्रक मीटर प्रति सेकंड (m/s) है। जब रास्ते में चाल बदलती है, तब **औसत चाल** = कुल दूरी ÷ कुल समय।"
+            },
+            {
+              "type": "example",
+              "problem": "एक बस 3 घंटे में 120 km चलती है। उसकी औसत चाल m/s में कितनी है?",
+              "steps": [
+                "औसत चाल = 120 km ÷ 3 h = 40 km/h।",
+                "1 km/h = 1000 m ÷ 3600 s = 5/18 m/s।",
+                "40 × 5/18 = 11.1 m/s (लगभग)।"
+              ],
+              "answer": "लगभग 11.1 m/s"
+            },
+            {
+              "type": "tip",
+              "text": "km/h को m/s में बदलने के लिए 5/18 से गुणा करो; m/s को km/h में बदलने के लिए 18/5 से। इसलिए 72 km/h = 20 m/s।"
+            }
+          ],
+          "key_terms": [
+            { "term": "दूरी", "meaning": "तय किए गए पूरे रास्ते की लंबाई" },
+            { "term": "विस्थापन", "meaning": "आरंभ से अंत तक की सबसे छोटी दूरी, दिशा के साथ" },
+            { "term": "चाल", "meaning": "एकांक समय में तय की गई दूरी" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "અંતર અને સ્થાનાંતર વચ્ચે તફાવત ઓળખવો",
+            "ઝડપ અને સરેરાશ ઝડપ શોધવી",
+            "km/h ને m/s માં ફેરવવું"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**અંતર** એ પદાર્થે કાપેલા સમગ્ર માર્ગની લંબાઈ છે. **સ્થાનાંતર** એ શરૂઆતથી અંત સુધીની સૌથી ટૂંકી સીધી લંબાઈ છે, આપેલી દિશામાં.\n\nજો તમે 3 m પૂર્વમાં ચાલો અને પછી 3 m પાછા પશ્ચિમમાં, તો અંતર 6 m છે પણ સ્થાનાંતર 0 m, કારણ કે તમે જ્યાંથી શરૂ કર્યું ત્યાં જ પાછા આવ્યા."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 0,
+                "to": 10,
+                "marks": [0, 4, 7],
+                "jumps": [
+                  { "from": 0, "to": 7 },
+                  { "from": 7, "to": 4 }
+                ]
+              },
+              "alt": "0 થી 10 સુધીની સંખ્યારેખા, જેના પર 0 થી 7 સુધી અને પછી પાછા 4 સુધી કૂદકો છે",
+              "caption": "7 m સુધી જાઓ, 4 m પર પાછા આવો: અંતર 10 m, સ્થાનાંતર 4 m."
+            },
+            {
+              "type": "text",
+              "title": "ઝડપ",
+              "text": "**ઝડપ** = અંતર ÷ સમય. તેનો SI એકમ મીટર પ્રતિ સેકન્ડ (m/s) છે. જ્યારે માર્ગમાં ઝડપ બદલાય, ત્યારે **સરેરાશ ઝડપ** = કુલ અંતર ÷ કુલ સમય."
+            },
+            {
+              "type": "example",
+              "problem": "એક બસ 3 કલાકમાં 120 km કાપે છે. તેની સરેરાશ ઝડપ m/s માં કેટલી છે?",
+              "steps": [
+                "સરેરાશ ઝડપ = 120 km ÷ 3 h = 40 km/h.",
+                "1 km/h = 1000 m ÷ 3600 s = 5/18 m/s.",
+                "40 × 5/18 = 11.1 m/s (આશરે)."
+              ],
+              "answer": "આશરે 11.1 m/s"
+            },
+            {
+              "type": "tip",
+              "text": "km/h ને m/s માં ફેરવવા 5/18 વડે ગુણો; m/s ને km/h માં ફેરવવા 18/5 વડે. તેથી 72 km/h = 20 m/s."
+            }
+          ],
+          "key_terms": [
+            { "term": "અંતર", "meaning": "કાપેલા સમગ્ર માર્ગની લંબાઈ" },
+            { "term": "સ્થાનાંતર", "meaning": "શરૂઆતથી અંત સુધીનું સૌથી ટૂંકું અંતર, દિશા સાથે" },
+            { "term": "ઝડપ", "meaning": "એકમ સમયમાં કાપેલું અંતર" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "round-trip",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Asha walks 50 m to a shop and 50 m back home. Her displacement is ___ m.",
+              "answer": "0",
+              "hint": "Where does she end up?",
+              "explanation": "She ends where she started, so her displacement is 0 m (the distance is 100 m)."
+            },
+            "hi": {
+              "stem": "आशा 50 m दुकान तक जाती है और 50 m वापस घर आती है। उसका विस्थापन ___ m है।",
+              "answer": "0",
+              "hint": "वह अंत में कहाँ पहुँचती है?",
+              "explanation": "वह वहीं पहुँचती है जहाँ से चली थी, इसलिए विस्थापन 0 m है (दूरी 100 m है)।"
+            },
+            "gu": {
+              "stem": "આશા 50 m દુકાને જાય છે અને 50 m પાછી ઘરે આવે છે. તેનું સ્થાનાંતર ___ m છે.",
+              "answer": "0",
+              "hint": "અંતે તે ક્યાં પહોંચે છે?",
+              "explanation": "તે જ્યાંથી નીકળી ત્યાં જ પાછી આવે છે, તેથી સ્થાનાંતર 0 m છે (અંતર 100 m છે)."
+            }
+          }
+        },
+        {
+          "id": "speed-calc",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A cyclist rides 600 m in 2 minutes (120 s). Her speed is ___ m/s.",
+              "answer": "5",
+              "hint": "Speed = distance ÷ time.",
+              "explanation": "600 m ÷ 120 s = 5 m/s."
+            },
+            "hi": {
+              "stem": "एक साइकिल सवार 2 मिनट (120 s) में 600 m चलती है। उसकी चाल ___ m/s है।",
+              "answer": "5",
+              "hint": "चाल = दूरी ÷ समय।",
+              "explanation": "600 m ÷ 120 s = 5 m/s।"
+            },
+            "gu": {
+              "stem": "એક સાઇકલ સવાર 2 મિનિટ (120 s) માં 600 m ચાલે છે. તેની ઝડપ ___ m/s છે.",
+              "answer": "5",
+              "hint": "ઝડપ = અંતર ÷ સમય.",
+              "explanation": "600 m ÷ 120 s = 5 m/s."
+            }
+          }
+        },
+        {
+          "id": "kmh-ms",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "36 km/h is equal to…",
+              "options": [
+                { "text": "5 m/s", "correct": false },
+                { "text": "10 m/s", "correct": true },
+                { "text": "36 m/s", "correct": false },
+                { "text": "129.6 m/s", "correct": false }
+              ],
+              "hint": "Multiply by 5/18.",
+              "explanation": "36 × 5/18 = 10 m/s."
+            },
+            "hi": {
+              "stem": "36 km/h बराबर है…",
+              "options": [
+                { "text": "5 m/s", "correct": false },
+                { "text": "10 m/s", "correct": true },
+                { "text": "36 m/s", "correct": false },
+                { "text": "129.6 m/s", "correct": false }
+              ],
+              "hint": "5/18 से गुणा करो।",
+              "explanation": "36 × 5/18 = 10 m/s।"
+            },
+            "gu": {
+              "stem": "36 km/h બરાબર છે…",
+              "options": [
+                { "text": "5 m/s", "correct": false },
+                { "text": "10 m/s", "correct": true },
+                { "text": "36 m/s", "correct": false },
+                { "text": "129.6 m/s", "correct": false }
+              ],
+              "hint": "5/18 વડે ગુણો.",
+              "explanation": "36 × 5/18 = 10 m/s."
+            }
+          }
+        },
+        {
+          "id": "disp-vs-dist",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "For any journey, the size of the displacement is…",
+              "options": [
+                { "text": "less than or equal to the distance", "correct": true },
+                { "text": "always more than the distance", "correct": false },
+                { "text": "always equal to the distance", "correct": false }
+              ],
+              "explanation": "The straight line from start to end is the shortest path, so displacement can never be more than distance."
+            },
+            "hi": {
+              "stem": "किसी भी यात्रा में विस्थापन का परिमाण…",
+              "options": [
+                { "text": "दूरी से कम या उसके बराबर होता है", "correct": true },
+                { "text": "हमेशा दूरी से अधिक होता है", "correct": false },
+                { "text": "हमेशा दूरी के बराबर होता है", "correct": false }
+              ],
+              "explanation": "आरंभ से अंत तक की सीधी रेखा सबसे छोटा रास्ता है, इसलिए विस्थापन कभी दूरी से अधिक नहीं हो सकता।"
+            },
+            "gu": {
+              "stem": "કોઈ પણ મુસાફરીમાં સ્થાનાંતરનું મૂલ્ય…",
+              "options": [
+                { "text": "અંતર કરતાં ઓછું કે તેના બરાબર હોય છે", "correct": true },
+                { "text": "હંમેશાં અંતર કરતાં વધારે હોય છે", "correct": false },
+                { "text": "હંમેશાં અંતર જેટલું હોય છે", "correct": false }
+              ],
+              "explanation": "શરૂઆતથી અંત સુધીની સીધી રેખા સૌથી ટૂંકો માર્ગ છે, તેથી સ્થાનાંતર ક્યારેય અંતર કરતાં વધારે ન હોઈ શકે."
+            }
+          }
+        },
+        {
+          "id": "average-speed",
+          "type": "fill",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "A car goes 60 km in the first hour and 40 km in the next hour. Its average speed is ___ km/h.",
+              "answer": "50",
+              "hint": "Total distance ÷ total time.",
+              "explanation": "(60 + 40) km ÷ 2 h = 50 km/h."
+            },
+            "hi": {
+              "stem": "एक कार पहले घंटे में 60 km और अगले घंटे में 40 km चलती है। उसकी औसत चाल ___ km/h है।",
+              "answer": "50",
+              "hint": "कुल दूरी ÷ कुल समय।",
+              "explanation": "(60 + 40) km ÷ 2 h = 50 km/h।"
+            },
+            "gu": {
+              "stem": "એક કાર પહેલા કલાકમાં 60 km અને પછીના કલાકમાં 40 km ચાલે છે. તેની સરેરાશ ઝડપ ___ km/h છે.",
+              "answer": "50",
+              "hint": "કુલ અંતર ÷ કુલ સમય.",
+              "explanation": "(60 + 40) km ÷ 2 h = 50 km/h."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "e9eedfdce5dc9848",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "d30c1a7317266829",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "0897a13f4946e8d8",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    },
+    {
+      "slug": "g9-science-velocity-acceleration",
+      "title": { "en": "Velocity and acceleration", "hi": "वेग और त्वरण", "gu": "વેગ અને પ્રવેગ" },
+      "est_minutes": 10,
+      "prerequisites": ["g9-science-distance-speed"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Know that velocity is speed in a direction",
+            "Calculate acceleration",
+            "Tell uniform from non-uniform motion"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Velocity** is speed in a given direction. 20 m/s is a speed; 20 m/s towards the north is a velocity. If a car goes round a bend at a steady 20 m/s, its speed stays the same but its velocity changes, because its direction changes."
+            },
+            {
+              "type": "text",
+              "title": "Acceleration",
+              "text": "**Acceleration** is how fast velocity changes:\n\na = (v − u) ÷ t\n\nwhere u is the starting velocity, v the final velocity and t the time taken. The unit is m/s². If the velocity drops, a is negative; this is called **retardation** or deceleration."
+            },
+            {
+              "type": "example",
+              "problem": "A scooter starts from rest and reaches 12 m/s in 4 s. Find its acceleration.",
+              "steps": [
+                "u = 0 m/s (starts from rest), v = 12 m/s, t = 4 s.",
+                "a = (v − u) ÷ t = (12 − 0) ÷ 4."
+              ],
+              "answer": "a = 3 m/s²"
+            },
+            {
+              "type": "text",
+              "title": "Uniform motion",
+              "text": "In **uniform motion** an object covers equal distances in equal times, in a straight line, so its acceleration is 0. In **non-uniform motion** the distance covered each second keeps changing."
+            },
+            {
+              "type": "tip",
+              "text": "\"Starts from rest\" means u = 0. \"Comes to a stop\" means v = 0."
+            },
+            {
+              "type": "activity",
+              "title": "Rolling ball",
+              "text": "Roll a ball down a sloping book. Does it cover more distance in each second as it goes? That growing speed is acceleration."
+            }
+          ],
+          "key_terms": [
+            { "term": "velocity", "meaning": "speed in a given direction" },
+            { "term": "acceleration", "meaning": "the change in velocity per unit time" },
+            {
+              "term": "uniform motion",
+              "meaning": "equal distances in equal times along a straight line"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "जानना कि वेग दिशा के साथ चाल है",
+            "त्वरण निकालना",
+            "एकसमान और असमान गति में अंतर पहचानना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**वेग** किसी दी गई दिशा में चाल है। 20 m/s एक चाल है; उत्तर की ओर 20 m/s एक वेग है। अगर कोई कार मोड़ पर एक जैसी 20 m/s से घूमती है, तो उसकी चाल वही रहती है लेकिन वेग बदलता है, क्योंकि दिशा बदलती है।"
+            },
+            {
+              "type": "text",
+              "title": "त्वरण",
+              "text": "**त्वरण** बताता है कि वेग कितनी तेज़ी से बदलता है:\n\na = (v − u) ÷ t\n\nजहाँ u प्रारंभिक वेग, v अंतिम वेग और t लगा समय है। इसका मात्रक m/s² है। अगर वेग घटता है, तो a ऋणात्मक होता है; इसे **मंदन** कहते हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "एक स्कूटर विराम से चलकर 4 s में 12 m/s तक पहुँचता है। उसका त्वरण निकालो।",
+              "steps": [
+                "u = 0 m/s (विराम से चलता है), v = 12 m/s, t = 4 s।",
+                "a = (v − u) ÷ t = (12 − 0) ÷ 4।"
+              ],
+              "answer": "a = 3 m/s²"
+            },
+            {
+              "type": "text",
+              "title": "एकसमान गति",
+              "text": "**एकसमान गति** में वस्तु बराबर समय में बराबर दूरी तय करती है, सीधी रेखा में, इसलिए उसका त्वरण 0 होता है। **असमान गति** में हर सेकंड तय की गई दूरी बदलती रहती है।"
+            },
+            {
+              "type": "tip",
+              "text": "\"विराम से चलता है\" का अर्थ है u = 0। \"रुक जाता है\" का अर्थ है v = 0।"
+            },
+            {
+              "type": "activity",
+              "title": "लुढ़कती गेंद",
+              "text": "एक झुकी हुई किताब पर गेंद लुढ़काओ। क्या आगे बढ़ते हुए वह हर सेकंड में ज़्यादा दूरी तय करती है? बढ़ती हुई यह चाल ही त्वरण है।"
+            }
+          ],
+          "key_terms": [
+            { "term": "वेग", "meaning": "किसी दी गई दिशा में चाल" },
+            { "term": "त्वरण", "meaning": "एकांक समय में वेग में परिवर्तन" },
+            { "term": "एकसमान गति", "meaning": "सीधी रेखा में बराबर समय में बराबर दूरी" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "જાણવું કે વેગ એ દિશા સાથેની ઝડપ છે",
+            "પ્રવેગ શોધવો",
+            "નિયમિત અને અનિયમિત ગતિ વચ્ચે તફાવત ઓળખવો"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**વેગ** એ આપેલી દિશામાં ઝડપ છે. 20 m/s એક ઝડપ છે; ઉત્તર તરફ 20 m/s એક વેગ છે. જો કોઈ કાર વળાંક પર એકસરખી 20 m/s થી ફરે, તો તેની ઝડપ એ જ રહે છે પણ વેગ બદલાય છે, કારણ કે દિશા બદલાય છે."
+            },
+            {
+              "type": "text",
+              "title": "પ્રવેગ",
+              "text": "**પ્રવેગ** બતાવે છે કે વેગ કેટલી ઝડપથી બદલાય છે:\n\na = (v − u) ÷ t\n\nજ્યાં u પ્રારંભિક વેગ, v અંતિમ વેગ અને t લાગેલો સમય છે. તેનો એકમ m/s² છે. જો વેગ ઘટે, તો a ઋણ હોય છે; તેને **પ્રતિપ્રવેગ** કહે છે."
+            },
+            {
+              "type": "example",
+              "problem": "એક સ્કૂટર સ્થિર સ્થિતિમાંથી ચાલીને 4 s માં 12 m/s સુધી પહોંચે છે. તેનો પ્રવેગ શોધો.",
+              "steps": [
+                "u = 0 m/s (સ્થિર સ્થિતિમાંથી શરૂ થાય છે), v = 12 m/s, t = 4 s.",
+                "a = (v − u) ÷ t = (12 − 0) ÷ 4."
+              ],
+              "answer": "a = 3 m/s²"
+            },
+            {
+              "type": "text",
+              "title": "નિયમિત ગતિ",
+              "text": "**નિયમિત ગતિ** માં પદાર્થ સરખા સમયમાં સરખું અંતર કાપે છે, સીધી રેખામાં, તેથી તેનો પ્રવેગ 0 હોય છે. **અનિયમિત ગતિ** માં દરેક સેકન્ડમાં કપાતું અંતર બદલાતું રહે છે."
+            },
+            {
+              "type": "tip",
+              "text": "\"સ્થિર સ્થિતિમાંથી શરૂ થાય\" એટલે u = 0. \"અટકી જાય\" એટલે v = 0."
+            },
+            {
+              "type": "activity",
+              "title": "ગબડતો દડો",
+              "text": "ઢાળવાળા પુસ્તક પર દડો ગબડાવો. આગળ જતાં શું તે દરેક સેકન્ડમાં વધુ અંતર કાપે છે? વધતી જતી આ ઝડપ જ પ્રવેગ છે."
+            }
+          ],
+          "key_terms": [
+            { "term": "વેગ", "meaning": "આપેલી દિશામાં ઝડપ" },
+            { "term": "પ્રવેગ", "meaning": "એકમ સમયમાં વેગમાં થતો ફેરફાર" },
+            { "term": "નિયમિત ગતિ", "meaning": "સીધી રેખામાં સરખા સમયમાં સરખું અંતર" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "accel-calc",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A car speeds up from 10 m/s to 30 m/s in 5 s. Its acceleration is ___ m/s².",
+              "answer": "4",
+              "hint": "a = (v − u) ÷ t",
+              "explanation": "(30 − 10) ÷ 5 = 20 ÷ 5 = 4 m/s²."
+            },
+            "hi": {
+              "stem": "एक कार 5 s में 10 m/s से 30 m/s तक तेज़ होती है। उसका त्वरण ___ m/s² है।",
+              "answer": "4",
+              "hint": "a = (v − u) ÷ t",
+              "explanation": "(30 − 10) ÷ 5 = 20 ÷ 5 = 4 m/s²।"
+            },
+            "gu": {
+              "stem": "એક કાર 5 s માં 10 m/s થી 30 m/s સુધી ઝડપી બને છે. તેનો પ્રવેગ ___ m/s² છે.",
+              "answer": "4",
+              "hint": "a = (v − u) ÷ t",
+              "explanation": "(30 − 10) ÷ 5 = 20 ÷ 5 = 4 m/s²."
+            }
+          }
+        },
+        {
+          "id": "bend",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A car goes round a curve at a steady 15 m/s. Which is true?",
+              "options": [
+                { "text": "Its velocity stays the same", "correct": false },
+                { "text": "Its speed stays the same but its velocity changes", "correct": true },
+                { "text": "Both speed and velocity stay the same", "correct": false }
+              ],
+              "hint": "Velocity includes direction.",
+              "explanation": "The speed is steady, but the direction keeps changing on a curve, so the velocity changes."
+            },
+            "hi": {
+              "stem": "एक कार मोड़ पर एक जैसी 15 m/s से घूमती है। कौन-सा सही है?",
+              "options": [
+                { "text": "उसका वेग वही रहता है", "correct": false },
+                { "text": "उसकी चाल वही रहती है लेकिन वेग बदलता है", "correct": true },
+                { "text": "चाल और वेग दोनों वही रहते हैं", "correct": false }
+              ],
+              "hint": "वेग में दिशा भी शामिल है।",
+              "explanation": "चाल एक जैसी है, लेकिन मोड़ पर दिशा बदलती रहती है, इसलिए वेग बदलता है।"
+            },
+            "gu": {
+              "stem": "એક કાર વળાંક પર એકસરખી 15 m/s થી ફરે છે. શું સાચું છે?",
+              "options": [
+                { "text": "તેનો વેગ એ જ રહે છે", "correct": false },
+                { "text": "તેની ઝડપ એ જ રહે છે પણ વેગ બદલાય છે", "correct": true },
+                { "text": "ઝડપ અને વેગ બંને એ જ રહે છે", "correct": false }
+              ],
+              "hint": "વેગમાં દિશા પણ સામેલ છે.",
+              "explanation": "ઝડપ એકસરખી છે, પણ વળાંક પર દિશા બદલાતી રહે છે, તેથી વેગ બદલાય છે."
+            }
+          }
+        },
+        {
+          "id": "braking",
+          "type": "fill",
+          "difficulty": 0.6,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A bike moving at 8 m/s stops in 2 s. Its acceleration is ___ m/s².",
+              "answer": "-4",
+              "hint": "Here v = 0. The answer is negative.",
+              "explanation": "a = (0 − 8) ÷ 2 = −4 m/s². The minus sign shows it is slowing down."
+            },
+            "hi": {
+              "stem": "8 m/s से चलती एक बाइक 2 s में रुक जाती है। उसका त्वरण ___ m/s² है।",
+              "answer": "-4",
+              "hint": "यहाँ v = 0। उत्तर ऋणात्मक है।",
+              "explanation": "a = (0 − 8) ÷ 2 = −4 m/s²। ऋण चिह्न बताता है कि वह धीमी हो रही है।"
+            },
+            "gu": {
+              "stem": "8 m/s થી ચાલતી એક બાઇક 2 s માં અટકી જાય છે. તેનો પ્રવેગ ___ m/s² છે.",
+              "answer": "-4",
+              "hint": "અહીં v = 0. જવાબ ઋણ છે.",
+              "explanation": "a = (0 − 8) ÷ 2 = −4 m/s². ઋણ ચિહ્ન બતાવે છે કે તે ધીમી પડી રહી છે."
+            }
+          }
+        },
+        {
+          "id": "uniform-accel",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "An object in uniform motion along a straight line has an acceleration of…",
+              "options": [
+                { "text": "zero", "correct": true },
+                { "text": "a positive value", "correct": false },
+                { "text": "a negative value", "correct": false }
+              ],
+              "explanation": "Its velocity does not change, so its acceleration is zero."
+            },
+            "hi": {
+              "stem": "सीधी रेखा में एकसमान गति वाली वस्तु का त्वरण…",
+              "options": [
+                { "text": "शून्य होता है", "correct": true },
+                { "text": "धनात्मक होता है", "correct": false },
+                { "text": "ऋणात्मक होता है", "correct": false }
+              ],
+              "explanation": "उसका वेग नहीं बदलता, इसलिए त्वरण शून्य है।"
+            },
+            "gu": {
+              "stem": "સીધી રેખામાં નિયમિત ગતિ કરતા પદાર્થનો પ્રવેગ…",
+              "options": [
+                { "text": "શૂન્ય હોય છે", "correct": true },
+                { "text": "ધન હોય છે", "correct": false },
+                { "text": "ઋણ હોય છે", "correct": false }
+              ],
+              "explanation": "તેનો વેગ બદલાતો નથી, તેથી પ્રવેગ શૂન્ય છે."
+            }
+          }
+        },
+        {
+          "id": "accel-unit",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "body": {
+            "en": {
+              "stem": "The SI unit of acceleration is…",
+              "options": [
+                { "text": "m/s", "correct": false },
+                { "text": "m", "correct": false },
+                { "text": "m/s²", "correct": true },
+                { "text": "s/m", "correct": false }
+              ],
+              "explanation": "Acceleration is change in velocity (m/s) per second, so its unit is m/s²."
+            },
+            "hi": {
+              "stem": "त्वरण का SI मात्रक है…",
+              "options": [
+                { "text": "m/s", "correct": false },
+                { "text": "m", "correct": false },
+                { "text": "m/s²", "correct": true },
+                { "text": "s/m", "correct": false }
+              ],
+              "explanation": "त्वरण प्रति सेकंड वेग (m/s) में परिवर्तन है, इसलिए इसका मात्रक m/s² है।"
+            },
+            "gu": {
+              "stem": "પ્રવેગનો SI એકમ છે…",
+              "options": [
+                { "text": "m/s", "correct": false },
+                { "text": "m", "correct": false },
+                { "text": "m/s²", "correct": true },
+                { "text": "s/m", "correct": false }
+              ],
+              "explanation": "પ્રવેગ એ પ્રતિ સેકન્ડ વેગ (m/s) માં ફેરફાર છે, તેથી તેનો એકમ m/s² છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "b6fd9b70a66206e1",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "a6b2fa41719b5074",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "89befd3a52c85760",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    }
+  ]
+}

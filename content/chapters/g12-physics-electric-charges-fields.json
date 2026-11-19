@@ -1,0 +1,660 @@
+{
+  "key": "g12-physics-electric-charges-fields",
+  "board": "CBSE",
+  "grade": 12,
+  "subject": "physics",
+  "number": 1,
+  "title": {
+    "en": "Electric charges and fields",
+    "hi": "वैद्युत आवेश तथा क्षेत्र",
+    "gu": "વિદ્યુતભારો અને ક્ષેત્રો"
+  },
+  "ncert_ref": "Physics Part 1 (Class 12), Chapter 1: Electric Charges and Fields",
+  "source": "ncert-physics-11-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g12-physics-coulombs-law",
+      "title": {
+        "en": "Electric charge and Coulomb's law",
+        "hi": "विद्युत आवेश और कूलॉम का नियम",
+        "gu": "વિદ્યુતભાર અને કુલંબનો નિયમ"
+      },
+      "est_minutes": 12,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Describe the properties of electric charge",
+            "Use Coulomb's law",
+            "See how force changes with distance"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "There are two kinds of charge, **positive** and **negative**. Like charges repel and unlike charges attract. Charge is measured in **coulombs** (C).\n\nCharge is **conserved**: it is never created or destroyed, only moved. When you rub a plastic comb on dry hair, electrons move from the hair to the comb, so the comb becomes negative and the hair positive.\n\nCharge is **quantised**: every charge is a whole-number multiple of e = 1.6 × 10⁻¹⁹ C, the charge of one electron (taken as negative) or proton."
+            },
+            {
+              "type": "text",
+              "title": "Coulomb's law",
+              "text": "The force between two point charges q₁ and q₂ a distance r apart is\n\n**F = k q₁ q₂ / r²**, with k = 9 × 10⁹ N m²/C².\n\nThe force acts along the line joining the charges."
+            },
+            {
+              "type": "example",
+              "problem": "Two charges of 2 × 10⁻⁶ C each are 0.3 m apart in air. Find the force between them.",
+              "steps": [
+                "F = k q₁ q₂ / r² = 9 × 10⁹ × (2 × 10⁻⁶) × (2 × 10⁻⁶) / (0.3)².",
+                "Numerator: 9 × 10⁹ × 4 × 10⁻¹² = 36 × 10⁻³ = 0.036.",
+                "0.036 / 0.09 = 0.4."
+              ],
+              "answer": "F = 0.4 N (repulsive, since both charges are positive)"
+            },
+            {
+              "type": "text",
+              "title": "Inverse square",
+              "text": "Because F depends on 1/r², doubling the distance makes the force one quarter as large; halving it makes the force four times as large."
+            },
+            {
+              "type": "tip",
+              "text": "A body becomes positive by **losing** electrons, never by gaining protons. Protons stay inside the nucleus."
+            }
+          ],
+          "key_terms": [
+            { "term": "coulomb (C)", "meaning": "the SI unit of electric charge" },
+            {
+              "term": "conservation of charge",
+              "meaning": "the total charge of an isolated system stays the same"
+            },
+            {
+              "term": "quantisation of charge",
+              "meaning": "every charge is a whole-number multiple of e"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "विद्युत आवेश के गुण बताना",
+            "कूलॉम के नियम का प्रयोग करना",
+            "देखना कि दूरी से बल कैसे बदलता है"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "आवेश दो प्रकार के होते हैं, **धन** और **ऋण**। सजातीय आवेश प्रतिकर्षित करते हैं और विजातीय आवेश आकर्षित करते हैं। आवेश को **कूलॉम** (C) में मापते हैं।\n\nआवेश **संरक्षित** है: यह न बनाया जाता है, न नष्ट होता है, केवल एक जगह से दूसरी जगह जाता है। सूखे बालों पर प्लास्टिक की कंघी रगड़ने पर इलेक्ट्रॉन बालों से कंघी पर जाते हैं, इसलिए कंघी ऋणावेशित और बाल धनावेशित हो जाते हैं।\n\nआवेश **क्वांटीकृत** है: हर आवेश e = 1.6 × 10⁻¹⁹ C का पूर्ण गुणज होता है, जो एक इलेक्ट्रॉन (ऋण) या प्रोटॉन का आवेश है।"
+            },
+            {
+              "type": "text",
+              "title": "कूलॉम का नियम",
+              "text": "r दूरी पर रखे दो बिंदु आवेशों q₁ और q₂ के बीच बल है\n\n**F = k q₁ q₂ / r²**, जहाँ k = 9 × 10⁹ N m²/C²।\n\nबल आवेशों को मिलाने वाली रेखा के अनुदिश लगता है।"
+            },
+            {
+              "type": "example",
+              "problem": "2 × 10⁻⁶ C के दो आवेश हवा में 0.3 m की दूरी पर हैं। उनके बीच बल निकालो।",
+              "steps": [
+                "F = k q₁ q₂ / r² = 9 × 10⁹ × (2 × 10⁻⁶) × (2 × 10⁻⁶) / (0.3)²।",
+                "अंश: 9 × 10⁹ × 4 × 10⁻¹² = 36 × 10⁻³ = 0.036।",
+                "0.036 / 0.09 = 0.4।"
+              ],
+              "answer": "F = 0.4 N (प्रतिकर्षी, क्योंकि दोनों आवेश धन हैं)"
+            },
+            {
+              "type": "text",
+              "title": "व्युत्क्रम वर्ग",
+              "text": "क्योंकि F, 1/r² पर निर्भर है, दूरी दोगुनी करने पर बल एक-चौथाई हो जाता है; दूरी आधी करने पर बल चार गुना हो जाता है।"
+            },
+            {
+              "type": "tip",
+              "text": "कोई वस्तु इलेक्ट्रॉन **खोकर** धनावेशित होती है, प्रोटॉन पाकर कभी नहीं। प्रोटॉन नाभिक के अंदर ही रहते हैं।"
+            }
+          ],
+          "key_terms": [
+            { "term": "कूलॉम (C)", "meaning": "विद्युत आवेश का SI मात्रक" },
+            { "term": "आवेश संरक्षण", "meaning": "किसी विलगित निकाय का कुल आवेश वही रहता है" },
+            { "term": "आवेश का क्वांटीकरण", "meaning": "हर आवेश e का पूर्ण गुणज होता है" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "વિદ્યુતભારના ગુણધર્મો વર્ણવવા",
+            "કુલંબના નિયમનો ઉપયોગ કરવો",
+            "અંતર સાથે બળ કેવી રીતે બદલાય છે તે જોવું"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "વિદ્યુતભાર બે પ્રકારના હોય છે, **ધન** અને **ઋણ**. સજાતીય વિદ્યુતભારો અપાકર્ષે છે અને વિજાતીય વિદ્યુતભારો આકર્ષે છે. વિદ્યુતભારને **કુલંબ** (C) માં મપાય છે.\n\nવિદ્યુતભાર **સંરક્ષિત** છે: તે ન તો ઉત્પન્ન થાય છે, ન નાશ પામે છે, ફક્ત એક જગ્યાએથી બીજી જગ્યાએ જાય છે. સૂકા વાળ પર પ્લાસ્ટિકનો કાંસકો ઘસતાં ઇલેક્ટ્રૉન વાળમાંથી કાંસકા પર જાય છે, તેથી કાંસકો ઋણ અને વાળ ધન વિદ્યુતભારિત બને છે.\n\nવિદ્યુતભાર **ક્વૉન્ટમીકૃત** છે: દરેક વિદ્યુતભાર e = 1.6 × 10⁻¹⁹ C નો પૂર્ણ ગુણક હોય છે, જે એક ઇલેક્ટ્રૉન (ઋણ) કે પ્રોટૉનનો વિદ્યુતભાર છે."
+            },
+            {
+              "type": "text",
+              "title": "કુલંબનો નિયમ",
+              "text": "r અંતરે રહેલા બે બિંદુવત્ વિદ્યુતભારો q₁ અને q₂ વચ્ચેનું બળ છે\n\n**F = k q₁ q₂ / r²**, જ્યાં k = 9 × 10⁹ N m²/C².\n\nબળ વિદ્યુતભારોને જોડતી રેખા પર લાગે છે."
+            },
+            {
+              "type": "example",
+              "problem": "2 × 10⁻⁶ C ના બે વિદ્યુતભારો હવામાં 0.3 m અંતરે છે. તેમની વચ્ચેનું બળ શોધો.",
+              "steps": [
+                "F = k q₁ q₂ / r² = 9 × 10⁹ × (2 × 10⁻⁶) × (2 × 10⁻⁶) / (0.3)².",
+                "અંશ: 9 × 10⁹ × 4 × 10⁻¹² = 36 × 10⁻³ = 0.036.",
+                "0.036 / 0.09 = 0.4."
+              ],
+              "answer": "F = 0.4 N (અપાકર્ષી, કારણ કે બંને વિદ્યુતભારો ધન છે)"
+            },
+            {
+              "type": "text",
+              "title": "વ્યસ્ત વર્ગ",
+              "text": "F એ 1/r² પર આધાર રાખે છે, તેથી અંતર બમણું કરતાં બળ ચોથા ભાગનું થાય છે; અંતર અડધું કરતાં બળ ચાર ગણું થાય છે."
+            },
+            {
+              "type": "tip",
+              "text": "કોઈ પદાર્થ ઇલેક્ટ્રૉન **ગુમાવીને** ધન વિદ્યુતભારિત બને છે, પ્રોટૉન મેળવીને ક્યારેય નહીં. પ્રોટૉન ન્યુક્લિયસની અંદર જ રહે છે."
+            }
+          ],
+          "key_terms": [
+            { "term": "કુલંબ (C)", "meaning": "વિદ્યુતભારનો SI એકમ" },
+            { "term": "વિદ્યુતભારનું સંરક્ષણ", "meaning": "અલગ કરેલા તંત્રનો કુલ વિદ્યુતભાર એ જ રહે છે" },
+            { "term": "વિદ્યુતભારનું ક્વૉન્ટમીકરણ", "meaning": "દરેક વિદ્યુતભાર e નો પૂર્ણ ગુણક હોય છે" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "like-charges",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Two negative charges placed near each other will…",
+              "options": [
+                { "text": "repel each other", "correct": true },
+                { "text": "attract each other", "correct": false },
+                { "text": "not affect each other", "correct": false }
+              ],
+              "explanation": "Like charges repel."
+            },
+            "hi": {
+              "stem": "पास-पास रखे दो ऋण आवेश…",
+              "options": [
+                { "text": "एक-दूसरे को प्रतिकर्षित करेंगे", "correct": true },
+                { "text": "एक-दूसरे को आकर्षित करेंगे", "correct": false },
+                { "text": "एक-दूसरे पर असर नहीं डालेंगे", "correct": false }
+              ],
+              "explanation": "सजातीय आवेश प्रतिकर्षित करते हैं।"
+            },
+            "gu": {
+              "stem": "પાસપાસે મૂકેલા બે ઋણ વિદ્યુતભારો…",
+              "options": [
+                { "text": "એકબીજાને અપાકર્ષશે", "correct": true },
+                { "text": "એકબીજાને આકર્ષશે", "correct": false },
+                { "text": "એકબીજા પર અસર નહીં કરે", "correct": false }
+              ],
+              "explanation": "સજાતીય વિદ્યુતભારો અપાકર્ષે છે."
+            }
+          }
+        },
+        {
+          "id": "double-distance",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "If the distance between two charges is doubled, the force between them becomes…",
+              "options": [
+                { "text": "twice as large", "correct": false },
+                { "text": "half as large", "correct": false },
+                { "text": "one quarter as large", "correct": true },
+                { "text": "four times as large", "correct": false }
+              ],
+              "hint": "F ∝ 1/r²",
+              "explanation": "F ∝ 1/r². With 2r, F becomes 1/(2²) = 1/4 of the original."
+            },
+            "hi": {
+              "stem": "अगर दो आवेशों के बीच की दूरी दोगुनी कर दी जाए, तो उनके बीच बल…",
+              "options": [
+                { "text": "दोगुना हो जाता है", "correct": false },
+                { "text": "आधा हो जाता है", "correct": false },
+                { "text": "एक-चौथाई हो जाता है", "correct": true },
+                { "text": "चार गुना हो जाता है", "correct": false }
+              ],
+              "hint": "F ∝ 1/r²",
+              "explanation": "F ∝ 1/r²। 2r होने पर F मूल का 1/(2²) = 1/4 हो जाता है।"
+            },
+            "gu": {
+              "stem": "જો બે વિદ્યુતભારો વચ્ચેનું અંતર બમણું કરવામાં આવે, તો તેમની વચ્ચેનું બળ…",
+              "options": [
+                { "text": "બમણું થાય છે", "correct": false },
+                { "text": "અડધું થાય છે", "correct": false },
+                { "text": "ચોથા ભાગનું થાય છે", "correct": true },
+                { "text": "ચાર ગણું થાય છે", "correct": false }
+              ],
+              "hint": "F ∝ 1/r²",
+              "explanation": "F ∝ 1/r². 2r થતાં F મૂળ બળનું 1/(2²) = 1/4 થાય છે."
+            }
+          }
+        },
+        {
+          "id": "electrons-count",
+          "type": "fill",
+          "difficulty": 0.6,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A body has a charge of 3.2 × 10⁻¹⁹ C. It has lost ___ electrons.",
+              "answer": "2",
+              "hint": "Divide by e = 1.6 × 10⁻¹⁹ C.",
+              "explanation": "3.2 × 10⁻¹⁹ ÷ 1.6 × 10⁻¹⁹ = 2 electrons."
+            },
+            "hi": {
+              "stem": "किसी वस्तु पर 3.2 × 10⁻¹⁹ C आवेश है। उसने ___ इलेक्ट्रॉन खोए हैं।",
+              "answer": "2",
+              "hint": "e = 1.6 × 10⁻¹⁹ C से भाग दो।",
+              "explanation": "3.2 × 10⁻¹⁹ ÷ 1.6 × 10⁻¹⁹ = 2 इलेक्ट्रॉन।"
+            },
+            "gu": {
+              "stem": "કોઈ પદાર્થ પર 3.2 × 10⁻¹⁹ C વિદ્યુતભાર છે. તેણે ___ ઇલેક્ટ્રૉન ગુમાવ્યા છે.",
+              "answer": "2",
+              "hint": "e = 1.6 × 10⁻¹⁹ C વડે ભાગો.",
+              "explanation": "3.2 × 10⁻¹⁹ ÷ 1.6 × 10⁻¹⁹ = 2 ઇલેક્ટ્રૉન."
+            }
+          }
+        },
+        {
+          "id": "comb",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "A plastic comb rubbed on dry hair becomes negatively charged because…",
+              "options": [
+                { "text": "protons move from the comb to the hair", "correct": false },
+                { "text": "electrons move from the hair to the comb", "correct": true },
+                { "text": "charge is created by rubbing", "correct": false }
+              ],
+              "explanation": "Rubbing moves electrons from the hair to the comb. Charge is never created, and protons do not move."
+            },
+            "hi": {
+              "stem": "सूखे बालों पर रगड़ी गई प्लास्टिक की कंघी ऋणावेशित हो जाती है, क्योंकि…",
+              "options": [
+                { "text": "प्रोटॉन कंघी से बालों पर जाते हैं", "correct": false },
+                { "text": "इलेक्ट्रॉन बालों से कंघी पर जाते हैं", "correct": true },
+                { "text": "रगड़ने से आवेश बनता है", "correct": false }
+              ],
+              "explanation": "रगड़ने से इलेक्ट्रॉन बालों से कंघी पर जाते हैं। आवेश कभी बनता नहीं, और प्रोटॉन नहीं हिलते।"
+            },
+            "gu": {
+              "stem": "સૂકા વાળ પર ઘસેલો પ્લાસ્ટિકનો કાંસકો ઋણ વિદ્યુતભારિત બને છે, કારણ કે…",
+              "options": [
+                { "text": "પ્રોટૉન કાંસકામાંથી વાળમાં જાય છે", "correct": false },
+                { "text": "ઇલેક્ટ્રૉન વાળમાંથી કાંસકામાં જાય છે", "correct": true },
+                { "text": "ઘસવાથી વિદ્યુતભાર ઉત્પન્ન થાય છે", "correct": false }
+              ],
+              "explanation": "ઘસવાથી ઇલેક્ટ્રૉન વાળમાંથી કાંસકામાં જાય છે. વિદ્યુતભાર ક્યારેય ઉત્પન્ન થતો નથી, અને પ્રોટૉન ખસતા નથી."
+            }
+          }
+        },
+        {
+          "id": "half-distance",
+          "type": "fill",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "Two charges repel with a force of 10 N. If the distance between them is halved, the force becomes ___ N.",
+              "answer": "40",
+              "hint": "F ∝ 1/r²",
+              "explanation": "Halving r multiplies F by 2² = 4: 10 × 4 = 40 N."
+            },
+            "hi": {
+              "stem": "दो आवेश 10 N बल से प्रतिकर्षित करते हैं। अगर उनके बीच की दूरी आधी कर दी जाए, तो बल ___ N हो जाता है।",
+              "answer": "40",
+              "hint": "F ∝ 1/r²",
+              "explanation": "r आधा करने पर F, 2² = 4 गुना होता है: 10 × 4 = 40 N।"
+            },
+            "gu": {
+              "stem": "બે વિદ્યુતભારો 10 N બળથી અપાકર્ષે છે. જો તેમની વચ્ચેનું અંતર અડધું કરવામાં આવે, તો બળ ___ N થાય છે.",
+              "answer": "40",
+              "hint": "F ∝ 1/r²",
+              "explanation": "r અડધું કરતાં F, 2² = 4 ગણું થાય: 10 × 4 = 40 N."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "f72ffc8c3a4dd36e",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "ab3a9b2d38c0e347",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "d36530add890c532",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    },
+    {
+      "slug": "g12-physics-electric-field",
+      "title": {
+        "en": "Electric field and field lines",
+        "hi": "विद्युत क्षेत्र और क्षेत्र रेखाएँ",
+        "gu": "વિદ્યુતક્ષેત્ર અને ક્ષેત્રરેખાઓ"
+      },
+      "est_minutes": 12,
+      "prerequisites": ["g12-physics-coulombs-law"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Define the electric field E = F/q",
+            "Find the field of a point charge",
+            "Describe electric field lines"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A charge creates an **electric field** in the space around it. The field at a point is the force on a small positive test charge q placed there, per unit charge:\n\n**E = F / q**\n\nIts unit is N/C. E is a vector; it points the way a positive charge would be pushed."
+            },
+            {
+              "type": "text",
+              "title": "Field of a point charge",
+              "text": "For a point charge Q, the field at distance r is\n\n**E = k Q / r²**\n\nIt points away from a positive charge and towards a negative charge."
+            },
+            {
+              "type": "example",
+              "problem": "A charge of 2 × 10⁻⁶ C feels a force of 0.01 N at a point. Find the electric field there.",
+              "steps": ["E = F / q = 0.01 / (2 × 10⁻⁶).", "= 0.5 × 10⁴ = 5000."],
+              "answer": "E = 5000 N/C (5 × 10³ N/C)"
+            },
+            {
+              "type": "text",
+              "title": "Field lines",
+              "text": "**Electric field lines** show a field:\n\n1. They start on positive charges and end on negative charges.\n2. The tangent at any point gives the direction of E.\n3. They are closer together where the field is stronger.\n4. Two field lines never cross, because the field has only one direction at each point."
+            },
+            {
+              "type": "tip",
+              "text": "The force on a charge q in a field E is F = qE. For a negative charge, the force points opposite to E."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "electric field",
+              "meaning": "the force per unit positive charge at a point, E = F/q"
+            },
+            {
+              "term": "field line",
+              "meaning": "a curve whose tangent shows the direction of the field"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "विद्युत क्षेत्र E = F/q की परिभाषा जानना",
+            "बिंदु आवेश का क्षेत्र निकालना",
+            "विद्युत क्षेत्र रेखाओं का वर्णन करना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "एक आवेश अपने आस-पास के स्थान में **विद्युत क्षेत्र** बनाता है। किसी बिंदु पर क्षेत्र, वहाँ रखे छोटे धन परीक्षण आवेश q पर लगने वाला प्रति एकांक आवेश बल है:\n\n**E = F / q**\n\nइसका मात्रक N/C है। E एक सदिश है; यह उस दिशा में होता है जिधर धन आवेश धकेला जाएगा।"
+            },
+            {
+              "type": "text",
+              "title": "बिंदु आवेश का क्षेत्र",
+              "text": "बिंदु आवेश Q के लिए, r दूरी पर क्षेत्र है\n\n**E = k Q / r²**\n\nयह धन आवेश से दूर की ओर और ऋण आवेश की ओर होता है।"
+            },
+            {
+              "type": "example",
+              "problem": "2 × 10⁻⁶ C के आवेश पर किसी बिंदु पर 0.01 N बल लगता है। वहाँ विद्युत क्षेत्र निकालो।",
+              "steps": ["E = F / q = 0.01 / (2 × 10⁻⁶)।", "= 0.5 × 10⁴ = 5000।"],
+              "answer": "E = 5000 N/C (5 × 10³ N/C)"
+            },
+            {
+              "type": "text",
+              "title": "क्षेत्र रेखाएँ",
+              "text": "**विद्युत क्षेत्र रेखाएँ** क्षेत्र को दिखाती हैं:\n\n1. वे धन आवेशों से शुरू होकर ऋण आवेशों पर ख़त्म होती हैं।\n2. किसी बिंदु पर स्पर्श रेखा E की दिशा बताती है।\n3. जहाँ क्षेत्र प्रबल होता है, वहाँ वे पास-पास होती हैं।\n4. दो क्षेत्र रेखाएँ कभी एक-दूसरे को नहीं काटतीं, क्योंकि हर बिंदु पर क्षेत्र की केवल एक दिशा होती है।"
+            },
+            {
+              "type": "tip",
+              "text": "क्षेत्र E में आवेश q पर बल F = qE है। ऋण आवेश पर बल E की विपरीत दिशा में होता है।"
+            }
+          ],
+          "key_terms": [
+            { "term": "विद्युत क्षेत्र", "meaning": "किसी बिंदु पर प्रति एकांक धन आवेश बल, E = F/q" },
+            { "term": "क्षेत्र रेखा", "meaning": "वह वक्र जिसकी स्पर्श रेखा क्षेत्र की दिशा बताती है" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "વિદ્યુતક્ષેત્ર E = F/q ની વ્યાખ્યા જાણવી",
+            "બિંદુવત્ વિદ્યુતભારનું ક્ષેત્ર શોધવું",
+            "વિદ્યુત ક્ષેત્રરેખાઓનું વર્ણન કરવું"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "વિદ્યુતભાર પોતાની આસપાસની જગ્યામાં **વિદ્યુતક્ષેત્ર** રચે છે. કોઈ બિંદુએ ક્ષેત્ર એ ત્યાં મૂકેલા નાના ધન પરીક્ષણ વિદ્યુતભાર q પર લાગતું એકમ વિદ્યુતભાર દીઠ બળ છે:\n\n**E = F / q**\n\nતેનો એકમ N/C છે. E સદિશ છે; તે એ દિશામાં હોય છે જે તરફ ધન વિદ્યુતભાર ધકેલાય."
+            },
+            {
+              "type": "text",
+              "title": "બિંદુવત્ વિદ્યુતભારનું ક્ષેત્ર",
+              "text": "બિંદુવત્ વિદ્યુતભાર Q માટે, r અંતરે ક્ષેત્ર છે\n\n**E = k Q / r²**\n\nતે ધન વિદ્યુતભારથી દૂર તરફ અને ઋણ વિદ્યુતભાર તરફ હોય છે."
+            },
+            {
+              "type": "example",
+              "problem": "2 × 10⁻⁶ C ના વિદ્યુતભાર પર કોઈ બિંદુએ 0.01 N બળ લાગે છે. ત્યાં વિદ્યુતક્ષેત્ર શોધો.",
+              "steps": ["E = F / q = 0.01 / (2 × 10⁻⁶).", "= 0.5 × 10⁴ = 5000."],
+              "answer": "E = 5000 N/C (5 × 10³ N/C)"
+            },
+            {
+              "type": "text",
+              "title": "ક્ષેત્રરેખાઓ",
+              "text": "**વિદ્યુત ક્ષેત્રરેખાઓ** ક્ષેત્ર દર્શાવે છે:\n\n1. તે ધન વિદ્યુતભારોથી શરૂ થઈ ઋણ વિદ્યુતભારો પર પૂરી થાય છે.\n2. કોઈ બિંદુએ સ્પર્શરેખા E ની દિશા બતાવે છે.\n3. જ્યાં ક્ષેત્ર પ્રબળ હોય ત્યાં તે પાસપાસે હોય છે.\n4. બે ક્ષેત્રરેખાઓ ક્યારેય એકબીજાને છેદતી નથી, કારણ કે દરેક બિંદુએ ક્ષેત્રની ફક્ત એક જ દિશા હોય છે."
+            },
+            {
+              "type": "tip",
+              "text": "ક્ષેત્ર E માં વિદ્યુતભાર q પર બળ F = qE છે. ઋણ વિદ્યુતભાર પર બળ E ની વિરુદ્ધ દિશામાં હોય છે."
+            }
+          ],
+          "key_terms": [
+            { "term": "વિદ્યુતક્ષેત્ર", "meaning": "કોઈ બિંદુએ એકમ ધન વિદ્યુતભાર દીઠ બળ, E = F/q" },
+            { "term": "ક્ષેત્રરેખા", "meaning": "જે વક્રની સ્પર્શરેખા ક્ષેત્રની દિશા બતાવે" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "field-calc",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A charge of 0.002 C feels a force of 10 N. The electric field is ___ N/C.",
+              "answer": "5000",
+              "hint": "E = F / q",
+              "explanation": "E = 10 / 0.002 = 5000 N/C."
+            },
+            "hi": {
+              "stem": "0.002 C के आवेश पर 10 N बल लगता है। विद्युत क्षेत्र ___ N/C है।",
+              "answer": "5000",
+              "hint": "E = F / q",
+              "explanation": "E = 10 / 0.002 = 5000 N/C।"
+            },
+            "gu": {
+              "stem": "0.002 C ના વિદ્યુતભાર પર 10 N બળ લાગે છે. વિદ્યુતક્ષેત્ર ___ N/C છે.",
+              "answer": "5000",
+              "hint": "E = F / q",
+              "explanation": "E = 10 / 0.002 = 5000 N/C."
+            }
+          }
+        },
+        {
+          "id": "lines-cross",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Two electric field lines never cross because…",
+              "options": [
+                { "text": "they repel each other", "correct": false },
+                { "text": "the field has only one direction at each point", "correct": true },
+                { "text": "field lines are always straight", "correct": false }
+              ],
+              "explanation": "If two lines crossed, the field would have two directions at that point, which is impossible."
+            },
+            "hi": {
+              "stem": "दो विद्युत क्षेत्र रेखाएँ कभी नहीं कटतीं, क्योंकि…",
+              "options": [
+                { "text": "वे एक-दूसरे को प्रतिकर्षित करती हैं", "correct": false },
+                { "text": "हर बिंदु पर क्षेत्र की केवल एक दिशा होती है", "correct": true },
+                { "text": "क्षेत्र रेखाएँ हमेशा सीधी होती हैं", "correct": false }
+              ],
+              "explanation": "अगर दो रेखाएँ कटतीं, तो उस बिंदु पर क्षेत्र की दो दिशाएँ होतीं, जो असंभव है।"
+            },
+            "gu": {
+              "stem": "બે વિદ્યુત ક્ષેત્રરેખાઓ ક્યારેય છેદતી નથી, કારણ કે…",
+              "options": [
+                { "text": "તેઓ એકબીજાને અપાકર્ષે છે", "correct": false },
+                { "text": "દરેક બિંદુએ ક્ષેત્રની ફક્ત એક જ દિશા હોય છે", "correct": true },
+                { "text": "ક્ષેત્રરેખાઓ હંમેશાં સીધી હોય છે", "correct": false }
+              ],
+              "explanation": "જો બે રેખાઓ છેદે, તો તે બિંદુએ ક્ષેત્રની બે દિશાઓ થાય, જે અશક્ય છે."
+            }
+          }
+        },
+        {
+          "id": "field-direction",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Near a positive point charge, the electric field points…",
+              "options": [
+                { "text": "away from the charge", "correct": true },
+                { "text": "towards the charge", "correct": false },
+                { "text": "in circles round the charge", "correct": false }
+              ],
+              "explanation": "A positive test charge would be pushed away, so E points away from a positive charge."
+            },
+            "hi": {
+              "stem": "धन बिंदु आवेश के पास विद्युत क्षेत्र…",
+              "options": [
+                { "text": "आवेश से दूर की ओर होता है", "correct": true },
+                { "text": "आवेश की ओर होता है", "correct": false },
+                { "text": "आवेश के चारों ओर वृत्तों में होता है", "correct": false }
+              ],
+              "explanation": "धन परीक्षण आवेश दूर धकेला जाएगा, इसलिए E धन आवेश से दूर की ओर होता है।"
+            },
+            "gu": {
+              "stem": "ધન બિંદુવત્ વિદ્યુતભાર પાસે વિદ્યુતક્ષેત્ર…",
+              "options": [
+                { "text": "વિદ્યુતભારથી દૂર તરફ હોય છે", "correct": true },
+                { "text": "વિદ્યુતભાર તરફ હોય છે", "correct": false },
+                { "text": "વિદ્યુતભારની આસપાસ વર્તુળોમાં હોય છે", "correct": false }
+              ],
+              "explanation": "ધન પરીક્ષણ વિદ્યુતભાર દૂર ધકેલાશે, તેથી E ધન વિદ્યુતભારથી દૂર તરફ હોય છે."
+            }
+          }
+        },
+        {
+          "id": "force-in-field",
+          "type": "fill",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "A charge of 3 × 10⁻⁶ C is placed in a field of 2000 N/C. The force on it is ___ N.",
+              "answer": "0.006",
+              "accept": [".006", "6 × 10⁻³", "6x10^-3"],
+              "hint": "F = qE",
+              "explanation": "F = 3 × 10⁻⁶ × 2000 = 6 × 10⁻³ = 0.006 N."
+            },
+            "hi": {
+              "stem": "3 × 10⁻⁶ C का आवेश 2000 N/C के क्षेत्र में रखा है। उस पर बल ___ N है।",
+              "answer": "0.006",
+              "accept": [".006", "6 × 10⁻³", "6x10^-3"],
+              "hint": "F = qE",
+              "explanation": "F = 3 × 10⁻⁶ × 2000 = 6 × 10⁻³ = 0.006 N।"
+            },
+            "gu": {
+              "stem": "3 × 10⁻⁶ C નો વિદ્યુતભાર 2000 N/C ના ક્ષેત્રમાં મૂક્યો છે. તેના પર બળ ___ N છે.",
+              "answer": "0.006",
+              "accept": [".006", "6 × 10⁻³", "6x10^-3"],
+              "hint": "F = qE",
+              "explanation": "F = 3 × 10⁻⁶ × 2000 = 6 × 10⁻³ = 0.006 N."
+            }
+          }
+        },
+        {
+          "id": "dense-lines",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "Where electric field lines are closer together, the field is…",
+              "options": [
+                { "text": "zero", "correct": false },
+                { "text": "weaker", "correct": false },
+                { "text": "stronger", "correct": true }
+              ],
+              "explanation": "The density of field lines shows the strength of the field."
+            },
+            "hi": {
+              "stem": "जहाँ विद्युत क्षेत्र रेखाएँ पास-पास होती हैं, वहाँ क्षेत्र…",
+              "options": [
+                { "text": "शून्य होता है", "correct": false },
+                { "text": "दुर्बल होता है", "correct": false },
+                { "text": "प्रबल होता है", "correct": true }
+              ],
+              "explanation": "क्षेत्र रेखाओं का घनत्व क्षेत्र की प्रबलता बताता है।"
+            },
+            "gu": {
+              "stem": "જ્યાં વિદ્યુત ક્ષેત્રરેખાઓ પાસપાસે હોય, ત્યાં ક્ષેત્ર…",
+              "options": [
+                { "text": "શૂન્ય હોય છે", "correct": false },
+                { "text": "નબળું હોય છે", "correct": false },
+                { "text": "પ્રબળ હોય છે", "correct": true }
+              ],
+              "explanation": "ક્ષેત્રરેખાઓની ગીચતા ક્ષેત્રની પ્રબળતા બતાવે છે."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "41025b7c800e94aa",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "de32e6e1cf4667ea",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "586af22cd8ac9b52",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,664 @@
+{
+  "key": "g12-maths-matrices",
+  "board": "CBSE",
+  "grade": 12,
+  "subject": "maths",
+  "number": 1,
+  "title": { "en": "Matrices", "hi": "आव्यूह", "gu": "શ્રેણિક" },
+  "ncert_ref": "Mathematics Part 1 (Class 12), Chapter: Matrices",
+  "source": "ncert-mathematics-11-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g12-maths-matrix-basics",
+      "title": {
+        "en": "Matrices, order and addition",
+        "hi": "आव्यूह, कोटि और योग",
+        "gu": "શ્રેણિક, કક્ષા અને સરવાળો"
+      },
+      "est_minutes": 10,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Find the order of a matrix",
+            "Name types of matrices",
+            "Add matrices and multiply by a scalar"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A **matrix** is a rectangular array of numbers in rows and columns. A matrix with m rows and n columns has **order m × n**. The element in row i and column j is written aᵢⱼ.\n\nA = [[2, 5, 1], [0, 3, 4]] has 2 rows and 3 columns, so its order is 2 × 3, and a₁₂ = 5."
+            },
+            {
+              "type": "visual",
+              "visual": { "kind": "grid", "rows": 2, "cols": 3, "shaded": 0 },
+              "alt": "A grid of 2 rows and 3 columns",
+              "caption": "A 2 × 3 matrix has 6 elements."
+            },
+            {
+              "type": "text",
+              "title": "Types",
+              "text": "A **square matrix** has as many rows as columns. The **identity matrix** I has 1s on the main diagonal and 0s elsewhere. A **zero matrix** has every element 0."
+            },
+            {
+              "type": "text",
+              "title": "Adding and scaling",
+              "text": "Two matrices of the **same order** are added element by element. To multiply by a number k, multiply every element by k."
+            },
+            {
+              "type": "example",
+              "problem": "A = [[1, 2], [3, 4]], B = [[5, 0], [−1, 2]]. Find A + B and 3A.",
+              "steps": [
+                "A + B = [[1 + 5, 2 + 0], [3 − 1, 4 + 2]].",
+                "3A = [[3 × 1, 3 × 2], [3 × 3, 3 × 4]]."
+              ],
+              "answer": "A + B = [[6, 2], [2, 6]], 3A = [[3, 6], [9, 12]]"
+            },
+            {
+              "type": "tip",
+              "text": "Matrices of different orders, such as 2 × 3 and 3 × 2, cannot be added."
+            }
+          ],
+          "key_terms": [
+            { "term": "matrix", "meaning": "a rectangular array of numbers in rows and columns" },
+            { "term": "order", "meaning": "m × n, the number of rows × the number of columns" },
+            {
+              "term": "identity matrix",
+              "meaning": "a square matrix with 1s on the main diagonal and 0s elsewhere"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "आव्यूह की कोटि निकालना",
+            "आव्यूहों के प्रकार पहचानना",
+            "आव्यूहों को जोड़ना और अदिश से गुणा करना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**आव्यूह** पंक्तियों और स्तंभों में रखी संख्याओं की आयताकार व्यवस्था है। m पंक्तियों और n स्तंभों वाले आव्यूह की **कोटि m × n** होती है। पंक्ति i और स्तंभ j के अवयव को aᵢⱼ लिखते हैं।\n\nA = [[2, 5, 1], [0, 3, 4]] में 2 पंक्तियाँ और 3 स्तंभ हैं, इसलिए इसकी कोटि 2 × 3 है, और a₁₂ = 5।"
+            },
+            {
+              "type": "visual",
+              "visual": { "kind": "grid", "rows": 2, "cols": 3, "shaded": 0 },
+              "alt": "2 पंक्तियों और 3 स्तंभों का जाल",
+              "caption": "2 × 3 आव्यूह में 6 अवयव होते हैं।"
+            },
+            {
+              "type": "text",
+              "title": "प्रकार",
+              "text": "**वर्ग आव्यूह** में पंक्तियाँ और स्तंभ बराबर होते हैं। **तत्समक आव्यूह** I के मुख्य विकर्ण पर 1 और बाक़ी जगह 0 होते हैं। **शून्य आव्यूह** का हर अवयव 0 होता है।"
+            },
+            {
+              "type": "text",
+              "title": "योग और अदिश गुणन",
+              "text": "**समान कोटि** के दो आव्यूह अवयव-दर-अवयव जोड़े जाते हैं। किसी संख्या k से गुणा करने के लिए हर अवयव को k से गुणा करो।"
+            },
+            {
+              "type": "example",
+              "problem": "A = [[1, 2], [3, 4]], B = [[5, 0], [−1, 2]]। A + B और 3A निकालो।",
+              "steps": [
+                "A + B = [[1 + 5, 2 + 0], [3 − 1, 4 + 2]]।",
+                "3A = [[3 × 1, 3 × 2], [3 × 3, 3 × 4]]।"
+              ],
+              "answer": "A + B = [[6, 2], [2, 6]], 3A = [[3, 6], [9, 12]]"
+            },
+            { "type": "tip", "text": "अलग-अलग कोटि के आव्यूह, जैसे 2 × 3 और 3 × 2, जोड़े नहीं जा सकते।" }
+          ],
+          "key_terms": [
+            { "term": "आव्यूह", "meaning": "पंक्तियों और स्तंभों में संख्याओं की आयताकार व्यवस्था" },
+            { "term": "कोटि", "meaning": "m × n, पंक्तियों की संख्या × स्तंभों की संख्या" },
+            { "term": "तत्समक आव्यूह", "meaning": "वर्ग आव्यूह जिसके मुख्य विकर्ण पर 1 और बाक़ी जगह 0 हों" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "શ્રેણિકની કક્ષા શોધવી",
+            "શ્રેણિકના પ્રકારો ઓળખવા",
+            "શ્રેણિકોનો સરવાળો કરવો અને અદિશ વડે ગુણવું"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**શ્રેણિક** એ હાર અને સ્તંભમાં ગોઠવેલી સંખ્યાઓની લંબચોરસ ગોઠવણી છે. m હાર અને n સ્તંભવાળા શ્રેણિકની **કક્ષા m × n** હોય છે. હાર i અને સ્તંભ j ના ઘટકને aᵢⱼ લખાય.\n\nA = [[2, 5, 1], [0, 3, 4]] માં 2 હાર અને 3 સ્તંભ છે, તેથી તેની કક્ષા 2 × 3 છે, અને a₁₂ = 5."
+            },
+            {
+              "type": "visual",
+              "visual": { "kind": "grid", "rows": 2, "cols": 3, "shaded": 0 },
+              "alt": "2 હાર અને 3 સ્તંભની જાળી",
+              "caption": "2 × 3 શ્રેણિકમાં 6 ઘટકો હોય છે."
+            },
+            {
+              "type": "text",
+              "title": "પ્રકારો",
+              "text": "**ચોરસ શ્રેણિક** માં હાર અને સ્તંભ સરખા હોય છે. **એકમ શ્રેણિક** I ના મુખ્ય વિકર્ણ પર 1 અને બાકી જગ્યાએ 0 હોય છે. **શૂન્ય શ્રેણિક** નો દરેક ઘટક 0 હોય છે."
+            },
+            {
+              "type": "text",
+              "title": "સરવાળો અને અદિશ ગુણાકાર",
+              "text": "**સમાન કક્ષા** ના બે શ્રેણિકોનો સરવાળો ઘટકવાર થાય છે. કોઈ સંખ્યા k વડે ગુણવા, દરેક ઘટકને k વડે ગુણો."
+            },
+            {
+              "type": "example",
+              "problem": "A = [[1, 2], [3, 4]], B = [[5, 0], [−1, 2]]. A + B અને 3A શોધો.",
+              "steps": [
+                "A + B = [[1 + 5, 2 + 0], [3 − 1, 4 + 2]].",
+                "3A = [[3 × 1, 3 × 2], [3 × 3, 3 × 4]]."
+              ],
+              "answer": "A + B = [[6, 2], [2, 6]], 3A = [[3, 6], [9, 12]]"
+            },
+            {
+              "type": "tip",
+              "text": "જુદી જુદી કક્ષાના શ્રેણિકો, જેમ કે 2 × 3 અને 3 × 2, નો સરવાળો થઈ શકતો નથી."
+            }
+          ],
+          "key_terms": [
+            { "term": "શ્રેણિક", "meaning": "હાર અને સ્તંભમાં સંખ્યાઓની લંબચોરસ ગોઠવણી" },
+            { "term": "કક્ષા", "meaning": "m × n, હારની સંખ્યા × સ્તંભની સંખ્યા" },
+            { "term": "એકમ શ્રેણિક", "meaning": "ચોરસ શ્રેણિક જેના મુખ્ય વિકર્ણ પર 1 અને બાકી જગ્યાએ 0 હોય" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "order",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A matrix has 3 rows and 2 columns. Its order is…",
+              "options": [
+                { "text": "2 × 3", "correct": false },
+                { "text": "3 × 2", "correct": true },
+                { "text": "6", "correct": false },
+                { "text": "5", "correct": false }
+              ],
+              "explanation": "Order is rows × columns: 3 × 2."
+            },
+            "hi": {
+              "stem": "एक आव्यूह में 3 पंक्तियाँ और 2 स्तंभ हैं। उसकी कोटि है…",
+              "options": [
+                { "text": "2 × 3", "correct": false },
+                { "text": "3 × 2", "correct": true },
+                { "text": "6", "correct": false },
+                { "text": "5", "correct": false }
+              ],
+              "explanation": "कोटि = पंक्तियाँ × स्तंभ: 3 × 2।"
+            },
+            "gu": {
+              "stem": "એક શ્રેણિકમાં 3 હાર અને 2 સ્તંભ છે. તેની કક્ષા છે…",
+              "options": [
+                { "text": "2 × 3", "correct": false },
+                { "text": "3 × 2", "correct": true },
+                { "text": "6", "correct": false },
+                { "text": "5", "correct": false }
+              ],
+              "explanation": "કક્ષા = હાર × સ્તંભ: 3 × 2."
+            }
+          }
+        },
+        {
+          "id": "element",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "In A = [[4, 7], [9, 2]], the element a₂₁ = ___",
+              "answer": "9",
+              "hint": "Row 2, column 1.",
+              "explanation": "Row 2 is [9, 2]; its first element is 9."
+            },
+            "hi": {
+              "stem": "A = [[4, 7], [9, 2]] में अवयव a₂₁ = ___",
+              "answer": "9",
+              "hint": "पंक्ति 2, स्तंभ 1।",
+              "explanation": "पंक्ति 2 है [9, 2]; इसका पहला अवयव 9 है।"
+            },
+            "gu": {
+              "stem": "A = [[4, 7], [9, 2]] માં ઘટક a₂₁ = ___",
+              "answer": "9",
+              "hint": "હાર 2, સ્તંભ 1.",
+              "explanation": "હાર 2 છે [9, 2]; તેનો પહેલો ઘટક 9 છે."
+            }
+          }
+        },
+        {
+          "id": "add-entry",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "If A = [[1, 3], [2, 5]] and B = [[4, −1], [0, 2]], the top-right element of A + B is ___",
+              "answer": "2",
+              "hint": "Add the elements in the same place.",
+              "explanation": "3 + (−1) = 2."
+            },
+            "hi": {
+              "stem": "अगर A = [[1, 3], [2, 5]] और B = [[4, −1], [0, 2]], तो A + B का ऊपर-दाईं ओर का अवयव ___ है",
+              "answer": "2",
+              "hint": "एक ही जगह के अवयव जोड़ो।",
+              "explanation": "3 + (−1) = 2।"
+            },
+            "gu": {
+              "stem": "જો A = [[1, 3], [2, 5]] અને B = [[4, −1], [0, 2]], તો A + B નો ઉપર-જમણી બાજુનો ઘટક ___ છે",
+              "answer": "2",
+              "hint": "એક જ જગ્યાના ઘટકો ઉમેરો.",
+              "explanation": "3 + (−1) = 2."
+            }
+          }
+        },
+        {
+          "id": "cannot-add",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "body": {
+            "en": {
+              "stem": "Which pair of matrices can be added?",
+              "options": [
+                { "text": "2 × 3 and 3 × 2", "correct": false },
+                { "text": "1 × 2 and 2 × 1", "correct": false },
+                { "text": "2 × 2 and 2 × 2", "correct": true }
+              ],
+              "explanation": "Only matrices of the same order can be added."
+            },
+            "hi": {
+              "stem": "किस जोड़े के आव्यूह जोड़े जा सकते हैं?",
+              "options": [
+                { "text": "2 × 3 and 3 × 2", "correct": false },
+                { "text": "1 × 2 and 2 × 1", "correct": false },
+                { "text": "2 × 2 and 2 × 2", "correct": true }
+              ],
+              "explanation": "केवल समान कोटि के आव्यूह जोड़े जा सकते हैं।"
+            },
+            "gu": {
+              "stem": "કઈ જોડીના શ્રેણિકોનો સરવાળો થઈ શકે?",
+              "options": [
+                { "text": "2 × 3 and 3 × 2", "correct": false },
+                { "text": "1 × 2 and 2 × 1", "correct": false },
+                { "text": "2 × 2 and 2 × 2", "correct": true }
+              ],
+              "explanation": "ફક્ત સમાન કક્ષાના શ્રેણિકોનો સરવાળો થઈ શકે."
+            }
+          }
+        },
+        {
+          "id": "count-elements",
+          "type": "fill",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "A matrix of order 4 × 3 has ___ elements.",
+              "answer": "12",
+              "explanation": "4 rows × 3 columns = 12 elements."
+            },
+            "hi": {
+              "stem": "4 × 3 कोटि के आव्यूह में ___ अवयव होते हैं।",
+              "answer": "12",
+              "explanation": "4 पंक्तियाँ × 3 स्तंभ = 12 अवयव।"
+            },
+            "gu": {
+              "stem": "4 × 3 કક્ષાના શ્રેણિકમાં ___ ઘટકો હોય છે.",
+              "answer": "12",
+              "explanation": "4 હાર × 3 સ્તંભ = 12 ઘટકો."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "3e3f9d36c5936e4b",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "3a52bbe59767f61d",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "d8c869b16add9ff9",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    },
+    {
+      "slug": "g12-maths-matrix-multiplication",
+      "title": { "en": "Multiplying matrices", "hi": "आव्यूहों का गुणन", "gu": "શ્રેણિકોનો ગુણાકાર" },
+      "est_minutes": 12,
+      "prerequisites": ["g12-maths-matrix-basics"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Know when two matrices can be multiplied",
+            "Multiply matrices row by column",
+            "Know that AB need not equal BA"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "AB is defined only when the number of **columns of A** equals the number of **rows of B**. If A is m × n and B is n × p, then AB is m × p.\n\nA 2 × 3 matrix times a 3 × 4 matrix gives a 2 × 4 matrix; a 2 × 3 matrix times a 2 × 3 matrix is not defined."
+            },
+            {
+              "type": "text",
+              "title": "Row by column",
+              "text": "Each element of AB is a row of A \"times\" a column of B: multiply matching elements and add. The element in row i, column j of AB uses row i of A and column j of B."
+            },
+            {
+              "type": "example",
+              "problem": "A = [[1, 2], [3, 4]], B = [[2, 0], [1, 3]]. Find AB.",
+              "steps": [
+                "Row 1 · column 1: 1 × 2 + 2 × 1 = 4.",
+                "Row 1 · column 2: 1 × 0 + 2 × 3 = 6.",
+                "Row 2 · column 1: 3 × 2 + 4 × 1 = 10.",
+                "Row 2 · column 2: 3 × 0 + 4 × 3 = 12."
+              ],
+              "answer": "AB = [[4, 6], [10, 12]]"
+            },
+            {
+              "type": "text",
+              "title": "Order matters",
+              "text": "Matrix multiplication is **not commutative**: in general AB ≠ BA. For the matrices above, BA = [[2, 4], [10, 14]], which is different from AB. Multiplying by the identity changes nothing: AI = IA = A."
+            },
+            {
+              "type": "tip",
+              "text": "Write the orders side by side: (2 × **3**)(**3** × 4). If the inner numbers match, AB exists, and the outer numbers give its order: 2 × 4."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "product AB",
+              "meaning": "the matrix whose elements are rows of A times columns of B"
+            },
+            { "term": "non-commutative", "meaning": "AB and BA can be different" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "जानना कि दो आव्यूह कब गुणा किए जा सकते हैं",
+            "पंक्ति × स्तंभ से आव्यूह गुणा करना",
+            "जानना कि AB का BA के बराबर होना ज़रूरी नहीं"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "AB तभी परिभाषित है जब **A के स्तंभों** की संख्या **B की पंक्तियों** की संख्या के बराबर हो। अगर A, m × n और B, n × p है, तो AB, m × p होगा।\n\n2 × 3 आव्यूह को 3 × 4 आव्यूह से गुणा करने पर 2 × 4 आव्यूह मिलता है; 2 × 3 आव्यूह को 2 × 3 आव्यूह से गुणा परिभाषित नहीं है।"
+            },
+            {
+              "type": "text",
+              "title": "पंक्ति × स्तंभ",
+              "text": "AB का हर अवयव A की एक पंक्ति \"गुणा\" B का एक स्तंभ है: मेल खाते अवयवों को गुणा करो और जोड़ो। AB की पंक्ति i, स्तंभ j का अवयव A की पंक्ति i और B के स्तंभ j से बनता है।"
+            },
+            {
+              "type": "example",
+              "problem": "A = [[1, 2], [3, 4]], B = [[2, 0], [1, 3]]। AB निकालो।",
+              "steps": [
+                "पंक्ति 1 · स्तंभ 1: 1 × 2 + 2 × 1 = 4।",
+                "पंक्ति 1 · स्तंभ 2: 1 × 0 + 2 × 3 = 6।",
+                "पंक्ति 2 · स्तंभ 1: 3 × 2 + 4 × 1 = 10।",
+                "पंक्ति 2 · स्तंभ 2: 3 × 0 + 4 × 3 = 12।"
+              ],
+              "answer": "AB = [[4, 6], [10, 12]]"
+            },
+            {
+              "type": "text",
+              "title": "क्रम मायने रखता है",
+              "text": "आव्यूह गुणन **क्रमविनिमेय नहीं** है: सामान्यतः AB ≠ BA। ऊपर के आव्यूहों के लिए BA = [[2, 4], [10, 14]], जो AB से अलग है। तत्समक से गुणा करने पर कुछ नहीं बदलता: AI = IA = A।"
+            },
+            {
+              "type": "tip",
+              "text": "कोटियाँ साथ-साथ लिखो: (2 × **3**)(**3** × 4)। अगर बीच की संख्याएँ मेल खाएँ, तो AB है, और बाहर की संख्याएँ उसकी कोटि बताती हैं: 2 × 4।"
+            }
+          ],
+          "key_terms": [
+            { "term": "गुणनफल AB", "meaning": "वह आव्यूह जिसके अवयव A की पंक्तियाँ × B के स्तंभ हैं" },
+            { "term": "क्रमविनिमेय नहीं", "meaning": "AB और BA अलग हो सकते हैं" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "બે શ્રેણિકોનો ગુણાકાર ક્યારે થઈ શકે તે જાણવું",
+            "હાર × સ્તંભ રીતે શ્રેણિકોનો ગુણાકાર કરવો",
+            "જાણવું કે AB એ BA જેટલો હોય એ જરૂરી નથી"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "AB ત્યારે જ વ્યાખ્યાયિત છે જ્યારે **A ના સ્તંભો** ની સંખ્યા **B ની હાર** ની સંખ્યા જેટલી હોય. જો A, m × n અને B, n × p હોય, તો AB, m × p થશે.\n\n2 × 3 શ્રેણિકને 3 × 4 શ્રેણિક વડે ગુણતાં 2 × 4 શ્રેણિક મળે છે; 2 × 3 શ્રેણિકને 2 × 3 શ્રેણિક વડે ગુણાકાર વ્યાખ્યાયિત નથી."
+            },
+            {
+              "type": "text",
+              "title": "હાર × સ્તંભ",
+              "text": "AB નો દરેક ઘટક A ની એક હાર \"ગુણ્યા\" B નો એક સ્તંભ છે: મેળ ખાતા ઘટકોનો ગુણાકાર કરો અને ઉમેરો. AB ની હાર i, સ્તંભ j નો ઘટક A ની હાર i અને B ના સ્તંભ j થી બને છે."
+            },
+            {
+              "type": "example",
+              "problem": "A = [[1, 2], [3, 4]], B = [[2, 0], [1, 3]]. AB શોધો.",
+              "steps": [
+                "હાર 1 · સ્તંભ 1: 1 × 2 + 2 × 1 = 4.",
+                "હાર 1 · સ્તંભ 2: 1 × 0 + 2 × 3 = 6.",
+                "હાર 2 · સ્તંભ 1: 3 × 2 + 4 × 1 = 10.",
+                "હાર 2 · સ્તંભ 2: 3 × 0 + 4 × 3 = 12."
+              ],
+              "answer": "AB = [[4, 6], [10, 12]]"
+            },
+            {
+              "type": "text",
+              "title": "ક્રમ મહત્ત્વનો છે",
+              "text": "શ્રેણિક ગુણાકાર **ક્રમના નિયમનું પાલન કરતો નથી**: સામાન્ય રીતે AB ≠ BA. ઉપરના શ્રેણિકો માટે BA = [[2, 4], [10, 14]], જે AB થી જુદો છે. એકમ શ્રેણિક વડે ગુણતાં કંઈ બદલાતું નથી: AI = IA = A."
+            },
+            {
+              "type": "tip",
+              "text": "કક્ષાઓ બાજુબાજુમાં લખો: (2 × **3**)(**3** × 4). જો વચ્ચેની સંખ્યાઓ મેળ ખાય, તો AB મળે, અને બહારની સંખ્યાઓ તેની કક્ષા બતાવે: 2 × 4."
+            }
+          ],
+          "key_terms": [
+            { "term": "ગુણાકાર AB", "meaning": "જે શ્રેણિકના ઘટકો A ની હાર × B ના સ્તંભ છે" },
+            { "term": "ક્રમનો નિયમ નહીં", "meaning": "AB અને BA જુદા હોઈ શકે" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "defined",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A is 2 × 3 and B is 3 × 5. The order of AB is…",
+              "options": [
+                { "text": "2 × 5", "correct": true },
+                { "text": "3 × 3", "correct": false },
+                { "text": "5 × 2", "correct": false },
+                { "text": "AB is not defined", "correct": false }
+              ],
+              "hint": "Inner numbers must match; outer numbers give the order.",
+              "explanation": "(2 × 3)(3 × 5): the inner 3s match, so AB exists and is 2 × 5."
+            },
+            "hi": {
+              "stem": "A, 2 × 3 और B, 3 × 5 है। AB की कोटि है…",
+              "options": [
+                { "text": "2 × 5", "correct": true },
+                { "text": "3 × 3", "correct": false },
+                { "text": "5 × 2", "correct": false },
+                { "text": "AB परिभाषित नहीं है", "correct": false }
+              ],
+              "hint": "बीच की संख्याएँ मेल खानी चाहिए; बाहर की संख्याएँ कोटि बताती हैं।",
+              "explanation": "(2 × 3)(3 × 5): बीच के 3 मेल खाते हैं, इसलिए AB है और 2 × 5 है।"
+            },
+            "gu": {
+              "stem": "A, 2 × 3 અને B, 3 × 5 છે. AB ની કક્ષા છે…",
+              "options": [
+                { "text": "2 × 5", "correct": true },
+                { "text": "3 × 3", "correct": false },
+                { "text": "5 × 2", "correct": false },
+                { "text": "AB વ્યાખ્યાયિત નથી", "correct": false }
+              ],
+              "hint": "વચ્ચેની સંખ્યાઓ મેળ ખાવી જોઈએ; બહારની સંખ્યાઓ કક્ષા બતાવે.",
+              "explanation": "(2 × 3)(3 × 5): વચ્ચેના 3 મેળ ખાય છે, તેથી AB મળે છે અને તે 2 × 5 છે."
+            }
+          }
+        },
+        {
+          "id": "row-col",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "If A = [[2, 1], [0, 3]] and B = [[1, 4], [2, 1]], the top-left element of AB is ___",
+              "answer": "4",
+              "hint": "Row 1 of A times column 1 of B.",
+              "explanation": "2 × 1 + 1 × 2 = 4."
+            },
+            "hi": {
+              "stem": "अगर A = [[2, 1], [0, 3]] और B = [[1, 4], [2, 1]], तो AB का ऊपर-बाईं ओर का अवयव ___ है",
+              "answer": "4",
+              "hint": "A की पंक्ति 1 × B का स्तंभ 1।",
+              "explanation": "2 × 1 + 1 × 2 = 4।"
+            },
+            "gu": {
+              "stem": "જો A = [[2, 1], [0, 3]] અને B = [[1, 4], [2, 1]], તો AB નો ઉપર-ડાબી બાજુનો ઘટક ___ છે",
+              "answer": "4",
+              "hint": "A ની હાર 1 × B નો સ્તંભ 1.",
+              "explanation": "2 × 1 + 1 × 2 = 4."
+            }
+          }
+        },
+        {
+          "id": "commutative",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "For square matrices A and B of the same order, which is true in general?",
+              "options": [
+                { "text": "AB = BA always", "correct": false },
+                { "text": "AB is never defined", "correct": false },
+                { "text": "AB and BA can be different", "correct": true }
+              ],
+              "explanation": "Matrix multiplication is not commutative, so AB and BA are often different."
+            },
+            "hi": {
+              "stem": "समान कोटि के वर्ग आव्यूहों A और B के लिए सामान्यतः क्या सही है?",
+              "options": [
+                { "text": "AB = BA हमेशा", "correct": false },
+                { "text": "AB कभी परिभाषित नहीं", "correct": false },
+                { "text": "AB और BA अलग हो सकते हैं", "correct": true }
+              ],
+              "explanation": "आव्यूह गुणन क्रमविनिमेय नहीं है, इसलिए AB और BA अक्सर अलग होते हैं।"
+            },
+            "gu": {
+              "stem": "સમાન કક્ષાના ચોરસ શ્રેણિકો A અને B માટે સામાન્ય રીતે શું સાચું છે?",
+              "options": [
+                { "text": "AB = BA હંમેશાં", "correct": false },
+                { "text": "AB ક્યારેય વ્યાખ્યાયિત નથી", "correct": false },
+                { "text": "AB અને BA જુદા હોઈ શકે", "correct": true }
+              ],
+              "explanation": "શ્રેણિક ગુણાકાર ક્રમના નિયમનું પાલન કરતો નથી, તેથી AB અને BA ઘણી વાર જુદા હોય છે."
+            }
+          }
+        },
+        {
+          "id": "bottom-right",
+          "type": "fill",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "For the same A = [[2, 1], [0, 3]] and B = [[1, 4], [2, 1]], the bottom-right element of AB is ___",
+              "answer": "3",
+              "hint": "Row 2 of A times column 2 of B.",
+              "explanation": "0 × 4 + 3 × 1 = 3."
+            },
+            "hi": {
+              "stem": "उन्हीं A = [[2, 1], [0, 3]] और B = [[1, 4], [2, 1]] के लिए AB का नीचे-दाईं ओर का अवयव ___ है",
+              "answer": "3",
+              "hint": "A की पंक्ति 2 × B का स्तंभ 2।",
+              "explanation": "0 × 4 + 3 × 1 = 3।"
+            },
+            "gu": {
+              "stem": "એ જ A = [[2, 1], [0, 3]] અને B = [[1, 4], [2, 1]] માટે AB નો નીચે-જમણી બાજુનો ઘટક ___ છે",
+              "answer": "3",
+              "hint": "A ની હાર 2 × B નો સ્તંભ 2.",
+              "explanation": "0 × 4 + 3 × 1 = 3."
+            }
+          }
+        },
+        {
+          "id": "identity",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "body": {
+            "en": {
+              "stem": "If I is the identity matrix of the same order as A, then AI =",
+              "options": [
+                { "text": "I", "correct": false },
+                { "text": "A", "correct": true },
+                { "text": "0", "correct": false },
+                { "text": "2A", "correct": false }
+              ],
+              "explanation": "Multiplying by the identity matrix leaves a matrix unchanged: AI = A."
+            },
+            "hi": {
+              "stem": "अगर I, A की कोटि का तत्समक आव्यूह है, तो AI =",
+              "options": [
+                { "text": "I", "correct": false },
+                { "text": "A", "correct": true },
+                { "text": "0", "correct": false },
+                { "text": "2A", "correct": false }
+              ],
+              "explanation": "तत्समक आव्यूह से गुणा करने पर आव्यूह नहीं बदलता: AI = A।"
+            },
+            "gu": {
+              "stem": "જો I એ A ની કક્ષાનો એકમ શ્રેણિક હોય, તો AI =",
+              "options": [
+                { "text": "I", "correct": false },
+                { "text": "A", "correct": true },
+                { "text": "0", "correct": false },
+                { "text": "2A", "correct": false }
+              ],
+              "explanation": "એકમ શ્રેણિક વડે ગુણતાં શ્રેણિક બદલાતો નથી: AI = A."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "61bf35fe181e0dfa",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "1d4e7e8084e82675",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "01f5c257de3f0570",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    }
+  ]
+}

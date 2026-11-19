@@ -1,0 +1,661 @@
+{
+  "key": "g11-physics-laws-of-motion",
+  "board": "CBSE",
+  "grade": 11,
+  "subject": "physics",
+  "number": 1,
+  "title": { "en": "Laws of motion", "hi": "गति के नियम", "gu": "ગતિના નિયમો" },
+  "ncert_ref": "Physics Part 1 (Class 11), Chapter: Laws of Motion",
+  "source": "ncert-physics-11-12",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g11-physics-newtons-laws",
+      "title": {
+        "en": "Newton's laws of motion",
+        "hi": "न्यूटन के गति के नियम",
+        "gu": "ન્યૂટનના ગતિના નિયમો"
+      },
+      "est_minutes": 12,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "State Newton's three laws",
+            "Use F = ma",
+            "Identify action-reaction pairs"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**First law (inertia):** an object stays at rest, or keeps moving in a straight line at constant speed, unless a net external force acts on it. Passengers lurch forward when a bus brakes suddenly because their bodies tend to keep moving."
+            },
+            {
+              "type": "text",
+              "title": "Second law",
+              "text": "**Second law:** the net force equals the rate of change of momentum. For constant mass this becomes\n\n**F = m × a**\n\nThe SI unit of force is the **newton** (N): 1 N gives a 1 kg mass an acceleration of 1 m/s²."
+            },
+            {
+              "type": "example",
+              "problem": "A net force of 30 N acts on a 6 kg trolley. What is its acceleration?",
+              "steps": ["F = ma, so a = F ÷ m.", "a = 30 ÷ 6."],
+              "answer": "a = 5 m/s²"
+            },
+            {
+              "type": "text",
+              "title": "Third law",
+              "text": "**Third law:** to every action there is an equal and opposite reaction. The two forces act on **different** objects, so they never cancel each other. A rocket pushes gas backwards; the gas pushes the rocket forwards."
+            },
+            {
+              "type": "tip",
+              "text": "Before using F = ma, find the **net** force: add forces in the same direction and subtract opposing ones."
+            },
+            {
+              "type": "activity",
+              "title": "Balloon rocket",
+              "text": "Blow up a balloon, hold the neck shut, then let it go. Which way does the air go, and which way does the balloon go?"
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "inertia",
+              "meaning": "the tendency of an object to keep its state of rest or motion"
+            },
+            {
+              "term": "newton (N)",
+              "meaning": "the force that gives 1 kg an acceleration of 1 m/s²"
+            },
+            {
+              "term": "net force",
+              "meaning": "the total of all forces on an object, with directions taken into account"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "न्यूटन के तीनों नियम बताना",
+            "F = ma का प्रयोग करना",
+            "क्रिया-प्रतिक्रिया युग्म पहचानना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**पहला नियम (जड़त्व):** कोई वस्तु विराम में रहती है, या सीधी रेखा में एकसमान चाल से चलती रहती है, जब तक उस पर कोई नेट बाहरी बल न लगे। बस के अचानक ब्रेक लगाने पर यात्री आगे की ओर झुकते हैं, क्योंकि उनका शरीर चलते रहना चाहता है।"
+            },
+            {
+              "type": "text",
+              "title": "दूसरा नियम",
+              "text": "**दूसरा नियम:** नेट बल संवेग के परिवर्तन की दर के बराबर है। नियत द्रव्यमान के लिए यह बनता है\n\n**F = m × a**\n\nबल का SI मात्रक **न्यूटन** (N) है: 1 N बल 1 kg द्रव्यमान को 1 m/s² का त्वरण देता है।"
+            },
+            {
+              "type": "example",
+              "problem": "6 kg की ट्रॉली पर 30 N का नेट बल लगता है। उसका त्वरण कितना है?",
+              "steps": ["F = ma, इसलिए a = F ÷ m।", "a = 30 ÷ 6।"],
+              "answer": "a = 5 m/s²"
+            },
+            {
+              "type": "text",
+              "title": "तीसरा नियम",
+              "text": "**तीसरा नियम:** हर क्रिया की बराबर और विपरीत प्रतिक्रिया होती है। दोनों बल **अलग-अलग** वस्तुओं पर लगते हैं, इसलिए वे कभी एक-दूसरे को निरस्त नहीं करते। रॉकेट गैस को पीछे धकेलता है; गैस रॉकेट को आगे धकेलती है।"
+            },
+            {
+              "type": "tip",
+              "text": "F = ma लगाने से पहले **नेट** बल निकालो: एक दिशा के बल जोड़ो और विपरीत बल घटाओ।"
+            },
+            {
+              "type": "activity",
+              "title": "गुब्बारा रॉकेट",
+              "text": "एक गुब्बारा फुलाओ, उसका मुँह बंद पकड़ो, फिर छोड़ दो। हवा किस ओर जाती है, और गुब्बारा किस ओर?"
+            }
+          ],
+          "key_terms": [
+            { "term": "जड़त्व", "meaning": "वस्तु की अपनी विराम या गति की अवस्था बनाए रखने की प्रवृत्ति" },
+            { "term": "न्यूटन (N)", "meaning": "वह बल जो 1 kg को 1 m/s² का त्वरण दे" },
+            { "term": "नेट बल", "meaning": "वस्तु पर लगे सभी बलों का कुल, दिशाओं को ध्यान में रखकर" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "ન્યૂટનના ત્રણેય નિયમો કહેવા",
+            "F = ma નો ઉપયોગ કરવો",
+            "ક્રિયા-પ્રતિક્રિયાની જોડ ઓળખવી"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**પ્રથમ નિયમ (જડત્વ):** કોઈ પદાર્થ સ્થિર રહે છે, અથવા સીધી રેખામાં અચળ ઝડપે ગતિ કરતો રહે છે, જ્યાં સુધી તેના પર કોઈ ચોખ્ખું બાહ્ય બળ ન લાગે. બસ અચાનક બ્રેક મારે ત્યારે મુસાફરો આગળ તરફ ઝૂકે છે, કારણ કે તેમનું શરીર ગતિ ચાલુ રાખવા માગે છે."
+            },
+            {
+              "type": "text",
+              "title": "બીજો નિયમ",
+              "text": "**બીજો નિયમ:** ચોખ્ખું બળ વેગમાનના ફેરફારના દર જેટલું છે. અચળ દળ માટે તે બને છે\n\n**F = m × a**\n\nબળનો SI એકમ **ન્યૂટન** (N) છે: 1 N બળ 1 kg દળને 1 m/s² નો પ્રવેગ આપે છે."
+            },
+            {
+              "type": "example",
+              "problem": "6 kg ની ટ્રૉલી પર 30 N નું ચોખ્ખું બળ લાગે છે. તેનો પ્રવેગ કેટલો છે?",
+              "steps": ["F = ma, તેથી a = F ÷ m.", "a = 30 ÷ 6."],
+              "answer": "a = 5 m/s²"
+            },
+            {
+              "type": "text",
+              "title": "ત્રીજો નિયમ",
+              "text": "**ત્રીજો નિયમ:** દરેક ક્રિયાની સમાન અને વિરુદ્ધ પ્રતિક્રિયા હોય છે. બંને બળો **જુદા જુદા** પદાર્થો પર લાગે છે, તેથી તેઓ ક્યારેય એકબીજાને નાબૂદ કરતાં નથી. રૉકેટ વાયુને પાછળ ધકેલે છે; વાયુ રૉકેટને આગળ ધકેલે છે."
+            },
+            {
+              "type": "tip",
+              "text": "F = ma વાપરતાં પહેલાં **ચોખ્ખું** બળ શોધો: એક દિશાનાં બળો ઉમેરો અને વિરુદ્ધ બળો બાદ કરો."
+            },
+            {
+              "type": "activity",
+              "title": "ફુગ્ગા રૉકેટ",
+              "text": "એક ફુગ્ગો ફુલાવો, તેનું મોં બંધ પકડો, પછી છોડી દો. હવા કઈ તરફ જાય છે, અને ફુગ્ગો કઈ તરફ?"
+            }
+          ],
+          "key_terms": [
+            { "term": "જડત્વ", "meaning": "પદાર્થની પોતાની સ્થિર કે ગતિની અવસ્થા જાળવી રાખવાની વૃત્તિ" },
+            { "term": "ન્યૂટન (N)", "meaning": "જે બળ 1 kg ને 1 m/s² નો પ્રવેગ આપે" },
+            { "term": "ચોખ્ખું બળ", "meaning": "પદાર્થ પર લાગતાં બધાં બળોનો કુલ, દિશાઓ ધ્યાનમાં લઈને" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "f-ma",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A 2 kg ball is given an acceleration of 4 m/s². The net force is ___ N.",
+              "answer": "8",
+              "hint": "F = m × a",
+              "explanation": "F = 2 × 4 = 8 N."
+            },
+            "hi": {
+              "stem": "2 kg की गेंद को 4 m/s² का त्वरण दिया जाता है। नेट बल ___ N है।",
+              "answer": "8",
+              "hint": "F = m × a",
+              "explanation": "F = 2 × 4 = 8 N।"
+            },
+            "gu": {
+              "stem": "2 kg ના દડાને 4 m/s² નો પ્રવેગ આપવામાં આવે છે. ચોખ્ખું બળ ___ N છે.",
+              "answer": "8",
+              "hint": "F = m × a",
+              "explanation": "F = 2 × 4 = 8 N."
+            }
+          }
+        },
+        {
+          "id": "bus-brakes",
+          "type": "mcq",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Passengers fall forward when a moving bus stops suddenly. This is explained by…",
+              "options": [
+                { "text": "Newton's first law (inertia)", "correct": true },
+                { "text": "Newton's third law", "correct": false },
+                { "text": "the law of gravitation", "correct": false }
+              ],
+              "explanation": "Their bodies tend to keep moving forward when the bus stops: this is inertia, Newton's first law."
+            },
+            "hi": {
+              "stem": "चलती बस के अचानक रुकने पर यात्री आगे गिरते हैं। इसका कारण है…",
+              "options": [
+                { "text": "न्यूटन का पहला नियम (जड़त्व)", "correct": true },
+                { "text": "न्यूटन का तीसरा नियम", "correct": false },
+                { "text": "गुरुत्वाकर्षण का नियम", "correct": false }
+              ],
+              "explanation": "बस रुकने पर उनका शरीर आगे चलते रहना चाहता है: यही जड़त्व है, न्यूटन का पहला नियम।"
+            },
+            "gu": {
+              "stem": "ચાલતી બસ અચાનક અટકે ત્યારે મુસાફરો આગળ પડે છે. તેનું કારણ છે…",
+              "options": [
+                { "text": "ન્યૂટનનો પ્રથમ નિયમ (જડત્વ)", "correct": true },
+                { "text": "ન્યૂટનનો ત્રીજો નિયમ", "correct": false },
+                { "text": "ગુરુત્વાકર્ષણનો નિયમ", "correct": false }
+              ],
+              "explanation": "બસ અટકે ત્યારે તેમનું શરીર આગળ ગતિ ચાલુ રાખવા માગે છે: આ જ જડત્વ છે, ન્યૂટનનો પ્રથમ નિયમ."
+            }
+          }
+        },
+        {
+          "id": "net-force",
+          "type": "fill",
+          "difficulty": 0.6,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A 5 kg box is pushed with 40 N while friction pulls back with 15 N. Its acceleration is ___ m/s².",
+              "answer": "5",
+              "hint": "Find the net force first.",
+              "explanation": "Net force = 40 − 15 = 25 N, so a = 25 ÷ 5 = 5 m/s²."
+            },
+            "hi": {
+              "stem": "5 kg के डिब्बे को 40 N से धकेला जाता है जबकि घर्षण 15 N से पीछे खींचता है। उसका त्वरण ___ m/s² है।",
+              "answer": "5",
+              "hint": "पहले नेट बल निकालो।",
+              "explanation": "नेट बल = 40 − 15 = 25 N, इसलिए a = 25 ÷ 5 = 5 m/s²।"
+            },
+            "gu": {
+              "stem": "5 kg ના ખોખાને 40 N થી ધકેલવામાં આવે છે જ્યારે ઘર્ષણ 15 N થી પાછળ ખેંચે છે. તેનો પ્રવેગ ___ m/s² છે.",
+              "answer": "5",
+              "hint": "પહેલાં ચોખ્ખું બળ શોધો.",
+              "explanation": "ચોખ્ખું બળ = 40 − 15 = 25 N, તેથી a = 25 ÷ 5 = 5 m/s²."
+            }
+          }
+        },
+        {
+          "id": "action-reaction",
+          "type": "mcq",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "Action and reaction forces do not cancel each other because they…",
+              "options": [
+                { "text": "are unequal", "correct": false },
+                { "text": "act on different objects", "correct": true },
+                { "text": "act in the same direction", "correct": false }
+              ],
+              "explanation": "They are equal and opposite, but they act on two different objects, so they cannot cancel."
+            },
+            "hi": {
+              "stem": "क्रिया और प्रतिक्रिया बल एक-दूसरे को निरस्त नहीं करते, क्योंकि वे…",
+              "options": [
+                { "text": "बराबर नहीं होते", "correct": false },
+                { "text": "अलग-अलग वस्तुओं पर लगते हैं", "correct": true },
+                { "text": "एक ही दिशा में लगते हैं", "correct": false }
+              ],
+              "explanation": "वे बराबर और विपरीत हैं, लेकिन दो अलग-अलग वस्तुओं पर लगते हैं, इसलिए निरस्त नहीं हो सकते।"
+            },
+            "gu": {
+              "stem": "ક્રિયા અને પ્રતિક્રિયા બળો એકબીજાને નાબૂદ કરતાં નથી, કારણ કે તેઓ…",
+              "options": [
+                { "text": "સમાન નથી હોતાં", "correct": false },
+                { "text": "જુદા જુદા પદાર્થો પર લાગે છે", "correct": true },
+                { "text": "એક જ દિશામાં લાગે છે", "correct": false }
+              ],
+              "explanation": "તેઓ સમાન અને વિરુદ્ધ છે, પણ બે જુદા જુદા પદાર્થો પર લાગે છે, તેથી નાબૂદ થઈ શકતાં નથી."
+            }
+          }
+        },
+        {
+          "id": "mass-from-force",
+          "type": "fill",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "A force of 50 N gives a cart an acceleration of 2 m/s². The cart's mass is ___ kg.",
+              "answer": "25",
+              "hint": "m = F ÷ a",
+              "explanation": "m = 50 ÷ 2 = 25 kg."
+            },
+            "hi": {
+              "stem": "50 N का बल एक गाड़ी को 2 m/s² का त्वरण देता है। गाड़ी का द्रव्यमान ___ kg है।",
+              "answer": "25",
+              "hint": "m = F ÷ a",
+              "explanation": "m = 50 ÷ 2 = 25 kg।"
+            },
+            "gu": {
+              "stem": "50 N નું બળ એક ગાડીને 2 m/s² નો પ્રવેગ આપે છે. ગાડીનું દળ ___ kg છે.",
+              "answer": "25",
+              "hint": "m = F ÷ a",
+              "explanation": "m = 50 ÷ 2 = 25 kg."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "b5bf3485aeee20f9",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "ce95caef771c65fb",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "dfc556e205cd852e",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    },
+    {
+      "slug": "g11-physics-momentum",
+      "title": { "en": "Momentum and impulse", "hi": "संवेग और आवेग", "gu": "વેગમાન અને આઘાત" },
+      "est_minutes": 12,
+      "prerequisites": ["g11-physics-newtons-laws"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Calculate momentum p = mv",
+            "Use impulse = F × t = change in momentum",
+            "Apply conservation of momentum"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Momentum** is mass times velocity:\n\n**p = m × v**\n\nIts unit is kg m/s. A slow truck can have more momentum than a fast ball because its mass is so large. Momentum has a direction, the same as the velocity."
+            },
+            {
+              "type": "text",
+              "title": "Impulse",
+              "text": "**Impulse** = force × time = change in momentum: F × t = mv − mu.\n\nThe same change in momentum can come from a big force for a short time or a small force for a long time. A cricketer pulls the hands back while catching: the ball takes longer to stop, so the force on the hands is smaller."
+            },
+            {
+              "type": "example",
+              "problem": "A 0.15 kg ball moving at 20 m/s is stopped in 0.1 s. Find the average force.",
+              "steps": [
+                "Change in momentum = 0.15 × 0 − 0.15 × 20 = −3 kg m/s.",
+                "F = change in momentum ÷ time = −3 ÷ 0.1 = −30 N.",
+                "The minus sign means the force acts against the motion."
+              ],
+              "answer": "30 N, against the ball's motion"
+            },
+            {
+              "type": "text",
+              "title": "Conservation",
+              "text": "**Conservation of momentum:** when no external force acts, the total momentum of a system stays the same. When a gun fires a bullet forward, the gun recoils backwards, so that the total momentum stays zero."
+            },
+            {
+              "type": "example",
+              "problem": "A 4 kg gun fires a 0.02 kg bullet at 400 m/s. Find the gun's recoil speed.",
+              "steps": [
+                "Total momentum before = 0.",
+                "After: 0.02 × 400 + 4 × v = 0, so 8 + 4v = 0.",
+                "v = −2 m/s (backwards)."
+              ],
+              "answer": "2 m/s backwards"
+            }
+          ],
+          "key_terms": [
+            { "term": "momentum", "meaning": "mass × velocity, p = mv" },
+            { "term": "impulse", "meaning": "force × time; it equals the change in momentum" },
+            { "term": "recoil", "meaning": "the backward motion of a gun when it fires" }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "संवेग p = mv निकालना",
+            "आवेग = F × t = संवेग में परिवर्तन का प्रयोग करना",
+            "संवेग संरक्षण लगाना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**संवेग** द्रव्यमान और वेग का गुणनफल है:\n\n**p = m × v**\n\nइसका मात्रक kg m/s है। धीमे ट्रक का संवेग तेज़ गेंद से अधिक हो सकता है, क्योंकि उसका द्रव्यमान बहुत बड़ा है। संवेग की दिशा वही होती है जो वेग की।"
+            },
+            {
+              "type": "text",
+              "title": "आवेग",
+              "text": "**आवेग** = बल × समय = संवेग में परिवर्तन: F × t = mv − mu।\n\nसंवेग में वही परिवर्तन बड़े बल से कम समय में या छोटे बल से अधिक समय में हो सकता है। क्रिकेट खिलाड़ी गेंद पकड़ते समय हाथ पीछे खींचता है: गेंद को रुकने में अधिक समय लगता है, इसलिए हाथों पर बल कम लगता है।"
+            },
+            {
+              "type": "example",
+              "problem": "20 m/s से चलती 0.15 kg की गेंद को 0.1 s में रोका जाता है। औसत बल निकालो।",
+              "steps": [
+                "संवेग में परिवर्तन = 0.15 × 0 − 0.15 × 20 = −3 kg m/s।",
+                "F = संवेग में परिवर्तन ÷ समय = −3 ÷ 0.1 = −30 N।",
+                "ऋण चिह्न का अर्थ है कि बल गति के विपरीत लगता है।"
+              ],
+              "answer": "30 N, गेंद की गति के विपरीत"
+            },
+            {
+              "type": "text",
+              "title": "संरक्षण",
+              "text": "**संवेग संरक्षण:** जब कोई बाहरी बल न लगे, तो निकाय का कुल संवेग वही रहता है। बंदूक से गोली आगे निकलने पर बंदूक पीछे हटती है, ताकि कुल संवेग शून्य बना रहे।"
+            },
+            {
+              "type": "example",
+              "problem": "4 kg की बंदूक 0.02 kg की गोली 400 m/s से चलाती है। बंदूक के पीछे हटने का वेग निकालो।",
+              "steps": [
+                "पहले कुल संवेग = 0।",
+                "बाद में: 0.02 × 400 + 4 × v = 0, इसलिए 8 + 4v = 0।",
+                "v = −2 m/s (पीछे की ओर)।"
+              ],
+              "answer": "पीछे की ओर 2 m/s"
+            }
+          ],
+          "key_terms": [
+            { "term": "संवेग", "meaning": "द्रव्यमान × वेग, p = mv" },
+            { "term": "आवेग", "meaning": "बल × समय; यह संवेग में परिवर्तन के बराबर है" },
+            { "term": "प्रतिक्षेप", "meaning": "गोली चलने पर बंदूक का पीछे हटना" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "વેગમાન p = mv શોધવું",
+            "આઘાત = F × t = વેગમાનમાં ફેરફાર નો ઉપયોગ કરવો",
+            "વેગમાન સંરક્ષણ લાગુ પાડવું"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**વેગમાન** એ દળ અને વેગનો ગુણાકાર છે:\n\n**p = m × v**\n\nતેનો એકમ kg m/s છે. ધીમી ટ્રકનું વેગમાન ઝડપી દડા કરતાં વધુ હોઈ શકે, કારણ કે તેનું દળ ઘણું મોટું છે. વેગમાનની દિશા વેગની દિશા જેવી જ હોય છે."
+            },
+            {
+              "type": "text",
+              "title": "આઘાત",
+              "text": "**આઘાત** = બળ × સમય = વેગમાનમાં ફેરફાર: F × t = mv − mu.\n\nવેગમાનમાં એ જ ફેરફાર મોટા બળથી ઓછા સમયમાં કે નાના બળથી વધુ સમયમાં થઈ શકે. ક્રિકેટર દડો પકડતી વખતે હાથ પાછળ ખેંચે છે: દડાને અટકવામાં વધુ સમય લાગે છે, તેથી હાથ પર ઓછું બળ લાગે છે."
+            },
+            {
+              "type": "example",
+              "problem": "20 m/s થી ગતિ કરતા 0.15 kg ના દડાને 0.1 s માં અટકાવવામાં આવે છે. સરેરાશ બળ શોધો.",
+              "steps": [
+                "વેગમાનમાં ફેરફાર = 0.15 × 0 − 0.15 × 20 = −3 kg m/s.",
+                "F = વેગમાનમાં ફેરફાર ÷ સમય = −3 ÷ 0.1 = −30 N.",
+                "ઋણ ચિહ્નનો અર્થ છે કે બળ ગતિની વિરુદ્ધ લાગે છે."
+              ],
+              "answer": "30 N, દડાની ગતિની વિરુદ્ધ"
+            },
+            {
+              "type": "text",
+              "title": "સંરક્ષણ",
+              "text": "**વેગમાન સંરક્ષણ:** જ્યારે કોઈ બાહ્ય બળ ન લાગે, ત્યારે તંત્રનું કુલ વેગમાન એ જ રહે છે. બંદૂકમાંથી ગોળી આગળ છૂટે ત્યારે બંદૂક પાછળ ધકેલાય છે, જેથી કુલ વેગમાન શૂન્ય રહે."
+            },
+            {
+              "type": "example",
+              "problem": "4 kg ની બંદૂક 0.02 kg ની ગોળી 400 m/s થી છોડે છે. બંદૂકના પાછળ ધકેલાવાનો વેગ શોધો.",
+              "steps": [
+                "પહેલાં કુલ વેગમાન = 0.",
+                "પછી: 0.02 × 400 + 4 × v = 0, તેથી 8 + 4v = 0.",
+                "v = −2 m/s (પાછળ તરફ)."
+              ],
+              "answer": "પાછળ તરફ 2 m/s"
+            }
+          ],
+          "key_terms": [
+            { "term": "વેગમાન", "meaning": "દળ × વેગ, p = mv" },
+            { "term": "આઘાત", "meaning": "બળ × સમય; તે વેગમાનમાં ફેરફાર જેટલો છે" },
+            { "term": "પ્રતિક્ષેપ", "meaning": "ગોળી છૂટતાં બંદૂકનું પાછળ ધકેલાવું" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "momentum-calc",
+          "type": "fill",
+          "difficulty": 0.3,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A 50 kg runner moves at 6 m/s. Her momentum is ___ kg m/s.",
+              "answer": "300",
+              "hint": "p = m × v",
+              "explanation": "p = 50 × 6 = 300 kg m/s."
+            },
+            "hi": {
+              "stem": "50 kg की धाविका 6 m/s से दौड़ती है। उसका संवेग ___ kg m/s है।",
+              "answer": "300",
+              "hint": "p = m × v",
+              "explanation": "p = 50 × 6 = 300 kg m/s।"
+            },
+            "gu": {
+              "stem": "50 kg ની દોડવીર 6 m/s થી દોડે છે. તેનું વેગમાન ___ kg m/s છે.",
+              "answer": "300",
+              "hint": "p = m × v",
+              "explanation": "p = 50 × 6 = 300 kg m/s."
+            }
+          }
+        },
+        {
+          "id": "catch",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A fielder pulls the hands back while catching a fast ball in order to…",
+              "options": [
+                { "text": "increase the ball's momentum", "correct": false },
+                { "text": "reduce the change in momentum", "correct": false },
+                { "text": "increase the time of impact and so reduce the force", "correct": true }
+              ],
+              "explanation": "The change in momentum is fixed. A longer stopping time means a smaller force, since F = change in momentum ÷ time."
+            },
+            "hi": {
+              "stem": "तेज़ गेंद पकड़ते समय क्षेत्ररक्षक हाथ पीछे खींचता है, ताकि…",
+              "options": [
+                { "text": "गेंद का संवेग बढ़े", "correct": false },
+                { "text": "संवेग में परिवर्तन कम हो", "correct": false },
+                { "text": "टक्कर का समय बढ़े और इसलिए बल कम हो", "correct": true }
+              ],
+              "explanation": "संवेग में परिवर्तन तय है। रुकने का समय अधिक होने पर बल कम होता है, क्योंकि F = संवेग में परिवर्तन ÷ समय।"
+            },
+            "gu": {
+              "stem": "ઝડપી દડો પકડતી વખતે ફિલ્ડર હાથ પાછળ ખેંચે છે, જેથી…",
+              "options": [
+                { "text": "દડાનું વેગમાન વધે", "correct": false },
+                { "text": "વેગમાનમાં ફેરફાર ઘટે", "correct": false },
+                { "text": "અથડામણનો સમય વધે અને તેથી બળ ઘટે", "correct": true }
+              ],
+              "explanation": "વેગમાનમાં ફેરફાર નક્કી છે. અટકવાનો સમય વધુ હોય તો બળ ઓછું થાય, કારણ કે F = વેગમાનમાં ફેરફાર ÷ સમય."
+            }
+          }
+        },
+        {
+          "id": "impulse",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A force of 20 N acts on an object for 3 s. The change in its momentum is ___ kg m/s.",
+              "answer": "60",
+              "hint": "Impulse = F × t",
+              "explanation": "F × t = 20 × 3 = 60 kg m/s."
+            },
+            "hi": {
+              "stem": "किसी वस्तु पर 20 N का बल 3 s तक लगता है। उसके संवेग में परिवर्तन ___ kg m/s है।",
+              "answer": "60",
+              "hint": "आवेग = F × t",
+              "explanation": "F × t = 20 × 3 = 60 kg m/s।"
+            },
+            "gu": {
+              "stem": "કોઈ પદાર્થ પર 20 N નું બળ 3 s સુધી લાગે છે. તેના વેગમાનમાં ફેરફાર ___ kg m/s છે.",
+              "answer": "60",
+              "hint": "આઘાત = F × t",
+              "explanation": "F × t = 20 × 3 = 60 kg m/s."
+            }
+          }
+        },
+        {
+          "id": "recoil",
+          "type": "fill",
+          "difficulty": 0.7,
+          "body": {
+            "en": {
+              "stem": "A 2 kg gun fires a 0.01 kg bullet at 300 m/s. The gun recoils at ___ m/s.",
+              "answer": "1.5",
+              "hint": "Total momentum stays 0.",
+              "explanation": "0.01 × 300 = 3 kg m/s forward, so 2 × v = 3 and v = 1.5 m/s backwards."
+            },
+            "hi": {
+              "stem": "2 kg की बंदूक 0.01 kg की गोली 300 m/s से चलाती है। बंदूक ___ m/s से पीछे हटती है।",
+              "answer": "1.5",
+              "hint": "कुल संवेग 0 रहता है।",
+              "explanation": "0.01 × 300 = 3 kg m/s आगे, इसलिए 2 × v = 3 और v = 1.5 m/s पीछे।"
+            },
+            "gu": {
+              "stem": "2 kg ની બંદૂક 0.01 kg ની ગોળી 300 m/s થી છોડે છે. બંદૂક ___ m/s થી પાછળ ધકેલાય છે.",
+              "answer": "1.5",
+              "hint": "કુલ વેગમાન 0 રહે છે.",
+              "explanation": "0.01 × 300 = 3 kg m/s આગળ, તેથી 2 × v = 3 અને v = 1.5 m/s પાછળ."
+            }
+          }
+        },
+        {
+          "id": "momentum-unit",
+          "type": "mcq",
+          "difficulty": 0.2,
+          "body": {
+            "en": {
+              "stem": "The SI unit of momentum is…",
+              "options": [
+                { "text": "kg m/s²", "correct": false },
+                { "text": "kg m/s", "correct": true },
+                { "text": "N/s", "correct": false },
+                { "text": "J", "correct": false }
+              ],
+              "explanation": "p = m × v, so the unit is kg × m/s = kg m/s (the same as N s)."
+            },
+            "hi": {
+              "stem": "संवेग का SI मात्रक है…",
+              "options": [
+                { "text": "kg m/s²", "correct": false },
+                { "text": "kg m/s", "correct": true },
+                { "text": "N/s", "correct": false },
+                { "text": "J", "correct": false }
+              ],
+              "explanation": "p = m × v, इसलिए मात्रक kg × m/s = kg m/s है (जो N s के बराबर है)।"
+            },
+            "gu": {
+              "stem": "વેગમાનનો SI એકમ છે…",
+              "options": [
+                { "text": "kg m/s²", "correct": false },
+                { "text": "kg m/s", "correct": true },
+                { "text": "N/s", "correct": false },
+                { "text": "J", "correct": false }
+              ],
+              "explanation": "p = m × v, તેથી એકમ kg × m/s = kg m/s છે (જે N s જેટલો છે)."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "c113b622bdeb33ce",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "18096acd31171ee4",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "3306d7c910b3c590",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    }
+  ]
+}

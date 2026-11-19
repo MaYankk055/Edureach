@@ -1,0 +1,680 @@
+{
+  "key": "g10-maths-arithmetic-progressions",
+  "board": "CBSE",
+  "grade": 10,
+  "subject": "maths",
+  "number": 1,
+  "title": { "en": "Arithmetic progressions", "hi": "समांतर श्रेढ़ियाँ", "gu": "સમાંતર શ્રેણીઓ" },
+  "ncert_ref": "Mathematics (Class 10), Chapter: Arithmetic Progressions",
+  "source": "ncert-mathematics-9-10",
+  "origin": "ai_generated",
+  "translation": { "en": "original", "hi": "machine", "gu": "machine" },
+  "concepts": [
+    {
+      "slug": "g10-maths-ap-nth-term",
+      "title": {
+        "en": "Arithmetic progressions and the nth term",
+        "hi": "समांतर श्रेढ़ी और n-वाँ पद",
+        "gu": "સમાંતર શ્રેણી અને n મું પદ"
+      },
+      "est_minutes": 10,
+      "prerequisites": [],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Recognise an arithmetic progression (AP)",
+            "Find the common difference",
+            "Use aₙ = a + (n − 1)d"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A list of numbers where each term is found by adding the same number to the one before is an **arithmetic progression (AP)**. The number added is the **common difference** d.\n\n2, 5, 8, 11, … is an AP with first term a = 2 and d = 3.\n10, 7, 4, 1, … is an AP with d = −3.\n1, 2, 4, 8, … is **not** an AP: the gaps are 1, 2, 4."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 0,
+                "to": 14,
+                "marks": [2, 5, 8, 11, 14],
+                "jumps": [
+                  { "from": 2, "to": 5 },
+                  { "from": 5, "to": 8 },
+                  { "from": 8, "to": 11 },
+                  { "from": 11, "to": 14 }
+                ]
+              },
+              "alt": "Number line with equal jumps of 3 from 2 to 14",
+              "caption": "Equal jumps of d = 3: 2, 5, 8, 11, 14"
+            },
+            {
+              "type": "text",
+              "title": "The nth term",
+              "text": "The nth term of an AP is\n\n**aₙ = a + (n − 1)d**\n\nTo reach the 10th term you make 9 jumps of d from the first term."
+            },
+            {
+              "type": "example",
+              "problem": "Find the 20th term of 3, 7, 11, 15, …",
+              "steps": ["a = 3, d = 7 − 3 = 4, n = 20.", "a₂₀ = 3 + (20 − 1) × 4 = 3 + 76."],
+              "answer": "a₂₀ = 79"
+            },
+            {
+              "type": "example",
+              "problem": "Which term of 5, 9, 13, … is 101?",
+              "steps": [
+                "a = 5, d = 4, aₙ = 101.",
+                "101 = 5 + (n − 1) × 4, so (n − 1) × 4 = 96.",
+                "n − 1 = 24."
+              ],
+              "answer": "n = 25: 101 is the 25th term."
+            },
+            {
+              "type": "tip",
+              "text": "Always find d as (second term − first term), not the other way round. For 10, 7, 4, …, d = 7 − 10 = −3."
+            }
+          ],
+          "key_terms": [
+            {
+              "term": "arithmetic progression",
+              "meaning": "a list of numbers with the same difference between neighbouring terms"
+            },
+            {
+              "term": "common difference",
+              "meaning": "the fixed number d added to get the next term"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "समांतर श्रेढ़ी (AP) पहचानना",
+            "सार्व अंतर निकालना",
+            "aₙ = a + (n − 1)d का प्रयोग करना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "संख्याओं की ऐसी सूची जिसमें हर पद पिछले पद में एक ही संख्या जोड़कर मिलता है, **समांतर श्रेढ़ी (AP)** कहलाती है। जोड़ी जाने वाली संख्या **सार्व अंतर** d है।\n\n2, 5, 8, 11, … एक AP है जिसका पहला पद a = 2 और d = 3 है।\n10, 7, 4, 1, … एक AP है जिसमें d = −3 है।\n1, 2, 4, 8, … AP **नहीं** है: अंतर 1, 2, 4 हैं।"
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 0,
+                "to": 14,
+                "marks": [2, 5, 8, 11, 14],
+                "jumps": [
+                  { "from": 2, "to": 5 },
+                  { "from": 5, "to": 8 },
+                  { "from": 8, "to": 11 },
+                  { "from": 11, "to": 14 }
+                ]
+              },
+              "alt": "संख्या रेखा पर 2 से 14 तक 3 की बराबर छलाँगें",
+              "caption": "d = 3 की बराबर छलाँगें: 2, 5, 8, 11, 14"
+            },
+            {
+              "type": "text",
+              "title": "n-वाँ पद",
+              "text": "AP का n-वाँ पद है\n\n**aₙ = a + (n − 1)d**\n\n10वें पद तक पहुँचने के लिए पहले पद से d की 9 छलाँगें लगती हैं।"
+            },
+            {
+              "type": "example",
+              "problem": "3, 7, 11, 15, … का 20वाँ पद निकालो।",
+              "steps": ["a = 3, d = 7 − 3 = 4, n = 20।", "a₂₀ = 3 + (20 − 1) × 4 = 3 + 76।"],
+              "answer": "a₂₀ = 79"
+            },
+            {
+              "type": "example",
+              "problem": "5, 9, 13, … का कौन-सा पद 101 है?",
+              "steps": [
+                "a = 5, d = 4, aₙ = 101।",
+                "101 = 5 + (n − 1) × 4, इसलिए (n − 1) × 4 = 96।",
+                "n − 1 = 24।"
+              ],
+              "answer": "n = 25: 101 पच्चीसवाँ पद है।"
+            },
+            {
+              "type": "tip",
+              "text": "d हमेशा (दूसरा पद − पहला पद) से निकालो, उल्टा नहीं। 10, 7, 4, … में d = 7 − 10 = −3।"
+            }
+          ],
+          "key_terms": [
+            { "term": "समांतर श्रेढ़ी", "meaning": "संख्याओं की सूची जिसमें पास-पास के पदों का अंतर एक ही हो" },
+            { "term": "सार्व अंतर", "meaning": "अगला पद पाने के लिए जोड़ी जाने वाली निश्चित संख्या d" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "સમાંતર શ્રેણી (AP) ઓળખવી",
+            "સામાન્ય તફાવત શોધવો",
+            "aₙ = a + (n − 1)d નો ઉપયોગ કરવો"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "સંખ્યાઓની એવી યાદી જેમાં દરેક પદ આગળના પદમાં એક જ સંખ્યા ઉમેરીને મળે, તેને **સમાંતર શ્રેણી (AP)** કહે છે. ઉમેરાતી સંખ્યા **સામાન્ય તફાવત** d છે.\n\n2, 5, 8, 11, … એક AP છે જેનું પ્રથમ પદ a = 2 અને d = 3 છે.\n10, 7, 4, 1, … એક AP છે જેમાં d = −3 છે.\n1, 2, 4, 8, … AP **નથી**: તફાવતો 1, 2, 4 છે."
+            },
+            {
+              "type": "visual",
+              "visual": {
+                "kind": "number-line",
+                "from": 0,
+                "to": 14,
+                "marks": [2, 5, 8, 11, 14],
+                "jumps": [
+                  { "from": 2, "to": 5 },
+                  { "from": 5, "to": 8 },
+                  { "from": 8, "to": 11 },
+                  { "from": 11, "to": 14 }
+                ]
+              },
+              "alt": "સંખ્યારેખા પર 2 થી 14 સુધી 3 ના સરખા કૂદકા",
+              "caption": "d = 3 ના સરખા કૂદકા: 2, 5, 8, 11, 14"
+            },
+            {
+              "type": "text",
+              "title": "n મું પદ",
+              "text": "AP નું n મું પદ છે\n\n**aₙ = a + (n − 1)d**\n\n10 મા પદ સુધી પહોંચવા પ્રથમ પદથી d ના 9 કૂદકા લાગે છે."
+            },
+            {
+              "type": "example",
+              "problem": "3, 7, 11, 15, … નું 20 મું પદ શોધો.",
+              "steps": ["a = 3, d = 7 − 3 = 4, n = 20.", "a₂₀ = 3 + (20 − 1) × 4 = 3 + 76."],
+              "answer": "a₂₀ = 79"
+            },
+            {
+              "type": "example",
+              "problem": "5, 9, 13, … નું કયું પદ 101 છે?",
+              "steps": [
+                "a = 5, d = 4, aₙ = 101.",
+                "101 = 5 + (n − 1) × 4, તેથી (n − 1) × 4 = 96.",
+                "n − 1 = 24."
+              ],
+              "answer": "n = 25: 101 એ 25 મું પદ છે."
+            },
+            {
+              "type": "tip",
+              "text": "d હંમેશાં (બીજું પદ − પહેલું પદ) થી શોધો, ઊલટું નહીં. 10, 7, 4, … માં d = 7 − 10 = −3."
+            }
+          ],
+          "key_terms": [
+            { "term": "સમાંતર શ્રેણી", "meaning": "સંખ્યાઓની યાદી જેમાં પાસપાસેનાં પદોનો તફાવત એક જ હોય" },
+            { "term": "સામાન્ય તફાવત", "meaning": "પછીનું પદ મેળવવા ઉમેરાતી નિશ્ચિત સંખ્યા d" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "common-diff",
+          "type": "fill",
+          "difficulty": 0.2,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The common difference of 4, 10, 16, 22, … is ___",
+              "answer": "6",
+              "explanation": "10 − 4 = 6, and every gap is 6."
+            },
+            "hi": {
+              "stem": "4, 10, 16, 22, … का सार्व अंतर ___ है",
+              "answer": "6",
+              "explanation": "10 − 4 = 6, और हर अंतर 6 है।"
+            },
+            "gu": {
+              "stem": "4, 10, 16, 22, … નો સામાન્ય તફાવત ___ છે",
+              "answer": "6",
+              "explanation": "10 − 4 = 6, અને દરેક તફાવત 6 છે."
+            }
+          }
+        },
+        {
+          "id": "is-ap",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "Which list is an AP?",
+              "options": [
+                { "text": "1, 3, 9, 27, …", "correct": false },
+                { "text": "1, 4, 9, 16, …", "correct": false },
+                { "text": "−5, −2, 1, 4, …", "correct": true },
+                { "text": "2, 3, 5, 8, …", "correct": false }
+              ],
+              "hint": "Check that every gap is the same.",
+              "explanation": "−5, −2, 1, 4 has the same gap 3 each time. The others have changing gaps."
+            },
+            "hi": {
+              "stem": "कौन-सी सूची AP है?",
+              "options": [
+                { "text": "1, 3, 9, 27, …", "correct": false },
+                { "text": "1, 4, 9, 16, …", "correct": false },
+                { "text": "−5, −2, 1, 4, …", "correct": true },
+                { "text": "2, 3, 5, 8, …", "correct": false }
+              ],
+              "hint": "देखो कि हर अंतर बराबर है या नहीं।",
+              "explanation": "−5, −2, 1, 4 में हर बार अंतर 3 है। बाक़ी में अंतर बदलता है।"
+            },
+            "gu": {
+              "stem": "કઈ યાદી AP છે?",
+              "options": [
+                { "text": "1, 3, 9, 27, …", "correct": false },
+                { "text": "1, 4, 9, 16, …", "correct": false },
+                { "text": "−5, −2, 1, 4, …", "correct": true },
+                { "text": "2, 3, 5, 8, …", "correct": false }
+              ],
+              "hint": "ચકાસો કે દરેક તફાવત સરખો છે કે નહીં.",
+              "explanation": "−5, −2, 1, 4 માં દર વખતે તફાવત 3 છે. બાકીનામાં તફાવત બદલાય છે."
+            }
+          }
+        },
+        {
+          "id": "tenth-term",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The 10th term of 2, 5, 8, … is ___",
+              "answer": "29",
+              "hint": "a₁₀ = a + 9d",
+              "explanation": "a = 2, d = 3: a₁₀ = 2 + 9 × 3 = 29."
+            },
+            "hi": {
+              "stem": "2, 5, 8, … का 10वाँ पद ___ है",
+              "answer": "29",
+              "hint": "a₁₀ = a + 9d",
+              "explanation": "a = 2, d = 3: a₁₀ = 2 + 9 × 3 = 29।"
+            },
+            "gu": {
+              "stem": "2, 5, 8, … નું 10 મું પદ ___ છે",
+              "answer": "29",
+              "hint": "a₁₀ = a + 9d",
+              "explanation": "a = 2, d = 3: a₁₀ = 2 + 9 × 3 = 29."
+            }
+          }
+        },
+        {
+          "id": "negative-d",
+          "type": "fill",
+          "difficulty": 0.5,
+          "body": {
+            "en": {
+              "stem": "The 6th term of 20, 17, 14, … is ___",
+              "answer": "5",
+              "hint": "Here d is negative.",
+              "explanation": "d = −3: a₆ = 20 + 5 × (−3) = 5."
+            },
+            "hi": {
+              "stem": "20, 17, 14, … का 6ठा पद ___ है",
+              "answer": "5",
+              "hint": "यहाँ d ऋणात्मक है।",
+              "explanation": "d = −3: a₆ = 20 + 5 × (−3) = 5।"
+            },
+            "gu": {
+              "stem": "20, 17, 14, … નું 6 ઠ્ઠું પદ ___ છે",
+              "answer": "5",
+              "hint": "અહીં d ઋણ છે.",
+              "explanation": "d = −3: a₆ = 20 + 5 × (−3) = 5."
+            }
+          }
+        },
+        {
+          "id": "which-term",
+          "type": "fill",
+          "difficulty": 0.7,
+          "body": {
+            "en": {
+              "stem": "In 7, 13, 19, …, the number 67 is term number ___",
+              "answer": "11",
+              "hint": "Solve 67 = 7 + (n − 1) × 6.",
+              "explanation": "(n − 1) × 6 = 60, so n − 1 = 10 and n = 11."
+            },
+            "hi": {
+              "stem": "7, 13, 19, … में संख्या 67 पद क्रमांक ___ है",
+              "answer": "11",
+              "hint": "67 = 7 + (n − 1) × 6 हल करो।",
+              "explanation": "(n − 1) × 6 = 60, इसलिए n − 1 = 10 और n = 11।"
+            },
+            "gu": {
+              "stem": "7, 13, 19, … માં સંખ્યા 67 પદ ક્રમાંક ___ છે",
+              "answer": "11",
+              "hint": "67 = 7 + (n − 1) × 6 ઉકેલો.",
+              "explanation": "(n − 1) × 6 = 60, તેથી n − 1 = 10 અને n = 11."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "d77f6d6c87799905",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "cdab894b67ea7bc6",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "e71e7617d1388271",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    },
+    {
+      "slug": "g10-maths-ap-sum",
+      "title": {
+        "en": "Sum of the first n terms",
+        "hi": "पहले n पदों का योग",
+        "gu": "પ્રથમ n પદોનો સરવાળો"
+      },
+      "est_minutes": 10,
+      "prerequisites": ["g10-maths-ap-nth-term"],
+      "lesson": {
+        "en": {
+          "objectives": [
+            "Use Sₙ = n/2 [2a + (n − 1)d]",
+            "Use Sₙ = n/2 (a + l) when the last term is known",
+            "Solve word problems with sums of an AP"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Add 1 + 2 + 3 + … + 100 the quick way. Write the sum forwards and backwards and add the pairs: (1 + 100) + (2 + 99) + … Each of the 100 pairs makes 101, and that counts the sum twice. So the sum is 100 × 101 ÷ 2 = **5050**."
+            },
+            {
+              "type": "text",
+              "title": "The formula",
+              "text": "The same idea gives the sum of the first n terms of any AP:\n\n**Sₙ = n/2 [2a + (n − 1)d]**\n\nIf you know the last term l, use **Sₙ = n/2 (a + l)**."
+            },
+            {
+              "type": "example",
+              "problem": "Find the sum of the first 15 terms of 4, 7, 10, …",
+              "steps": [
+                "a = 4, d = 3, n = 15.",
+                "S₁₅ = 15/2 × [2 × 4 + 14 × 3] = 15/2 × [8 + 42].",
+                "= 15/2 × 50 = 375."
+              ],
+              "answer": "S₁₅ = 375"
+            },
+            {
+              "type": "example",
+              "title": "Savings",
+              "problem": "Riya saves ₹50 in week 1, ₹60 in week 2, ₹70 in week 3, and so on. How much has she saved after 10 weeks?",
+              "steps": ["a = 50, d = 10, n = 10.", "S₁₀ = 10/2 × [100 + 9 × 10] = 5 × 190."],
+              "answer": "₹950"
+            },
+            {
+              "type": "tip",
+              "text": "Sₙ is a total, aₙ is a single term. Read the question carefully: \"how much in the 10th week\" asks for a₁₀; \"how much in 10 weeks\" asks for S₁₀."
+            }
+          ],
+          "key_terms": [
+            { "term": "Sₙ", "meaning": "the sum of the first n terms of an AP" },
+            {
+              "term": "last term (l)",
+              "meaning": "the final term in the part of the AP being added"
+            }
+          ]
+        },
+        "hi": {
+          "objectives": [
+            "Sₙ = n/2 [2a + (n − 1)d] का प्रयोग करना",
+            "अंतिम पद पता हो तो Sₙ = n/2 (a + l) का प्रयोग करना",
+            "AP के योग वाले शाब्दिक प्रश्न हल करना"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "1 + 2 + 3 + … + 100 को जल्दी जोड़ो। योग को आगे से और पीछे से लिखो और जोड़े बनाओ: (1 + 100) + (2 + 99) + … 100 जोड़ों में से हर एक 101 बनाता है, और इसमें योग दो बार गिना गया है। इसलिए योग 100 × 101 ÷ 2 = **5050** है।"
+            },
+            {
+              "type": "text",
+              "title": "सूत्र",
+              "text": "यही तरीका किसी भी AP के पहले n पदों का योग देता है:\n\n**Sₙ = n/2 [2a + (n − 1)d]**\n\nअगर अंतिम पद l पता हो, तो **Sₙ = n/2 (a + l)** का प्रयोग करो।"
+            },
+            {
+              "type": "example",
+              "problem": "4, 7, 10, … के पहले 15 पदों का योग निकालो।",
+              "steps": [
+                "a = 4, d = 3, n = 15।",
+                "S₁₅ = 15/2 × [2 × 4 + 14 × 3] = 15/2 × [8 + 42]।",
+                "= 15/2 × 50 = 375।"
+              ],
+              "answer": "S₁₅ = 375"
+            },
+            {
+              "type": "example",
+              "title": "बचत",
+              "problem": "रिया पहले हफ़्ते ₹50, दूसरे हफ़्ते ₹60, तीसरे हफ़्ते ₹70 बचाती है, और इसी तरह आगे। 10 हफ़्तों में उसने कितना बचाया?",
+              "steps": ["a = 50, d = 10, n = 10।", "S₁₀ = 10/2 × [100 + 9 × 10] = 5 × 190।"],
+              "answer": "₹950"
+            },
+            {
+              "type": "tip",
+              "text": "Sₙ कुल योग है, aₙ एक अकेला पद है। प्रश्न ध्यान से पढ़ो: \"10वें हफ़्ते में कितना\" a₁₀ पूछता है; \"10 हफ़्तों में कितना\" S₁₀ पूछता है।"
+            }
+          ],
+          "key_terms": [
+            { "term": "Sₙ", "meaning": "AP के पहले n पदों का योग" },
+            { "term": "अंतिम पद (l)", "meaning": "AP के जोड़े जा रहे भाग का आख़िरी पद" }
+          ]
+        },
+        "gu": {
+          "objectives": [
+            "Sₙ = n/2 [2a + (n − 1)d] નો ઉપયોગ કરવો",
+            "છેલ્લું પદ ખબર હોય તો Sₙ = n/2 (a + l) નો ઉપયોગ કરવો",
+            "AP ના સરવાળાના શાબ્દિક પ્રશ્નો ઉકેલવા"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "1 + 2 + 3 + … + 100 ઝડપથી ઉમેરો. સરવાળાને આગળથી અને પાછળથી લખો અને જોડીઓ બનાવો: (1 + 100) + (2 + 99) + … 100 જોડીઓમાંથી દરેક 101 બનાવે છે, અને આમાં સરવાળો બે વાર ગણાયો છે. તેથી સરવાળો 100 × 101 ÷ 2 = **5050** છે."
+            },
+            {
+              "type": "text",
+              "title": "સૂત્ર",
+              "text": "આ જ રીત કોઈ પણ AP ના પ્રથમ n પદોનો સરવાળો આપે છે:\n\n**Sₙ = n/2 [2a + (n − 1)d]**\n\nજો છેલ્લું પદ l ખબર હોય, તો **Sₙ = n/2 (a + l)** વાપરો."
+            },
+            {
+              "type": "example",
+              "problem": "4, 7, 10, … નાં પ્રથમ 15 પદોનો સરવાળો શોધો.",
+              "steps": [
+                "a = 4, d = 3, n = 15.",
+                "S₁₅ = 15/2 × [2 × 4 + 14 × 3] = 15/2 × [8 + 42].",
+                "= 15/2 × 50 = 375."
+              ],
+              "answer": "S₁₅ = 375"
+            },
+            {
+              "type": "example",
+              "title": "બચત",
+              "problem": "રિયા પહેલા અઠવાડિયે ₹50, બીજા અઠવાડિયે ₹60, ત્રીજા અઠવાડિયે ₹70 બચાવે છે, અને એ રીતે આગળ. 10 અઠવાડિયામાં તેણે કેટલા બચાવ્યા?",
+              "steps": ["a = 50, d = 10, n = 10.", "S₁₀ = 10/2 × [100 + 9 × 10] = 5 × 190."],
+              "answer": "₹950"
+            },
+            {
+              "type": "tip",
+              "text": "Sₙ કુલ સરવાળો છે, aₙ એક જ પદ છે. પ્રશ્ન ધ્યાનથી વાંચો: \"10 મા અઠવાડિયે કેટલા\" a₁₀ પૂછે છે; \"10 અઠવાડિયામાં કેટલા\" S₁₀ પૂછે છે."
+            }
+          ],
+          "key_terms": [
+            { "term": "Sₙ", "meaning": "AP નાં પ્રથમ n પદોનો સરવાળો" },
+            { "term": "છેલ્લું પદ (l)", "meaning": "AP ના ઉમેરાતા ભાગનું છેલ્લું પદ" }
+          ]
+        }
+      },
+      "questions": [
+        {
+          "id": "sum-1-to-50",
+          "type": "fill",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "1 + 2 + 3 + … + 50 = ___",
+              "answer": "1275",
+              "hint": "Pair the first and last terms.",
+              "explanation": "S = 50/2 × (1 + 50) = 25 × 51 = 1275."
+            },
+            "hi": {
+              "stem": "1 + 2 + 3 + … + 50 = ___",
+              "answer": "1275",
+              "hint": "पहले और अंतिम पद का जोड़ा बनाओ।",
+              "explanation": "S = 50/2 × (1 + 50) = 25 × 51 = 1275।"
+            },
+            "gu": {
+              "stem": "1 + 2 + 3 + … + 50 = ___",
+              "answer": "1275",
+              "hint": "પ્રથમ અને છેલ્લા પદની જોડી બનાવો.",
+              "explanation": "S = 50/2 × (1 + 50) = 25 × 51 = 1275."
+            }
+          }
+        },
+        {
+          "id": "sum-formula",
+          "type": "fill",
+          "difficulty": 0.5,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "The sum of the first 10 terms of 2, 6, 10, … is ___",
+              "answer": "200",
+              "hint": "a = 2, d = 4, n = 10.",
+              "explanation": "S₁₀ = 10/2 × [4 + 9 × 4] = 5 × 40 = 200."
+            },
+            "hi": {
+              "stem": "2, 6, 10, … के पहले 10 पदों का योग ___ है",
+              "answer": "200",
+              "hint": "a = 2, d = 4, n = 10।",
+              "explanation": "S₁₀ = 10/2 × [4 + 9 × 4] = 5 × 40 = 200।"
+            },
+            "gu": {
+              "stem": "2, 6, 10, … નાં પ્રથમ 10 પદોનો સરવાળો ___ છે",
+              "answer": "200",
+              "hint": "a = 2, d = 4, n = 10.",
+              "explanation": "S₁₀ = 10/2 × [4 + 9 × 4] = 5 × 40 = 200."
+            }
+          }
+        },
+        {
+          "id": "term-or-sum",
+          "type": "mcq",
+          "difficulty": 0.4,
+          "check": true,
+          "body": {
+            "en": {
+              "stem": "A tank gets 5 L in the 1st minute, 7 L in the 2nd, 9 L in the 3rd, and so on. To find the total water after 8 minutes you need…",
+              "options": [
+                { "text": "S₈", "correct": true },
+                { "text": "a₈", "correct": false },
+                { "text": "d", "correct": false }
+              ],
+              "explanation": "\"Total after 8 minutes\" is the sum of the first 8 terms, S₈."
+            },
+            "hi": {
+              "stem": "एक टंकी में पहले मिनट 5 L, दूसरे में 7 L, तीसरे में 9 L पानी आता है, और इसी तरह आगे। 8 मिनट बाद कुल पानी जानने के लिए चाहिए…",
+              "options": [
+                { "text": "S₈", "correct": true },
+                { "text": "a₈", "correct": false },
+                { "text": "d", "correct": false }
+              ],
+              "explanation": "\"8 मिनट बाद कुल\" पहले 8 पदों का योग S₈ है।"
+            },
+            "gu": {
+              "stem": "એક ટાંકીમાં પહેલી મિનિટે 5 L, બીજીમાં 7 L, ત્રીજીમાં 9 L પાણી આવે છે, અને એ રીતે આગળ. 8 મિનિટ પછી કુલ પાણી જાણવા જોઈએ…",
+              "options": [
+                { "text": "S₈", "correct": true },
+                { "text": "a₈", "correct": false },
+                { "text": "d", "correct": false }
+              ],
+              "explanation": "\"8 મિનિટ પછી કુલ\" એ પ્રથમ 8 પદોનો સરવાળો S₈ છે."
+            }
+          }
+        },
+        {
+          "id": "tank-total",
+          "type": "fill",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "For the tank above (5, 7, 9, … litres), the total after 8 minutes is ___ L.",
+              "answer": "96",
+              "hint": "a = 5, d = 2, n = 8.",
+              "explanation": "S₈ = 8/2 × [10 + 7 × 2] = 4 × 24 = 96 L."
+            },
+            "hi": {
+              "stem": "ऊपर वाली टंकी (5, 7, 9, … लीटर) में 8 मिनट बाद कुल ___ L पानी है।",
+              "answer": "96",
+              "hint": "a = 5, d = 2, n = 8।",
+              "explanation": "S₈ = 8/2 × [10 + 7 × 2] = 4 × 24 = 96 L।"
+            },
+            "gu": {
+              "stem": "ઉપરની ટાંકી (5, 7, 9, … લિટર) માં 8 મિનિટ પછી કુલ ___ L પાણી છે.",
+              "answer": "96",
+              "hint": "a = 5, d = 2, n = 8.",
+              "explanation": "S₈ = 8/2 × [10 + 7 × 2] = 4 × 24 = 96 L."
+            }
+          }
+        },
+        {
+          "id": "last-term-sum",
+          "type": "fill",
+          "difficulty": 0.6,
+          "body": {
+            "en": {
+              "stem": "An AP has 20 terms, first term 3 and last term 60. Its sum is ___",
+              "answer": "630",
+              "hint": "Use Sₙ = n/2 (a + l).",
+              "explanation": "S = 20/2 × (3 + 60) = 10 × 63 = 630."
+            },
+            "hi": {
+              "stem": "एक AP में 20 पद हैं, पहला पद 3 और अंतिम पद 60 है। इसका योग ___ है",
+              "answer": "630",
+              "hint": "Sₙ = n/2 (a + l) का प्रयोग करो।",
+              "explanation": "S = 20/2 × (3 + 60) = 10 × 63 = 630।"
+            },
+            "gu": {
+              "stem": "એક AP માં 20 પદ છે, પ્રથમ પદ 3 અને છેલ્લું પદ 60 છે. તેનો સરવાળો ___ છે",
+              "answer": "630",
+              "hint": "Sₙ = n/2 (a + l) વાપરો.",
+              "explanation": "S = 20/2 × (3 + 60) = 10 × 63 = 630."
+            }
+          }
+        }
+      ],
+      "review": {
+        "en": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "50637b5c31c1cb95",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "hi": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "3ebf070018cb75d5",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        },
+        "gu": {
+          "status": "published",
+          "by": "Claude (AI review, delegated by owner)",
+          "on": "2026-11-19",
+          "hash": "deccd0c46caa425c",
+          "notes": "Written and AI-reviewed on 2026-11-19 at the owner's request: every calculation and fact in the English checked; Hindi and Gujarati checked against English for answers, numbers and structure. Machine-translated; native-speaker review still advised."
+        }
+      }
+    }
+  ]
+}

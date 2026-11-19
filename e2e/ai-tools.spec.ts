@@ -113,7 +113,16 @@ test("the AI endpoint rejects bad and unauthenticated requests", async ({ reques
 });
 
 test("AI tools don't hang on a class with no published lessons", async ({ page }) => {
-  // Class 10 has no lessons yet (content covers classes 1–8).
+  // Every class has lessons now, so Class 10's are removed from the catalog for this test.
+  // context.route also sees the service worker's requests, which page.route does not.
+  await page.context().route("**/content/catalog.json", async (route) => {
+    const res = await route.fetch();
+    const catalog = (await res.json()) as {
+      subjects: { grade: number; chapters?: unknown[] }[];
+    };
+    for (const s of catalog.subjects) if (s.grade === 10) s.chapters = [];
+    await route.fulfill({ response: res, json: catalog });
+  });
   await onboardGuest(page, { grade: "Class 10" });
   for (const path of ["/summary", "/quiz"]) {
     await page.goto(path);
