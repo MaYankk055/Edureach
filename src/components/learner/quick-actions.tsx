@@ -78,9 +78,7 @@ export function QuickActions({
               <span className="font-display block text-[1.0625rem] leading-snug font-bold text-balance md:text-[1.1875rem]">
                 {a.title}
               </span>
-              <span className="line-clamp-2 block text-[0.8125rem] leading-snug">
-                {a.hint}
-              </span>
+              <span className="line-clamp-2 block text-[0.8125rem] leading-snug">{a.hint}</span>
             </span>
           </Link>
         </li>
